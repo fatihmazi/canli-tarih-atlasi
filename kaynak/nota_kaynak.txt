@@ -1,7 +1,7 @@
 NOTA KAYNAKLARI
 
 Ezgiler aşağıdaki kaynaklardan alındı. Çalgılama, eşlik ve vuruş kalıpları atlas için yapıldı.
-SymbTr: CC BY-NC-SA 4.0 (atlas daha önce de kullanıyordu). Dosya adları nota_yap.py ve yemek_yap.py içindedir.
+SymbTr: CC BY-NC-SA 4.0, ticari kullanım yasak (atlas daha önce de kullanıyordu). Dosya adları nota_yap.py ve yemek_yap.py içindedir.
 Mutopia: eserler kamu malı, dizgilerin lisansı parça başına CC0, CC BY ya da CC BY-SA 4.0; dizgici adı künyededir. LilyPond dosyalarından MIDI üretildi.
 GagakuXML: CC BY 4.0. Como Poden sayfası: CC BY-SA 3.0. hildegard-symphonia ve dunhuang-notation depolarında lisans belirtilmemiş; yalnız tarihî perde bilgisi alındı.
 

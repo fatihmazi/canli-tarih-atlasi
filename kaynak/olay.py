@@ -38,6 +38,15 @@ for blok in re.split(r'^@',open('peygamber.txt').read()+open('islam.txt').read()
     S7.append([float(h[0]),h[1],du,ky or None,nes])
     if len(h)==6:
         lo,la=map(float,h[2].split());y=float(h[0]);e=[y if y%1 else int(y),h[1],'N','O',h[3],la,lo];E.append(e);B[key(e)]=[h[4],h[5]]
+HY=[]
+for blok in re.split(r'^@',open('hayatlar.txt').read(),flags=re.M):
+    if not blok.strip():continue
+    LL=blok.strip().split('\n');h=LL[0].split('|');ad='Hayatı: '+h[0];du=[];zt={};bas=set()
+    for l in LL[1:]:
+        a,yr,yl,b,m,sh=l.split('~');lo,la=map(float,a.split())
+        while any(abs(lo-d[0])<.12 and abs(la-d[1])<.12 for d in du):la+=.13;lo+=.06
+        assert b not in bas,(ad,b);bas.add(b);du.append([lo,la,yr,b,m,sh]);zt[b]=yl
+    HY.append([float(h[2]),ad,h[1],du,zt]);y=float(h[2]);e=[y if y%1 else int(y),ad,'H','O',h[3],du[0][1],du[0][0]];E.append(e);B[key(e)]=['','']
 assert len(EKL)==len(EK),set(EK)-EKL
 assert len(KUL)==len(KU),[k[0] for k in KU if k[0] not in KUL]
 FL=('Bedir','Uhud','Hendek',"Hayber'in","Mekke'nin Fethi",'Mute','Huneyn')
@@ -69,7 +78,7 @@ assert len(kul)==len(TR),[a for a,b in TR if a not in kul]
 json.dump([B[key(e)] for e in E],open('site/bilgi.json','w'),ensure_ascii=False,separators=(',',':'))
 tir=lambda x:re.sub(r"(?<=\w)'(?=\w)","’",x)
 open('site/s6.js','w').write(open('s6bas.js').read()+'for(const q of '+tir(json.dumps(S6,ensure_ascii=False,separators=(',',':')))+')kur(...q);\n'+open('s6son.js').read())
-open('site/s7.js','w').write(open('mkt.js').read()+open('mktislam.js').read()+open('s7bas.js').read()+'for(const q of '+tir(json.dumps(S7,ensure_ascii=False,separators=(',',':')))+')hayat(...q);\n'+open('s7son.js').read())
+open('site/s7.js','w').write(open('mkt.js').read()+open('mktislam.js').read()+open('s7bas.js').read()+open('hayatbas.js').read()+'for(const q of '+tir(json.dumps(HY,ensure_ascii=False,separators=(',',':')))+')hayat(...HAYATKUR(...q));\n'+'for(const q of '+tir(json.dumps(S7,ensure_ascii=False,separators=(',',':')))+')hayat(...q);\n'+open('s7son.js').read())
 print(len(E),'olay',c,'derin',len(S6))
 # dönemin giysisi ve yapısı
 DN={}

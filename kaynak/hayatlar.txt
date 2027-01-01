@@ -1,0 +1,252 @@
+@Atatürk|bey:#3a4450:#c9a86a|1881.0|Selanik
+22.94 40.64~Selanik~1881~Pembe evin çocuğu~Mustafa, Selanik'te doğar. Babası Ali Rıza Efendi, annesi Zübeyde Hanım'dır. Yedi yaşlarında babasını yitirir.~yes|evAnadolu*1.6|cocukki;agac|hatun:1:hatun
+21.33 41.03~Manastır~1896~Kemal adı~Askerî rüştiyede matematik öğretmeni ona Kemal adını verir. Manastır Askerî İdadisinde tarih ve edebiyata merak sarar.~tas|kisla*1.3;evAnadolu|kure;kartlar;masa|halk:8:fesli
+28.98 41.05~İstanbul~1905~Genç kurmay~Harp Okulunu ve Harp Akademisini bitirir, kurmay yüzbaşı olur. Özgürlükçü düşünceleri yüzünden Şam'a gönderilir.~tas|ulucami|kitap;masa|halk:8:fesli
+22.0 32.2~Trablusgarp~1911~Çölde gönüllü~İtalya Trablusgarp'a saldırınca gizlice cepheye gider. Derne ve Tobruk'ta yerel halkı örgütler, gözünden rahatsızlanır.~kum||cadirMahruti;deve;deve|ordu:10:arapsivil
+26.3 40.25~Çanakkale~1915~Anafartalar kahramanı~Arıburnu'nda ve Anafartalar'da düşmanı durdurur. Göğsüne gelen şarapnel parçası cebindeki saate çarpar.~kum||siper*1.2;sahratopu;cadirMahruti|ordu:16:kabalakli;top
+36.33 41.29~Samsun~1919~İlk adım~19 Mayıs 1919'da Samsun'a çıkar. Amasya, Erzurum ve Sivas'ta bağımsızlık kararını millete açıklar. Askerlikten ayrılır, mücadeleyi sürdürür.~deniz|evAnadolu|bayrak|halk:12:feslisivil;gemi:buharli
+32.85 39.94~Ankara~1920~Meclis açılır~23 Nisan 1920'de Türkiye Büyük Millet Meclisi açılır. Mustafa Kemal başkan seçilir. Savaş, meclisin kararlarıyla yürütülür.~tas|meclisYeni|bayrak;bayrak|halk:16:kalpaklisivil
+30.54 38.75~Dumlupınar~1922~Başkomutan~Sakarya'da 22 gün süren savunmanın ardından Büyük Taarruz'u yönetir. 30 Ağustos'ta zafer kazanılır, 9 Eylül'de İzmir kurtulur.~kum||sahratopu;sahratopu;cadirMahruti|ordu:20:kalpakli;top
+32.8 39.9~Ankara~1923~Cumhuriyet~29 Ekim 1923'te Cumhuriyet ilan edilir, ilk cumhurbaşkanı olur. Kadınlar seçme ve seçilme hakkını 1934'te bütünüyle kazanır.~tas|meclisYeni|bayrak;bayrak;bayrak|halk:16:cumerkek
+35.48 38.73~Kayseri~1928~Başöğretmen~Yeni Türk harfleri kabul edilir. Kara tahtanın başına geçip halka harfleri kendisi tanıtır. Millet Mekteplerinde yüz binlerce kişi okumayı öğrenir.~yes|evAnadolu|tahta*1.6;kitap|halk:14:cumerkek
+29.0 41.04~Dolmabahçe, İstanbul~1938~Dokuzu beş geçe~10 Kasım 1938'de Dolmabahçe Sarayı'nda ölür. Bütün yurt yas tutar. 1953'te Anıtkabir'e taşınır.~tas|anitkabir|bayrak;bayrak|halk:20:cumerkek
+@Fatih Sultan Mehmed|kisi:fatih|1432.2|Edirne
+26.56 41.68~Edirne~1432~Edirne'de bir şehzade~II. Murad'ın oğlu olarak doğar. Küçükken derslerden kaçar, sonra Molla Gürani ve Akşemseddin'in öğrencisi olur.~yes|camiErken|cocukki;kitap|halk:3:alim
+27.43 38.61~Manisa~1444~On iki yaşında padişah~Babası tahtı ona bırakır. Haçlılar gelince babasını geri çağırır. Manisa'da geçen yıllarda dil, tarih ve coğrafya çalışır.~yes|evAnadolu|kure;masa;kitap|halk:4:alim
+28.93 41.02~İstanbul~1453~Fetih~21 yaşındadır. Büyük toplar döktürür, gemileri karadan Haliç'e indirir. 29 Mayıs 1453'te kente girer, 53 günlük kuşatma biter.~kum|surBizans|buyuktop*1.3;buyuktop*1.3|ordu:24:yeniceri;top
+28.97 41.02~İstanbul~1455~Kenti yeniden kurar~Anadolu'dan ve Balkanlar'dan aileler getirir. Rum, Ermeni ve Yahudi toplulukların dinî önderlerini tanır. Çarşı, cami ve okullar yaptırır.~tas|ayasofya|fici;usta;cuval|halk:16:esnaf
+39.72 41.0~Trabzon~1461~Karadeniz'in kıyıları~Amasra, Sinop ve Trabzon'u alır. Trabzon Rum İmparatorluğu biter. Dağlarda yürüyerek ilerlediği anlatılır.~deniz|kuleOsm|cadirAvr|ordu:16:yeniceri;gemi:kadirga
+39.9 39.8~Otlukbeli~1473~Uzun Hasan'a karşı~Akkoyunlu hükümdarı Uzun Hasan'ı Otlukbeli'nde yener. Ateşli silahlar sonucu belirler, Doğu Anadolu sınırı güvene girer.~kum||sahratopu;cadirAvr|ordu:20:yeniceri;dusman:14:atliKizil;top
+28.95 41.0~İstanbul~1480~Ressam, harita ve kitap~İtalyan ressam Gentile Bellini'ye portresini yaptırır. Batlamyus'un coğrafyasını çevirtir. Ali Kuşçu'yu İstanbul'a davet eder.~tas|evAnadolu|tahta;kure;kitap|halk:4:alim
+29.4 40.85~Gebze~1481~Son sefer~Nereye gideceğini kimseye söylemeden yola çıkar. 3 Mayıs 1481'de Gebze yakınındaki ordugâhta 49 yaşında ölür. Fatih Camisi'nin yanında yatar.~yes||otag*1.3;cadirAvr|ordu:16:yeniceri
+@Kanuni Sultan Süleyman|kisi:kanuni|1494.8|Trabzon
+39.72 41.0~Trabzon~1494~Trabzon'da doğar~Yavuz Sultan Selim'in oğludur. Kuyumculuk öğrenir, Trabzon'da Karadeniz kıyısında büyür.~deniz|evAnadolu|cocukki;masa|halk:3:esnaf
+20.45 44.82~Belgrad~1521~İlk büyük fetih~26 yaşında tahta çıkar. Bir yıl sonra dedesinin babası Fatih'in alamadığı Belgrad'ı alır, ertesi yıl da Rodos'u.~yes|kuleSato;kuleSato|buyuktop|ordu:22:yeniceri;top
+18.65 45.95~Mohaç~1526~İki saatlik savaş~Macar ordusunu Mohaç ovasında kısa sürede yener. Üç yıl sonra Viyana'yı kuşatır, kış yaklaşınca çekilir.~yes||sahratopu;sahratopu|ordu:20:yeniceri;dusman:14:atliSovalye;top
+44.4 33.3~Bağdat~1534~Doğuya sefer~Irakeyn Seferi'nde Tebriz'e, oradan Bağdat'a girer. Ebu Hanife'nin kabrini onartır, Bağdat artık Osmanlı şehridir.~kum|ulucami|hurmaa|ordu:16:sipahi
+28.98 41.01~İstanbul~1550~Yasalar ve sanat~Kanunları düzenlettiği için Kanuni diye anılır. Mimar Sinan, Baki ve Barbaros onun çağında yaşar. Kendisi de Muhibbi adıyla şiir yazar.~tas|ulucami*1.3|kitap;terazi;masa|halk:8:alim
+34.05 37.5~Ereğli~1553~En ağır karar~Oğlu Şehzade Mustafa'yı orduyu ayaklandıracağı kuşkusuyla öldürtür. Asker ve halk çok üzülür, şairler ağıt yazar.~kum||otag*1.4;cadir|ordu:12:yeniceri
+17.79 46.05~Zigetvar~1566~Son sefer~71 yaşında hasta hasta on üçüncü seferine çıkar. Zigetvar Kalesi düşmeden bir gün önce çadırında ölür. 46 yıl tahtta kalmıştır.~yes|hisarTas|otag*1.2;buyuktop|ordu:18:yeniceri
+@Yavuz Sultan Selim|kisi:yavuz|1470.8|Amasya
+35.83 40.65~Amasya~1470~Şehzadeler şehri~Amasya'da doğar. Babası II. Bayezid, annesi Ayşe Hatun'dur. Farsça öğrenir, ileride bu dilde bir divan yazar.~yes|evAnadolu|cocukki;kitap|halk:3:alim
+39.72 41.0~Trabzon~1487~Trabzon valisi~Uzun yıllar Trabzon'u yönetir. Doğuda güçlenen Şah İsmail'i yakından izler.~deniz|kuleBizans|kure;masa|ordu:8:akinci
+28.98 41.01~İstanbul~1512~Taht~Yeniçerilerin desteğiyle babasının yerine geçer. Kardeşleriyle taht mücadelesi yaşar.~tas|camiErken|taht*1.3|ordu:14:yeniceri
+44.3 39.1~Çaldıran~1514~Şah İsmail'e karşı~İki bin kilometreyi aşkın yol yürür. Topları ve tüfekleriyle Çaldıran'da Safevi atlılarını yener.~kum||sahratopu;sahratopu|ordu:20:yeniceri;dusman:14:atliKizil;top
+33.5 30.4~Sina Çölü~1517~Çölü geçen ordu~Mercidabık ve Ridaniye'de Memlükleri yener. Sina Çölü'nü on üç günde geçtiği anlatılır. Mısır, Suriye ve Hicaz Osmanlı'ya katılır.~kum|piramit|hurmaa;deve;deve|ordu:18:yeniceri
+28.98 41.0~İstanbul~1518~Dolu hazine~Sekiz yılda devletin topraklarını iki katından fazla büyütür. Kutsal emanetler İstanbul'a gelir. Hazinenin kapısını kendi mührüyle kapattırdığı anlatılır.~tas|evAnadolu|sandik;sandik;cuval|halk:8:alim
+27.8 41.2~Çorlu~1520~Kısa ve hızlı bir ömür~Yeni bir sefere hazırlanırken sırtında çıkan bir çıban yüzünden Çorlu yakınında ölür. 49 yaşındadır.~yes||otag*1.3;cadirAvr|ordu:12:yeniceri
+@Osman Gazi|kisi:osman|1258.0|Söğüt
+30.18 40.02~Söğüt~1258~Ertuğrul Gazi'nin oğlu~Söğüt yöresinde doğduğu kabul edilir, doğum yılı kesin değildir. Kayı boyu burada yaylak ve kışlak arasında yaşar.~yes||otagKece;otagKece;cocukki|halk:6:turksivil;suru
+30.1 39.9~Bilecik yöresi~1281~Beyliğin başına geçer~Babasının ölümünden sonra bey olur. Ahilerle ve komşu köylerle iyi geçinir, Bizans tekfurlarıyla mücadele eder.~yes||otagKece;otagKece;testi|ordu:12:gazi
+30.0 40.0~İtburnu~1285~Ağaç rüyası~Geleneğe göre göğsünden çıkan bir ağacın dallarının dünyayı kapladığını görür. Şeyh Edebali rüyayı yorumlar, kızını onunla evlendirir.~gece||agac*3;mesale|halk:2:alim
+29.98 40.15~Bilecik ve Yarhisar~1299~Beylik kurulur~Bilecik, Yarhisar ve İnegöl alınır. 1299 devletin kuruluş yılı sayılır. Adına ilk kez hutbe okunduğu anlatılır.~yes|kuleBizans|sancakM;otag|ordu:16:gazi
+29.9 40.68~Koyunhisar~1302~Bizans'la ilk büyük savaş~Koyunhisar'da Bizans ordusunu yener. Adı ilk kez bir Bizans tarihçisinin, Pahimeris'in kitabına girer.~yes|kuleBizans||ordu:16:atliSelcuk;dusman:12:bizansli
+29.06 40.18~Bursa~1326~“Beni gümüşlü kubbeye koy”~Bursa kuşatmasını oğlu Orhan yürütür. Osman Gazi bu yıllarda ölür, mezarı Bursa Tophane'dedir.~yes|kumbet*1.4|sancakM;mezar|halk:10:gazi
+@Mimar Sinan|kisi:sinan|1489.5|Ağırnas
+35.9 38.8~Ağırnas, Kayseri~1489~Taş ustalarının köyü~Kayseri'nin Ağırnas köyünde doğar, doğum yılı yaklaşıktır. Babasının yanında taşı ve ahşabı tanır. Devşirilip İstanbul'a götürülür.~kum|evAnadolu|cocukki;usta;tas|halk:3:koylu
+28.95 41.02~İstanbul~1512~Yeniçeri marangoz~Acemi ocağında dülgerlik öğrenir. Seferlerde gördüğü yapıları inceler: Belgrad'dan Bağdat'a, Mısır'dan Tebriz'e.~tas|kisla|tezgah;testi|halk:8:yeniceri
+28.0 45.3~Prut Irmağı~1538~On üç günde köprü~Karaboğdan seferinde bataklık Prut üzerine on üç günde köprü kurar. Ertesi yıl mimarbaşı olur, yarım yüzyıl bu görevde kalır.~deniz||kopru*1.4;usta;usta|ordu:14:yeniceri
+28.96 41.014~Şehzade Camisi, İstanbul~1548~Çıraklık eseri~Şehzade Camisi'ne çıraklık eserim der. Ardından ülkenin her yanında cami, köprü, hamam, medrese ve su kemeri yapar.~tas|ulucami*1.2|kemer;usta|halk:8:esnaf
+28.964 41.016~Süleymaniye, İstanbul~1557~Kalfalık eseri~Süleymaniye'yi yedi yılda bitirir. Kandillerin isini bir odada toplatır, bundan mürekkep yapılır. Cami depremlerde ayakta kalır.~tas|ulucami*1.6|usta;samdan|halk:10:esnaf
+26.56 41.68~Edirne~1575~Ustalık eseri Selimiye~Seksen yaşını geçmişken Selimiye'yi tamamlar. Kubbesi 31 metreyi aşar ve sekiz ayağa oturur. “Ustalık eserim” dediği yapı budur.~yes|ulucami*1.8|lale;lale|halk:10:esnaf
+28.963 41.017~İstanbul~1588~Dört yüze yakın eser~Yüz yaşına yakın ölür. Süleymaniye'nin yanında, kendi yaptığı sade türbede yatar.~yes|kumbet*1.3|mezar;lale;kitap|halk:10:alim
+@Piri Reis|kisi:piri|1470.3|Gelibolu
+26.67 40.41~Gelibolu~1470~Amcasının gemisinde~Gelibolu'da doğar, yılı yaklaşıktır. Küçük yaşta amcası Kemal Reis'in gemisine biner, Akdeniz'i karış karış öğrenir.~deniz|evEge|cocukki;fici|gemi:kadirga
+-3.0 36.7~Endülüs kıyıları~1492~Gırnata'dan gelenler~Amcasıyla İspanya'dan kaçan Müslümanları ve Yahudileri Kuzey Afrika'ya taşır. Ele geçirdiği haritaları saklar.~deniz|kuleArap|fici;sandik|halk:10:arapsivil;gemi:kadirga
+26.6 40.45~Gelibolu~1513~Dünya haritası~Yirmi kadar haritayı birleştirip kendi haritasını çizer. Atlas Okyanusu ve Yeni Dünya'nın kıyıları görünür. Kaynakları arasında Kolomb'un bir haritası da vardır.~tas|evEge|masa;kure*1.3;kartlar|halk:2:alim
+31.2 30.9~İskenderiye~1517~Harita padişahta~Mısır seferi sırasında haritasını Yavuz Sultan Selim'e sunar. Bugün elimizde yalnız bir parçası vardır, o da 1929'da Topkapı'da bulunmuştur.~deniz|kuleArap|kure;sandik|halk:6:yeniceri;gemi:kadirga
+28.98 41.01~İstanbul~1526~Kitab-ı Bahriye~Akdeniz'in limanlarını, akıntılarını ve tehlikeli yerlerini anlatan denizcilik kitabını Kanuni'ye sunar.~tas|ulucami|kitap*1.5;masa;kure|halk:6:alim
+56.3 27.0~Hürmüz Boğazı~1552~Hint Okyanusu~Seksenini geçmişken Hint donanmasını yönetir. Maskat'ı alır, Hürmüz'ü kuşatır ama alamaz.~deniz|hisar|fici|gemi:kadirga;top
+31.25 30.05~Kahire~1553~Acı son~Donanmayı Basra'da bırakıp üç gemiyle dönmesi suç sayılır. Kahire'de idam edilir. Haritası yüzyıllar sonra onu dünyaya tanıtır.~kum|piramit|kure;mezar|halk:6:arapsivil
+@Barbaros Hayreddin Paşa|kisi:barbaros|1478.0|Midilli
+26.5 39.1~Midilli~1478~Dört kardeş~Asıl adı Hızır'dır, Midilli'de doğar. Kardeşleri Oruç, İshak ve İlyas'la deniz ticaretine başlar.~deniz|evEge|fici;cocukki|halk:4:koylu;gemi:kadirga
+10.3 36.85~Tunus~1504~Korsanlık günleri~Oruç Reis'le Tunus'ta üs kurar. İspanya'dan kaçanları taşır. Kızıl sakalından ötürü Avrupalılar Barbarossa der.~deniz|kuleArap|sandik;fici|halk:8:arapsivil;gemi:kadirga
+3.06 36.77~Cezayir~1519~Cezayir beylerbeyi~Kardeşleri savaşta ölünce yardım için Yavuz'a başvurur. Cezayir Osmanlı'ya bağlanır, Hızır beylerbeyi olur.~deniz|hisarTas|buyuktop|ordu:14:yeniceri;top
+28.97 41.02~İstanbul~1533~Kaptanıderya~Kanuni onu İstanbul'a çağırır, donanmanın başına geçirir. Kışın tersanede onlarca kadırga yapılır.~deniz|ulucami|usta;usta;fici|halk:10:esnaf;gemi:kadirga
+20.75 38.95~Preveze~1538~Preveze zaferi~28 Eylül 1538'de Andrea Doria'nın sayıca üstün donanmasını yener. Akdeniz'de üstünlük Osmanlı'ya geçer. Bu gün Deniz Kuvvetleri Günü'dür.~deniz|kuleArap||gemi:kadirga;gemi:galeas;top
+5.93 43.12~Toulon~1543~Fransa'da bir kış~Fransa'ya yardıma gider, Nice'i kuşatır. Donanma kışı Toulon limanında geçirir.~deniz|kilise|fici|ordu:10:yeniceri;gemi:kadirga
+29.01 41.04~Beşiktaş~1546~Denize bakan türbe~İstanbul'da ölür. Mimar Sinan'ın yaptığı türbesi Beşiktaş'tadır. Donanma sefere çıkarken onu top atışıyla selamlardı.~deniz|kumbet*1.3|buyuktop;mezar|halk:8:yeniceri;gemi:kadirga
+@Evliya Çelebi|kisi:evliya|1611.3|İstanbul
+28.96 41.02~Unkapanı, İstanbul~1611~Kuyumcunun oğlu~Unkapanı'nda doğar. Babası saray kuyumcusudur. Güzel sesiyle Kur'an okur, hattat ve müzisyen olarak yetişir.~tas|evAnadolu|cocukki;masa;kitap|halk:3:esnaf
+28.94 41.025~Ahi Çelebi Camisi~1630~Seyahat ya Resulallah~Rüyasında “Şefaat ya Resulallah” diyecekken dili sürçer, “Seyahat ya Resulallah” der. Böylece yollara düştüğünü kendisi anlatır.~gece|camiTek|mesale;mesale|halk:4:alim
+29.06 40.18~Bursa~1640~İlk yolculuk~Gizlice Bursa'ya gider. Babası ona her gittiği yeri yazmasını öğütler. Artık defteri hep yanındadır.~yes|camiTek|kitap;agac|halk:6:esnaf
+41.27 39.9~Erzurum~1646~Donan kedi~Erzurum'un soğuğunu, damdan dama atlarken donan kedi öyküsüyle anlatır. Abartmayı, güldürmeyi sever.~kar|kuleOsm;evAnadolu|agac;fici|halk:5:koylu
+16.37 48.21~Viyana~1665~Viyana'da bir Osmanlı~Elçilik heyetiyle Viyana'ya gider. Aziz Stefan Kilisesi'ni, hastaneleri ve saatleri hayranlıkla yazar.~tas|kiliseGotik*1.3|saatk;kitap|halk:8:peruklu
+39.83 21.42~Mekke~1672~Hac yolu~Hacca gider. Yol boyunca kaleleri, çarşıları, yemekleri, ağızları ve masalları not eder.~kum|kabe|deve;cadir|halk:10:arapsivil
+31.25 30.05~Kahire~1682~On ciltlik Seyahatname~Son yıllarını Kahire'de geçirir, orada öldüğü sanılır. On ciltlik Seyahatname, 17. yüzyıl dünyasını anlatan eşsiz bir kaynaktır.~kum|piramit|kitap*1.4;kitap;hurmaa|halk:5:arapsivil
+@Mevlana|kisi:mevlana|1207.7|Belh
+66.9 36.76~Belh~1207~Bilginler ailesi~Celaleddin, Belh'te doğar. Babası Bahaeddin Veled, tanınmış bir bilgindir. Aile Moğol tehlikesi yaklaşırken yola çıkar.~kum|camiSelcuk|cocukki;kitap|halk:5:turksivil
+58.8 36.2~Nişabur~1218~Attar'ın armağanı~Şair Feridüddin Attar'ın küçük Celaleddin'e kitabını verdiği anlatılır. Kervan Bağdat, Mekke ve Şam üzerinden ilerler.~kum|evKubbeli|kitap;deve;deve|halk:3:alim
+33.22 37.18~Karaman~1222~Karaman yılları~Karaman'da yedi yıl kalırlar. Gevher Hatun'la burada evlenir, annesi burada ölür.~yes|kumbet|agac;mezar|halk:5:turksivil
+32.49 37.87~Konya~1228~Selçuklu başkenti~Sultan Alaeddin Keykubad'ın çağrısıyla Konya'ya gelirler. Babasının ölümünden sonra medresede ders verir.~tas|camiSelcuk|kitap;masa|halk:12:alim
+32.52 37.9~Konya~1244~Şems-i Tebrizi~Gezgin derviş Şems ile tanışır. Günlerce konuşurlar. Şems ortadan kaybolunca acısını şiire ve semaya döker.~gece|evKubbeli|mesale;mesale|halk:1:alim
+32.47 37.84~Konya~1262~Mesnevi~Hüsameddin Çelebi'nin isteğiyle Mesnevi'yi söyler, o yazar. Yaklaşık yirmi altı bin beyittir. Ney sesiyle başlar.~tas|evKubbeli|neym*1.5;kitap*1.3|halk:3:alim
+32.5 37.87~Konya~1273~Düğün gecesi~17 Aralık 1273'te ölür. Ölümü sevgiliye kavuşma saydığı için bu geceye Şeb-i Arus denir. Cenazesine her dinden insan gelir.~yes|kumbet*1.5|mezar;neym|halk:18:alim
+@Yunus Emre|kisi:yunusemre|1240.5|Sakarya çevresi
+31.0 39.7~Sakarya çevresi~1240~Köyde bir çocukluk~Yunus'un yaşamı belgelerden çok söylencelerden bilinir. 1240 dolaylarında doğduğu, Orta Anadolu'da yaşadığı kabul edilir.~yes|evAnadolu|cocukki;agac;basak|suru
+34.55 38.94~Hacıbektaş~1265~Buğday mı, nefes mi~Kıtlıkta Hacı Bektaş'tan buğday istemeye gider. “Nefes mi istersin?” sorusuna “Buğday” der, yolda pişman olur. Bu bir söylencedir.~kum|kumbet|cuval;cuval;kagni|halk:4:alim
+31.4 40.1~Taptuk Emre dergâhı~1270~Eğri odun girmez~Taptuk Emre'nin dergâhında yıllarca odun taşır. Hep düzgün odun getirir: “Bu kapıdan odunun bile eğrisi giremez” der.~yes|evAnadolu|agac;agac;mesale|halk:4:alim
+32.5 37.87~Konya~1272~Mevlana'nın çağdaşı~Şiirlerinde Mevlana'nın meclisinde bulunduğunu söyler. Anadolu'yu ve komşu ülkeleri gezer.~tas|camiSelcuk|neym;kitap|halk:8:alim
+30.9 39.75~Anadolu yolları~1307~Herkesin Türkçesi~Risaletü'n-Nushiyye adlı öğüt kitabını yazar. Aydınlar Farsça yazarken o halkın Türkçesiyle sevgiyi ve hoşgörüyü söyler.~yes|evAnadolu|kitap;agac|halk:12:turksivil
+31.02 39.72~Yunusemre, Eskişehir~1320~Birçok yerde bir mezar~1320 dolayında ölür. Anadolu'da ona ait sayılan pek çok mezar vardır, çünkü herkes onu kendi köyünden bilmek ister.~yes|kumbet|mezar;lale;lale|halk:10:turksivil
+@İbn-i Sina|kisi:ibnisina|980.5|Afşana
+64.4 39.8~Afşana, Buhara~980~Meraklı bir çocuk~Buhara yakınında doğar. On yaşında Kur'an'ı ezbere bilir. Öğretmenlerini geçince kendi başına okumaya başlar.~kum|evKubbeli|cocukki;kitap;kitap|halk:2:alim
+64.42 39.77~Buhara~997~Saray kütüphanesi~On altı yaşında hekimlik yapar. Samani hükümdarını iyileştirince saray kütüphanesi ona açılır.~tas|camiIrak|kitap*1.3;masa;samdan|halk:3:alim
+59.15 42.3~Gürgenç~1005~Bilginler arasında~Harezm sarayında Biruni ile aynı çevrede bulunur. Gazneli Mahmud çağırınca gitmek istemez, çölden geçip kaçar.~kum|kuleIrak|deve;cadir|halk:3:alim
+48.52 34.8~Hemedan~1015~Hem vezir, hem hekim~Gündüz vezirlik yapar, gece öğrencileriyle kitap yazar. Siyaset yüzünden bir süre kalede hapis yatar, orada da yazar.~tas|kuleIrak|kitap;kitap;samdan|halk:5:alim
+48.55 34.83~Hemedan~1020~Tıbbın Kanunu~El-Kanun fi't-Tıb'da hastalıkları, ilaçları ve bulaşmayı düzenli biçimde anlatır. Avrupa'da 17. yüzyıla kadar ders kitabı olur.~tas|evKubbeli|kitap*1.5;terazi;testi|halk:6:alim
+51.67 32.65~İsfahan~1024~Gökyüzü ve felsefe~İsfahan'da rahat çalışır. Şifa adlı dev eserinde mantık, doğa bilimleri, matematik ve felsefeyi bir araya getirir.~gece|camiIrak|kure;kitap|halk:4:alim
+48.5 34.79~Hemedan~1037~Yolda biten ömür~Bir sefer sırasında hastalanır, Hemedan'da 57 yaşında ölür. Batı onu Avicenna adıyla tanır.~yes|kumbet*1.3|mezar;kitap|halk:8:alim
+@Farabî|kisi:farabi|870.5|Farab
+68.25 42.85~Farab~870~Bozkırın kıyısında~Siriderya kıyısındaki Farab'da doğar. Yaşamının ilk yıllarına ait bilgi azdır.~yes|evKubbeli|cocukki;oba|halk:4:turksivil;suru
+44.4 33.3~Bağdat~900~Bağdat'ta öğrenci~Bağdat'ta mantık, dil ve felsefe öğrenir. Aristoteles'in kitaplarını defalarca okur. Ona “İkinci Öğretmen” denir.~tas|camiIrak|kitap;kitap;masa|halk:8:alim
+44.35 33.35~Bağdat~930~Müziğin büyük kitabı~Kitabü'l-Musika'l-Kebir'de sesleri, aralıkları ve çalgıları hesaplarla açıklar. İyi bir çalgıcı olduğu da anlatılır.~tas|evKubbeli|lir*1.5;kemencem;kitap|halk:6:alim
+37.16 36.2~Halep~942~Sade bir yaşam~Hamdani hükümdarı Seyfüddevle'nin sarayına gelir. Günde dört dirhemle yetindiği anlatılır.~kum|hisarKerpic|agac;kitap|halk:5:arapsivil
+36.3 33.5~Şam~948~Erdemli Şehir~El-Medinetü'l-Fazıla'da iyi yönetimi bedene benzetir: her organ görevini yaparsa toplum mutlu olur.~tas|camiIrak|kitap*1.4;agac|halk:10:arapsivil
+36.33 33.53~Şam~950~Şam'da bir mezar~950'de Şam'da ölür. İbn-i Sina, Aristoteles'i onun kitabıyla anladığını yazar.~yes|kumbet|mezar;kitap|halk:6:alim
+@Biruni|kisi:biruni|973.7|Kâs
+60.75 41.7~Kâs, Harezm~973~Yetim bir meraklı~Harezm'de doğar, küçükken babasız kalır. Bir hükümdar ailesinin koruması altında matematik ve gök bilimi öğrenir.~kum|evKubbeli|cocukki;kure|halk:2:alim
+54.9 37.1~Cürcan~1000~Takvimlerin kitabı~Yirmili yaşlarında halkların takvimlerini, bayramlarını ve tarih başlangıçlarını karşılaştıran bir kitap yazar.~tas|evKubbeli|kitap;kitap;gunes|halk:3:alim
+68.42 33.55~Gazne~1017~Gazneli Mahmud'un yanında~Harezm alınınca Gazne'ye götürülür. Hükümdarın sarayında ölçümlerini sürdürür, seferlerle Hindistan'a gider.~kum|minareTugla|kure;terazi|ordu:12:gulam
+73.0 32.6~Nandana Kalesi~1020~Dünyayı bir dağdan ölçer~Bir dağın yüksekliğini ve ufkun açısını ölçer. Dünya'nın yarıçapını bugünkü değere çok yakın bulur.~yes|hisarKerpic|kure*1.5;ucgenp|halk:2:alim
+77.0 28.6~Hindistan~1030~Hindistan'ı anlar~Sanskritçe öğrenir, Hint bilimini ve inançlarını yargılamadan anlatır. Bu yüzden ilk antropologlardan sayılır.~yes|tapinakHint|fil;kitap|halk:8:hintli
+68.4 33.5~Gazne~1048~Son soru~Yüzü aşkın eser bırakır. Ölüm döşeğinde bile bir arkadaşına soru sorup öğrendiği anlatılır: “Bilerek ölmek daha iyi değil mi?”~tas|kumbet|kitap;terazi;mezar|halk:4:alim
+@Gazali|kisi:gazali|1058.5|Tus
+59.5 36.48~Tus~1058~Yün eğiricinin oğlu~Horasan'ın Tus şehrinde doğar. Babası yün eğirip satar. Çocuk yaşta yetim kalır, medresede okur.~kum|evKubbeli|cocukki;koyun;kitap|halk:2:alim
+58.8 36.2~Nişabur~1080~Cüveyni'nin öğrencisi~Dönemin büyük bilgini Cüveyni'den ders alır. Sonra vezir Nizamülmülk'ün çevresindeki tartışmalarda öne çıkar.~tas|medrese|kitap;masa|halk:6:alim
+44.4 33.33~Bağdat~1091~Nizamiye hocası~Bağdat Nizamiye Medresesi'nin baş hocası olur. Yüzlerce öğrenci onu dinler.~tas|medrese*1.3|kitap;kitap|halk:20:alim
+44.45 33.38~Bağdat~1095~Büyük kuşku~Ne bildiğini ve nasıl bildiğini sorgular, konuşamaz hale gelir. Ününü ve görevini bırakıp yola çıkar.~gece|evKubbeli|samdan;kitap|halk:2:alim
+36.3 33.5~Şam ve Kudüs~1096~On yıllık yolculuk~Derviş gibi yaşar. Şam'da minarede inzivaya çekilir, Kudüs'e ve hacca gider. İhyâu Ulûmi'd-Dîn'i bu yıllarda yazar.~kum|minareTugla|asa;kitap*1.3|halk:2:arapsivil
+59.48 36.5~Tus~1111~Evine döner~Tus'ta küçük bir okul kurar. 53 yaşında ölür. Ona “İslam'ın kanıtı” anlamında Hüccetülislam denir.~yes|kumbet|mezar;kitap|halk:8:alim
+@Selahaddin Eyyubi|kisi:selahaddin|1138.0|Tikrit
+43.68 34.6~Tikrit~1138~Gece yarısı yolculuk~Kürt kökenli bir komutan ailesinin çocuğu olarak Tikrit'te doğar. Aile aynı gece şehirden ayrılmak zorunda kalır.~gece|kuleArap|cocukki;deve;mesale|halk:4:arapsivil
+36.3 33.5~Şam~1152~Nureddin Zengi'nin yanında~Şam'da yetişir. Din bilimlerine, çevgene ve ata binmeye meraklıdır. Amcası Şirkuh'la Mısır'a gönderilir.~tas|camiMedine|kitap|ordu:10:atliSelcuk
+31.25 30.05~Kahire~1171~Mısır'ın yöneticisi~Fatımi halifeliğine son verir, Eyyubi Devleti'ni kurar. Kahire Kalesi'nin yapımını başlatır.~kum|hisarTas*1.3|usta;tas|halk:12:arapsivil
+35.44 32.8~Hıttin~1187~Susuz bırakılan ordu~4 Temmuz 1187'de Haçlı ordusunu susuz bir tepede kuşatıp yener.~kum|||ordu:20:atliSelcuk;dusman:14:hacli
+35.23 31.78~Kudüs~1187~Bağışlayan fatih~2 Ekim'de Kudüs'ü alır. 1099'daki kıyımın tersine halka can güvenliği tanır. Fidye ödeyemeyen birçok kişiyi serbest bırakır.~kum|kubbe*1.3;kilise|sancakM|halk:14:arapsivil
+34.77 32.05~Yafa~1192~Aslan Yürekli'yle barış~III. Haçlı Seferi'nde Richard'la savaşır. Hastalanan rakibine meyve ve kar yolladığı anlatılır. Sonunda barış yapılır.~deniz|kuleArap|sofra;testi|halk:8:hacli;gemi:karaka
+36.31 33.51~Şam~1193~Boş hazine~55 yaşında ölür. Servetini dağıttığı için hazinesinden cenaze masrafını karşılayacak para çıkmadığı anlatılır.~yes|kumbet|mezar;sandik|halk:12:arapsivil
+@Cengiz Han|kisi:cengiz|1162.0|Onon Irmağı
+110.5 48.8~Onon Irmağı~1162~Temuçin~Onon kıyısında doğar, yılı tartışmalıdır. Babası zehirlenince kabile aileyi bozkırda yalnız bırakır.~yes||otagKece;cocukki|halk:3:mogollu;suru
+109.0 48.5~Bozkır~1180~Esaretten kaçış~Düşman bir kabileye tutsak düşer, boynundaki tahta boyundurukla kaçar. Kaçırılan eşi Börte'yi dostlarıyla kurtarır.~gece||otagKece;otagKece|ordu:10:atliMogol
+108.9 48.9~Onon kaynağı~1206~Cengiz Han~Kurultayda bütün bozkırın hanı ilan edilir. Orduyu onlu düzene göre kurar, komutanları soyuna göre değil başarısına göre seçer.~yes||otagKece*1.4;sancakM|ordu:24:atliMogol
+116.4 39.9~Zhongdu, bugünkü Pekin~1215~Çin surları~Jin Devleti'nin başkentini alır. Çinli mühendisleri ordusuna katar, kuşatma makineleri öğrenir.~yes|kuleCin;kuleCin|mancinik*1.2|ordu:18:atliMogol
+64.42 39.77~Buhara~1220~Harezm yıkılır~Kervanı ve elçileri öldürülünce Harezmşahlara saldırır. Buhara, Semerkant ve Ürgenç yakılır, çok sayıda insan ölür.~kum|ev;kuleCin|ates|ordu:20:atliMogol
+106.3 36.0~Batı Xia~1227~Bilinmeyen mezar~Son seferinde ölür. Mezarının yeri gizli tutulur, bugün de bilinmez. Torunları tarihin en geniş bitişik kara imparatorluğunu kurar.~yes|||ordu:16:atliMogol;suru
+@Timur|kisi:timur|1336.3|Keş
+66.83 39.06~Keş, Şehrisebz~1336~Barlas boyundan~Semerkant'ın güneyindeki Keş'te doğar. Gençliğinde sağ bacağından ve kolundan yaralanır, aksak kalır.~yes|evKubbeli|cocukki;otagKece|halk:4:turksivil
+66.97 39.65~Semerkant~1370~Başkent Semerkant~Maveraünnehir'in tek hâkimi olur. Cengiz soyundan gelmediği için han değil emir unvanını kullanır.~tas|camiIrak|taht|ordu:14:atliTatar
+47.5 43.5~Terek Irmağı~1395~Altın Orda'ya darbe~Toktamış Han'ı Terek kıyısında yener. Ticaret yollarını Semerkant'a çevirir.~yes|||ordu:18:atliTatar;dusman:14:atliMogol
+77.2 28.6~Delhi~1398~Fillere karşı~Delhi önünde zırhlı fillerin üstüne sırtında ot yakılan develeri sürdüğü anlatılır. Şehir yağmalanır, on binlerce kişi ölür.~kum|kuleIrak|fil;fil;ates|ordu:16:atliTatar
+32.9 40.1~Çubuk Ovası, Ankara~1402~Ankara Savaşı~Yıldırım Bayezid'i yener ve tutsak alır. Osmanlı Devleti on bir yıl kardeş kavgasına düşer.~kum||fil;fil|ordu:20:atliTatar;dusman:14:yeniceri
+66.98 39.66~Semerkant~1404~Turkuaz kubbeler~Gittiği ülkelerden getirdiği ustalara Semerkant'ta camiler, medreseler ve bahçeler yaptırır. İspanyol elçisi Clavijo hayran kalır.~tas|camiIrak*1.5|usta;usta|halk:12:turksivil
+68.25 42.85~Otrar~1405~Çin yolunda~Çin'e sefere çıkarken kışın Otrar'da ölür. Semerkant'taki mezarı 1941'de açılır, aksaklığı kemiklerinden doğrulanır.~kar|kuleIrak|otag;mezar|ordu:10:atliTatar
+@Attila|kisi:attila|406.5|Tuna ovaları
+20.5 47.0~Tuna ovaları~406~Hun sarayında çocuk~Attila'nın doğum yılı kesin değildir. Amcası Rua'nın yanında büyür, Roma'yı ve elçilerini tanır.~yes||otagKece;otagKece;cocukki|halk:5:turksivil
+21.0 44.75~Margus~435~İki kardeş, bir antlaşma~Ağabeyi Bleda ile tahta çıkar. Margus'ta at sırtında yapılan antlaşmayla Doğu Roma'nın vergisi iki katına çıkar.~yes|kuleRoma|sandik|ordu:14:atliHun;halk:5:togali
+28.0 41.3~İstanbul önleri~447~Surların önünde~Balkanları aşıp İstanbul yakınlarına gelir. Depremde yıkılan surlar hızla onarılır. Roma çok daha ağır vergi öder.~yes|surBizans|mancinik|ordu:20:atliHun
+20.1 46.3~Attila'nın otağı~449~Ağaç tabaktaki et~Elçi Priskos şöleni anlatır: konuklara gümüş tabak verilir, Attila ağaç tabakta sade yemek yer.~gece||otagKece*1.4;sofra;mesale|halk:8:turksivil
+4.3 48.9~Katalaun Ovası~451~Avrupa'nın büyük savaşı~Galya'da Roma ve Vizigot ordusuyla karşılaşır. Savaş kesin kazanan olmadan biter, Attila çekilir.~yes|||ordu:20:atliHun;dusman:16:gecroma
+10.8 45.4~Mincio Irmağı, İtalya~452~Papa'yla görüşme~Kuzey İtalya'yı geçer. Papa I. Leo ile görüşür ve geri döner. Kıtlık, hastalık ve alınan vergi de bu kararda etkilidir.~yes|kiliseBizans|sandik;otagKece|halk:5:togali;ordu:12:atliHun
+20.3 46.6~Tisa Irmağı~453~Üç tabut~Düğün gecesi ölür. Altın, gümüş ve demir üç tabutla gömüldüğü, mezarın yerinin gizlendiği anlatılır.~gece||mezar;mesale;mesale|ordu:14:atliHun
+@Büyük İskender|kisi:iskender|-356.0|Pella
+22.52 40.76~Pella~MÖ 356~Gölgesinden korkan at~Kral II. Filip'in oğludur. Kimsenin binemediği Bukefalos'un gölgesinden korktuğunu fark eder, onu güneşe çevirip biner.~yes|tapinak|cocukki;agac|halk:5:togali
+22.05 40.65~Mieza~MÖ 343~Öğretmeni Aristoteles~On üç yaşından başlayarak Aristoteles'ten ders alır. Homeros'u yastığının altında taşıdığı anlatılır.~yes|dikme|kitap;kure|halk:5:togali
+27.25 40.2~Biga Çayı~MÖ 334~Anadolu'ya geçer~Çanakkale'den geçip Granikos'ta Pers valilerini yener. Ertesi yıl Gordion'da düğümü kılıcıyla kestiği anlatılır.~yes|||ordu:20:hoplit;dusman:14:persli
+36.2 36.75~İssos~MÖ 333~Darius kaçar~İssos'ta III. Darius'un büyük ordusunu yener. Darius'un ailesine saygılı davranır.~kum||otag|ordu:22:hoplit;dusman:16:persli
+29.9 31.2~İskenderiye~MÖ 331~Adını taşıyan şehir~Mısır'da kurtarıcı gibi karşılanır. İskenderiye'yi kurar. Şehir sonra dünyanın en büyük kütüphanesiyle ünlenir.~deniz|piramit|usta;tas|halk:10:misirli;gemi:gemi
+73.6 32.8~Hydaspes, Hindistan~MÖ 326~Askerler yeter der~Kral Poros'un fillerini yener. Yorgun askerler daha ileri gitmeyi reddeder, İskender dönmek zorunda kalır.~yes||fil;fil;fil|ordu:20:hoplit
+44.42 32.54~Babil~MÖ 323~Otuz iki yaşında~Babil'de ateşlenip ölür. Yerine kimi bıraktığı sorulunca “En güçlü olana” dediği anlatılır. Komutanları ülkeyi paylaşır.~kum|ziggurat|taht;mesale|halk:14:hoplit
+@Sezar|kisi:sezar|-100.0|Roma
+12.48 41.89~Roma~MÖ 100~Borçlu bir soylu~Eski ama zengin olmayan bir ailede doğar. Gençliğinde güçlü Sulla'ya boyun eğmez, Roma'dan uzaklaşır.~tas|tapinak|cocukki;dikme|halk:6:togali
+27.1 37.0~Ege kıyıları~MÖ 75~Korsanların tutsağı~Korsanlar 20 talant fidye isteyince güler, “En az 50 edecek adamım” der. Kurtulunca geri dönüp onları yakalar.~deniz||fici;sandik|halk:8:lejyoner;gemi:kadirga
+4.5 47.5~Galya~MÖ 52~Galya'nın fethi~Sekiz yılda bugünkü Fransa'yı alır. Alesia'da Vercingetorix'i kuşatır. Savaşını kendi kitabında anlatır, yüz binlerce Galyalı ölür.~yes|surTomruk|hucumkule|ordu:22:lejyoner;dusman:12:cermen
+12.4 44.1~Rubicon Çayı~MÖ 49~Zar atıldı~Senato ordusunu dağıtmasını ister. O, askerleriyle Rubicon'u geçer. “Zar atıldı” sözü dönüşü olmayan kararlar için kalır.~deniz||kopru|ordu:22:lejyoner
+35.9 40.3~Zile~MÖ 47~Geldim, gördüm, yendim~Zile yakınında Pontus kralı Farnakes'i birkaç saatte yener. Haberi üç sözcükle yollar: Veni, vidi, vici.~kum|||ordu:20:lejyoner;dusman:14:cermen
+12.5 41.92~Roma~MÖ 46~Güneş takvimi~Mısır'da gördüğü güneş takvimini Roma'ya getirir: 365 gün, dört yılda bir artık gün. Temmuz ayına Batı'da adı verilir.~tas|tapinak|gunes;yazit|halk:12:togali
+12.47 41.9~Roma~MÖ 44~15 Mart~Ömür boyu diktatör ilan edilir. Cumhuriyeti korumak isteyen senatörler onu 15 Mart'ta öldürür. Ölümü cumhuriyeti kurtarmaz, imparatorluk doğar.~tas|tapinak|dikme;taht|halk:14:togali
+@Sokrates|kisi:sokrates|-470.0|Atina
+23.73 37.97~Atina~MÖ 470~Ebenin oğlu~Babası taş ustası, annesi ebedir. “Ben de insanların düşüncelerini doğurturum” diyecektir.~tas|tapinak|cocukki;tas|halk:3:togali
+23.7 40.2~Potidaia~MÖ 432~Çıplak ayaklı asker~Üç savaşta piyade olarak çarpışır. Buz üstünde yalınayak yürüdüğü, arkadaşı Alkibiades'in hayatını kurtardığı anlatılır.~kar|kule||ordu:14:hoplit
+22.5 38.48~Delfi~MÖ 430~En bilge kim?~Delfi kâhini ondan bilgesi olmadığını söyler. Sokrates şu sonuca varır: bilmediğini bilmek, bildiğini sanmaktan iyidir.~yes|tapinak|mesale|halk:3:togali
+23.72 37.98~Agora, Atina~MÖ 420~Soru soran adam~Çarşıda herkese sorar: Cesaret nedir? Adalet nedir? Hiçbir şey yazmaz, onu öğrencisi Platon'dan tanırız.~tas|dikme|testi;fici|halk:14:togali
+23.74 37.96~Atina~MÖ 399~Yargılanır~Gençleri yoldan çıkarmak ve tanrılara inanmamakla suçlanır. Kaçma şansı varken yasaya uyar, baldıran zehrini içerek ölür.~tas|tapinak|testi;dikme|halk:12:togali
+@Aristoteles|kisi:aristo|-384.0|Stageira
+23.75 40.53~Stageira~MÖ 384~Hekimin oğlu~Babası Makedonya kralının hekimidir. Canlıları inceleme merakı çocukluktan gelir.~yes|evYunan|cocukki;agac|halk:2:togali;suru
+23.72 37.98~Akademi, Atina~MÖ 367~Platon'un yanında yirmi yıl~On yedi yaşında Platon'un Akademi'sine girer, yirmi yıl kalır. Öğretmenini sever, ama onunla tartışmaktan çekinmez.~yes|dikme|kitap;ucgenp|halk:8:togali
+26.35 39.49~Assos ve Midilli~MÖ 347~Çanakkale kıyısında~Assos'ta yaşar, evlenir. Midilli'de balıkları, kabukluları ve kuşları tek tek inceler. Biyolojinin temellerini atar.~deniz|tapinak|balik;testi|halk:4:togali
+22.05 40.65~Mieza~MÖ 343~İskender'in öğretmeni~Makedonya kralı onu oğluna öğretmen seçer. Öğrencisi birkaç yıl sonra dünyanın yarısını gezecektir.~yes|dikme|kitap;kure|halk:5:togali
+23.745 37.975~Lykeion, Atina~MÖ 335~Yürüyerek ders~Kendi okulunu kurar. Ders verirken yürüdüğü için öğrencilerine “yürüyenler” denir. Mantık, siyaset, ahlak ve doğa üzerine yazar.~yes|dikme|kitap*1.3;agac|halk:10:togali
+23.6 38.46~Halkis~MÖ 322~Atina'dan ayrılır~İskender ölünce Makedonyalılara öfke büyür. “Atinalılar felsefeye karşı ikinci kez suç işlemesin” diyerek gider, ertesi yıl ölür.~deniz|evYunan|kitap;mezar|halk:3:togali;gemi:gemi
+@Leonardo da Vinci|kisi:leonardo|1452.3|Vinci
+10.92 43.78~Vinci~1452~Kırlarda büyüyen çocuk~Toskana'nın Vinci köyünde doğar. Düzenli okula gitmez. Kuşları, suyu ve kayaları izler, sol eliyle çizer.~yes|evVenedik|cocukki;agac;kuscuk|halk:2:avkoylu;suru
+11.25 43.77~Floransa~1466~Verrocchio'nun atölyesi~On dört yaşlarında çırak olur. Çizdiği bir meleğin ustasını şaşırttığı anlatılır.~tas|kiliseGotik|tahta;masa|halk:4:avsoylu
+9.22 45.5~Milano~1488~Aynada okunan defterler~Uçan makineler, tank ve insan bedeni çizer. Notlarını sağdan sola yazar. Binlerce sayfası bugüne kalmıştır.~tas|evVenedik|kitap*1.3;tezgah;kus|halk:2:avsoylu
+9.19 45.46~Milano~1495~Son Akşam Yemeği~Milano dükü için çalışır. Şenlikler, makineler ve köprüler tasarlar. Son Akşam Yemeği'ni bir manastırın duvarına yapar.~tas|kiliseGotik|sofra;tahta|halk:6:avsoylu
+11.27 43.8~Floransa~1503~Mona Lisa~Mona Lisa'ya başlar, yıllarca yanında taşıyıp üzerinde çalışır. 30'a yakın beden keserek kasları ve kalbi inceler.~tas|kiliseGotik|tahta*1.3;kalp|halk:3:avsoylu
+0.99 47.41~Amboise~1519~Kralın konuğu~Fransa kralı I. François'nın davetiyle Amboise'a yerleşir. 67 yaşında orada ölür.~yes|duvarRonesans|kitap;tahta;mezar|halk:5:avsoylu
+@Galileo|avsoylu:#3a3532|1564.1|Pisa
+10.4 43.72~Pisa~1564~Müzisyenin oğlu~Pisa'da doğar. Babası müzisyendir, tellerin boyunu ve sesini ölçerek deneyi öğretir. Tıp okurken matematiğe geçer.~yes|pisa*1.3|cocukki;lir|halk:3:avsoylu
+11.87 45.4~Padova~1592~On sekiz mutlu yıl~Padova'da ders verir. Eğik düzlemde topları yuvarlayıp düşmenin yasasını arar: yol, zamanın karesiyle artar.~tas|evVenedik|egik*1.4;sarkac|halk:8:avsoylu
+12.34 45.43~Venedik~1609~Teleskopu göğe çevirir~Duyduğu bir buluşu geliştirir, yirmi kat büyüten teleskop yapar. Venedik yöneticilerine kuleden gemileri gösterir.~deniz|kule|teleskop*1.4|halk:6:avsoylu;gemi:karaka
+11.9 45.42~Padova~1610~Jüpiter'in dört uydusu~Jüpiter'in çevresinde dolanan dört uydu, Ay'da dağlar görür. Demek ki her şey Dünya'nın çevresinde dönmüyordur.~gece|evVenedik|teleskop*1.4;kure|halk:2:avsoylu
+12.48 41.9~Roma~1633~Engizisyon önünde~Dünya'nın döndüğünü savunan kitabı yüzünden yargılanır, görüşünden vazgeçtiğini söylemeye zorlanır. “Yine de dönüyor” dediği sonradan anlatılır.~tas|kiliseBarok*1.3|kitap;kure|halk:10:avsoylu
+11.25 43.75~Arcetri, Floransa~1642~Ev hapsinde son kitap~Ev hapsinde, görmesini yitirirken hareket üzerine en önemli kitabını yazar. 1992'de Kilise ona yapılanın hata olduğunu kabul eder.~yes|evVenedik|kitap*1.3;teleskop;sarkac|halk:2:avsoylu
+@Newton|peruklu:#5b2f2a|1643.0|Woolsthorpe
+-0.63 52.81~Woolsthorpe~1643~Çok küçük bir bebek~Babası doğumundan önce ölür. Çocukken değirmen, su saati ve güneş saati maketleri yapar.~yes|evTugla|cocukki;gunes;saatk|halk:1:avkoylu;suru
+0.12 52.2~Cambridge~1661~Yoksul öğrenci~Cambridge'de zenginlere hizmet ederek okur. Galileo ve Descartes'ı kendi başına çalışır.~tas|kiliseGotik|kitap;masa|halk:6:peruklu
+-0.6 52.85~Woolsthorpe~1666~Veba yılları~Veba yüzünden okul kapanınca köyüne döner. Kütle çekimini, ışığı ve türev hesabını bu yıllarda düşünmeye başlar. Elmanın düşüşü ona ilham verir.~yes|evTugla|agac*2;elma*1.5;prizma|suru
+0.13 52.22~Cambridge~1671~Aynalı teleskop~Beyaz ışığın renklerden oluştuğunu prizmayla gösterir. Aynalı teleskopu onu Kraliyet Bilim Derneği'ne üye yapar.~tas|evTugla|prizma*1.5;teleskop*1.2|halk:3:peruklu
+0.11 52.18~Cambridge~1687~Principia~Hareketin üç yasasını ve evrensel kütle çekimini yayımlar. Elmayı düşüren kuvvetle Ay'ı döndüren kuvvet aynıdır.~tas|kiliseGotik|kitap*1.5;kure;elma|halk:8:peruklu
+-0.12 51.51~Londra~1727~Devlerin omuzlarında~Darphaneyi yönetir, kalpazanlarla uğraşır. 84 yaşında ölür. “Uzağı gördüysem devlerin omuzlarında durduğum içindir” diye yazmıştır.~tas|kiliseGotik*1.3|sandik;terazi;kitap|halk:12:peruklu
+@Darwin|kisi:darwin|1809.1|Shrewsbury
+-2.75 52.71~Shrewsbury~1809~Böcek toplayan çocuk~Hekim bir ailede doğar. Kabuk, mühür ve böcek toplar. Babası onun bir işe yaramayacağından korkar.~yes|evTugla|cocukki;agac;kuscuk|halk:2:silindirli
+0.12 52.2~Cambridge~1828~Papaz olacaktı~Ameliyatlara dayanamayıp tıbbı bırakır. Papaz olmak için okurken bitki bilimci Henslow'la tanışır.~yes|kiliseGotik|kitap;agac|halk:4:silindirli
+-43.2 -22.9~Brezilya~1832~Beagle gemisinde~22 yaşında dünyayı dolaşacak Beagle'a biner. Beş yıl sürer. Yağmur ormanına hayran kalır, gördüğü kölelikten tiksinir.~deniz||agac;agac;kitap|gemi:karaka
+-90.5 -0.7~Galapagos Adaları~1835~Adaların kuşları~Her adada biraz farklı kaplumbağalar ve ispinozlar görür. Farkların nedenini yıllarca düşünür.~deniz||tosbaga*1.5;ispinoz*1.4;tosbaga|gemi:karaka
+0.05 51.33~Down House, Kent~1859~Türlerin Kökeni~Doğal seçilim düşüncesini yirmi yıl boyunca kanıtlarla besler. Wallace aynı sonuca ulaşınca kitabını yayımlar, ilk baskı hemen tükenir.~yes|evTugla|kitap*1.5;ispinoz;masa|halk:3:silindirli
+-0.13 51.5~Londra~1882~Newton'un yanında~Son kitabını solucanlar üzerine yazar. 73 yaşında ölür, Westminster Kilisesi'ne, Newton'un yakınına gömülür.~tas|kiliseGotik*1.4|mezar;kitap|halk:12:silindirli
+@Marie Curie|cumkadin:#2b2622|1867.9|Varşova
+21.01 52.23~Varşova~1867~Maria Sklodowska~Rus yönetimindeki Varşova'da doğar. Kızlar üniversiteye alınmadığı için gizli “Uçan Üniversite”ye gider.~tas|evMansart|cocukki;kitap|halk:3:carsafli
+2.34 48.85~Paris~1891~Çatı katında öğrenci~Ablasının okumasına para gönderdikten sonra sıra ona gelir. Sorbonne'da okur, fizikte birinci olur.~tas|evMansart|kitap;masa;samdan|halk:5:silindirli
+2.35 48.84~Paris~1898~İki yeni element~Eşi Pierre'le polonyum ve radyumu bulur. Sızdıran bir barakada tonlarca cevheri elle karıştırır. Radyoaktiflik sözcüğünü o kullanır.~gece|evMansart|tezgah;petri;testi|halk:1:silindirli
+18.06 59.33~Stockholm~1903~İlk kadın Nobelli~1903'te Nobel Fizik Ödülü'nü alan ilk kadın olur. 1911'de kimyada da alır: iki ayrı bilim dalında Nobel alan tek kişidir.~kar|evMansart|kitap*1.4|halk:10:silindirli
+5.38 49.16~Verdun~1916~Gezici röntgen~Birinci Dünya Savaşı'nda röntgen arabaları kurar, kızı Irène'le cepheye gider. Bir milyonu aşkın yaralı muayene edilir.~kum|cadirMahruti|araba;isin|halk:8:kepili
+6.6 45.9~Savoy, Fransa~1934~Işığın bedeli~Yıllarca aldığı ışınım yüzünden hastalanıp ölür. Defterleri bugün de kurşun kutularda saklanır. Kızı ertesi yıl Nobel alır.~yes|evMansart|kitap;isin;mezar|halk:5:cumerkek
+@Einstein|kisi:einstein|1879.2|Ulm
+9.99 48.4~Ulm~1879~Geç konuşan çocuk~Almanya'da Yahudi bir ailede doğar. Beş yaşında babasının gösterdiği pusula onu büyüler: görünmeyen bir şey iğneyi çevirmektedir.~yes|evKarkas|cocukki;kure|halk:2:silindirli
+8.05 47.39~Aarau ve Zürih~1896~Işığın yanında koşmak~On altı yaşında kendine sorar: ışıkla yan yana gitsem ne görürüm? Zürih'te fizik öğretmenliği okur, iş bulamaz.~yes|evKarkas|ampul;kitap|halk:4:silindirli
+7.45 46.95~Bern~1905~Mucize yıl~Patent ofisinde memurken dört büyük makale yazar. Zaman herkes için aynı akmaz. Kütle ile enerji aynı şeyin iki yüzüdür: E=mc².~tas|kule|saatk*1.5;masa;kitap|halk:5:silindirli
+13.4 52.52~Berlin~1915~Bükülen uzay~Genel görelilikle kütlenin uzayı büktüğünü gösterir. 1919'daki güneş tutulmasında yıldız ışığının büküldüğü ölçülür, bir gecede ünlenir.~gece|evKarkas|yorunge*1.3;gunes|halk:6:silindirli
+-74.66 40.35~Princeton~1933~Ülkesini terk eder~Hitler başa geçince Almanya'ya dönmez, Amerika'ya yerleşir. 1939'da atom silahı tehlikesine dikkat çeken mektubu imzalar, bombanın yapımında çalışmaz.~yes|evKarkas|kitap;tahta;agac|halk:5:cumerkek
+-74.63 40.37~Princeton~1955~Barış çağrısı~Irkçılığa ve nükleer silahlara karşı konuşur. Yaşamının son haftasında bilim insanlarının barış bildirisini imzalar. 76 yaşında ölür.~yes|evKarkas|keman;kure;kitap|halk:10:cumerkek
+@Nikola Tesla|bey:#22262c:#20140e:b|1856.5|Smiljan
+15.31 44.57~Smiljan~1856~Fırtınalı bir gece~Bugünkü Hırvatistan'da Sırp bir ailede doğar. Annesi evde kullanılan aletler yapar. Kedisinin tüylerindeki kıvılcımlara hayran kalır.~gece|evTugla|cocukki;agac|halk:2:silindirli;suru
+19.05 47.5~Budapeşte~1882~Parkta gelen fikir~Parkta yürürken dönen manyetik alanı düşünür, çubukla kuma çizer. Dalgalı akım motorunun temeli budur.~yes|kiliseBarok|agac;bobin|halk:3:silindirli
+-74.0 40.72~New York~1884~Cebinde dört sent~Amerika'ya gelir, Edison'un yanında çalışır. Anlaşamazlar. Edison doğru akımı, Tesla dalgalı akımı savunur.~deniz|evTugla;evTugla|ampul;buharm|halk:8:silindirli;gemi:buharli
+-79.07 43.08~Niagara~1895~Şelaleden elektrik~Dalgalı akım düzeni Niagara'da kullanılır. Elektrik kilometrelerce öteye taşınır. Bugün evlerimizde de dalgalı akım vardır.~deniz|baraj|bobin*1.3;ampul;ampul|halk:6:silindirli
+-104.82 38.83~Colorado Springs~1899~Yapay yıldırım~Dev bir bobinle metrelerce uzunlukta kıvılcım üretir. Elektriği kablosuz yollamayı düşler.~gece|kule|bobin*2;ampul|halk:2:silindirli
+-73.99 40.75~New York~1943~Güvercinlerin dostu~Parasının çoğunu deneylerine harcar, otel odasında yalnız ölür. Manyetik alan birimi bugün onun adını taşır.~tas|evTugla;evTugla|kuscuk;kuscuk;bobin|halk:6:cumerkek
+@Napolyon|bikorn:#34608f|1769.6|Ajaccio
+8.74 41.92~Ajaccio, Korsika~1769~Adalı bir çocuk~Korsika'da doğar. Dokuz yaşında Fransa'da askerî okula gider. Aksanıyla alay edilir, kitaplara sığınır.~deniz|evBalkan|cocukki;kitap|halk:3:peruklu
+5.93 43.12~Toulon~1793~Topçu subayı~Toulon'u geri alan top düzenini kurar, 24 yaşında general olur.~deniz|tabya|sahratopu;sahratopu|ordu:12:bikorn;top
+31.15 29.98~Mısır~1798~Piramitlerin önünde~Mısır'a yüzden çok bilim insanı götürür. Rosetta Taşı bulunur. Akka'da Cezzar Ahmed Paşa'ya yenilir.~kum|piramit*1.5|yazit;deve|ordu:18:bikorn
+2.35 48.85~Paris~1804~Tacı kendi takar~Notre Dame'da imparatorluk tacını kendi eliyle giyer. Medeni Kanunu herkesi yasa önünde eşit sayar, kadınlara ise eşit hak vermez.~tas|kiliseGotik*1.4|taht;kitap|halk:14:peruklu
+16.76 49.13~Austerlitz~1805~En parlak zafer~Rus ve Avusturya ordularını yener. Avrupa'nın çoğu onun denetimine girer.~kar||sahratopu;sahratopu|ordu:22:bikorn;dusman:16:sako;top
+37.62 55.75~Moskova~1812~Kar ve ateş~Altı yüz bini aşkın askerle Rusya'ya girer. Yakılmış bir Moskova bulur. Dönüşte soğuk ve açlık ordusunu bitirir.~kar|kiliseGotik|ates|ordu:12:bikorn
+4.4 50.68~Waterloo~1815~Yüz gün~Sürgünden kaçıp yüz gün daha hüküm sürer. Waterloo'da İngiliz ve Prusya ordularına yenilir.~yes||sahratopu|ordu:18:bikorn;dusman:18:sako:#b92f26;top
+-5.7 -15.95~Saint Helena~1821~Okyanusun ortasında~Atlas Okyanusu'ndaki Saint Helena'ya sürülür. Anılarını yazdırır, 51 yaşında orada ölür.~deniz|evBalkan|kitap;mezar|gemi:karaka
+@Mozart|peruklu:#b92f26|1756.1|Salzburg
+13.04 47.8~Salzburg~1756~Üç yaşında klavye~Salzburg'da doğar. Ablası Nannerl ders alırken o da tuşlara uzanır, beş yaşında küçük parçalar yazar.~tas|evMansart|cocukki;klavsen*1.4|halk:2:peruklu
+2.35 48.85~Paris ve Londra~1763~Harika çocuk~Babası iki kardeşi üç yıl Avrupa saraylarında gezdirir. Gözleri bağlı çaldığı anlatılır. Londra'da ilk senfonisini yazar.~tas|duvarBarok|klavsen*1.3;araba|halk:10:peruklu
+12.48 41.9~Roma~1770~Bir kez duymak yeter~On dört yaşında Vatikan'da notası gizli tutulan bir eseri dinler, aklından yazıya döker.~tas|kiliseBarok*1.3|nota*1.3;kartlar|halk:6:peruklu
+16.37 48.21~Viyana~1781~Özgür müzisyen~Başpiskoposun hizmetinden ayrılır, kendi başına çalışır. Constanze'yle evlenir. “Saraydan Kız Kaçırma” bir Osmanlı sarayında geçer.~tas|kiliseBarok|klavsen*1.3;davulm;zil|halk:10:peruklu
+14.42 50.09~Prag~1787~Figaro ve Don Giovanni~“Figaro'nun Düğünü”yle Prag'da sevilir, “Don Giovanni”yi orada ilk kez yönetir. Kazandığını çabuk harcar.~gece|kiliseBarok|keman;kontrbas;nota|halk:14:peruklu
+16.4 48.18~Viyana~1791~Yarım kalan Requiem~“Sihirli Flüt”ün ardından ölüm ilahisi yazarken hastalanır. 35 yaşında ölür, ardında altı yüzü aşkın eser kalır.~gece|kiliseBarok|samdan;nota;mezar|halk:4:peruklu
+@Beethoven|bey:#3a3f4a:#5b5048|1770.9|Bonn
+7.1 50.73~Bonn~1770~Sert bir baba~Bonn'da doğar. Babası onu ikinci bir Mozart yapmak ister, gece uyandırıp çalıştırır.~tas|evMansart|cocukki;klavsen|halk:1:peruklu
+16.37 48.21~Viyana~1792~Haydn'ın öğrencisi~Viyana'ya yerleşir. Haydn'dan ders alır, doğaçlama çalışıyla soyluları şaşırtır.~tas|evMansart|piyano*1.4;samdan|halk:8:peruklu
+16.36 48.25~Heiligenstadt~1802~Duyamamanın acısı~Kulakları ağırlaşır. Kardeşlerine yazdığı, hiç yollamadığı mektupta umutsuzluğunu anlatır. Yine de sanat için yaşamayı seçer.~yes|evMansart|kitap;agac|halk:0:peruklu
+16.38 48.2~Viyana~1808~Kaderin dört notası~5. ve 6. senfonilerini aynı gece, buz gibi bir salonda çaldırır. Konser dört saat sürer.~gece|evMansart|piyano*1.3;keman;kontrbas|halk:14:bikorn
+16.35 48.22~Viyana~1824~Neşeye Övgü~9. Senfoni'nin sonunda alkışı duyamaz, bir şarkıcı onu izleyicilere çevirir. Bu ezgi bugün Avrupa'nın marşıdır.~tas|evMansart|nota;keman;davulm|halk:18:silindirli
+16.4 48.24~Viyana~1827~Yirmi bin kişi~Fırtınalı bir günde 56 yaşında ölür. Cenazesine on binlerce kişi katılır. Tabutunu taşıyanlar arasında Schubert'in de olduğu anlatılır.~yes|kiliseBarok|mezar;nota|halk:22:silindirli

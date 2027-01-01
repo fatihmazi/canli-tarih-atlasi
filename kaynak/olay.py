@@ -1,5 +1,5 @@
 import json,subprocess,re
-subprocess.run(['python3','ev.py'],check=True)
+subprocess.run(['python3','ev.py'],check=True);subprocess.run(['python3','bilgin.py'],check=True)
 E=json.load(open('site/olaylar.json'))
 s=json.load(open('sira.json'));n=[l.split('|') for l in open('ns.txt').read().strip().split('\n')]
 assert len(s)==len(n)==len(E)
@@ -41,7 +41,7 @@ for blok in re.split(r'^@',open('peygamber.txt').read()+open('islam.txt').read()
 assert len(EKL)==len(EK),set(EK)-EKL
 assert len(KUL)==len(KU),[k[0] for k in KU if k[0] not in KUL]
 FL=('Bedir','Uhud','Hendek',"Hayber'in","Mekke'nin Fethi",'Mute','Huneyn')
-for f in('pre.txt','din.txt','post.txt','yeni_olay.txt'):
+for f in('pre.txt','din.txt','post.txt','yeni_olay.txt','bilgin_olay.txt'):
   for l in open(f):
     if not l.strip():continue
     y,ad,k,d,yer,la,lo,ne,so,sah,t1,m1,t2,m2,der=l.rstrip('\n').split('|')

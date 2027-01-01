@@ -329,3 +329,11 @@ Aşağıdakilerden hangisi Dinî yorum farklılıklarının nedenlerinden biri d
 Alevi-Bektaşi geleneğinde cem sırasında dönülen törensel hareketlere ne denir?|Semah|Sema|Semai|Zikir|Sema Mevlevilikteki törenin adıdır.
 İslam'ın Endonezya ve Malezya'da yayılmasında en etkili olan kimlerdir?|Tüccarlar ve dervişler|Emevi orduları|Haçlılar|Yeniçeriler|Bölgeye fetih ordusu gitmemiştir.
 Endülüs'teki son Müslüman devlet hangi şehirdeydi?|Gırnata|Kurtuba|İşbiliye|Tuleytula|Beni Ahmer Devleti 1492'de sona erdi.
+
+#u24
+“Erdemli Şehir” adlı eserin yazarı ve “ikinci öğretmen” diye anılan düşünür kimdir?|Farabî|İbn Haldun|Gazalî|İbnü'l-Heysem|Aristoteles'e ilk öğretmen, onu en iyi açıklayan Farabî'ye ikinci öğretmen denir.
+Işığın cisimden göze geldiğini deneyle gösteren ve karanlık odayı inceleyen bilgin kimdir?|İbnü'l-Heysem|Harezmî|Câbir bin Hayyân|Uluğ Bey|“Görüntüler Kitabı” optik biliminin temelidir.
+Semerkant'ta gözlemevi kurduran ve yıldız cetvelleri hazırlayan hükümdar kimdir?|Uluğ Bey|Melikşah|Hülagü|Timur|Uluğ Bey, Timur'un torunudur. Ali Kuşçu onun öğrencisidir.
+Gezegenlerin Güneş çevresinde elips çizdiğini bulan bilim insanı kimdir?|Kepler|Batlamyus|Kopernik|Galileo|Kopernik yolları daire sanıyordu, Kepler elips olduğunu gösterdi.
+2015 Nobel Kimya Ödülü'nü DNA onarımı çalışmalarıyla alan Türk bilim insanı kimdir?|Aziz Sancar|Cahit Arf|Hulusi Behçet|Ali Kuşçu|Cahit Arf matematikçi, Hulusi Behçet cilt hekimidir.
+İki ayrı bilim dalında Nobel Ödülü kazanan bilim insanı kimdir?|Marie Curie|Albert Einstein|Rosalind Franklin|Alexander Fleming|1903'te fizik, 1911'de kimya ödülünü aldı.

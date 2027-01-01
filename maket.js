@@ -254,7 +254,7 @@ class Sahne{
   if(/^(agac|cam)$/.test(b.tip)){const c=new THREE.Color();b.u.forEach((e,i)=>{const h=Math.sin(i*78.233+b.n)*.5+.5,g=Math.sin(i*12.99+1)*.5+.5;e.s*=.82+h*.42;if(e.sb)e.sb=[e.sb[0],e.sb[1],(e.sb[2]||0)+g*360];b.m.setColorAt(i,c.setRGB(.92+h*.22,.98+g*.14,.85+g*.2))})}
   this.birim.push(b)}
  yer(b,i,T){const p=this.yer0(b,i,T);if(b.iter){const o=b.iter(p[0],p[1]);if(o[0]||o[1]){p[0]+=o[0];p[1]+=o[1]}}return p}
- yer0(b,i,T){const e=b.u[i];if(e.sb)return[e.sb[0],e.sb[1],(e.sb[2]||0)*Math.PI/180];const k=yolda(b.yol,b.kervan?T-i*b.kervan:T-e.g),a=k[3]*Math.PI/180,ac=k[4]||1,uu=b.kervan?0:e.u*ac,vv=b.kervan?0:e.v*(b.derin?ac:1);const s=Math.sin(a),c=Math.cos(a);return[k[1]+uu*c+vv*s,k[2]-uu*s+vv*c,a]}
+ yer0(b,i,T){if(b.yerf)return b.yerf(i,T);const e=b.u[i];if(e.sb)return[e.sb[0],e.sb[1],(e.sb[2]||0)*Math.PI/180];const k=yolda(b.yol,b.kervan?T-i*b.kervan:T-e.g),a=k[3]*Math.PI/180,ac=k[4]||1,uu=b.kervan?0:e.u*ac,vv=b.kervan?0:e.v*(b.derin?ac:1);const s=Math.sin(a),c=Math.cos(a);return[k[1]+uu*c+vv*s,k[2]-uu*s+vv*c,a]}
  ekle(tur,o){this.puf[tur].push(o)}
  ates(T,x,z,a,b=1,gulle=0,h=.9){const s=Math.sin(a),c=Math.cos(a),y=this.y(x,z)+h;x+=s*.9*b;z+=c*.9*b;this.duy(T,b>=.7?'top':'tufek',b>2?1.5:b>=.7?.55:.5);this.ekle('alev',{t:T,o:.16,x,y,z,r:.34*b});for(let i=0;i<(b>1?4:2);i++)this.ekle('duman',{t:T+.03*i,o:1.7+rnd(),x,y,z,vx:s*(2.4-i*.5)*b*.6+(rnd()-.5)*.5,vz:c*(2.4-i*.5)*b*.6+(rnd()-.5)*.5,vy:.5,r:.42*b*(.7+rnd()*.5)});if(gulle)this.ekle('gulle',{t:T,o:gulle/22,x,y,z,vx:s*22,vz:c*22,vy:4,gr:-9,r:.17*b})}
  okat(T,x,z,a,h=1.1){this.duy(T,'ok',.8);const s=Math.sin(a),c=Math.cos(a);this.ekle('ok',{t:T,o:1.25,x,y:Math.max(0,this.y(x,z))+h,z,vx:s*12,vz:c*12,vy:5.5,gr:-9.5,r:1})}
@@ -281,4 +281,4 @@ class Sahne{
   this.d.kare&&this.d.kare(this,T)}
 }
 const ZZ=new THREE.Vector3(0,0,1),p2=new THREE.Vector3(),BY=new THREE.Color('#ffffff'),TZ=new THREE.Color('#c9b48a'),KR=new THREE.Color('#5a534c');
-return{model,ic:{birles,V,B,Y,K,KON,YA,PL,OK8,ton,boru,bez,yelken,govde,TEN,kollar,insan,at,binici,sancak},Gc,Sahne,sm,cl,lerp,yolda,rnd,V,geo,mat,kume}})();
+return{model,KISI,ic:{birles,V,B,Y,K,KON,YA,PL,OK8,ton,boru,bez,yelken,govde,TEN,kollar,insan,at,binici,sancak},Gc,Sahne,sm,cl,lerp,yolda,rnd,V,geo,mat,kume}})();

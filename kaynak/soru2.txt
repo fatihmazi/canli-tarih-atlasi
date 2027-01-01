@@ -143,3 +143,13 @@ M:Kudüs'teki Haseki Sultan İmareti'nde her gün yüzlerce kişiye ücretsiz ç
 Bu bilgiye göre vakıflarla ilgili hangisi söylenebilir?|Sosyal dayanışmaya katkı sağladıkları|Kâr amacıyla çalıştıkları|Yalnızca askerlere hizmet verdikleri|Devlet gelirini artırdıkları|Vakıf, malın gelirini kalıcı olarak kamu yararına ayırır.
 T:Görevli;Alanı/Defterdar;Maliye/Nişancı;Yazışma ve tapu/Kazasker;?
 Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Adalet ve eğitim|Donanma|Saray mutfağı|Yeniçeri Ocağı|Kazasker kadı ve müderrisleri atar, büyük davalara bakar.
+
+#u24
+M:İbn Haldun'a göre çölde yaşayan toplulukları birbirine bağlayan dayanışma duygusu onlara devlet kurdurur. Saraya yerleşen kuşaklar rahata alışınca bu bağ zayıflar ve devlet çöker.
+Bu görüşe göre devletin ömrünü belirleyen temel etken hangisidir?|Toplumsal dayanışmanın gücü|Toprakların genişliği|Hazinenin büyüklüğü|Ordudaki asker sayısı|İbn Haldun bu bağa “asabiyet” adını verir.
+T:Düşünür;Çalışma alanı/Harezmî;Cebir/İbn-i Sina;Tıp/Biruni;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Dünya'nın ölçülmesi|Kan dolaşımı|Mekanik araçlar|Rubai türü|Biruni bir dağın yüksekliği ve ufuk açısıyla Dünya'nın yarıçapını hesapladı.
+Ö:Montesquieu;Rousseau;Newton
+Yukarıdakilerden hangileri siyaset ve toplum üzerine düşünceleriyle Fransız İhtilali'ni etkilemiştir?|I ve II|Yalnız III|II ve III|I, II ve III|Montesquieu kuvvetler ayrılığını, Rousseau toplum sözleşmesini savundu. Newton bilim insanıdır.
+M:Abbasi Halifesi Memun döneminde Yunanca, Süryanice ve Hintçe eserler Arapçaya çevrildi. Bu eserler üzerine yeni buluşlar yapıldı. Sonraki yüzyıllarda bu kitaplar Latinceye çevrildi.
+Bu bilgiden hangisine ulaşılabilir?|Bilimin kültürler arasında aktarıldığına|İslam dünyasının bilime kapalı olduğuna|Çevirinin bilimi yavaşlattığına|Avrupa'nın bu eserlerden habersiz kaldığına|Bilgi bir uygarlıktan ötekine geçerek büyür.

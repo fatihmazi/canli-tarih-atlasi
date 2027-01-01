@@ -49,7 +49,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 #key span{display:flex;gap:8px;align-items:center;justify-content:flex-end}
 #key i{width:20px;height:13px;border-radius:2px;border-bottom:3px solid #0004}
 #ust{position:absolute;right:16px;top:12px;display:flex;gap:8px}
-#ust button{background:var(--pale);padding:0 16px;font-weight:700}
+#ust button{background:var(--pale);padding:0 16px;font-weight:700}#ac{display:flex;align-items:center;gap:9px}#ac svg{width:18px;height:18px;flex:none}#ac .u{font-weight:500;color:#5b4a3c}#ac .k{display:none}@media(max-width:1000px){#ac .u{display:none}#ac .k{display:inline}}#tur{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}#tur button{min-height:40px;padding:0 7px;font-size:15px;font-weight:700;white-space:nowrap;flex:none;border:2px solid var(--ink)}#tur [aria-pressed=true]{background:var(--ink);color:var(--pale)}#ayr summary{min-height:32px;cursor:pointer;font-weight:700;padding:4px 0}#ayr[open]{display:grid;gap:8px}#ayr #suz{margin:4px 0 8px}#ol small{display:block;font-size:14px;color:#6b5a4a}#yok{font-weight:500}
 .lab{position:absolute;left:0;top:0;font-weight:700;font-size:15px;white-space:nowrap;pointer-events:none;text-shadow:0 0 3px #fff8ea,0 0 3px #fff8ea,0 0 5px #fff8ea}
 .lab.drk{font-size:14px;font-weight:600;background:#f6eeddd9;color:#2b1a12;text-shadow:none;border-radius:5px;padding:2px 8px}.lab.drk.on{background:#2b1a12;color:#f6c65b;font-size:16px;font-weight:700}
 .lab.dev{font:600 italic 18px Alegreya,Georgia,serif;letter-spacing:.04em}
@@ -97,7 +97,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 #suz button{min-height:36px;padding:0 10px;font-size:15px;border:2px solid var(--c);font-weight:500}
 #suz [aria-pressed=true]{background:var(--c);color:#fff}
 #ol{overflow-y:auto;flex:1;margin:0;padding:0 8px 16px;list-style:none}
-#ol button{display:grid;grid-template-columns:52px 1fr auto;gap:8px;width:100%;text-align:left;padding:7px 8px;align-items:center;line-height:1.2}
+#ol button{display:grid;grid-template-columns:62px 1fr auto;gap:8px;width:100%;text-align:left;padding:7px 8px;align-items:center;line-height:1.2}
 #ol button:hover,#ol .on{background:#e5d8bc}
 #ol b{color:var(--c);font-variant-numeric:tabular-nums}
 #ol em{font-style:normal;font-size:13px;font-weight:700;background:var(--red);color:#fff;padding:2px 7px;border-radius:4px}
@@ -137,7 +137,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <div id="head"><h1>Canlı Tarih Atlası</h1><div id="yil">1526</div><div id="sultan">Kanuni Sultan Süleyman</div></div>
 <div id="key"><span id="ks1">Doğrudan yönetilen<i style="background:#c8382e"></i></span><span id="ks2">Bağlı ülke<i style="background:repeating-linear-gradient(135deg,#d8755f 0 4px,#e7a48f 4px 8px)"></i></span><span id="ks3">İşgal altında<i style="background:repeating-linear-gradient(135deg,#8d8478 0 4px,#c8382e 4px 8px)"></i></span><span id="kh" hidden>Türk devleti<i style="background:#36858f"></i></span><span id="km" hidden>İslam devleti<i style="background:#5f8a50"></i></span><span id="kb2" hidden>Diğer devletler<i style="background:#a07c8d"></i></span><span id="kt" hidden>Türkiye<i style="background:#2e7875"></i></span><span id="kx" hidden>İttifak / Mihver<i style="background:#5c616b"></i></span><span id="ky2" hidden>İtilaf / Müttefik<i style="background:#8c9e6b"></i></span></div>
 <div id="mercek" aria-hidden="true"></div><div id="perde" aria-hidden="true"></div><div id="jen" aria-hidden="true"><b id="jna"></b><span id="jny"></span></div><div id="karart"></div><div id="soz" hidden><p id="sozm"></p><small id="sozk"></small></div><div id="par" hidden><div id="pk"><i class="rl"></i><div id="pi"><svg id="tz" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"></svg><small id="pt"></small><h2 id="pb"></h2><ol id="pm"></ol><div id="mu"><div><b></b><span></span></div><div><b></b><span></span></div></div></div><i class="rl"></i></div><svg id="tuy" viewBox="0 0 60 90" aria-hidden="true"><path d="M6 88 14 62C10 40 22 14 52 2c2 26-8 50-32 58L10 88z" fill="#fbf7ea" stroke="#5b3b22" stroke-width="1.6"/><path d="M7 88C16 60 28 34 50 5" fill="none" stroke="#5b3b22" stroke-width="1.4"/><path d="M6 89l5-9 3 1z" fill="#2a1913"/></svg></div>
-<div id="ust"><button id="dbt" hidden>Ders ve sınav</button><button id="ses"></button><button id="ac">Olaylar</button></div>
+<div id="ust"><button id="dbt" hidden>Ders ve sınav</button><button id="ses"></button><button id="ac" aria-label="Ara: kişi, şehir, savaş, antlaşma"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12.8 12.8L18 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="u">Kişi, şehir, savaş, antlaşma ara</span><span class="k">Ara</span></button></div>
 <button id="cik" hidden>Haritaya dön</button><div id="blm" hidden><button id="bog" aria-label="Önceki bölüm">Önceki</button><button id="bos" aria-label="Sonraki bölüm">Sonraki bölüm</button></div>
 <div id="kart" hidden><small id="kk"></small><h2 id="kb" aria-live="polite"></h2><div id="ky"></div><dl id="kn"><dt>Neden</dt><dd id="kne"></dd><dt>Sonuç</dt><dd id="kso"></dd></dl><div id="kd"><button id="ks" hidden>Sahneyi oynat</button><button id="dac" class="ince">Daha derin bilgi</button><button id="pay" class="ince" aria-label="Bağlantıyı paylaş" title="Bağlantıyı paylaş"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2v10M6 6l4-4 4 4M4 10v7h12v-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div></div>
 <section id="derin" role="dialog" aria-modal="true" aria-labelledby="db" hidden><div id="dk"><button id="dkap" class="ince">Kapat</button><small id="dt"></small><h2 id="db" tabindex="-1"></h2><div id="dg"></div><div id="dalt"><button id="dpay" class="ince">Bağlantıyı paylaş</button><button id="dsl" class="ince">Sesli oku</button><a id="dv" target="_blank" rel="noopener">Vikipedi’de ara</a><a id="dv2" target="_blank" rel="noopener">TDV İslam Ansiklopedisi’nde ara</a></div></div></section>
@@ -158,7 +158,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <button id="ileri" aria-label="Sonraki olay"><svg viewBox="0 0 20 20"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
 <div id="hiz" role="group" aria-label="Hız"></div>
 </div></section>
-<aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Olay veya yer ara" aria-label="Olay ara"><button id="kapat">Kapat</button></div><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="true">Sahne sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="gac">Nasıl kullanılır?</button></div><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><ul id="ol"></ul></aside>
+<aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Kişi, şehir, savaş, antlaşma…" aria-label="Kişi, şehir, savaş veya antlaşma ara" autocomplete="off"><button id="kapat">Kapat</button></div><div id="tur" role="group" aria-label="Arama türü"></div><details id="ayr"><summary>Konular ve ayarlar</summary><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="true">Sahne sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="gac">Nasıl kullanılır?</button></div></details><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><ul id="ol"></ul></aside>
 <script src="three.min.js"></script>
 <script src="ses.js"></script>
 <script src="maket.js"></script>
@@ -176,6 +176,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <script src="savas2.js"></script>
 <script src="savas3.js"></script>
 <script src="savas4.js"></script>
+<script src="bilgin.js"></script>
 <script src="parsomen.js"></script>
 <script src="ders.js"></script>
 <script src="kiyafet.js"></script>

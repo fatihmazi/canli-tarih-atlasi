@@ -414,3 +414,22 @@ Alevilik-Bektaşilik|Hz. Ali ve Ehlibeyt sevgisi, cem, semah, musahiplik, Dört 
 Anadolu'da etkili kişiler|Ahmed Yesevi, Mevlana, Ahi Evran, Hacı Bektaş, Yunus Emre, Sarı Saltuk, Hacı Bayram, Abdal Musa.
 İslam'ın eğitim kurumları|Mescid-i Nebi ve Suffe, Beytü'l-Hikme, Nizamiye, Ezher, Kurtuba; ayrıca rasathane, darüşşifa ve kütüphaneler.
 Kütüb-i Sitte|Buhari, Müslim, Tirmizi, Ebu Davud, Nesai, İbn Mace.
+
+#u24
+Thales|İlk filozof sayılır. Doğayı akılla açıklamaya çalıştı, ana maddeye su dedi.
+Sokrates|Soru sorarak düşündürdü, hiçbir şey yazmadı. Onu öğrencisi Platon'dan tanırız.
+Platon ve Aristoteles|Platon Akademi'yi, öğrencisi Aristoteles Lise'yi kurdu. Aristoteles mantığın kurucusudur.
+Arşimet|Suyun kaldırma kuvveti ve kaldıraç yasası.
+Harezmî|Cebirin kurucusu. “Algoritma” sözcüğü adından gelir.
+Farabî|“İkinci öğretmen”. Eseri: el-Medînetü'l-Fâzıla (Erdemli Şehir).
+İbn-i Sina|Hekim ve filozof. Eseri: el-Kanun fi't-Tıb.
+Biruni|Dünya'nın yarıçapını bir dağdan ölçtü, Hindistan'ı inceledi.
+İbnü'l-Heysem|Optiğin kurucusu. Karanlık oda ve deney yöntemi.
+İbn Rüşd|Aristoteles'i açıkladı, Avrupa'yı etkiledi. Batı'daki adı Averroes.
+İbn Haldun|Mukaddime. Tarih felsefesi ve sosyolojinin öncüsü, “asabiyet” kavramı.
+Uluğ Bey|Semerkant Gözlemevi ve yıldız cetvelleri.
+Kopernik, Kepler, Galileo|Güneş merkezli evren, elips yörüngeler, teleskopla gözlem.
+Newton|Kütleçekim ve hareket yasaları, Principia (1687).
+Descartes ve Kant|“Düşünüyorum, öyleyse varım” ve “Aklını kullanma cesareti”.
+Marie Curie ve Einstein|Radyoaktivite ve görelilik kuramı.
+Cahit Arf, Hulusi Behçet, Aziz Sancar|Arf değişmezi, Behçet hastalığı, DNA onarımı (2015 Nobel).

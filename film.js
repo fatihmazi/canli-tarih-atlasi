@@ -1,0 +1,14 @@
+// Kısa tarifli film kurucusu. Bölüm süresi metnin uzunluğundan çıkar; birlikler ve eşyalar bölüm numarasıyla girer, çıkar.
+// b: [ilk bölüm, son bölüm, 'ad:Etiket|tip|sayı,sıra', yol 'x z yön>x z yön', seçenek]  e: [ilk, son, tip, yerler, boy, biçim, gecikme]
+const FM=(ad,o)=>{const{rnd,sm}=Maket,t=[0];o.y.forEach(q=>t.push(t[t.length-1]+Math.max(8.4,2.6+(q[0].length+q[1].length)*.048)+(q[5]||0)));if(o.par!=null){const i=o.par;for(let j=i+1;j<t.length;j++)t[j]+=14}const N=o.y.length,S=t[N],T=(c,x=0)=>t[c]+x*(t[c+1]-t[c]),F=x=>+x.toFixed(2);
+ const b=(o.b||[]).map(([a,z,bas,yol,sec=''])=>{const P=yol.split('>').map(q=>q.trim()),t0=a==0?0:t[a]-.3,t1=z>=N-1?S:t[z+1],u=Math.min(t1-t0,(t[a+1]-t0)*.62),L=P.map((p,i)=>`${F(P.length<2?t0:t0+u*i/(P.length-1)*(/yavas/.test(sec)?(t1-t0)/u:1))} ${p}`);L.push(`${F(t1+.01)} ${P[P.length-1]}`);
+  let q=sec.replace(/;?yavas/,'').replace(/vurus(;|$)/,`vurus=${F(t0)} ${F(t1)}$1`);if(!/gorun/.test(q))q+=(q?';':'')+`gorun=${a==0?-1:F(t0)} ${z>=N-1?S+9:F(t1+.3)}`;return`${bas}|${L.join(';')}||${q}`});
+ const e=(o.e||[]).map(([a,z,tip,L,k=1,bic='y',g=0,ar])=>[tip,L,k,a<0?-9:t[a]-.3+g,z>=N-1?999:t[z+1]+.1,bic,ar]);
+ const gc=o.gece==null?undefined:[o.gece[0]==0?-2:t[o.gece[0]]-.7,o.gece[0]==0?-1:t[o.gece[0]]+.7,o.gece[1]>=N-1?S+5:t[o.gece[1]+1]-.9,o.gece[1]>=N-1?S+6:t[o.gece[1]+1]+.5];
+ const M=o.mes?[o.mes[0],o.mes[1],'mesale',o.mes[2].map(p=>[p[0],p[1],0]),1.2]:0;
+ return FILMKUR(ad,{S,zemin:o.z||'kuru',nehir:o.nehir,tepe:o.tepe,deniz:o.deniz,duz:o.duz,boya:o.boya,orman:o.orman,sabit:o.sabit,gece:gc,sakin:o.savas?0:1,muzik:o.muzik||(o.savas?'hucum':'huzun'),par:o.par!=null?t[o.par]+4.4:undefined,hava:o.hava,zt:o.zt&&Object.fromEntries(Object.entries(o.zt).map(([k,v])=>[o.y[k][0],v])),
+  ates:(o.ates||[]).map(([c,a,d,h,tur='ok'])=>`${a} ${F(T(c,.2))} ${F(T(d,.8))} ${h} ${tur}`.replace(/^(\S+) /,'$1 ')).join(';'),carpis:(o.carpis||[]).map(([c,x,z,r=3.4])=>[x,z,T(c,.45),T(c,.95),r]),
+  b,esya:[...e,...(M?[[M[2],M[3],M[4],t[M[0]]-.4,M[1]>=N-1?999:t[M[1]+1],'b']]:[])],
+  y:o.y.map((q,i)=>[t[i],q[0],q[1],typeof q[3]=='string'?q[3]:'',q[2]||'o',0,Array.isArray(q[3])?q[3]:undefined,Array.isArray(q[3])||q[4]!=null?q[4]??[14,-16,18,-13,15,-17,12][i%7]:undefined]),
+  ses:[...(o.ses||[]).map(([c,x,n,g=.6])=>[T(c,x),n,g]),...(o.ritim||[]).flatMap(([c,n,g=.4,h=.8])=>{const L=[];for(let q=t[c]+.6;q<t[c+1]-.3;q+=h)L.push([q,n,g]);return L})],
+  ek(s,S2,h){for(const[c,x,z,g=.5,r=1.4,c2]of o.yan||[])h.ates(s,x,z,t[c]+g,(c2==null?c+1:c2+1)>=N?S:t[(c2??c)+1],r);if(M)for(const p of o.mes[2])h.ales(p[0],p[1],t[M[0]],M[1]>=N-1?S:t[M[1]+1]-.5,.16,2.2);for(const[c,x,z,y=1.5,kara=0,r=.35]of o.dumn||[])for(let q=t[c];q<t[c+1];q+=.16)s.ekle('duman',{t:q,o:2.8,x:x+(rnd()-.5)*.5,y,z:z+(rnd()-.5)*.5,vx:.3,vy:1.1,r,kara});for(const[c,x,z,r=2,g=0]of o.tozu||[])h.tz(x,z,t[c]+g,t[c]+g+2.4,.05,r);o.ek&&o.ek(s,S,{...h,t,T,N})}})};

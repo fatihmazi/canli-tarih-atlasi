@@ -316,6 +316,7 @@ function bicem(y,b,l){const g=bol(b,l),o={ev:EVO[g]};
  else if(y<500&&/italya|balkan|marmara|avrupa/.test(g))k('surRoma','kuleRoma','duvarRoma',{ev:['evRoma','evYunan'],kilise:'kiliseBizans',...deri});
  else if(g=='hicaz')k('surMezo','kuleArap','duvarAbbasi:#d3b486',{kerpic:['evArap',1.55],...(y<1500?kara:{})});
  else if(g=='irak')k('surIrak','kuleIrak','duvarAbbasi',{cami:'camiIrak',ulucami:'camiIrak',ziggurat:'malviye',kerpic:['evArap',1.55],...(y<1500?kara:{})});
+ else if(g=='misir'&&y<640)k('surRoma','kuleRoma','duvarRoma',{ev:['evMisir','evRoma'],kilise:'kiliseBizans',...deri});
  else if(g=='misir')k('surSelcuk','kuleSelcuk','duvarKahire',{cami:'camiKahire',kerpic:['evMisir',1.5],...(y<1500?kara:{})});
  else if(g=='sam')k('surSelcuk','kuleSelcuk','duvarKahire',{kilise:'kiliseBizans',kerpic:['evArap',1.55],...(y<1100?kara:{})});
  else if(g=='magrip')k('surEndulus:#d2ae7c','kuleEndulus:#d2ae7c','duvarKahire');

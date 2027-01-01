@@ -8,7 +8,7 @@ B={key(a):b for a,b in zip(s,n)};assert len(B)==len(s)
 c=0
 for l in open('derin.txt'):
     a,b=l.strip().split('|');m=[x for x in s if x[1].startswith(a)];assert len(m)==1,(a,m);B[key(m[0])].append(b);c+=1
-S6=[];S7=[];PG={};YUR={'Hz. İdris': 'kitap', 'Hz. Nuh ve': 'gemi', 'Hz. Salih': 'deve', 'Hz. İbrahim': 'deve', 'Hz. İsmail': 'deve', 'Hz. Yusuf': 'deve', 'Hz. Şuayb': 'terazi', 'Hz. Davud': 'lir', 'Hz. Süleyman': 'kus', 'Hz. İlyas': 'alev', 'Hz. Yunus': 'sandal', 'Hz. Zekeriya': 'mesale', "Hz. İsa'nın doğumu": 'yildiz', "Hz. İsa'nın daveti": 'kus', "Hz. Muhammed'in hayatı": 'deve'}
+S6=[];S7=[];PG={};YUR={'Hz. Âdem': 'kisi:adem', 'Hz. İdris': 'kisi:idris', 'Hz. Nuh ve': 'kisi:nuh', 'Hz. Hud': 'kisi:hud', 'Hz. Salih': 'kisi:salih', 'Hz. İbrahim': 'kisi:ibrahim', 'Hz. Lut': 'kisi:lut', 'Hz. İsmail': 'kisi:ismail', 'Hz. İshak': 'kisi:ishak', 'Hz. Yakub': 'kisi:yakub', 'Hz. Yusuf': 'kisi:yusuf', 'Hz. Eyyub': 'kisi:eyyub', 'Hz. Şuayb': 'kisi:suayb', 'Hz. Musa': 'kisi:musa', 'Hz. Harun': 'kisi:harun', 'Hz. Davud': 'kisi:davud', 'Hz. Süleyman': 'kisi:suleyman', 'Hz. İlyas': 'kisi:ilyas', 'Hz. Elyesa': 'kisi:elyesa', 'Hz. Yunus': 'kisi:yunus', 'Hz. Zülkifl': 'kisi:zulkifl', 'Hz. Zekeriya': 'kisi:zekeriya', "Hz. İsa'nın doğumu": 'kisi:meryem', 'Hz. Yahya': 'kisi:yahya', "Hz. İsa'nın daveti": 'kisi:isa', "Hz. Muhammed'in hayatı": 'deve'}
 KU=[l.rstrip('\n').split('|') for l in open('kunye.txt') if l.strip()];assert all(len(k)==7 for k in KU),[k for k in KU if len(k)!=7]
 KUL=set();EK={}
 for b in (open('ek1.txt').read()+'\n'+open('ek2.txt').read()).split('#')[1:]:
@@ -31,6 +31,10 @@ for blok in re.split(r'^@',open('peygamber.txt').read()+open('islam.txt').read()
     if k:EKL.add(k);nes['ek']=[[int(a),b,c] for a,b,c in EK[k]];assert max(x[0] for x in nes['ek'])<len(du),h[1]
     if ekl:nes['ek']=ekl
     if not k and 'yuruyen' not in nes and not ky:nes['yuruyen']='asa' if re.search(r'Ali|Hasan|Osman|Ebubekir',h[1]) else 'flama:#1f766a';nes['nesne']=['' for _ in du]
+    zt=[(b,c) for a,b,c in (l.rstrip('\n').split('|') for l in open('zaman.txt') if l.strip()) if h[1].startswith(a)]
+    if zt:
+        bas={x[3] for x in du}|{x[1] for x in nes.get('ek',[])}
+        assert all(b in bas for b,c in zt),(h[1],[b for b,c in zt if b not in bas]);nes['zt']=dict(zt)
     S7.append([float(h[0]),h[1],du,ky or None,nes])
     if len(h)==6:
         lo,la=map(float,h[2].split());y=float(h[0]);e=[y if y%1 else int(y),h[1],'N','O',h[3],la,lo];E.append(e);B[key(e)]=[h[4],h[5]]
@@ -49,6 +53,12 @@ E.sort(key=lambda e:e[0])
 names={}
 for e in E:names.setdefault(e[1],[]).append(e)
 json.dump(E,open('site/olaylar.json','w'),ensure_ascii=False,separators=(',',':'))
+TR=[l.rstrip('\n').split('|') for l in open('tarih.txt') if l.strip()];kul=set()
+for e in E:
+    for a,b in TR:
+        if e[1].startswith(a):
+            v=B[key(e)]=list(B[key(e)]);v.extend(['']*(3-len(v)));v[3:]=[b];kul.add(a);break
+assert len(kul)==len(TR),[a for a,b in TR if a not in kul]
 json.dump([B[key(e)] for e in E],open('site/bilgi.json','w'),ensure_ascii=False,separators=(',',':'))
 tir=lambda x:re.sub(r"(?<=\w)'(?=\w)","’",x)
 open('site/s6.js','w').write(open('s6bas.js').read()+'for(const q of '+tir(json.dumps(S6,ensure_ascii=False,separators=(',',':')))+')kur(...q);\n'+open('s6son.js').read())

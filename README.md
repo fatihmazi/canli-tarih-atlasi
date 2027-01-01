@@ -8,6 +8,9 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 - Zamanla değişen sınırlar, maket askerlerle savaşlar, antlaşma parşömenleri
 - Ders notları ve sınav soruları
 - Dönemin ezgileri
+- Telefon, tablet ve bilgisayar için ayrı ekran düzenleri
+
+Hz. Muhammed ve dört halife figürle gösterilmez. Öteki peygamberler maket figürlerle temsilî olarak canlandırılır. Siyer tarihleri TDV İslâm Ansiklopedisi'ne göredir.
 
 ## Önemli not
 

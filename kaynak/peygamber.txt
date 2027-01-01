@@ -217,25 +217,26 @@ K:Âl-i İmrân 45-59, Mâide 110-118, Nisâ 157-159, Meryem 30-36. Allah'ın ku
 T:Yahudilik onu peygamber ya da Mesih saymaz.
 I:Matta, Markos, Luka ve Yuhanna. Hristiyanlar onu Tanrı'nın Oğlu ve kurtarıcı kabul eder.
 @632.41|Hz. Muhammed'in hayatı, durak durak|39.83 21.42|Mekke'den Medine'ye|Arabistan'da putperestlik, kan davaları ve eşitsizlik yaygındır.|Yirmi üç yılda yeni bir inanç, toplum ve devlet doğar.
-39.83 21.42~Mekke~571, doğum~Babasız doğar, altı yaşında annesini yitirir. Dedesi, sonra amcası Ebu Talib büyütür.
-36.48 32.52~Busra, Suriye~Kervanla yolculuk~On iki yaşında amcasıyla Suriye'ye gider. Rahip Bahira onda peygamberlik belirtisi görür. Yirmi beşinde Hz. Hatice'nin kervanını yönetir.
-39.86 21.457~Hira~610, ilk vahiy~Kırk yaşındadır. Cebrail “Oku!” der. On üç yıl Mekke'de davet eder.
+39.83 21.42~Mekke~20 Nisan 571, doğum~Babasız doğar, altı yaşında annesini yitirir. Dedesi, sonra amcası Ebu Talib büyütür.
+36.48 32.52~Busra, Suriye~Kervanla yolculuk~583 dolayında, on iki yaşındayken amcasıyla Suriye'ye gider. Rivayete göre rahip Bahira onda peygamberlik belirtisi görür. Yirmi beşinde bu yoldan Hz. Hatice'nin kervanını götürür.
+39.83 21.42~Mekke~605, taşı kim koyacak?~Kâbe onarılırken Hacerülesved'i yerine koyma onuru yüzünden kabileler kavgaya tutuşur. Otuz beş yaşındaki Hz. Muhammed taşı bir örtüye koydurur, hepsine birlikte kaldırtır.
+39.86 21.457~Hira~Ramazan 610, ilk vahiy~Kırk yaşındadır, ramazanın son on günüdür. Cebrail “Oku!” der. On üç yıl Mekke'de davet eder.
 40.42 21.27~Taif~620, en zor gün~Taşlanır, yine de onlar için iyilik diler.
 35.23 31.78~Kudüs~621, İsra ve Miraç~İslam inancına göre bir gecede Kudüs'e götürülür ve göğe yükselir.
-39.85 21.377~Sevr Mağarası~622, Hicret~Hz. Ebubekir ile üç gün mağarada saklanır. Hz. Ali onun yatağında kalarak emanetleri sahiplerine verir.
-39.62 24.44~Kuba~İlk mescit~Medine'ye yaklaşınca Kuba'da ilk mescidi yapar, halk sevinçle karşılar.
-39.61 24.47~Medine~Kurulan toplum~Mescit, kardeşlik ve Medine Sözleşmesi. Bedir, Uhud ve Hendek bu yıllardadır.
-39.83 21.423~Mekke~630, fetih~On bin kişiyle girer, genel af ilan eder. Kâbe'yi putlardan arındırır.
-39.98 21.35~Arafat~632, Veda Hutbesi~İnsanların eşitliğini ve haklarını duyurur.
+39.85 21.377~Sevr Mağarası~Eylül 622, Hicret~Hz. Ebubekir ile üç gün mağarada saklanır. Hz. Ali onun yatağında kalarak emanetleri sahiplerine verir.
+39.62 24.44~Kuba~İlk mescit~20 Eylül 622'de Kuba'ya varır, ilk mescidi yapar, halk sevinçle karşılar.
+39.61 24.47~Medine~Kurulan toplum~24 Eylül 622'de Medine'ye girer. Mescit, kardeşlik ve Medine Sözleşmesi. Bedir, Uhud ve Hendek bu yıllardadır.
+39.83 21.423~Mekke~11 Ocak 630, fetih~On bin kişiyle girer, genel af ilan eder. Kâbe'yi putlardan arındırır.
+39.98 21.35~Arafat~Mart 632, Veda Hutbesi~İnsanların eşitliğini ve haklarını duyurur.
 39.61 24.471~Medine~8 Haziran 632~Altmış üç yaşında vefat eder. Arkasında Kur'an'ı ve sünnetini bırakır.
 K:Adı dört yerde Muhammed, bir yerde Ahmed diye geçer. Ahzâb 40 onu peygamberlerin sonuncusu, Kalem 4 yüce ahlak sahibi diye anar.
 T:Yahudilik onu peygamber kabul etmez. Bazı Müslüman bilginler Tesniye 18:18'deki sözü ona işaret sayar.
 I:Hristiyanlık onu peygamber kabul etmez. Bazı Müslüman bilginler Yuhanna'daki “Paraklit” sözünü ona işaret sayar, Hristiyanlar bunu Kutsal Ruh diye yorumlar.
 @622|Hicret ve Medine Sözleşmesi|39.83 21.42||
 39.83 21.42~Mekke~Suikast planı~Her kabileden bir genç seçilir, Hz. Muhammed'i birlikte öldüreceklerdir. Hz. Ali yatağına yatar.
-39.85 21.377~Sevr Mağarası~Üç gün saklanış~Hz. Ebubekir ile güneye, ters yöne gider. Esma yiyecek taşır, Abdullah haber getirir.
+39.85 21.377~Sevr Mağarası~Üç gün saklanış~Eylül 622'de evden gizlice ayrılır. Hz. Ebubekir ile güneye, ters yöne gider. Esma yiyecek taşır, Abdullah haber getirir.
 39.13 21.75~Kızıldeniz kıyı yolu~Az bilinen yol~Kılavuz Abdullah b. Uraykıt onları kervan yolundan uzak geçirir. Süraka peşlerine düşer, sonra vazgeçer.
 39.1 22.9~Hicaz~Sıcak altında~Yaklaşık 450 kilometreyi on iki günü aşan bir yolculukla alırlar.
-39.62 24.44~Kuba~İlk mescit~24 Eylül 622 dolaylarında Kuba'ya varırlar, ilk mescidi yaparlar. Hz. Ali de burada yetişir.
-39.61 24.47~Medine~Yeni yurt~Yesrib'in adı Medine olur. Mekkeliler (Muhacir) ile Medineliler (Ensar) kardeş ilan edilir.
+39.62 24.44~Kuba~İlk mescit~20 Eylül 622'de Kuba'ya varırlar, ilk mescidi yaparlar. Hz. Ali de burada yetişir.
+39.61 24.47~Medine~Yeni yurt~24 Eylül 622 Cuma günü şehre girilir. Yesrib'in adı Medine olur. Mekkeliler (Muhacir) ile Medineliler (Ensar) kardeş ilan edilir.
 39.612 24.472~Medine~Medine Sözleşmesi~Müslümanlar, Yahudiler ve öteki kabileler şehri birlikte savunacak, herkes inancında serbest olacaktır. Hicret, hicri takvimin başlangıcıdır.

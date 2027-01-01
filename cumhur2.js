@@ -142,7 +142,7 @@ P('Türkiye NATO',{z:'tas',b:[k(0,'Kore gazileri',AK,'0 1.8 0','4,4','ara=1.3 1;
   ['Üsler ve tartışmalar','İncirlik Üssü açılır, ordu yenilenir. Sovyet korkusu azalır ama Kıbrıs gibi konularda müttefiklerle çekişilir.','o',[0,1.8]]]});
 F('Anıtkabir',{z:'tas',tepe:[],b:[k(0,'Emin Onat',TK,'-1.6 2.4 40'),k(0,'Orhan Arda',TK,'1.6 2.4 320'),g(1,IS,'-3.4 3.4 130','10,5','ara=1.2 1;vurus'),g(1,KY,'3.6 3.6 220','8,4'),yur(2,AK,-7,1,3.4,'16,4'),g(2,E,'0 5.4 180','16,16','ara=1.1 1'),...ZY(3,5.6),g(3,COC,'0 4.2 180','6,6','ara=1.1 1;olcek=1.05')],
  e:[[0,0,'anitkabir',[[0,2.8,0]],.18],[0,0,'duvarModern',[[0,-4,0]],1.1],[1,1,'insaat',[[0,-2.6,0]],1.1],[2,3,'anitkabir',[[0,-4,0]],1.1],[2,2,'katafalk',[[1.4,1.6,0]],.6],[3,3,'aslanh',[[-5,1.4,90],[5,1.4,-90]],.7]],zt:{0:'1942',1:'1944–1953',2:'10 Kasım 1953',3:'Bugün'},
- y:[['Kırk sekiz tasarım arasından','Uluslararası yarışmayı iki Türk mimar kazanır. Seçilen Rasattepe’de Frig mezarları bulunur, önce onlar kazılır.','o',[0,1.8]],
+ y:[['Kırk dokuz tasarım arasından','Uluslararası yarışmayı iki Türk mimar kazanır. Seçilen Rasattepe’de Frig mezarları bulunur, önce onlar kazılır.','o',[0,1.8]],
   ['Yurdun her köşesinden taş','Kayseri, Afyon, Çankırı’dan mermer ve traverten gelir. İnşaat dokuz yıl sürer.','o',[0,1.8]],
   ['On beş yıl sonra','Atatürk’ün naaşı top arabasıyla taşınır. Mezarına bütün illerden, Kıbrıs’tan ve Selanik’teki evinden toprak konur.','k',[0,1.4]],
   ['Aslanlı Yol','Yirmi dört aslan, yirmi dört Oğuz boyunu anlatır. Taşların arası açıktır: Yürürken başını eğesin diye.','g',[0,1]]]});
@@ -169,11 +169,11 @@ P('Kıbrıs Cum',{z:'kuru',deniz:DZ,b:[k(0,'EOKA saldırıları',KY,'-3 3.4 90',
  y:[['Enosis ve taksim','Rumların EOKA örgütü adayı Yunanistan’a bağlamak için İngilizlere ve Türklere saldırır. Türkler TMT’yi kurar.','k',[0,1]],
   ['Ortak devlet','Cumhurbaşkanı Rum Makarios, yardımcısı Türk Fazıl Küçük’tür. Türkiye, Yunanistan ve İngiltere garantördür.','o',[0,1]],
   ['Kıbrıs Cumhuriyeti','Zürih ve Londra antlaşmalarıyla bağımsızlık gelir.','o',[0,1.6]],
-  ['Kanlı Noel','Üç yıl sonra Türklere saldırılar başlar, yüzlerce Türk öldürülür, köyler boşalır. BM gücü gelir, kent “Yeşil Hat”la bölünür.','k',[0,1]]]});
+  ['Kanlı Noel','Üç yıl sonra Türklere saldırılar başlar, çatışmada yüzlerce Türk ve Rum ölür. En ağır kaybı Türkler verir, köyleri boşalır. BM gücü gelir, kent “Yeşil Hat”la bölünür.','k',[0,1]]]});
 M.barikatk=()=>birles([...[0,1,2,3,4,5,6].map(i=>[KR(.5,.55),i%2?'#b09a6a':'#a08a5c',-2.4+i*.8,.3,0]),...[0,1,2,3,4,5].map(i=>[KR(.5,.55),i%2?'#a08a5c':'#b09a6a',-2+i*.8,.75,0]),[Y(.3,.3,1.1,10),'#3b6a9a',-3.4,.55,0],[Y(.3,.3,1.1,10),'#c9a23a',3.4,.55,0]]);
 P('1961 Anay',{b:[k(0,'Kurucu Meclis',TK,'0 1.2 0'),g(0,TK,'0 4.8 180','18,9','ara=1.1 1'),g(1,KY,'-2.4 3.8 90','8,1','ara=1.1 1'),k(1,'Görevli',TK,'2 2 310'),g(2,TK,'-4 4 140','5,5'),g(3,IS,'-3 4.2 160','10,5'),g(3,TK,'4 4.2 200','8,4')],
  e:[KU(0),MC(0),[1,1,'sandikk',[[.6,2.8,0]],1],[1,1,'evAnadolu',EV,1.3],[3,3,'fabrika',[[-4,-4,10]],1],[3,3,'duvarModern',[[4,-4,-10]],1]],zt:{0:'Ocak – Mayıs 1961',1:'9 Temmuz 1961',2:'9 Temmuz 1961',3:'1961–1971'},
- y:[['Denge arayan metin','Anayasa Mahkemesi, Cumhuriyet Senatosu, Devlet Planlama Teşkilatı kurulur. Çoğunluk artık her istediğini yapamayacaktır.','o',[0,1.6]],
+ y:[['Denge arayan metin','Anayasa Mahkemesi ve Cumhuriyet Senatosu öngörülür, yeni kurulan Devlet Planlama Teşkilatı anayasaya girer. Çoğunluk artık her istediğini yapamayacaktır.','o',[0,1.6]],
   ['İlk halkoylaması','Yüzde 61,7 evet, yüzde 38,3 hayır çıkar. Hayır oylarının çokluğu darbeye tepkiyi de gösterir.','o',[0,1.8]],
   ['1961 Anayasası','İnsan haklarına dayanan sosyal devlet anayasaya girer.','g',[0,2]],
   ['Grev, sendika, dergi','İşçi grev hakkını kullanır, üniversite ve TRT özerkleşir. Kimileri “bu anayasa topluma bol” der, 1971’de daraltılır.','g',[0,1.8]]]});
@@ -186,7 +186,7 @@ F('Berlin Duvarı',{yil:1961,z:'tas',muzik:'huzun',gece:[0,0],b:[g(0,'sovyetli:#
 F('Yassıada',{z:'kuru',deniz:(x,z)=>-z-2+Math.sin(x*.4)*.5,muzik:'huzun',b:[g(0,TK,'-2 3 90','8,2'),g(0,AK,'4 3 270','4,2'),k(1,'Adnan Menderes',TK,'0 2.4 180'),k(1,'Yargıçlar',SB,'0 0 0','3,3','ara=1.5 1;olcek=1.3'),g(1,TK,'-3.6 4.4 160','8,4'),g(2,AK,'-3 3.4 90','4,2'),...ZY(3)],
  e:[[0,0,'kisla',[[2,-.6,0]],.8],SO(1,1.4,.7),[2,2,'kandil',[[0,1.4,0]],1.4],[2,2,'mektup',[[1,2.6,10]],.5],[3,3,'yazit',[[-3,.4,0],[0,0,0],[3,.4,0]],1]],gece:[2,2],ek:yuz('yandan',0,-7,-3,-7,.6),zt:{0:'14 Ekim 1960 – 15 Eylül 1961',1:'1960–1961',2:'16–17 Eylül 1961',3:'1990 – bugün'},
  y:[['Marmara’da bir ada','Beş yüzü aşkın Demokrat Partili on bir ay yargılanır. Duruşmalar her akşam “Yassıada Saati” adıyla radyodan verilir.','k',[0,1.4]],
-  ['Hükmü önceden belli mahkeme','Bebek davası, köpek davası gibi küçük düşürücü suçlamalar da vardır. Yargıç, sanıklara “Sizi buraya tıkan kuvvet böyle istiyor” der.','k',[0,1.6]],
+  ['Hükmü önceden belli mahkeme','Bebek davası, köpek davası gibi küçük düşürücü suçlamalar da vardır. Yargıç bir sanığa “Sizi alıp Yassıada’ya tıkan kudret böyle istemiş” der.','k',[0,1.6]],
   ['İmralı’da iki gün','Dışişleri Bakanı Zorlu, Maliye Bakanı Polatkan ve ertesi gün Başbakan Menderes idam edilir. Bayar’ın cezası yaşı yüzünden hapse çevrilir.','k',[0,1.8]],
   ['İade edilen itibar','1990’da Topkapı’daki anıt mezara taşınırlar. 2020’de mahkeme kararları meclis yasasıyla hükümsüz sayılır. Ada bugün “Demokrasi ve Özgürlükler Adası”dır.','o',[0,1.2]]]});
 F('Devrim oto',{b:[k(0,'Cemal Gürsel',SB,'-1.5 2.4 40'),k(0,'Mühendisler',TK,'2 2.6 320','3,3','ara=1.1 1;olcek=1.35'),g(1,IS,'-3 3.6 130','6,3','ara=1.2 1;vurus'),g(1,TK,'3.4 3.6 230','6,3','ara=1.2 1;vurus'),k(2,'Cemal Gürsel',SB,'1.8 2.8 300'),g(2,TK,'0 5.2 180','14,14','ara=1.1 1'),...ZY(3)],
@@ -231,10 +231,10 @@ M.pankart=()=>birles([[Y(.05,.05,3,5),'#7a5632',-1,1.5,0],[Y(.05,.05,3,5),'#7a56
 F('Ay\'a ilk',{z:'tas',orman:[],gece:[1,3],b:[g(0,TK,'0 5.4 180','14,14','ara=1.1 1'),k(2,'Neil Armstrong','astronot','-1 2.4 20'),k(2,'Buzz Aldrin','astronot','2.4 3 320'),k(1,'Margaret Hamilton',KD,'2.4 2.6 310'),g(1,TK,'-3 3.6 120','8,4'),...ZY(4)],
  e:[[0,0,'roket',[[0,-3.6,0]],1.5],[1,1,'yzeka',[[0,-.6,0]],.01],[1,1,'kitap',[[1,2.6,0],[1,2.6,0]],.5],[1,1,'tahtak',[[-2,-1,0]],1],[2,3,'ayyer',[[0,1,0]],1],[2,3,'aymod',[[1.4,-1.4,0]],1.1],[2,2,'bayraka',[[-3.4,1.4,0]],.9],[3,3,'ayizi',[[-1,3,20]],1.6],[4,4,'roket',[[0,-3.4,0]],1]],ek:hrk('roket',0,.01,(q,r)=>[-60,0,.001]),yan:[[0,0,-3.6,4.6,1.6]],ses:[[0,.5,'top',1]],zt:{0:'16 Temmuz 1969',1:'20 Temmuz 1969, 22.17',2:'21 Temmuz 1969',3:'1969–1972',4:'Bugün'},
  y:[['Otuz altı katlı roket','Apollo 11 üç astronotu taşır. Bir milyon kişi kıyıdan izler.','g',[0,1]],
-  ['On yedi saniyelik yakıt','İniş sırasında bilgisayar alarm verir. Margaret Hamilton’ın yazdığı program gereksiz işleri bırakıp inişi kurtarır.','k',[0,1.4]],
+  ['Bir dakikadan az yakıt','İniş sırasında bilgisayar alarm verir. Margaret Hamilton’ın yazdığı program gereksiz işleri bırakıp inişi kurtarır.','k',[0,1.4]],
   ['“İnsan için küçük bir adım”','Armstrong Ay’a basar: “İnsanlık için büyük bir sıçrama.” Michael Collins yukarıda yalnız başına bekler. Altı yüz milyon kişi izler.','g',[0,1.4]],
   ['Silinmeyen iz','Ay’da rüzgâr yoktur, ayak izi milyonlarca yıl kalır. Toplam on iki kişi yürür, üç yüz seksen iki kilo taş getirirler.','o',[0,1.8]],
-  ['Yeniden Ay yolunda','Ay uçuşları 1972’den sonra durur. İnsanlar bugün yeniden gitmeye hazırlanıyor. Uydu, hava tahmini, yön bulma bu yarışın mirasıdır.','g',[0,1]]]});
+  ['Yeniden Ay yolunda','İnsanlı Ay uçuşları 1972’den sonra durur. Nisan 2026’da dört astronot Artemis II ile Ay’ın çevresini dolaşıp döner. Uydu, hava tahmini, yön bulma bu yarışın mirasıdır.','g',[0,1]]]});
 M.bayraka=()=>birles([[Y(.05,.05,3.2,5),'#9aa0a6',0,1.6,0],[B(1.8,1.1,.05),'#f4efe2',.92,2.6,0],...[0,1,2,3].map(i=>[B(1.8,.13,.07),'#b92f26',.92,3.05-i*.29,0]),[B(.75,.58,.08),'#2f4a7a',.4,2.86,0]]);
 M.ayizi=()=>birles([[new T3.CylinderGeometry(.42,.42,.06,14).scale(1,1,1.9),'#6f6d66',0,.42,0],...[-.6,-.36,-.12,.12,.36,.6].map(z=>[B(.66,.07,.1),'#a4a298',0,.47,z])]);
 P('İslam İş',{z:'kuru',orman:HR,b:[g(0,AR,'-3 4 150','8,4'),g(0,'brodieli','4 3.4 250','3,3'),k(1,'Kral II. Hasan',AR,'-2 2.2 30'),k(1,'Kral Faysal',AR,'0 1.8 0'),k(1,'Türk temsilci',TK,'2 2.2 330'),g(1,AR,'0 5 180','10,10'),g(2,AR,'-4 4 140','4,4'),...[g(3,AR,'-3.4 4.6 165','8,8'),g(3,TK,'0 4.6 180','4,4'),g(3,'afrikahan','3.4 4.6 195','6,6')]],

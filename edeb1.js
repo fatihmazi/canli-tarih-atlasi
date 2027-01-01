@@ -49,7 +49,7 @@ F('Bâkî',{z:'avlu',orman:AG,sabit:OS,b:[k(0,'Bâkî','turksivil','-1.4 2.6 30'
  e:[[0,0,'pazar',[[-3.6,0,20]],1.3],[2,2,'kitap',[[0,1.6,0]],1],[3,3,'suleymaniye',[[0,-4,0]],1],KT(4)],zt:{0:'1540’lar',1:'1550’ler',2:'1553',3:'Kasım 1566',4:'Bugün'},
  y:[['Eyer yapan çırak','Fatih müezzininin oğlu, saraç yanında çalışır. Gizlice medrese derslerine kaçar.','o',[0,1.6]],
   ['Sultanın sofrasında','Kanuni, gazellerini onunla paylaşır. Dönemin öteki büyük şairi Hayâlî de Vardar Yenicesi’nden gelip padişahın gözdesi olmuştur.','o',[0,1.8]],
-  ['Korkmadan yazılan ağıt','Şehzade Mustafa öldürülünce asker şair Taşlıcalı Yahyâ açıkça ağıt yazar. Sadrazam Rüstem Paşa onu görevden alır.','k',[0,1.8]],
+  ['Korkmadan yazılan ağıt','Şehzade Mustafa öldürülünce asker şair Taşlıcalı Yahyâ açıkça ağıt yazar. Rüstem Paşa yeniden sadrazam olunca onu görevden alır.','k',[0,1.8]],
   ['Kanuni Mersiyesi','Padişahın ölümüne yazdığı ağıtta at nalları, kılıç sesleri duyulur. Türkçenin en görkemli mersiyesi sayılır.','k',[0,1]],
   ['Hoş bir ses','Kazaskerliğe yükselir, şeyhülislam olamaz. Ama “şairler sultanı” adı dört yüz elli yıldır onundur.','o',[0,1.6]]]});
 F('Karacaoğlan',{z:'cayir',orman:SD,tepe:TP,nehir:{yol:(x)=>-3+Math.sin(x*.4)*.6,en:1},b:[k(0,'Karacaoğlan',TS,'-6 3 90>0 2.6 90','1','olcek=1.5;yavas'),k(1,'',TS,'-1.6 2.6 50'),g(1,'koylukadin','2.4 1.6 250','3,3'),k(2,'',TS,'-1.4 2 20'),g(2,TS,'1.4 5 190','10,10'),k(3,'',TS,'0 2.4 0'),g(3,SF+'#3d6ea8','-5 3.6 120','4,4'),g(3,TS,'5 4 240','8,4'),...ZY(4)],

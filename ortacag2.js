@@ -27,8 +27,8 @@ FM('Dara Savaşı',{savas:1,z:'kuru',tepe:[[-12,-10,5,3],[12,-10,5,3]],orman:[[1
  e:[[-1,3,'surBizans',[[-6,-4,0],[-3,-4,0],[3,-4,0],[6,-4,0]],1.5],[-1,3,'kuleBizans',[[-1.3,-3.8],[1.3,-3.8],[-8,-4],[8,-4]],1.6],[4,4,'sarnic',[[0,-1.6,0]],.95]],ates:[[2,'biz>sas',3,.09],[2,'sas>biz',3,.09]].map(q=>[2,q[1],3,q[3]]),carpis:[[3,0,3,5]],ses:[[2,.3,'nara',1],[3,.2,'nal',1.2]],ritim:[[0,'cekic',.35,.5],[1,'cekic',.3,.6]],zt:{0:'507',1:'530',4:'Bugün'},
  y:[['Sınıra kurulan şehir','Mardin yakınındaki Dara, Roma ile Sasani ülkesinin sınırında birkaç yılda kurulur. Kalın surları ve dev sarnıçlarıyla bir kale kentidir.','o',[0,1]],
   ['Kazılan hendekler','530’da sayısı iki katı olan Sasani ordusu gelir. Yirmi beş yaşlarındaki komutan Belisarius surların önüne zikzaklı hendekler kazdırır.','o',[0,2]],
-  ['Ok bulutları','İki gün boyunca karşılıklı ok atılır. Rüzgâr Romalıların arkasından eser, Sasani okları güçsüz düşer.','o',[0,3]],
-  ['Tepenin ardındaki atlılar','Gizlenmiş Hun atlıları yandan vurur. Sasani ordusu ikiye bölünüp dağılır. Belisarius çağının en ünlü komutanı olur.','o',[0,4]],
+  ['Ok bulutları','Asıl savaş günü öğleden sonra iki taraf ok yağdırır. Rüzgâr Romalıların arkasından eser, Sasani okları güçsüz düşer.','o',[0,3]],
+  ['Tepenin ardındaki atlılar','Tepeye gizlenen Herul atlıları arkadan, Hun atlıları yandan vurur. Sasani ordusu ikiye bölünüp dağılır. Belisarius çağının en ünlü komutanı olur.','o',[0,4]],
   ['Yerin altındaki katedral','Dara’nın kayaya oyulmuş mezarlığı ve sarnıcı bugün gezilebilir. Halk sarnıcı zindan sanmıştır. Savaş bitmiş, suyu toplayan akıl kalmıştır.','o',[0,0]]]});
 
 /* Nika */
@@ -86,5 +86,5 @@ FM('I. Göktürk',{z:'bozkir',tepe:[[-9,-11,6,5],[2,-14,7,6.4],[11,-10,5,4.4]],o
   ['Reddedilen evlilik','Bumin, Avar kağanının kızını ister. Kağan “Siz benim demirci kölelerimsiniz” diye haber yollar. Bumin bu hakareti savaş nedeni sayar.','o',[0,2]],
   ['552: bağımsızlık','Bumin Avarları yener, “İl Kağan” unvanıyla Ötüken’de devletini kurar. Türk adı ilk kez bir devletin adı olur.','o',[1,3]],
   ['İki yönden yönetim','Bumin doğuyu, kardeşi İstemi batıyı yönetir. İstemi İpek Yolu için önce Sasanilerle, sonra Bizans’la anlaşır. 568’de İstanbul’a elçi yollar.','o',[0,3]],
-  ['Mançurya’dan Karadeniz’e','Kısa sürede dünyanın en geniş ülkelerinden biri olur. Kırk yıl sonra ikiye ayrılır. Torunları bu günleri Orhun taşlarına yazacaktır.','k',[0,1]]]});
+  ['Mançurya’dan Karadeniz’e','Kısa sürede dünyanın en geniş ülkelerinden biri olur. Otuz yıl sonra ikiye ayrılır. Torunları bu günleri Orhun taşlarına yazacaktır.','k',[0,1]]]});
 }

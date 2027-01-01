@@ -83,7 +83,7 @@ FM('Halikarnas Bal',{z:'kuru',deniz:(x,z)=>-z-2.6+Math.sin(x*.4)*.5,orman:[[-12,
   ['Yokuşbaşı','Jandarmalarla haftalar süren yolun sonunda Bodrum’u görür. Mavi, onu büyüler.','o',[0,1]],
   ['“Merhaba!”','Kale oturulacak durumda değildir, kiraladığı evde kalır. Balıkçılar, süngerciler arkadaşı olur. Yazılarına artık Halikarnas Balıkçısı adını atar.','g',[0,1]],
   ['Bahçıvan yazar','Cezası bitince İstanbul’da duramaz, geri döner. Yurt dışından tohum getirtir, sokaklara palmiye, okaliptüs, greyfurt diker.','g',[0,1.4]],
-  ['Mavi Yolculuk','Sabahattin Eyüboğlu ve Azra Erhat’la süngerci tekneleriyle koyları gezer, Anadolu’nun eski uygarlıklarını anlatır.','g',[0,-.6]],
+  ['Mavi Yolculuk','Sabahattin Eyüboğlu ve arkadaşlarıyla süngerci tekneleriyle koyları gezer, Anadolu’nun eski uygarlıklarını anlatır.','g',[0,-.6]],
   ['Sürgünden cennete','Aganta Burina Burinata ve Deniz Gurbetçileri denizin en güzel romanlarındandır. Mezarı Bodrum’dadır.','g',[0,1.2]]]});
 /* ---------- 1937 Türk dünyası ---------- */
 FM('Türk dünyasının sust',{z:'tas',muzik:'huzun',gece:[1,3],sabit:[['evTugla',[[-9,-5,25],[9,-5,-25]],1.5]],orman:[],
@@ -91,7 +91,7 @@ FM('Türk dünyasının sust',{z:'tas',muzik:'huzun',gece:[1,3],sabit:[['evTugla
  e:[[0,0,'kitap',[[-1.5,3.4,10],[1.5,3.4,-10]],.75],[2,2,'hucre',[[0,0,0]],1.05],[3,3,'medrese',[[0,-4.4,0]],1.1],[4,4,'evIzba',[[-4,-1.4,20],[4,-1.8,-20]],1.4],[5,5,'kitap',[[-3,2,15],[-1,1.7,5],[1,1.7,-5],[3,2,-15]],1.00]],zt:{0:'1920’ler',1:'1937',2:'12–13 Ekim 1937',3:'4 Ekim 1938',4:'1937–1941',5:'1956’dan sonra'},
  y:[['Yeni bir edebiyat','Azerbaycan’da, Kırım’da ve Türkistan’da yazarlar halkın diliyle yazar. Ahmed Cevad bugünkü Azerbaycan marşının sözlerini yazmıştır.','o',[0,2]],
   ['“Halk düşmanı”','Stalin yönetimi milletini seven yazarı milliyetçi ve casus diye suçlar. İnsanlar gece evlerinden alınır.','k',[0,2.4]],
-  ['Bakü’de bir gece','Ahmed Cevad ve Kırımlı dil bilimci Bekir Sıtkı Çobanzade birkaç dakikalık duruşmalardan sonra öldürülür. Genç şair Müşfik 29 yaşındadır.','k',[0,1]],
+  ['Bakü’de bir gece','Ahmed Cevad ve Kırımlı dil bilimci Bekir Sıtkı Çobanzade birkaç dakikalık duruşmalardan sonra öldürülür. Genç şair Müşfik de Ocak 1938’de, 29 yaşında öldürülür.','k',[0,1]],
   ['Taşkent','Ötken Künler’in yazarı Abdulla Kadiri, şair Çolpan ve bilgin Fıtrat aynı gün kurşuna dizilir. Kazak şair Mağcan Cumabay da o yıl öldürülür.','k',[0,1.8]],
   ['Sibirya','Hüseyin Cavid kampa gönderilir, 1941’de orada ölür. Aileleri de sürülür, kitapları yakılır, adları silinir.','k',[0,2.4]],
   ['Geri dönen adlar','Stalin’in ölümünden sonra suçsuz oldukları kabul edilir. Kitapları yeniden basılır, bugün lise programımızda da yer alırlar.','o',[0,1.8]]]});
@@ -114,7 +114,7 @@ FM('Nâzım Hikmet',{z:'avlu',orman:AG,muzik:'huzun',gece:[1,2],
   ['Duvarların içinde','Kurtuluş Savaşı’nı anlatan Kuvâyi Milliye Destanı’nı ve Memleketimden İnsan Manzaraları’nı cezaevinde yazar.','k',[0,1]],
   ['Hapishane okulu','Bursa’da Orhan Kemal’e öykü yazmayı, köylü Balaban’a resmi öğütler. İkisi de ünlü birer sanatçı olur.','o',[0,1.8]],
   ['Özgürlük kampanyası','Annesi köprüde imza toplar. Dünyadan aydınlar destek verir. Temmuz 1950’de yasayla serbest kalır.','o',[0,2.2]],
-  ['Gurbet','1951’de öldürüleceği kaygısıyla kayıkla Karadeniz’e açılır, Moskova’ya gider. Vatandaşlıktan çıkarılır, 1963’te orada ölür.','k',[1,1]],
+  ['Gurbet','1951’de öldürüleceği kaygısıyla küçük bir motorla Karadeniz’e açılır, Moskova’ya gider. Vatandaşlıktan çıkarılır, 1963’te orada ölür.','k',[1,1]],
   ['Vatandaş Nâzım','2009’da vatandaşlıktan çıkarma kararı kaldırılır. Şiirleri elliden fazla dilde okunur, okul kitaplarında yer alır.','o',[0,1.6]]]});
 /* ---------- 1943 Vavilov ---------- */
 FM('Vavilov',{z:'cayir',orman:AG,muzik:'huzun',gece:[2,4],

@@ -103,7 +103,7 @@ FILMKUR('Urartular',{S,zemin:'bozkir',deniz:(x,z)=>-9.4-x+Math.sin(z*.4)*.8,tepe
   [t[1],'Hâlâ akan kanal','Kral Menua tatlı suyu 51 kilometre öteden Van’a getirir. Halkın Şamran Kanalı dediği bu yolun bir bölümü 2800 yıldır tarlaları sular.','','o',0,[0,3.4],-18],
   [t[2],'Boğa başlı kazanlar','Madende ustadırlar. Ağzında boğa başları duran tunç kazanları Yunanistan’a ve İtalya’ya kadar satılır.','','o',0,[0,3],16],
   [t[3],'Kraliçenin bağı','Menua, Tariria adlı bir kadın için bağ kurdurduğunu taşa yazdırır. Kalelerin altında içine insan sığan yüzlerce şarap ve tahıl küpü bulunur.','','o',0,[1,4],-14],
-  [t[4],'Taştaki çivi yazısı','MÖ 6. yüzyılın başında Urartu yıkılır, İskit ok uçları yanmış kalelerde bulunur. Kayalardaki çivi yazıları bugün hâlâ okunur.','isk','k']],
+  [t[4],'Taştaki çivi yazısı','Urartu MÖ 7. yüzyılın ikinci yarısında çöker, İskit ok uçları yanmış kalelerde bulunur. Kayalardaki çivi yazıları bugün hâlâ okunur.','isk','k']],
  esya:[['kanalt',Array.from({length:9},(_,i)=>[-8.4+i*2.2,3.6,0]),1,t[1]+.6,999,'y',1],['kazanu',[[0,2.6,0]],1.25,t[2]-.2,t[3],'d'],['kazanu',[[4.6,2.2,20],[6.8,2.8,40]],.7,t[2]+3,t[3],'d',.8],['bag',izg(-6,5.4,7,2,1.9,1.2),1.1,t[3]-.3,t[4],'y',.1],['kupa2',[[5,1.2],[6.4,1],[7.8,1.4],[9,2]],1.5,t[3],t[4],'y',.3]],
  ses:[...Array.from({length:16},(_,i)=>[t[1]+.4+i*.65,'cekic',.35]),...Array.from({length:12},(_,i)=>[t[2]+.5+i*.85,'cekic',.5]),[t[1]+9,'su',.7],[t[4]+1,'nal',.9],[t[4]+3,'yikim',.8]],
  ek(s,S,{ates}){[[-5,-7],[2,-7],[5,-7]].forEach(([x,z],i)=>ates(s,x,z+1.6,t[4]+4+i*.8,S,1.6))}})}

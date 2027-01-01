@@ -20,7 +20,7 @@ FM('Dimbos',{savas:1,z:'cayir',tepe:[[-10,-8,5,5],[0,-12,5,5.4],[10,-8,5,5]],orm
   ['Dar geçit','Osman Bey onları Bursa’nın doğusundaki Dimbos Geçidi’nde bekler. Kalabalık ordu burada yayılamaz.','o',[0,3]],
   ['Yakın dövüş','Çarpışma çok çetin geçer. Osman Bey’in yeğeni Aydoğdu Bey savaşta ölür.','o',[0,3]],
   ['Kaçanların peşinden','Tekfurlar dağılır. Kestel tekfuru ölür, ötekiler kalelerine kaçar. Kite Kalesi de alınır.','o',[1,3]],
-  ['Bursa yalnız kalır','Bursa’nın çevresindeki kaleler tek tek düşer. Şehre giden yollar artık Osmanlı’nın elindedir. Kuşatma yirmi yıla yakın sürecektir.','o',[0,1]]]});
+  ['Bursa yalnız kalır','Bursa’nın çevresindeki kaleler tek tek düşer. Şehre giden yollar artık Osmanlı’nın elindedir. Ama şehrin alınması yirmi yılı aşacaktır.','o',[0,1]]]});
 /* Selçuklunun sonu */
 FM('Türkiye Selçukluları sona',{z:'bozkir',tepe:DG,orman:AG,
  b:[[0,0,'sel:II. Mesud|hakan:#34608f|1','0 1.2 0','olcek=1.55'],[0,0,'ilh:İlhanlı görevlileri|mogollu|4,4','3.4 3 290','ara=1.2 1;olcek=1.25'],[0,0,'hl:|turksivil|10,10','0 6 180','ara=1.3 1'],[1,1,'bos:|turksivil|12,6','0 5.6 180','ara=1.3 1.3'],[2,2,'bey:|bey|8,8','0 3.6 0','ara=1.8 1;olcek=1.3'],[2,2,'by2:|alp|24,12','0 7 180','ara=1.2 1.2'],[3,3,'kar:Karamanlılar|atliHun|24,8','-11 4 90>-3 4 90','ara=1.5 1.7'],[3,3,'mog:|atliMogol|20,8','10 4 270>4 4 270','ara=1.5 1.7'],[4,4,'osm:|alp|20,10','-2 5 170','ara=1.3 1.3'],[4,4,'ot:|bey:#c3342b|1','-2 2.4 20','olcek=1.55']],
@@ -36,7 +36,7 @@ FM('Orhan Gazi',{z:'cayir',tepe:DG,orman:SD,
  e:[[0,0,'otagKece',[[-5,-3,20],[0,-4.4,0],[5,-3,-20]],1.3],[1,1,'dirhem',[[0,4,0]],.9],[1,2,'camiErken',[[0,-3,0]],1.3],[2,2,'kazanu',[[3,2.6,0]],1],[3,3,'otagKece',[[3,-2,-10]],1.3],[4,4,'hisarBizans',[[7,-3,-20]],1.2]],zt:{1:'1327',3:'1331 dolayı',4:'1324–1362'},
  y:[['Tahtı paylaşmayan kardeşler','Osman Gazi ölünce Orhan, kardeşi Alaeddin’e yönetimi bırakmayı önerir. Alaeddin “Babamız seni seçti” deyip ona destek olur.','o',[0,2]],
   ['İlk gümüş akçe','Orhan Bey 1327’de Bursa’da kendi adına gümüş para bastırır. Beylik artık devlete dönüşmektedir.','o',[0,2]],
-  ['Nilüfer Hatun','Bizanslı bir tekfurun kızı olduğu anlatılan eşi Nilüfer Hatun, yoksullara aş dağıtan bir imaret yaptırır. Bursa’daki Nilüfer Çayı’nın adı ondan gelir.','o',[0,2]],
+  ['Nilüfer Hatun','Bizanslı bir tekfurun kızı olduğu anlatılan eşi Nilüfer Hatun, Bursa’da bir çayın üstüne köprü yaptırır, çay onun adını alır. Oğlu I. Murad da İznik’te annesi adına bir imaret kurar.','o',[0,2]],
   ['Gezginin notu','İbn Battuta onun için “Türkmen beylerinin en varlıklısı” der, yüze yakın kalesi olduğunu ve hiçbirinde uzun kalmadığını yazar.','o',[0,2]],
   ['Otuz sekiz yılda altı kat','Bursa, İznik ve İzmit alınır, Karesi katılır, Avrupa’ya geçilir. Divan ve düzenli ordu onun zamanında kurulur.','o',[-1,3]]]});
 /* İslam Afrika Asya */
@@ -65,7 +65,7 @@ FM("Bursa'nın",{savas:1,z:'cayir',tepe:[[-10,-13,6,6],[2,-15,7,8],[12,-13,5,5]]
  e:[[-1,2,...SB(-2.4)],[-1,2,...KB(-2.6)],[3,3,'kumbet',[[0,-2,0]],1.7],[3,4,'camiErken',[[-5,-4,15]],1.3],[4,4,'evCumba',[[-1,-4,0],[3,-4.6,0]],1.4],[4,4,'pazar',[[5,0,-15]],1.1],[4,4,'kopru',[[40,0,0]],.01]].filter(q=>q[3][0][0]<30),zt:{0:'1317 dolayı',1:'1320’ler',2:'6 Nisan 1326',3:'1326',4:'1335–1365'},
  y:[['Yıllarca süren kuşatma','Osman Gazi, Bursa’nın iki yanına havale kuleleri kurdurur. Hücum etmeden çevreyi keser. Top henüz yoktur, surlar çok güçlüdür.','o',[0,1]],
   ['Açlık','Mudanya düşünce denizden yardım da gelmez. Yıllar geçer, şehirde yiyecek biter.','o',[0,0]],
-  ['Savaşmadan teslim','6 Nisan 1326’da tekfur anlaşır. Halkın malına ve canına dokunulmaz. Komutan Evrenos Müslüman olup Osmanlı’ya katılır.','o',[0,2]],
+  ['Savaşmadan teslim','6 Nisan 1326’da tekfur anlaşır. Halkın malına ve canına dokunulmaz. Bizans komutanı İstanbul’a gider, teslimi sağlayan danışmanı Osmanlı hizmetine girer.','o',[0,2]],
   ['Babasının dileği','Osman Gazi, “Beni Bursa’daki gümüşlü kubbenin altına koyun” demiştir. Orhan Bey babasını oraya gömdürür.','o',[0,1]],
   ['İlk büyük başkent','Cami, çarşı, imaret ve hanlarla bir Türk şehri olur. İpek ticaretinin merkezine dönüşür. İlk altı padişah Bursa’da yatar. 2014’ten beri Dünya Mirası’dır.','o',[0,0]]]});
 /* İlk düzenli ordu */
@@ -127,7 +127,7 @@ FM('Kara Veba',{z:'tas',deniz:(x,z)=>-x-8+Math.sin(z*.5)*.4,gece:[2,2],sabit:[['
  y:[['Limana yanaşan gemiler','Orta Asya’dan yola çıkan hastalık Kırım’daki Kefe’ye ulaşır. Ceneviz gemileri 1347’de onu İstanbul’a, oradan Sicilya’ya taşır.','o',[-3,2]],
   ['Görünmeyen taşıyıcı','Bakteri farelerin piresiyle ve insandan insana geçer. O dönem kimse nedenini bilmez, kötü havayı suçlarlar.','o',[1,2]],
   ['Her üç kişiden biri','Dört yılda Avrupa nüfusunun üçte biri, belki yarısı ölür. Ünlü gaga maskeli hekim giysisi ise üç yüz yıl sonra, 17. yüzyılda ortaya çıkar.','o',[1,2]],
-  ['Korkunun kurbanları','Yahudiler kuyuları zehirlemekle suçlanıp öldürülür. Papa bunun yalan olduğunu açıklar. Venedik gemileri kırk gün bekletmeye başlar: “karantina” sözü buradan gelir.','o',[1,2]],
+  ['Korkunun kurbanları','Yahudiler kuyuları zehirlemekle suçlanıp öldürülür. Papa bunun yalan olduğunu açıklar. Limanlar sonraki yıllarda gelen gemileri bekletmeye başlar. Kırk günlük bekleyişten “karantina” sözü doğar.','o',[1,2]],
   ['Değişen düzen','Çalışacak insan azalınca köylünün emeği değerlenir. Derebeylik zayıflar. Bizans da çok güçsüz düşer, Osmanlı yedi yıl sonra Avrupa’ya geçer.','o',[1,2]]]});
 /* Galata */
 FM('Galata Kulesi',{z:'cayir',deniz:(x,z)=>z-5+Math.sin(x*.4)*.5,gece:[2,2],sabit:[['evVenedik',[[-7,-1,20],[-4,-2.4,10],[4.4,-2.4,-10],[7.4,-1,-20],[-9.6,1,30],[9.6,1,-30]],1.4]],
@@ -165,7 +165,7 @@ FM('Sümela',{z:'orman',orman:[[-12,4,3.6,14,'sedir',1.1],[12,4,3.6,14,'sedir',1
   ['Kayaya asılan manastır','Trabzon İmparatoru III. Aleksios, vadiden üç yüz metre yüksekteki oyuğa bugünkü büyük yapıyı yaptırır. Burada taç giydiği söylenir.','o',[0,-1]],
   ['Duvarlardaki resimler','Kaya kilisesinin içi ve dışı renkli fresklerle kaplıdır. Suyu kemerlerle dağdan gelir. Keşişler kitap kopyalar.','o',[0,0]],
   ['Padişah armağanları','Osmanlı döneminde haklarına dokunulmaz. Yavuz Sultan Selim’in iki büyük şamdan armağan ettiği anlatılır. Köylüler de oraya çıkıp dua eder.','o',[0,2]],
-  ['Yeniden açılan kapı','1923’teki nüfus değişiminde boşalır. 2010’dan sonra her 15 Ağustos’ta yılda bir kez ayin yapılır. Kaya düşmelerine karşı uzun süren onarımla yeniden gezilir.','o',[0,0]]]});
+  ['Yeniden açılan kapı','1923’teki nüfus değişiminde boşalır. 2010’da ayinler yeniden başlar, onarım yıllarında ara verilir. Genellikle ağustosta yılda bir kez yapılır. Kaya düşmelerine karşı uzun süren onarımla yeniden gezilir.','o',[0,0]]]});
 /* I. Murad */
 FM('I. Murad tahta',{z:'cayir',orman:SD,tepe:DG,
  b:[[0,0,'mur:I. Murad|'+OB+'|1','0 1.4 0','olcek=1.65'],[0,0,'al:|alp|24,12','0 6 180','ara=1.2 1.2'],[1,1,'al1:|atliHun|24,8','-11 4 90>-2 4 90','ara=1.5 1.7'],[1,1,'an:|alp|12,4','5 4 270','ara=1.2 1.3'],[2,2,'mu2:|'+OB+'|1','0 1.4 0','olcek=1.55'],[2,2,'lal:Lala Şahin Paşa|bey|1','-2.6 2.2 40','olcek=1.5'],[2,2,'cn:Çandarlı Kara Halil|vezir:#2f7a5b|1','2.6 2.2 320','olcek=1.5'],[3,3,'ti:|atliTimarli|20,10','0 5 180','ara=1.5 1.7'],[3,3,'ko:|neo:#8a7a5a:#2b1a12:c|8,4','0 1 180','ara=1.6 1.5;vurus'],[4,4,'mu4:|'+OB+'|1','0 1.8 0','olcek=1.6'],[4,4,'yn:|yeniceri|24,12','0 6 180','ara=1.2 1.2']],
@@ -212,7 +212,7 @@ FM('Sırpsındığı',{savas:1,z:'cayir',nehir:{yol:[[9,-18],[7.6,-8],[9,0],[7.4
 /* Timur */
 FM('Timur Devleti',{z:'bozkir',orman:AG,savas:1,gece:[3,3],
  b:[[0,0,'tim:Timur|hakan:#34608f|1','0 1.4 0','olcek=1.65'],[0,0,'or:|atliMogol|24,12','0 6 180','ara=1.5 1.7'],[1,1,'o1:|atliMogol|60,10','-15 4 90>0 4 90','ara=1.5 1.6'],[2,2,'us:|neo:#a8875a:#2b1a12:c|24,12','0 6 180','ara=1.3 1.3;vurus'],[2,2,'fi:|fil|2,2','0 2.6 0','ara=9 1'],[3,3,'ulu:Uluğ Bey|hakan:#2f7a5b|1','-1.6 2.4 40','olcek=1.6'],[3,3,'al:|alim|6,6','0 5.4 180','ara=1.4 1'],[4,4,'nev:Ali Şir Nevai|alim:#8a5a2a|1','0 1.8 0','olcek=1.6'],[4,4,'hl:|turksivil|16,8','0 5.4 180','ara=1.3 1.3'],...ZY(5)],
- e:[[0,0,'otagKece',[[-5,-3,20],[0,-4.4,0],[5,-3,-20]],1.4],[2,5,'timurt',[[0,-5.4,0]],.58,'y',.6],[3,3,'sekstantx',[],1],[3,3,'kureyildiz',[],1],[3,3,'yorunge',[[2.4,2,0]],1.2],[4,4,'kitap',[[0,3.2,0]],.9]].filter(q=>q[3].length),ses:[[1,.2,'nal',1.2],[1,.4,'nara',1]],ritim:[[2,'cekic',.35,.45]],zt:{0:'9 Nisan 1370',1:'1380–1405',2:'1399–1404',3:'1420’ler',4:'1480’ler',5:'Bugün'},
+ e:[[0,0,'otagKece',[[-5,-3,20],[0,-4.4,0],[5,-3,-20]],1.4],[2,5,'timurt',[[0,-5.4,0]],.58,'y',.6],[3,3,'sekstantx',[],1],[3,3,'kureyildiz',[],1],[3,3,'yorunge',[[2.4,2,0]],1.2],[4,4,'kitap',[[0,3.2,0]],.9]].filter(q=>q[3].length),ses:[[1,.2,'nal',1.2],[1,.4,'nara',1]],ritim:[[2,'cekic',.35,.45]],zt:{0:'9 Nisan 1370',1:'1380–1405',2:'1399–1404',3:'1420’ler',4:'15. yüzyıl sonu',5:'Bugün'},
  y:[['Aksak emir','Keş’te doğan Timur gençliğinde aldığı yarayla topallar. 1370’te Semerkant’ta gücü ele geçirir. Cengiz soyundan olmadığı için “han” değil “emir” der.','o',[0,2]],
   ['Otuz beş yıl at sırtında','İran, Irak, Altın Orda, Hindistan ve Anadolu’ya seferler yapar. Direnen şehirlerde büyük kıyımlar yaşanır, yüz binlerce insan ölür.','o',[0,3]],
   ['Semerkant’ın ustaları','Aldığı şehirlerin sanatçılarını öldürmez, Semerkant’a götürür. Doksan beş filin taş taşıdığı Bibi Hanım Camisi yapılır.','o',[0,0]],

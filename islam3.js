@@ -84,7 +84,7 @@ FM('II. Göktürk',{savas:1,z:'bozkir',tepe:[[-10,-11,6,4.6],[4,-14,7,5.6],[12,-
  y:[['On yedi kişiyle','Çin egemenliği elli yıl sürmüştür. Aşina soyundan Kutluk dağa çıktığında yanında on yedi kişi vardır.','o',[0,3]],
   ['Yetmiş, yedi yüz','Orhun yazıtı şöyle anlatır: Duyanlar gelmiş, yetmiş kişi olmuş, sonra yedi yüz. “Gök güç verdiği için ordusu kurt, düşmanı koyun gibiymiş.”','o',[1,4]],
   ['Devleti toplayan kağan','Ötüken’de yeniden devlet kurar, İlteriş “devleti derleyip toplayan” adını alır. Çin’de büyümüş bilge vezir Tonyukuk yanındadır.','o',[0,2]],
-  ['Kırk altı sefer','On yıldan kısa sürede Çin’e ve komşu boylara kırktan çok sefer yapar. Ardından kardeşi Kapgan Kağan ülkeyi genişletir.','o',[3,1]],
+  ['Kırk yedi sefer','On yıldan kısa sürede Çin’e ve komşu boylara kırktan çok sefer yapar. Ardından kardeşi Kapgan Kağan ülkeyi genişletir.','o',[3,1]],
   ['Oğullarının çağı','İlteriş’in oğulları Bilge Kağan ile Kül Tigin en parlak dönemi yaşatır. Yaptıklarını taşa yazdırırlar. Devlet 745’te Uygurlarca yıkılır.','k',[0,1]]]});
 /* Yezid */
 FM('Yezid dönemi',{savas:1,muzik:'huzun',z:'kuru',tepe:[[-13,-10,5,4],[13,-10,5,4],[0,-15,6,4.6]],sabit:[['evArap',[[-7,-4,30],[-5,-7,10],[5,-7,-10],[7,-4,-30]],1.4]],gece:[1,1],
@@ -92,7 +92,7 @@ FM('Yezid dönemi',{savas:1,muzik:'huzun',z:'kuru',tepe:[[-13,-10,5,4],[13,-10,5
  e:[[0,1,'mescitn',[[0,-2.6,0]],1.1],[2,4,'kabe',[[0,-4,0]],1.3],[2,2,'mancinik',[[-5,6,170],[5,6,190]],1.1]],yan:[[1,-5,-7,.8,2],[1,5,-7,1.4,2],[2,-.6,-4,2.4,1.6]],ses:[[1,.3,'nara',.9],[2,.3,'yikim',1],[2,.6,'yikim',1]],ritim:[[4,'cekic',.35,.6]],zt:{3:'Kasım 683',4:'684 sonrası'},
  y:[['Medine karşı çıkar','Kerbela haberi Medine’yi ayağa kaldırır. Halk Yezid’e bağlılığını geri çeker, valisini şehirden çıkarır.','o',[0,3]],
   ['Harre günü','683’te Şam ordusu şehrin dışındaki Harre’de Medinelileri yener. Şehir üç gün yağmalanır. Çok sayıda sahabi ve hafız ölür.','o',[0,0]],
-  ['Mancınıkla vurulan Kâbe','Ordu, halifeliğini ilan eden Abdullah b. Zübeyr’in üstüne, Mekke’ye yürür. Kuşatmada Kâbe yanar ve duvarları çatlar.','o',[0,-1]],
+  ['Mancınıkla vurulan Kâbe','Ordu, Yezid’i tanımayan Abdullah b. Zübeyr’in üstüne, Mekke’ye yürür. Kuşatmada Kâbe yanar ve duvarları çatlar.','o',[0,-1]],
   ['Gelen haber','Kuşatma sürerken Yezid’in ölüm haberi ulaşır. Komutan kiminle savaşacağını bilemez, ordu geri döner.','k',[0,4]],
   ['Yeniden örülen duvarlar','Abdullah b. Zübeyr Kâbe’yi onarır. Dokuz yıl sonra Emeviler Mekke’yi alır. Bu olaylar İslam tarihinde acıyla anılır.','o',[0,-1]]]});
 /* Kubbetü's-Sahra */
@@ -157,7 +157,7 @@ FM('Battal Gazi',{z:'bozkir',savas:1,tepe:[[-11,-9,5,3.6],[11,-10,5,3.6]],orman:
  y:[['Gerçek bir asker','Abdullah el-Battal, Emeviler döneminde Anadolu’ya akınlar yapan bir komutandır. “Battal”, kahraman demektir. Malatya ve Antakya çevresinde görev yaptığı sanılır.','o',[0,3]],
   ['Çankırı ve İznik önleri','727’de Çankırı’yı aldığı, aynı yıl İznik kuşatmasına katıldığı kaynaklarda geçer.','o',[2,1]],
   ['Afyon’daki son savaş','740’ta Akroinon’da, bugünkü Afyonkarahisar’da Bizans ordusuna yenilirler. Battal burada ölür. Bu yenilgi Emevi akınlarını durdurur.','o',[0,0]],
-  ['Destana dönüşen adam','Türkler Anadolu’ya gelince onun öykülerini benimser. Battalname’de tek başına kale alır, devlerle savaşır, on dört dil bilir. Artık yarı gerçek yarı masaldır.','o',[0,3]],
+  ['Destana dönüşen adam','Türkler Anadolu’ya gelince onun öykülerini benimser. Battalname’de tek başına kale alır, devlerle savaşır, bütün dilleri bilir. Artık yarı gerçek yarı masaldır.','o',[0,3]],
   ['Rüyada bulunan mezar','Selçuklu hanedanından bir kadının rüyada mezarını gördüğü, üstüne türbe yaptırdığı anlatılır. Çevresinde bir Bektaşi tekkesi büyür.','o',[0,0]],
   ['Seyitgazi','Eskişehir’in Seyitgazi ilçesi adını ondan alır. Külliyesi bugün de ziyaret edilir. Türk sinemasının en çok film çekilen kahramanlarından biridir.','o',[0,0]]]});
 /* Hazarlar */
@@ -172,11 +172,11 @@ FM('Hazarlar',{z:'bozkir',nehir:{yol:[[5,-18],[6.4,-8],[4.6,0],[6.6,8],[5,18]],e
 /* Uygurlar */
 FM('Uygurlar yerleşik',{z:'kuru',nehir:{yol:[[-18,9],[-6,10.4],[6,9.4],[18,11]],en:2.2},tepe:[[-12,-11,5,4.4],[0,-15,6,5.6],[12,-11,5,4.4]],orman:[[-12,4,3,8,'agac',1],[12,4,3,8,'agac',1]],gece:[2,2],
  b:[[0,0,'kut:Kutluk Bilge Kül Kağan|hakan:#a8502a|1','0 1 0','olcek=1.65'],[0,0,'atl:|atliGok|20,10','0 6 180','ara=1.5 1.7'],[1,1,'isc:|neo:#a8875a:#2b1a12:c|20,10','0 4.6 180','ara=1.3 1.3;vurus'],[1,1,'cif:|neo:#8a7a5a:#2b1a12:c|6,6','-4 7.6 180','ara=1.3 1;vurus'],[2,2,'bog:Bögü Kağan|hakan:#a8502a|1','-2 2 60','olcek=1.6'],[2,2,'man:Mani rahipleri|togali:#f2efe6|4,4','2 3 270','ara=1.2 1;olcek=1.25'],[3,3,'bas:|turksivil|6,3','-3 3 130','ara=1.5 1.3;olcek=1.15'],[3,3,'yaz:|katip:#a8502a|4,4','3 4 210','ara=1.5 1;olcek=1.2'],[4,4,'goc:|turksivil|20,4','6 5 270>-9 4 270','ara=1.2 1.4;yavas'],[4,4,'dev:|deve|6,1','10 7 270>-7 6.6 270','ara=1 2.4;yavas'],[5,5,'ber:|cumerkek|4,4','0 4 180','ara=1.4 1;olcek=1.1']],
- e:[[0,0,'otagKece',[[-4,-2,20],[0,-3.4,0],[4,-2,-20]],1.3],[1,3,'surKerpic',[[-7,-4,0],[-4.4,-4,0],[4.4,-4,0],[7,-4,0]],1.4,'y',.6],[1,3,'kuleKerpic',[[-2,-4],[2,-4]],1.6,'y',1],[1,3,'stupa',[[0,-6.6,0]],.7,'y',2],[2,2,'kitap',[[0,3,0]],.8],[3,3,'harfk',[[-3,1.4,10]],1.3],[3,3,'kagitt',[[2,1.6,-10]],1.1],[5,5,'kitap',[[-3,1.6,20],[0,1.2,0],[3,1.6,-20]],1]],ritim:[[1,'cekic',.35,.5],[3,'cekic',.25,.7]],zt:{1:'750’ler',2:'763',3:'9–10. yüzyıl',4:'840 sonrası',5:'Bugün'},
+ e:[[0,0,'otagKece',[[-4,-2,20],[0,-3.4,0],[4,-2,-20]],1.3],[1,3,'surKerpic',[[-7,-4,0],[-4.4,-4,0],[4.4,-4,0],[7,-4,0]],1.4,'y',.6],[1,3,'kuleKerpic',[[-2,-4],[2,-4]],1.6,'y',1],[1,3,'stupa',[[0,-6.6,0]],.7,'y',2],[2,2,'kitap',[[0,3,0]],.8],[3,3,'harfk',[[-3,1.4,10]],1.3],[3,3,'kagitt',[[2,1.6,-10]],1.1],[5,5,'kitap',[[-3,1.6,20],[0,1.2,0],[3,1.6,-20]],1]],ritim:[[1,'cekic',.35,.5],[3,'cekic',.25,.7]],zt:{1:'750’ler',2:'763',3:'9–14. yüzyıl',4:'840 sonrası',5:'Bugün'},
  y:[['Yeni kağan','Kutluk Bilge Kül Kağan, Basmıl ve Karluklarla birlikte Göktürkleri yıkıp Ötüken’de Uygur Devleti’ni kurar.','o',[0,2]],
   ['Çadırdan şehre','Başkent Ordu-Balık surlar, tarlalar ve kanallarla kurulur. Yerleşik yaşama geçen ilk büyük Türk devleti sayılır.','o',[0,1]],
   ['Et yemeyen savaşçılar','Bögü Kağan 763’te Maniheizmi kabul eder. Bu din et yemeyi ve öldürmeyi hoş görmez. Savaşçılığın zayıfladığı, sanatın geliştiği söylenir.','o',[0,2]],
-  ['Gutenberg’den önce','Uygurlar tahta oyma baskıyla kitap basar. Turfan ve Dunhuang’da Uygurca hareketli harfler bulunmuştur. Kendi alfabelerini Moğollar da kullanır.','o',[0,2]],
+  ['Gutenberg’den önce','Uygurlar tahta oyma baskıyla kitap basar. Dunhuang’da 1300 dolayından kalma Uygurca tahta hareketli harfler bulunmuştur. Kendi alfabelerini Moğollar da kullanır.','o',[0,2]],
   ['840: göç','Kıtlık ve Kırgız saldırısıyla devlet yıkılır. Uygurlar Turfan ve Kansu’ya göçer, orada yeni devletler kurar.','k',[-1,3]],
   ['Duvar resimlerindeki yüzler','Bezeklik mağaralarında prens ve prenseslerin portreleri durur. Yazma parçalarının çoğu Berlin’dedir. Türk minyatürünün kökü buraya uzanır.','o',[0,1]]]});
 /* Abbasiler */

@@ -53,13 +53,13 @@
 35.23 31.78~Kudüs~Emanname~Halkın canı, malı, kiliseleri ve haçları güvence altına alınır. Kutsal Kabir Kilisesi'nde namaz kılması önerilir. “Sonra burayı camiye çevirirler” diye dışarıda kılar.
 +Yahudilere izin~Roma ve Bizans döneminde Yahudilerin şehirde oturması çoğunlukla yasaktı. Kimi kaynaklardaki emannamede bu yasak sürer, kimilerine göre kısa süre sonra yeniden yerleştiler. Kudüs üç din için açık bir şehir oldu.
 @639.3|Kıtlık ve Amvas vebası|39.61 24.47|Medine ve Filistin|Arabistan'a yağmur yağmaz, Filistin'de veba çıkar.|Devlet ilk büyük yardım ve sağlık önlemlerini alır.
-39.61 24.47~Medine~Kül Yılı~Topraklar kül rengine döner. Hz. Ömer halk doyana kadar yağ ve et yemez. Mısır ve Suriye'den develerle tahıl getirilir.
+39.61 24.47~Medine~Kül Yılı~Topraklar kül rengine döner. Hz. Ömer halk doyana kadar yağ ve et yemez. Suriye ve Irak'tan develerle yiyecek getirilir.
 36.6 29.2~Serğ~Kaderden kadere~Suriye'ye giderken veba haberi gelir, geri döner. “Allah'ın kaderinden mi kaçıyorsun?” diyenlere “Evet, yine Allah'ın kaderine” der.
 34.99 31.84~Amvas~Karantina~Hz. Muhammed'in “Veba olan yere girmeyin, orada iseniz çıkmayın” sözü uygulanır. Ebu Ubeyde ve Muaz b. Cebel bu salgında ölür. Ordu dağınık tepelere yerleşince hastalık yavaşlar.
 @641|Mısır'ın fethi|39.61 24.47|
 34.25 31.28~Gazze yolu~Dört bin asker~Amr b. As küçük bir orduyla Sina'yı geçer. Mısır'ın yerli Hristiyanları, yani Kıptiler, Bizans'ın mezhep baskısından bunalmıştır.
 31.23 30.01~Babilon Kalesi~Yedi aylık kuşatma~Bugünkü Kahire'deki kale Nisan 641'de alınır. Yanına ordugâh şehir Fustat kurulur. Amr'ın yaptırdığı cami Afrika'nın ilk camisidir.
-29.9 31.2~İskenderiye~Teslim~Kent antlaşmayla teslim olur. Kiliselere ve Kıpti patriğine güvence verilir. İskenderiye Kütüphanesi'nin o sırada yakıldığı öyküsünü tarihçilerin çoğu doğru bulmaz.
+29.9 31.2~İskenderiye~Teslim~İskenderiye antlaşmayla teslim olur. Kiliselere ve Kıpti patriğine güvence verilir. İskenderiye Kütüphanesi'nin o sırada yakıldığı öyküsünü tarihçilerin çoğu doğru bulmaz.
 32.55 29.97~Kızıldeniz~Yeniden açılan kanal~Nil'i Kızıldeniz'e bağlayan eski kanal temizlenir, Medine'ye gemilerle tahıl gider. Kanal bir yüzyıl kadar kullanılır.
 @642|Nihavend Savaşı|44.4 32.03|
 44.4 32.03~Kufe~Son ordu~Sasani hükümdarı III. Yezdicerd kalan gücünü Zagros dağlarında toplar. Hz. Ömer, Nu'man b. Mukarrin'i komutan atar.
@@ -86,7 +86,7 @@
 39.83 21.42~Mekke~Üç büyük ad~Hz. Aişe hacdadır, Hz. Osman'ın öldürüldüğünü duyunca adalet ister. Talha ve Zübeyr ona katılır. İkisi de ilk Müslümanlardandır. Üç bin kişiyle Basra'ya yürürler.
 41.5 27.5~Çöl yolu~Hav'eb köpekleri~Rivayete göre bir su başında köpekler havlar. Hz. Aişe buranın Hav'eb olduğunu duyunca dönmek ister, yanındakiler onu devam etmeye ikna eder.
 44.4 32.03~Kufe~Hz. Ali yola çıkar~Oğlu Hasan ve Ammar b. Yasir Kufe'den asker toplar. Hz. Ali savaştan önce elçi yollar. Ka'ka b. Amr iki tarafı barışa çok yaklaştırır.
-47.6 30.45~Hureybe, Basra~Bozulan barış~Kaynakların çoğuna göre anlaşma olmak üzeredir. Hz. Osman'ın öldürülmesine karışanlar cezalanacaklarını anlar, geceleyin iki orduya da saldırıp savaşı başlatır.
+47.6 30.45~Hureybe, Basra~Bozulan barış~Yaygın bir rivayete göre anlaşma olmak üzeredir. Hz. Osman'ın öldürülmesine karışanlar cezalanacaklarını anlar, geceleyin iki orduya da saldırıp savaşı başlatır.
 +Zübeyr geri çekilir~Hz. Ali ona Hz. Muhammed'in eski bir sözünü hatırlatır. Zübeyr savaştan ayrılır, yolda öldürülür. Talha da bir okla vurulur. Hz. Ali ikisi için de ağlar.
 +Devenin çevresi~Savaş Hz. Aişe'nin zırhlı tahtırevanını taşıyan devenin çevresinde yoğunlaşır. Yularını tutan herkes vurulur. Hz. Ali devenin bacaklarının kesilmesini ister, deve çökünce savaş biter.
 +Saygıyla uğurlama~Tahtırevana kimse dokunmaz, içi oklarla doludur. Hz. Aişe yara almamıştır. Hz. Ali yağmayı yasaklar, iki tarafın ölülerinin namazını kılar ve onu kardeşiyle Medine'ye gönderir.

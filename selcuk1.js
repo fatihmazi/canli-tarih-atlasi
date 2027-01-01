@@ -56,7 +56,7 @@ FM('Murabıtlar',{savas:1,z:'col',orman:HR,tepe:[[-12,-12,5,3],[12,-12,5,3]],
   ['Marakeş kurulur','Yusuf b. Taşfin Fas’ı birleştirir, çölün kıyısında Marakeş’i başkent yapar. Fas’ın Avrupa dillerindeki adı bu şehirden gelir.','o',[0,0]],
   ['Zellaka, 1086','Hristiyan krallar Toledo’yu alınca Endülüslü emirler yardım ister. Murabıtlar boğazı geçip Kastilya kralını ağır yener.','o',[1,3]],
   ['Muvahhidler','1147’de yerlerine Muvahhidler geçer. İbn Rüşd ve İbn Tufeyl onların sarayında çalışır. Sevilla’daki Giralda Kulesi onlardan kalmadır.','o',[0,0]],
-  ['Dönüm noktası','1212’de İkab Savaşı’nda birleşik Hristiyan ordusuna yenilirler. Kurtuba ve Sevilla ard arda düşer, geriye yalnız Gırnata kalır.','o',[0,3]]]});
+  ['Dönüm noktası','1212’de İkab Savaşı’nda birleşik Hristiyan ordusuna yenilirler. Kurtuba ve Sevilla art arda düşer, geriye yalnız Gırnata kalır.','o',[0,3]]]});
 /* I. Haçlı */
 FM('I. Haçlı',{savas:1,z:'bozkir',tepe:DG,orman:AG,
  b:[[0,0,'pap:Papa II. Urbanus|papaz:#f2efe6|1','0 1.6 0','olcek=1.6'],[0,0,'hal:|ruhban|10,10','0 4.4 180','ara=1.2 1'],[0,0,'sov:|sovalye|20,10','0 7 180','ara=1.3 1.3'],[1,1,'kopr:|germen:|0','0 0 0'],[1,1,'hk:|bizsivil|30,6','-12 4 90>0 4 90','ara=1.2 1.3;yavas'],[1,1,`tu:|${AS}|12,6`,'9 6 270>4 6 270','ara=1.5 1.7'],[2,2,'hc:Haçlılar|hacli|40,10','-9 3 90>-3 3 90','ara=1.1 1.2'],[2,2,`kil:Kılıç Arslan’ın atlıları|${AS}|24,6`,'9 3 270>4 3 270','ara=1.5 1.7'],[3,3,'h3:|hacli|40,10','0 7 180>0 4 180','ara=1.1 1.2'],[4,4,'h4:|hacli|40,10','0 6 180>0 3 180','ara=1.1 1.2'],[4,4,'ku:|arapli|12,12','0 -3.2 0','ara=1 1'],[5,5,'kon:|sovalye|12,6','-3 5 160','ara=1.3 1.3'],[5,5,`ha:|${AR}|12,6`,'4 5 200','ara=1.3 1.3']].filter(q=>!/germen/.test(q[2])),
@@ -114,7 +114,7 @@ FM('Ahmed Yesevi',{z:'bozkir',tepe:DG,orman:AG,gece:[1,1],mes:[1,1,[[-4,2],[4,2]
   ['Hikmetler','Dinin özünü hece ölçüsüyle yazılmış kısa şiirlerle anlatır. Bunlara “hikmet” denir, elden ele, obadan obaya ezberlenir.','o',[0,2]],
   ['Yer altındaki hücre','Hz. Muhammed’in öldüğü yaş olan altmış üçe gelince yer altında küçük bir odaya çekildiği anlatılır. Geçimini tahta kaşık yontarak sağlar.','o',[0,2]],
   ['Anadolu’ya yürüyenler','Öğrencileri Alperenler batıya gelir. Anadolu’nun ve Balkanların yurt tutulmasında payları büyüktür. Hacı Bektaş ve Sarı Saltuk bu geleneğe bağlanır.','o',[0,3]],
-  ['Timur’un yaptırdığı türbe','Timur, ölümünden iki yüz yıl sonra mezarına dev bir türbe yaptırır. Kazakistan’ın Türkistan şehrindeki yapı Dünya Mirası’dır. 2016 UNESCO Yesevi yılıdır.','o',[0,0]]]});
+  ['Timur’un yaptırdığı türbe','Timur, Yesevi’nin ölümünden iki yüz yılı aşkın süre sonra mezarına dev bir türbe yaptırır. Kazakistan’ın Türkistan şehrindeki yapı Dünya Mirası’dır. 2016 UNESCO Yesevi yılıdır.','o',[0,0]]]});
 /* Kadirilik, Rifailik */
 FM('Kadirilik',{z:'kuru',nehir:{yol:[[11,-18],[9.6,-8],[11,0],[9.4,8],[11,18]],en:3},orman:[[-12.4,5,3,7,'hurmaa',1]],gece:[2,2],mes:[2,2,[[-5,2],[3,2]]],
  b:[[0,0,'coc:|kisi:cocuk|1','-1 3 90','olcek=1.8;kisi'],[0,0,'hay:|arapli|4,2','3 3.4 270','ara=1.3 1.2;olcek=1.2'],[0,0,'dv:|deve|4,2','-6 6 90','ara=1.5 2.2'],[1,1,'gey:Abdülkadir Geylani|alim:#2f7a5b|1','-1 1.6 0','olcek=1.65'],[1,1,`hal:|${AR}|40,20`,'-1 6 180','ara=1.1 1.2'],[2,2,'rif:Ahmed er-Rifai|alim:#22282c|1','-1 1.6 0','olcek=1.65'],[2,2,`h2:|${AR}|16,8`,'-1 5.6 180','ara=1.4 1.3'],[3,3,'yo:|alim|10,5','-12 4 90>0 4 90','ara=1.5 1.5;yavas'],[4,4,`z:|${TS}|12,6`,'-3 5.6 170','ara=1.3 1.3'],[4,4,`z2:|${AR}|10,5`,'4 5.6 200','ara=1.3 1.3']],
@@ -141,7 +141,7 @@ FM('Hıttin',{savas:1,z:'col',tepe:[[-4,-9,4,4.6],[4,-9,4,4.6]],orman:[[-13,7,2.
   ['Susuz yürüyüş','Haçlı ordusu temmuz sıcağında Taberiye’ye yürür. Selahaddin su kaynaklarını tutmuştur, göle giden yolu keser.','o',[0,3]],
   ['Hıttin Boynuzları','4 Temmuz’da kuru otlar ateşe verilir, duman Haçlılara doğru eser. Susuzluktan bitkin ordu iki tepe arasında teslim olur.','o',[0,1]],
   ['Bir kâse soğuk su','Selahaddin esir kral Guy’a karlı su ikram eder, canını bağışlar. Kervanlara saldıran Renaud ise ölümle cezalandırılır.','o',[0,2]],
-  ['Kudüs’te yağma yok','2 Ekim’de Kudüs teslim olur. 1099’un tersine halk öldürülmez, fidyeyle gitmesine izin verilir. Yoksulların çoğu fidyesiz bırakılır.','o',[0,1]],
+  ['Kudüs’te yağma yok','2 Ekim’de Kudüs teslim olur. 1099’un tersine halk öldürülmez, fidyeyle gitmesine izin verilir. Yoksulların bir bölümü fidyesiz bırakılır, ödeyemeyen binlerce kişi tutsak kalır.','o',[0,1]],
   ['Richard’la barış','III. Haçlı Seferi’nde İngiltere kralı Richard Akka’yı alır, Kudüs’ü alamaz. İki önder birbirine saygı duyar. Hristiyanlar Kudüs’ü silahsız ziyaret edebilecektir.','o',[0,2]]]});
 /* IV. Haçlı */
 FM('IV. Haçlı',{savas:1,z:'cayir',deniz:(x,z)=>z-3.4+Math.sin(x*.4)*.4,sabit:[['theosur',[[-9.4,-1,0],[-4.7,-1,0],[0,-1,0],[4.7,-1,0],[9.4,-1,0]],.9],['theokule',[[-7,-1.6],[-2.35,-1.6],[2.35,-1.6],[7,-1.6]],.95],['ayasofya',[[0,-9,0]],1.9],['evBizans',[[-6,-7,15],[6,-7,-15]],1.4]],gece:[2,2],

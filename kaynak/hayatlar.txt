@@ -21,7 +21,7 @@
 29.4 40.85~Gebze~1481~Son sefer~Nereye gideceğini kimseye söylemeden yola çıkar. 3 Mayıs 1481'de Gebze yakınındaki ordugâhta 49 yaşında ölür. Fatih Camisi'nin yanında yatar.~yes||otag*1.3;cadirAvr|ordu:16:yeniceri
 @Kanuni Sultan Süleyman|kisi:kanuni|1494.8|Trabzon
 39.72 41.0~Trabzon~1494~Trabzon'da doğar~Yavuz Sultan Selim'in oğludur. Kuyumculuk öğrenir, Trabzon'da Karadeniz kıyısında büyür.~deniz|evAnadolu|cocukki;masa|halk:3:esnaf
-20.45 44.82~Belgrad~1521~İlk büyük fetih~26 yaşında tahta çıkar. Bir yıl sonra dedesinin babası Fatih'in alamadığı Belgrad'ı alır, ertesi yıl da Rodos'u.~yes|kuleSato;kuleSato|buyuktop|ordu:22:yeniceri;top
+20.45 44.82~Belgrad~1521~İlk büyük fetih~25 yaşında tahta çıkar. Bir yıl sonra dedesinin babası Fatih'in alamadığı Belgrad'ı alır, ertesi yıl da Rodos'u.~yes|kuleSato;kuleSato|buyuktop|ordu:22:yeniceri;top
 18.65 45.95~Mohaç~1526~İki saatlik savaş~Macar ordusunu Mohaç ovasında kısa sürede yener. Üç yıl sonra Viyana'yı kuşatır, kış yaklaşınca çekilir.~yes||sahratopu;sahratopu|ordu:20:yeniceri;dusman:14:atliSovalye;top
 44.4 33.3~Bağdat~1534~Doğuya sefer~Irakeyn Seferi'nde Tebriz'e, oradan Bağdat'a girer. Ebu Hanife'nin kabrini onartır, Bağdat artık Osmanlı şehridir.~kum|ulucami|hurmaa|ordu:16:sipahi
 28.98 41.01~İstanbul~1550~Yasalar ve sanat~Kanunları düzenlettiği için Kanuni diye anılır. Mimar Sinan, Baki ve Barbaros onun çağında yaşar. Kendisi de Muhibbi adıyla şiir yazar.~tas|ulucami*1.3|kitap;terazi;masa|halk:8:alim
@@ -63,7 +63,7 @@
 10.3 36.85~Tunus~1504~Korsanlık günleri~Oruç Reis'le Tunus'ta üs kurar. İspanya'dan kaçanları taşır. Kızıl sakalından ötürü Avrupalılar Barbarossa der.~deniz|kuleArap|sandik;fici|halk:8:arapsivil;gemi:kadirga
 3.06 36.77~Cezayir~1519~Cezayir beylerbeyi~Kardeşleri savaşta ölünce yardım için Yavuz'a başvurur. Cezayir Osmanlı'ya bağlanır, Hızır beylerbeyi olur.~deniz|hisarTas|buyuktop|ordu:14:yeniceri;top
 28.97 41.02~İstanbul~1533~Kaptanıderya~Kanuni onu İstanbul'a çağırır, donanmanın başına geçirir. Kışın tersanede onlarca kadırga yapılır.~deniz|ulucami|usta;usta;fici|halk:10:esnaf;gemi:kadirga
-20.75 38.95~Preveze~1538~Preveze zaferi~28 Eylül 1538'de Andrea Doria'nın sayıca üstün donanmasını yener. Akdeniz'de üstünlük Osmanlı'ya geçer. Bu gün Deniz Kuvvetleri Günü'dür.~deniz|kuleArap||gemi:kadirga;gemi:galeas;top
+20.75 38.95~Preveze~1538~Preveze zaferi~27 Eylül 1538'de Andrea Doria'nın sayıca üstün donanmasını yener. Akdeniz'de üstünlük Osmanlı'ya geçer. Bu gün Deniz Kuvvetleri Günü'dür.~deniz|kuleArap||gemi:kadirga;gemi:galeas;top
 5.93 43.12~Toulon~1543~Fransa'da bir kış~Fransa'ya yardıma gider, Nice'i kuşatır. Donanma kışı Toulon limanında geçirir.~deniz|kilise|fici|ordu:10:yeniceri;gemi:kadirga
 29.01 41.04~Beşiktaş~1546~Denize bakan türbe~İstanbul'da ölür. Mimar Sinan'ın yaptığı türbesi Beşiktaş'tadır. Donanma sefere çıkarken onu top atışıyla selamlardı.~deniz|kumbet*1.3|buyuktop;mezar|halk:8:yeniceri;gemi:kadirga
 @Evliya Çelebi|kisi:evliya|1611.3|İstanbul
@@ -131,7 +131,7 @@
 109.0 48.5~Bozkır~1180~Esaretten kaçış~Düşman bir kabileye tutsak düşer, boynundaki tahta boyundurukla kaçar. Kaçırılan eşi Börte'yi dostlarıyla kurtarır.~gece||otagKece;otagKece|ordu:10:atliMogol
 108.9 48.9~Onon kaynağı~1206~Cengiz Han~Kurultayda bütün bozkırın hanı ilan edilir. Orduyu onlu düzene göre kurar, komutanları soyuna göre değil başarısına göre seçer.~yes||otagKece*1.4;sancakM|ordu:24:atliMogol
 116.4 39.9~Zhongdu, bugünkü Pekin~1215~Çin surları~Jin Devleti'nin başkentini alır. Çinli mühendisleri ordusuna katar, kuşatma makineleri öğrenir.~yes|kuleCin;kuleCin|mancinik*1.2|ordu:18:atliMogol
-64.42 39.77~Buhara~1220~Harezm yıkılır~Kervanı ve elçileri öldürülünce Harezmşahlara saldırır. Buhara, Semerkant ve Ürgenç yakılır, çok sayıda insan ölür.~kum|ev;kuleCin|ates|ordu:20:atliMogol
+64.42 39.77~Buhara~1220~Harezm yıkılır~Kervanı ve elçileri öldürülünce Harzemşahlara saldırır. Buhara, Semerkant ve Ürgenç yakılır, çok sayıda insan ölür.~kum|ev;kuleCin|ates|ordu:20:atliMogol
 106.3 36.0~Batı Xia~1227~Bilinmeyen mezar~Son seferinde ölür. Mezarının yeri gizli tutulur, bugün de bilinmez. Torunları tarihin en geniş bitişik kara imparatorluğunu kurar.~yes|||ordu:16:atliMogol;suru
 @Timur|kisi:timur|1336.3|Keş
 66.83 39.06~Keş, Şehrisebz~1336~Barlas boyundan~Semerkant'ın güneyindeki Keş'te doğar. Gençliğinde sağ bacağından ve kolundan yaralanır, aksak kalır.~yes|evKubbeli|cocukki;otagKece|halk:4:turksivil
@@ -177,7 +177,7 @@
 26.35 39.49~Assos ve Midilli~MÖ 347~Çanakkale kıyısında~Assos'ta yaşar, evlenir. Midilli'de balıkları, kabukluları ve kuşları tek tek inceler. Biyolojinin temellerini atar.~deniz|tapinak|balik;testi|halk:4:togali
 22.05 40.65~Mieza~MÖ 343~İskender'in öğretmeni~Makedonya kralı onu oğluna öğretmen seçer. Öğrencisi birkaç yıl sonra dünyanın yarısını gezecektir.~yes|dikme|kitap;kure|halk:5:togali
 23.745 37.975~Lykeion, Atina~MÖ 335~Yürüyerek ders~Kendi okulunu kurar. Ders verirken yürüdüğü için öğrencilerine “yürüyenler” denir. Mantık, siyaset, ahlak ve doğa üzerine yazar.~yes|dikme|kitap*1.3;agac|halk:10:togali
-23.6 38.46~Halkis~MÖ 322~Atina'dan ayrılır~İskender ölünce Makedonyalılara öfke büyür. “Atinalılar felsefeye karşı ikinci kez suç işlemesin” diyerek gider, ertesi yıl ölür.~deniz|evYunan|kitap;mezar|halk:3:togali;gemi:gemi
+23.6 38.46~Halkis~MÖ 322~Atina'dan ayrılır~İskender ölünce Makedonyalılara öfke büyür. “Atinalılar felsefeye karşı ikinci kez suç işlemesin” diyerek MÖ 323’te gider, MÖ 322’de Eğriboz’da ölür.~deniz|evYunan|kitap;mezar|halk:3:togali;gemi:gemi
 @Leonardo da Vinci|kisi:leonardo|1452.3|Vinci
 10.92 43.78~Vinci~1452~Kırlarda büyüyen çocuk~Toskana'nın Vinci köyünde doğar. Düzenli okula gitmez. Kuşları, suyu ve kayaları izler, sol eliyle çizer.~yes|evVenedik|cocukki;agac;kuscuk|halk:2:avkoylu;suru
 11.25 43.77~Floransa~1466~Verrocchio'nun atölyesi~On dört yaşlarında çırak olur. Çizdiği bir meleğin ustasını şaşırttığı anlatılır.~tas|kiliseGotik|tahta;masa|halk:4:avsoylu
@@ -249,7 +249,7 @@
 16.36 48.25~Heiligenstadt~1802~Duyamamanın acısı~Kulakları ağırlaşır. Kardeşlerine yazdığı, hiç yollamadığı mektupta umutsuzluğunu anlatır. Yine de sanat için yaşamayı seçer.~yes|evMansart|kitap;agac|halk:0:peruklu
 16.38 48.2~Viyana~1808~Kaderin dört notası~5. ve 6. senfonilerini aynı gece, buz gibi bir salonda çaldırır. Konser dört saat sürer.~gece|evMansart|piyano*1.3;keman;kontrbas|halk:14:bikorn
 16.35 48.22~Viyana~1824~Neşeye Övgü~9. Senfoni'nin sonunda alkışı duyamaz, bir şarkıcı onu izleyicilere çevirir. Bu ezgi bugün Avrupa'nın marşıdır.~tas|evMansart|nota;keman;davulm|halk:18:silindirli
-16.4 48.24~Viyana~1827~Yirmi bin kişi~Fırtınalı bir günde 56 yaşında ölür. Cenazesine on binlerce kişi katılır. Tabutunu taşıyanlar arasında Schubert'in de olduğu anlatılır.~yes|kiliseBarok|mezar;nota|halk:22:silindirli
+16.4 48.24~Viyana~1827~Yirmi bin kişi~Fırtınalı bir günde 56 yaşında ölür. Cenazesine on binlerce kişi katılır. Tabutun yanında meşale taşıyanlar arasında genç Schubert de vardır.~yes|kiliseBarok|mezar;nota|halk:22:silindirli
 @Buda|bilgeo:#e0822a:#2b2320|-563.0|Lumbini
 83.28 27.47~Lumbini~MÖ 563 dolayı~Bahçede doğan prens~Annesi Maya yolda, Lumbini bahçesinde doğum yapar. Siddhartha Gautama adı verilen bebek, Şakya boyunun önderinin oğludur. Annesi yedi gün sonra ölür, onu teyzesi büyütür.~yes|tapinakHint|cocukki;agac;agac|hatun:4:hatun
 83.05 27.57~Kapilavastu~MÖ 547 dolayı~Kapıları kapalı saray~Bir bilge “Ya büyük bir kral ya da büyük bir öğretmen olacak” der. Babası kral olsun ister, ondan acıyı gizler. Siddhartha bolluk içinde büyür, Yaşodhara ile evlenir, oğlu Rahula doğar.~tas|tapinakHint|cocukki;agac|halk:8:arapsivil

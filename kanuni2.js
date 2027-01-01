@@ -18,7 +18,7 @@ Object.assign(M,{
 FM('Matrakçı',{z:'avlu',orman:AG,sabit:OS,
  b:[[0,0,'og:|solak|8,8','0 4.8 180','ara=1.4 1'],[0,0,'ma:Nasuh|bey:#2f5fa8|1','0 2.2 0','olcek=1.5'],[1,1,'m1:Matrakçı Nasuh|bey:#2f5fa8|1','-1.4 2.6 70','olcek=1.6;vurus'],[1,1,'m2:|bey:#c3342b|1','1.4 2.6 290','olcek=1.55;vurus'],[2,2,'yn:|yeniceri|24,8','-12 5 90>1 5 90','ara=1.2 1.2;yavas'],[2,2,'m3:|alim:#2f5fa8|1','3 2 300','olcek=1.45'],[3,3,'m4:Matrakçı Nasuh|alim:#2f5fa8|1','0 1.6 0','olcek=1.6'],[4,4,'su:|hakan:#c3342b|1','-2.6 2.6 50','olcek=1.55'],[4,4,'m5:|alim:#2f5fa8|1','2.4 2.8 310','olcek=1.5'],...ZY(5)],
  e:[[2,2,'hisarOsm',[[-4,-3,10]],1],[3,3,'kitap',[[0,3.6,0]],1.1],[4,5,'pirimap',[[0,-.6,0]],1.1]],ritim:[[1,'kilic',.25,.9],[3,'kalem',.4,.9]],zt:{0:'1480’ler–1500',1:'1529–1530',2:'1534–1536',3:'1537–1538',4:'1540’lar',5:'Bugün'},
- y:[['Saraydaki Bosnalı','Visoko’da doğan Nasuh, Enderun’da yetişir. Matematikçi, tarihçi, hattat, ressam ve silahşördür.','o',[0,2]],
+ y:[['Saraydaki Bosnalı','Bosnalı bir ailenin oğlu Nasuh, Enderun’da yetişir. Matematikçi, tarihçi, hattat, ressam ve silahşördür.','o',[0,2]],
   ['Matrak nedir?','Yuvarlak uçlu sopayla oynanan, kılıç hareketlerini öğreten bir oyundur. Nasuh öyle ustadır ki adı “Matrakçı” kalır. “Matrak” sözü bugün “komik” anlamına gelir.','o',[0,2]],
   ['Irakeyn Seferi','Kanuni’nin Bağdat seferine katılır. Konaklanan her yeri görüp not eder.','o',[0,3]],
   ['İnsansız şehirler','Kitabında İstanbul, Tebriz, Bağdat, Diyarbakır gibi şehirleri kuş bakışı çizer. Hiç insan yoktur, ama köprü, cami, ağaç, kuş bile bellidir.','o',[0,2]],
@@ -182,7 +182,7 @@ FM('Celali isyanları',{z:'kuru',savas:1,tepe:DG,orman:AG,
  e:[[0,0,'evAnadolu',[[-5,-2.4,20],[0,-3.6,0],[5,-2.4,-20]],1.5],[0,0,'cuval',[[-1,3.6,0],[1,3.8,0]],.5],[3,3,'evAnadolu',[[-5,-2.4,20],[0,-3.6,0],[5,-2.4,-20]],1.5],[2,2,'hisarTas',[[0,-4,0]],1.1]],yan:[[3,0,-3.6,.4,1.8]],carpis:[[4,0,5,4]],ses:[[4,.3,'nara',1]],zt:{0:'1580–1600',1:'1596',2:'1598–1602',3:'1603–1610',4:'1606–1609'},
  y:[['Değersiz akçe, ağır vergi','Amerika’dan gelen gümüş ve savaş masrafları paranın değerini düşürür. Vergiler artar. Anadolu’da soğuk ve kurak yıllar yaşanır.','o',[0,2]],
   ['Haçova kaçakları','Haçova’dan kaçtığı söylenen binlerce sipahinin tımarı elinden alınır. Çoğu Anadolu’da isyancılara katılır.','o',[0,3]],
-  ['Karayazıcı','Savaş bitince işsiz kalan tüfekli sekbanlar onun çevresinde toplanır. Urfa Kalesi’ni ele geçirir. “Celali” adı, 1519’da ayaklanan Bozoklu Celal’den gelir.','o',[0,2]],
+  ['Karayazıcı','Savaştan kaçanlar ve işsiz kalan tüfekli sekbanlar onun çevresinde toplanır. Urfa Kalesi’ni ele geçirir. “Celali” adı, 1519’da ayaklanan Bozoklu Celal’den gelir.','o',[0,2]],
   ['Büyük kaçgun','Köylüler tarlasını bırakıp dağlara ve şehirlere kaçar. Köyler boşalır, kıtlık başlar.','o',[0,3]],
   ['Kuyucu Murad Paşa','Çok sert yöntemlerle isyanı bastırır, binlerce kişiyi öldürtür. Ama asıl nedenler, yani yoksulluk ve bozuk düzen sürdüğü için ayaklanmalar yüzyıl boyunca yinelenir.','o',[0,3]]]});
 }

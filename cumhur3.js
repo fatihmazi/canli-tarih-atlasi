@@ -26,7 +26,7 @@ Object.assign(M,{
  enkaz:()=>birles([...Array.from({length:12},(_,i)=>[B(1.9-(i%3)*.3,.18,1.5),['#a8a39a','#8f8a82','#bdb8ae'][i%3],Math.sin(i*2.1)*.9,.2+i*.16,Math.cos(i*1.7)*.6,.22*(i%3-1),i*.7,.25*((i+1)%3-1)]),[B(.16,1.6,.16),'#77726a',1.5,.9,.4,0,0,.4],[B(.16,1.2,.16),'#77726a',-1.3,1.1,-.4,0,0,-.5]]),
  aga:()=>birles([...[-2.2,2.2].map(x=>[B(.9,5.6,.9),'#9aa0a6',x,2.8,0]),[B(5.4,.9,.7),'#9aa0a6',0,4.2,0],[B(14,.3,1.6),'#77777e',0,2,0],...[-5.4,-3.8,3.8,5.4].map(x=>[Y(.05,.05,Math.abs(x)>4?3.3:4.2,4),'#55555c',x*.7,3.6,0,0,0,x>0?.9:-.9])])});
 F('Türk diplo',{z:'tas',deniz:undefined,muzik:'huzun',b:[k(0,'Mehmet Baydar, Bahadır Demir',TK,'0 2 0','2,2','ara=1.5 1;olcek=1.45'),k(1,'Büyükelçi ve şoförü',TK,'0 2.4 20','2,2','ara=1.4 1;olcek=1.35'),g(2,TK,'-3 4.2 165','8,8'),g(2,KD,'3.4 4.2 195','6,6'),...HL(3)],
- e:[DM(0),PA(0),[1,1,'otoac',[[2.8,1.4,-20]],1.1],[1,1,'evMansart',EV,1.6],DM(2,1.1),[2,2,'bavulg',[[0,3,10]],.8],[3,3,'yazit',[[0,0,0]],1.4]],zt:{0:'27 Ocak 1973, Los Angeles',1:'1975–1984',2:'15 Temmuz 1983, Paris',3:'Bugün'},
+ e:[DM(0),PA(0),[1,1,'otoac',[[2.8,1.4,-20]],1.1],[1,1,'evMansart',EV,1.6],DM(2,1.1),[2,2,'bavulg',[[0,3,10]],.8],[3,3,'yazit',[[0,0,0]],1.4]],zt:{0:'27 Ocak 1973, Santa Barbara',1:'1975–1984',2:'15 Temmuz 1983, Paris',3:'Bugün'},
  y:[['Otele çağrılan iki diplomat','Yaşlı bir adam, hediye vereceğini söyleyip başkonsolos Baydar ile konsolos Demir’i vurur.','k',[0,1.8]],
   ['Viyana, Paris, Lizbon, Ankara','ASALA ve JCAG, 1915’i gerekçe göstererek diplomatları, eşlerini ve çocuklarını öldürür. Ölenlerin sayısı kırka yaklaşır.','k',[0,1.8]],
   ['Orly Havalimanı','Türk Hava Yolları kuyruğundaki bomba sekiz kişiyi öldürür, çoğu Türk bile değildir. Örgüt kendi içinde bölünür, desteğini yitirir.','k',[0,1.8]],
@@ -58,9 +58,9 @@ F('24 Ocak',{b:[g(0,TK,'-3 3.6 90','10,1','ara=1 1'),g(0,KC,'3.4 4 200','5,5'),k
   ['Vitrinler dolar, makas açılır','Yabancı çikolata, renkli televizyon gelir. Ücretler erir, sendikalar darbeyle susturulur, zengin ile yoksul arası açılır.','o',[0,1.6]]]});
 F('12 Eylül dar',{gece:[1,1],muzik:'huzun',b:[g(0,'takim:#5a5a3a','-4 3.8 90','8,4'),g(0,'takim:#3a4a5a','4 3.8 270','8,4'),k(1,'Kenan Evren',SB,'0 1.6 0'),g(1,AK,'0 4.6 180','12,12'),g(2,'takim:#77726a','-2 3.4 90','8,2'),g(2,AK,'4 3 270','4,2'),g(3,KC,'0 3.8 180','10,10'),...HL(4)],
  e:[[0,0,'duvarModern',[[0,-4,0]],1.2],[0,0,'barikatk',[[0,2.6,90]],.7],[1,1,'mikrofon',[[.4,2.6,0]],.8],[1,1,'tank',[[-5,0,60],[5,0,-60]],.9],MC(1),[2,2,'hapisane',[[0,-2.6,0]],1],[3,3,'hapisane',[[0,-3,0]],1],SA(4,0),PA(4)],zt:{0:'1977–1980',1:'12 Eylül 1980, 04.00',2:'1980–1984',3:'1980’ler',4:'1983 – 2014'},
- y:[['Her gün yirmi cenaze','Sağ ve sol gruplar çatışır. 1 Mayıs 1977’de Taksim’de, Maraş’ta, Çorum’da çok sayıda insan ölür. Meclis altı ay cumhurbaşkanı seçemez.','k',[0,1.8]],
+ y:[['Her gün yirmi cenaze','Sağ ve sol gruplar çatışır. 1 Mayıs 1977’de Taksim’de onlarca kişi ölür, Maraş ve Çorum’da Aleviler saldırıya uğrar, çok can yitirilir. Meclis altı ay cumhurbaşkanı seçemez.','k',[0,1.8]],
   ['“Ordu yönetime el koymuştur”','Genelkurmay Başkanı Kenan Evren radyodan okur. Meclis, partiler, sendikalar kapatılır. Silahlar bir gecede susar.','k',[0,1.8]],
-  ['Bilanço','Yaygın kaynaklara göre 650 bin gözaltı, 50 idam. Yaşı büyütülen Erdal Eren de bunlardandır.','k',[0,1.6]],
+  ['Bilanço','Yaygın kaynaklara göre 650 bin gözaltı, 50 idam. On sekizinden küçük olduğu öne sürülen Erdal Eren de bunlardandır.','k',[0,1.6]],
   ['Cezaevi kapısında anneler','Diyarbakır, Mamak ve Metris’te işkence yapılır, tutuklular ölür. Kitaplar yakılır, binlerce kişi yurt dışına kaçar.','k',[0,1.6]],
   ['Geç gelen yargı','1983’te seçim yapılır, Özal kazanır. Evren 2014’te müebbet hapis alır, karar kesinleşmeden ölür.','o',[0,1.6]]]});
 F('1982 Anay',{b:[k(0,'Danışma Meclisi',TK,'0 1.2 0'),VEKIL(0),g(1,KY,'-2.4 3.8 90','8,1','ara=1.1 1'),k(1,'Görevli',TK,'2 2 310'),k(2,'Cumhurbaşkanı Evren',TK,'0 1.2 0'),g(2,SB,'0 4.6 180','5,5'),...HL(3)],
@@ -119,12 +119,12 @@ F('Türkiye internete',{z:'tas',b:[k(0,'ODTÜ ve TÜBİTAK mühendisleri',TK,'-2
   ['Forumlar, sözlükler, oyunlar','Haber, alışveriş, ders ağa taşınır. Türkiye’nin oyun ve e-ticaret girişimleri dünyaya açılır.','g',[0,1.6]],
   ['Cepteki dünya','On kişiden dokuzu internettedir. Erişim engelleri, kişisel veriler ve yalan haber bugünün tartışmalarıdır.','o',[0,1.4]]]});
 F('Bosna Sav',{z:'cayir',orman:SD,tepe:TP,muzik:'huzun',b:[g(0,KD,'-2 3.6 90','8,1'),g(0,CG,'0 -2.4 0','4,4'),k(1,'Vedran Smailović',TK,'0 2.2 0'),g(1,KD,'0 5 180','6,6'),g(2,'celikkask:#5f9fd0','0 2 0','5,5'),g(2,KC,'-3.4 4 130','8,4'),g(2,KY,'3.6 4 230','8,4'),k(3,'Aliya İzzetbegoviç',TK,'-2 2.2 30'),k(3,'Miloşeviç',TK,'0 1.8 0'),k(3,'Tudjman',TK,'2 2.2 330'),g(4,KC,'0 4.6 180','12,12')],
- e:[[0,1,'blok2',[[-6,-3,10],[6,-3,-10]],.9],[0,0,'mostar',[],1],[1,1,'kontrbas',[[.7,2.6,0]],.7],[1,1,'yikikev',[[0,-3.4,0]],1.2],[2,2,'fabrika',[[0,-4.4,0]],1],SO(3),[3,3,'duvarModern',[[0,-4,0]],1.1],[4,4,'mezarc',[[0,0,0]],1.1]].filter(q=>q[3].length),yan:[[0,6,-3,1,1.4]],zt:{0:'5 Nisan 1992 – 29 Şubat 1996',1:'1992',2:'11–22 Temmuz 1995',3:'14 Aralık 1995',4:'Her 11 Temmuz'},
+ e:[[0,1,'blok2',[[-6,-3,10],[6,-3,-10]],.9],[0,0,'mostar',[],1],[1,1,'kontrbas',[[.7,2.6,0]],.7],[1,1,'yikikev',[[0,-3.4,0]],1.2],[2,2,'fabrika',[[0,-4.4,0]],1],SO(3),[3,3,'duvarModern',[[0,-4,0]],1.1],[4,4,'mezarc',[[0,0,0]],1.1]].filter(q=>q[3].length),yan:[[0,6,-3,1,1.4]],zt:{0:'5 Nisan 1992 – 29 Şubat 1996',1:'1992',2:'11–22 Temmuz 1995',3:'21 Kasım – 14 Aralık 1995',4:'Her 11 Temmuz'},
  y:[['Bin dört yüz yirmi beş gün','Saraybosna çağdaş tarihin en uzun kuşatmasını yaşar. Keskin nişancılar su taşıyanları vurur, halk sekiz yüz metrelik gizli tünelle yaşar.','k',[0,1.6]],
   ['Yıkıntıların çellisti','Ekmek kuyruğuna düşen bombada yirmi iki kişi ölür. Smailović yirmi iki gün, her gün biri için orada çalar.','k',[0,1.8]],
   ['Srebrenitsa soykırımı','BM’nin “güvenli bölge” dediği kenti Sırp güçleri alır. Sekiz binden fazla Boşnak erkek ve çocuk öldürülür. Uluslararası mahkemeler soykırım sayar.','k',[0,1.8]],
-  ['Dayton’da gelen barış','Savaş biter, ülke karmaşık biçimde bölünür. “Bilge Kral” İzzetbegoviç: “Bu adil bir barış değil ama savaştan iyidir.”','o',[0,1.8]],
-  ['Beyaz taşlar','Potoçari’de her yıl kimliği yeni belirlenenler gömülür. Karaciç ve Mladiç ömür boyu hapistedir.','k',[0,1.2]]]});
+  ['Dayton’da gelen barış','Savaş biter, ülke karmaşık biçimde bölünür. “Bilge Kral” İzzetbegoviç: “Bu adil bir barış olmayabilir ama savaşın sürmesinden daha adildir.”','o',[0,1.8]],
+  ['Beyaz taşlar','Potoçari’de her yıl kimliği yeni belirlenenler gömülür. Karaciç ve Mladiç ömür boyu hapse mahkûm edilir, Mladiç 2026’da ölür.','k',[0,1.2]]]});
 P('Gümrük Bir',{z:'tas',b:[k(0,'Türk ve AB temsilcileri',TK,'0 1.8 0','5,5','ara=1.2 1;olcek=1.35'),g(1,IS,'-3 4 160','10,5','ara=1.2 1;vurus'),g(1,TK,'4 4 200','5,5'),g(2,TK,'-4 4 140','4,4'),...HL(3)],
  e:[SO(0,3.4,.9),[0,0,'yildizh',[[0,-2.4,0]],.8],[1,1,'fabrika',[[-4,-4,10],[4,-4,-10]],1],[1,1,'devrimo',[[0,1.4,60]],1],[3,3,'bayi',[[-4,-2,10],[4,-2,-10]],1.1],[3,3,'sandik',[[0,2,0],[1,1.6,20],[-1,1.6,-20]],.9]],zt:{0:'6 Mart 1995',1:'1996’dan sonra',2:'1 Ocak 1996',3:'Bugün'},
  y:[['Üye olmadan ortak pazar','Türkiye, AB üyesi olmadan gümrük birliği kuran ilk büyük ülkedir.','o',[0,1.8]],
@@ -152,7 +152,7 @@ F('Marmara dep',{z:'kuru',deniz:DZ,muzik:'huzun',gece:[0,0],b:[g(1,TK,'-3 3.6 15
   ['Öğrenilen ve unutulan','Deprem vergisi, zorunlu sigorta, yapı denetimi, AFAD bu acıdan doğar. Uzmanlar İstanbul’da beklenen büyük deprem için uyarmayı sürdürür.','o',[0,1]]]});
 F('2001 eko',{b:[k(0,'Cumhurbaşkanı Sezer',TK,'-1.6 2 40'),k(0,'Başbakan Ecevit',TK,'1.6 2 320'),g(0,TK,'0 4.8 180','6,6'),g(1,TK,'-2 3.6 90','10,2','ara=1 1'),k(1,'Esnaf','esnaf','4 2.6 300','1','olcek=1.35'),k(2,'Kemal Derviş',TK,'0 1.6 0'),g(2,TK,'0 4.6 180','12,12'),...HL(3)],
  e:[SO(0,3.4,.9),[0,0,'kitap',[[0,2.8,20]],.35],DM(0),[1,1,'dolarp',[[0,-2,0]],1.3],[1,1,'kasam',[[2.4,1.4,-10]],.7],KU(2),DM(2),SA(3,0)],zt:{0:'19 Şubat 2001',1:'21 Şubat 2001',2:'Mart – Mayıs 2001',3:'2002 – sonrası'},
- y:[['Fırlatılan anayasa kitapçığı','Cumhurbaşkanı ile başbakan yolsuzluk denetimi yüzünden tartışır. Ecevit çıkıp “Bu bir devlet krizidir” deyince piyasa çöker.','k',[0,1.8]],
+ y:[['Fırlatılan anayasa kitapçığı','Cumhurbaşkanı ile başbakan yolsuzluk denetimi yüzünden tartışır. Ecevit toplantıyı terk edip tartışmayı kameralara anlatınca piyasa çöker.','k',[0,1.8]],
   ['Kara Çarşamba','Gecelik faiz yüzde yedi bin beş yüzü görür, lira yarı yarıya değer yitirir. Bir milyondan çok kişi işsiz kalır.','k',[0,1.8]],
   ['On beş günde on beş yasa','Dünya Bankası’ndan çağrılan Derviş batık bankaları kapattırır, Merkez Bankası’nı bağımsız yapar.','o',[0,1.6]],
   ['Sandıkta gelen fatura','Ekonomi toparlanır ama seçmen iktidardaki üç partiyi de meclisin dışında bırakır. 2005’te paradan altı sıfır atılır.','o',[0,1.6]]]});
@@ -203,9 +203,9 @@ F('Arap Bahar',{z:'kuru',orman:HR,b:[k(0,'Muhammed Buazizi',TK,'-.8 2.6 30'),k(0
 F('Gezi',{z:'tas',b:[k(0,'Çevreciler',TK,'-1.6 2.8 30','3,3','ara=1.1 1;olcek=1.3'),g(0,IS,'4 3.6 260','3,3'),g(1,TK,'-3.4 4 130','14,7','ara=1.1 1'),g(1,KD,'-1 5 160','8,8'),g(1,POL,'4.4 3.6 270','10,5'),g(2,TK,'-3.4 3.8 140','6,6'),g(2,KD,'3.4 3.8 220','6,6'),...HL(3)],
  e:[[0,0,'agac',[[-4,0,0],[-1.4,-1.4,0],[1.4,-1.4,0],[4,0,0]],1.5],[0,0,'kazicuk',[[3,2,0]],.01],[1,1,'agac',[[-5,-1.6,0],[0,-2.4,0],[5,-1.6,0]],1.4],[2,2,'cadirMahruti',[[-5,-.6,0],[5,-.6,0]],.7],[2,2,'raf',[[0,-.6,0]],1],[2,2,'agac',[[-2.6,-2,0],[2.6,-2,0]],1.5],[3,3,'agac',[[-4,-1,0],[0,-2,0],[4,-1,0]],1.5]],dumn:[[1,1.6,3.4,.4,0,.4]],zt:{0:'27–28 Mayıs 2013',1:'31 Mayıs – Haziran 2013',2:'1–15 Haziran 2013',3:'Sonrası'},
  y:[['Birkaç ağaç için','Taksim’de parkın yerine Topçu Kışlası yapılacaktır. Ağaçların başında nöbet tutanların çadırları şafakta yakılır.','o',[0,1.8]],
-  ['Ülkeye yayılan dalga','Biber gazına tepki gösterenler birkaç günde bütün illerde sokağa çıkar. Hükûmet eylemlerin dış güçlerce kışkırtıldığını söyler.','k',[0,1.8]],
+  ['Ülkeye yayılan dalga','Biber gazına tepki gösterenler kısa sürede neredeyse bütün illerde sokağa çıkar. Hükûmet eylemlerin dış güçlerce kışkırtıldığını söyler.','k',[0,1.8]],
   ['Parktaki kitaplık','Yoga yapanlar, mizah yazanlar, taraftar grupları, antikapitalist Müslümanlar yan yanadır. Kimileri ise yağma ve saldırılardan yakınır.','o',[0,1.6]],
-  ['Kapanmayan dosya','Eylemlerde ve sonrasında, on dört yaşındaki Berkin Elvan’la birlikte sekiz kişi ve bir polis ölür. Davalar yıllarca sürer, kararlar tartışılır. Park yerindedir.','k',[0,1.6]]]});
+  ['Kapanmayan dosya','Eylemlerde ve sonrasında, on dört yaşında vurulup aylar sonra ölen Berkin Elvan’la birlikte sekiz kişi ve bir polis ölür. Davalar yıllarca sürer, kararlar tartışılır. Park yerindedir.','k',[0,1.6]]]});
 F('Marmaray',{z:'kuru',deniz:undefined,b:[k(0,'Sultan Abdülmecid','fespadisah','-1.5 2.2 30','1','olcek=1.55'),k(0,'Fransız mühendis','silindirli','1.5 2.4 330'),g(1,TK,'-3 3.6 150','5,5','ara=1.2 1;vurus'),g(1,KD,'3.4 3.6 210','5,5','ara=1.2 1;vurus'),g(2,IS,'-4 4 140','6,6'),...HL(3)],
  e:[[0,0,'dolmabahce',[[0,-3.6,0]],.9],[0,0,'defter',[[0,3.2,0]],.6],[1,1,'yandan',[[0,.6,90]],.6],[1,1,'kazicuk',[[0,-2,0]],1],[2,3,'tup',[[0,-1,0]],1.1]],ek:TUM(hrk('tren2',3,.62,(q,r)=>{r[0]=0;r[1]=-10+q*12;r[2]=0;return[.15,0,q<.05?.001:1]})),zt:{0:'1860',1:'2004–2013',2:'2004–2013',3:'29 Ekim 2013'},
  y:[['Yüz elli yıllık düş','Abdülmecid döneminde bir Fransız mühendis, denizin dibine sütunlar üstünde tüp geçit çizer.','o',[0,1.8]],
@@ -217,7 +217,7 @@ F('15 Temmuz',{z:'tas',gece:[0,2],b:[g(0,CG,'-3 3.4 90','10,4'),g(0,TK,'5 4 260'
  y:[['Kapatılan köprü','Ordu içindeki bir grup köprüleri tutar, TRT’de bildiri okutur, Genelkurmay Başkanı’nı rehin alır.','k',[0,1.8]],
   ['Telefon ekranından çağrı','Cumhurbaşkanı Erdoğan görüntülü aramayla halkı meydanlara çağırır. Camilerden sela okunur.','o',[0,1.4]],
   ['Tankın önünde','Meclis uçaklarla bombalanır, milletvekilleri sığınakta toplanır. Bütün partiler darbeye karşı çıkar. Sabaha karşı girişim çöker.','k',[0,1.6]],
-  ['İki yüz elli bir can','Ölenler arasında polis Ömer Halisdemir gibi adları bilinenler de vardır. 15 Temmuz resmî tatildir.'.replace('polis ','astsubay '),'k',[0,1.2]],
+  ['İki yüz elli üç can','Ölenler arasında polis Ömer Halisdemir gibi adları bilinenler de vardır. 15 Temmuz resmî tatildir.'.replace('polis ','astsubay '),'k',[0,1.2]],
   ['Olağanüstü iki yıl','Mahkemeler Gülen yapılanmasını (FETÖ) sorumlu tutar, Gülen reddetmiştir. 130 binden çok kamu görevlisi ihraç edilir. Suçsuzların da cezalandırıldığı eleştirisi sürer.','o',[0,1.4]]]});
 P('Cumhurbaşkanlığı sis',{b:[VEKIL(0),k(0,'',TK,'0 1.2 0'),g(1,TK,'-2.4 3.8 90','8,1','ara=1.1 1'),k(1,'Görevli',KD,'2 2 310','1','olcek=1.35'),g(2,TK,'-4 4 140','4,4'),...HL(3)],
  e:[KU(0),MC(0),SA(1),[1,1,'evApartman',EV,1.5],[3,3,'meclisYeni',[[-3.6,-4,10]],.8],[3,3,'duvarModern',[[4,-4,-10]],1.1]],zt:{0:'Ocak 2017',1:'16 Nisan 2017',2:'9 Temmuz 2018',3:'2018 – bugün'},

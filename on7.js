@@ -208,7 +208,7 @@ FM('Büyük İstanbul yang',{z:'avlu',orman:AG,deniz:(x,z)=>-z-7+Math.sin(x*.4)*
  e:[[-1,0,'evCumba',[[-7,-2,25],[-3.6,-3.6,10],[0,-4.2,0],[3.6,-3.6,-10],[7,-2,-25]],1.7],[1,1,'yananev',[[-7,-2,25],[-3.6,-3.6,10],[0,-4.2,0],[3.6,-3.6,-10],[7,-2,-25]],1.2,'d'],[2,2,'tas:#4a3f36',[[-6,-2,20],[-3,-3.4,60],[0,-4,0],[3,-3.4,80],[6,-2,30]],1.3],[3,3,'evCumba',[[-7,-2,25],[-3.6,-3.6,10],[0,-4.2,0],[3.6,-3.6,-10],[7,-2,-25]],1.7,'y',.8],[4,4,'suleymaniye',[[0,-4,0]],.9],[4,4,'pazar',[[-5,2,20],[5,2,-20]],1]],yan:[[1,-7,-2,.1,2.6],[1,-3.6,-3.6,.5,2.6],[1,0,-4.2,1,2.8],[1,3.6,-3.6,1.5,2.6],[1,7,-2,2,2.4]],ses:[[1,.3,'yikim',1]],ritim:[[3,'cekic',.35,.45]],zt:{0:'24 Temmuz 1660',1:'24–26 Temmuz 1660',2:'Ağustos 1660',3:'1660–1665',4:'1661–1665'},
  y:[['Unkapanı’nda bir tütün','Ayazmakapısı’nda bir dükkânda yanan çubuktan çıktığı yazılır. Sıcak ve rüzgârlı bir gündür.','o',[0,0]],
   ['Kırk dokuz saat','Ateş üç koldan yürür, Marmara’ya kadar ulaşır. İnsanlar camilere ve bahçelere sığınır.','o',[0,0]],
-  ['Yarısı yok olan şehir','Kayıtlar yüzlerce cami, saray ve kilisenin, binlerce evin yandığını, kırk bin kişinin öldüğünü söyler. Ardından kıtlık ve veba gelir.','o',[0,1]],
+  ['Yarısı yok olan şehir','Kayıtlar yüzlerce cami, saray ve kilisenin, binlerce evin yandığını söyler. Ölü sayısı kaynaklarda üç bin ile kırk bin arasında değişir. Ardından kıtlık ve veba gelir.','o',[0,1]],
   ['Yeniden ahşap','Taş yapı istense de halk ucuz ve hızlı olduğu için yine ahşap ev kurar. Şehir aynı tehlikeyle yaşar.','o',[0,0]],
   ['Yeni Cami','Turhan Sultan yarım kalan Yeni Cami’yi bitirtir. Yanına Mısır Çarşısı yapılır. Eminönü’nde oturan Yahudiler Hasköy’e taşınmak zorunda kalır.','o',[0,0]]]});
 }

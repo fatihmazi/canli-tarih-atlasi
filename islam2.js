@@ -16,7 +16,7 @@ FM('Bedir Savaşı',{z:'col',savas:1,muzik:'huzun',tepe:[[-13,-4,5,2.6],[13,-9,5
  e:[[0,3,'kuyu',[[3,8,0],[5.6,7,0]],1.3],[4,4,'kitap',[[-3.4,3.6,0],[0,3.6,0],[3.4,3.6,0]],.45],[4,4,'evArap',[[-4,-2,20],[0,-3,0],[4,-2,-20]],1.6]],carpis:[[2,0,-1.3,2],[3,0,-2,4]],ses:[[2,.2,'kilic',1],[2,.4,'kilic',1],[2,.6,'kilic',1],[3,.15,'nara',1.2]],zt:{1:'13 Mart 624',4:'624 sonrası'},
  y:[['Kuyular kimin elinde?','Mekkeliler, göçenlerin mallarına el koyup Şam’da satmıştır. Karşılaşma Bedir’de olur. Müslümanlar önce varıp su kuyularını tutar, bu öneri Hubab b. Münzir’den gelir.','o',[0,6]],
   ['Üç yüz kişi, bin kişi','Müslümanlar yaklaşık üç yüz kişidir, yalnız iki atları vardır. Karşılarında üç kat kalabalık bir ordu durur. Gece yağan yağmur kumu sertleştirir.','g',[0,-2]],
-  ['Teke tek dövüş','Gelenek gereği önce üç kişi karşılaşır. Hz. Hamza, Hz. Ali ve Ubeyde b. Hâris öne çıkar, üçü de kazanır.','o',[0,-1]],
+  ['Teke tek dövüş','Gelenek gereği önce üç kişi karşılaşır. Hz. Hamza, Hz. Ali ve Ubeyde b. Hâris öne çıkar. Hamza ile Ali kazanır, Ubeyde aldığı yaradan iki gün sonra şehit olur.','o',[0,-1]],
   ['İlk büyük zafer','Saf düzeni bozulmaz. Öğleye doğru Mekke ordusu dağılır, Ebu Cehil ölür. Küçük topluluk artık bütün Arabistan’ın tanıdığı bir güçtür.','o',[0,-2]],
   ['Özgürlüğün bedeli: on öğrenci','Yetmiş esire iyi davranılması istenir. Okuma bilen her esir, on çocuğa okuma yazma öğreterek özgür kalır.','o',[0,3]]]});
 /* Uhud */
@@ -36,8 +36,8 @@ FM('Recî',{z:'col',tepe:[[-9,-8,6,5],[9,-8,6,5],[0,-14,6,5]],orman:[[-12,7,3,6,
  y:[['Öğretmen isteyen kabileler','Uhud’dan sonra bazı kabileler gelir: “Müslüman olduk, bize dini öğretecek kişiler gönderin.” Suffe’nin en iyi öğrencileri yola çıkar.','o',[0,2]],
   ['Güvenle çıkılan yol','Recî’ye on kişi, Bi’r-i Maune’ye yetmiş kadar öğretmen gider. Yanlarında savaş hazırlığı yoktur.','o',[0,4]],
   ['Pusu','Su başlarında çevreleri sarılır. Recî’de ve Bi’r-i Maune’de neredeyse hepsi öldürülür.','o',[0,1]],
-  ['Son iki rekât','Hubeyb Mekkelilere satılır. Öldürülmeden önce iki rekât namaz kılar. “Peygamberin senin yerinde olsun ister miydin?” sorusuna “Ayağına diken batmasını bile istemem” der.','o',[0,2]],
-  ['Susmayan okul','Medine derin bir yasa girer. Hz. Muhammed bir ay boyunca sabah namazlarında onlar için dua eder. Öğretmen gönderme işi yine de durmaz.','o',[0,2]]]});
+  ['Son iki rekât','Hubeyb Mekkelilere satılır. Öldürülmeden önce iki rekât namaz kılar. Arkadaşı Zeyd b. Desine, “Peygamberin senin yerinde olsun ister miydin?” sorusuna “Ayağına diken batmasını bile istemem” der.','o',[0,2]],
+  ['Susmayan okul','Medine derin bir yasa girer. Hz. Muhammed bir ay kadar sabah namazlarında bu ihaneti yapan kabilelere beddua eder. Öğretmen gönderme işi yine de durmaz.','o',[0,2]]]});
 /* Hendek */
 {const hen=(x,z)=>1.5-Math.abs(z+1.4+Math.sin(x*.35)*.7);
 FM('Hendek Savaşı',{z:'kuru',savas:1,muzik:'huzun',boya:(x,z)=>hen(x,z)>0?'#5b452c':hen(x,z)>-.5?'#c9a86c':0,tepe:[[-15,1,4,2.6],[15,1,4,2.6]],orman:[[-11,12,2.6,6,'hurmaa',.9],[11,12,2.6,6,'hurmaa',.9]],sabit:[['evArap',[[-5,9,0],[-2,10.4,0],[1.6,9.6,0],[5,9.4,0],[-3.6,12.6,0],[3,12.6,0]],1.3]],gece:[2,3],
@@ -111,7 +111,7 @@ FM('Huneyn',{z:'kuru',savas:1,muzik:'huzun',tepe:[[-8,-5,5.4,5],[8,-5,5.4,5],[-1
 FM('Tebük',{z:'col',tepe:[[-13,-8,5,3],[13,-9,5,3]],orman:[[9,-5,3,9,'hurmaa',1],[11,0,2.4,5,'hurmaa',1]],
  b:[[0,0,`bag:|${AR}|24,8`,'0 5.4 180','ara=1.3 1.3'],[1,1,`yur:Zorluk ordusu|${YS}|40,4`,'-16 5 90>6 4 90','ara=1.2 1.4;yavas'],[1,1,'dev:|deve|8,1','-18 8 90>5 7.6 90','ara=1 2.4;yavas'],[2,2,`kmp:|${YS}|30,10`,'0 6 180','ara=1.3 1.3'],[3,3,'kom:|bizsivil|4,4','3 3.6 250','ara=1.3 1;olcek=1.2'],[3,3,`mus:|${AR}|12,6`,'-4 5 130','ara=1.3 1.3'],[4,4,`kab:Kâ’b b. Mâlik|${AR}|1`,'0 2.6 0','olcek=1.55'],[4,4,`top:|${AR}|20,10`,'0 6 180','ara=1.3 1.3'],[0,2,'kas:Hz. Muhammed’in devesi|devez|1','4 2 90','olcek=1.05']],
  e:[[0,0,'altinyig',[[-1.4,2,0],[1.4,2,0]],.8],[0,0,'cuval',[[-3,2.4,0],[3,2.4,0],[0,1.4,0]],.42],[2,2,'cadirKara',[[-5,-1,20],[0,-2.4,0],[5,-1,-20]],1.4],[2,3,'kuyu',[[7,1,0]],1.3],[3,3,'masa',[[-.4,2,0]],1.1],[3,3,'mektup',[[-2,1,20]],1.1,'d',1],[4,4,'mescitn',[[0,-3,0]],1.1]],
- y:[['Herkesin verdiği ordu','Bizans’ın saldırı hazırlığında olduğu duyulur. Yaz sıcağıdır, kıtlık vardır. Hz. Osman ordunun büyük bölümünü donatır, Hz. Ebubekir bütün malını getirir.','o',[0,3]],
+ y:[['Herkesin verdiği ordu','Bizans’ın saldırı hazırlığında olduğu duyulur. Hava çok sıcaktır, kıtlık vardır. Hz. Osman’ın ordunun üçte birini donattığı aktarılır, Hz. Ebubekir bütün malını getirir.','o',[0,3]],
   ['Yedi yüz kilometre','Otuz bin kişi yola çıkar. Birkaç kişi bir deveye sırayla biner, susuzluk çekilir. Bu yüzden “zorluk ordusu” denir.','k',[0,4]],
   ['Gelmeyen düşman','Tebük’te yirmi gün kadar beklenir, Bizans ordusu görünmez. Savaş olmaz.','o',[1,2]],
   ['Antlaşmalar','Çevredeki Hristiyan ve Yahudi topluluklar gelip antlaşma yapar. Vergi verir, can ve inanç güvencesi alırlar.','o',[0,2]],
@@ -135,7 +135,7 @@ FM('Veda Haccı',{z:'kuru',tepe:[[0,-8,5,4],[-13,-9,5,3.4],[13,-9,5,3.4]],savas:
   ['Arafat’ta bir ses','Devesinin üstünden konuşur. Söyledikleri uzaktakilere ulaşsın diye gür sesli kişiler cümle cümle tekrar eder.','o',[0,0]],
   ['Dokunulmaz üç şey','“Canlarınız, mallarınız ve onurunuz dokunulmazdır.” Kan davaları ve faiz kaldırılır. Kadınların erkekler, erkeklerin kadınlar üzerinde hakkı olduğunu hatırlatır.','o',[0,0]],
   ['Üstünlük yok','“Arap’ın Arap olmayana, beyazın siyaha üstünlüğü yoktur. Üstünlük ancak takvadadır.” Sonra sorar: “Görevimi yaptım mı?” Kalabalık “Evet” der.','o',[0,0]],
-  ['Bir veda','Kur’an’ı ve sünnetini bıraktığını söyler. “Bu yıldan sonra belki burada bir daha buluşamayız” sözü doğru çıkar. Yaklaşık üç ay sonra vefat eder.','o',[0,1]]],
+  ['Bir veda','Kur’an’ı emanet bıraktığını söyler. Kimi rivayetler buna sünnetini, kimileri Ehlibeyt’ini ekler. “Bu yıldan sonra belki burada bir daha buluşamayız” sözü doğru çıkar. Yaklaşık üç ay sonra vefat eder.','o',[0,1]]],
  ek(s,S,h){nur(h,2,1.4,1,1,1.1)}});
 /* Gadir */
 FM('Gadîr',{z:'col',tepe:[[-13,-8,5,3],[13,-8,5,3]],orman:[[-6,-3,2,4,'agac',1],[6,-3,2,4,'agac',1]],nehir:{yol:[[7,8],[10,7],[12,9]],en:3},

@@ -106,7 +106,7 @@ I:Yakup 5:11 onu dayanma örneği gösterir.
 @-1280|Hz. Şuayb ve Medyen halkı|35 28.5||
 35 28.5~Medyen~Ticaret yolunda~Mısır ile Arabistan arasındaki halk ticaretle zenginleşir, ölçü ve tartıda hile yapar.
 35.3 28.2~Eyke~Hatip peygamber~“Ölçüyü tam yapın, insanların hakkını yemeyin” der. Güzel konuşması yüzünden peygamberlerin hatibi diye anılır.
-34.9 28.7~Medyen~Musa'nın sığınağı~Mısır'dan kaçan Musa'nın, yanında çalıştığı yaşlı kişinin Şuayb olduğu kabul edilir; Kur'an adını vermez.
+34.9 28.7~Medyen~Musa'nın sığınağı~Mısır'dan kaçan Musa'nın, yanında çalıştığı yaşlı kişinin Şuayb olduğu yaygın bir görüştür, kesin değildir; Kur'an adını vermez.
 35.1 28.5~Medyen~Sarsıntı~Dinlemeyen halk bir sarsıntı ve gürültüyle yok olur.
 K:A'râf 85-93, Hûd 84-95, Şuarâ 176-191.
 T:Bu adla geçmez. Musa'nın kayınpederi Medyen kâhini Yitro ile eşleştirilir; kesin değildir.
@@ -166,7 +166,7 @@ I:Yahya, İlyas'ın ruhu ve gücüyle gelen kişi sayılır. Matta 17'de Musa il
 K:En'âm 86, Sâd 48. İyiler arasında sayılır, hayatı anlatılmaz.
 T:2. Krallar 2-13 yaşamını anlatır.
 I:Luka 4:27'de İsa, Naaman'ın iyileşmesini örnek verir.
-@-760|Hz. Yunus|35.3 32.7|Yafa'dan Ninova'ya|Asur başkenti Ninova'nın halkı zulme ve putlara sapmıştır.|Tövbe eden bir kavmin kurtulabileceğini gösterir.
+@-760|Hz. Yunus|35.3 32.7|Yafa'dan Ninova'ya|Asur'un büyük kenti Ninova'nın halkı zulme ve putlara sapmıştır.|Tövbe eden bir kavmin kurtulabileceğini gösterir.
 35.3 32.74~Gat-Hefer, Celile~Zor görev~Ninova halkını uyarmakla görevlendirilir.
 34.75 32.05~Yafa~Gemiye biniş~İzin almadan ayrılır, gemiye biner.
 32 33.4~Akdeniz~Balığın karnı~Fırtınada kura ona çıkar, denize atılır. Büyük bir balık yutar. “Senden başka ilah yoktur, ben haksızlık ettim” diye yalvarır.

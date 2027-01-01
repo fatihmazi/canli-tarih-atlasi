@@ -38,9 +38,9 @@ F('Abdülaziz tahta',{z:'avlu',orman:AG,deniz:DZ,b:[k(0,'Abdülaziz',PD,'0 .8 0'
   ['Borcun faizi ödenemez','Saray ve donanma borçla yapılmıştır. 1875’te devlet borçlarının yarısını ödeyemeyeceğini açıklar.','k',[0,1.4]],
   ['Tahttan indirilir','Mithat Paşa ve Hüseyin Avni Paşa’nın önderliğinde bir darbeyle indirilir, birkaç gün sonra ölü bulunur.','k',[0,1]]]});
 F('Darülfünun',{z:'avlu',orman:AG,b:[k(0,'Derviş Paşa',FP,'0 1.4 0'),g(0,FS,'0 5 180','20,10','ara=1.2 1.1'),k(1,'Cemaleddin Efgani','alim','-1.6 1.8 30'),g(1,FS,'1 5 185','12,12'),k(2,'II. Abdülhamid',PD,'-1.6 2 40','1','olcek=1.65'),g(2,FS,'3 4 250','8,4'),g(3,HT,'0 4.6 180','12,6','ara=1.3 1.1'),k(3,'Müderris',FS,'-3 1.6 40'),...ZY(4)],
- e:[[0,0,'duvarOsm',[[0,-3.6,0]],1.35],[0,0,'kure',[[-2.2,1.6,0]],1],[0,0,'mikroskop',[[2.2,1.6,0]],.9],[1,1,'konak',[[0,-3.4,0]],1.3],[2,2,'duvarOsm',[[0,-3.6,0]],1.35],[3,3,'tahtak',[[0,-1,0]],1],[4,4,'duvarOsm',[[0,-3.6,0]],1.35]],zt:{0:'13 Ocak 1863',1:'1870–1871',2:'1 Eylül 1900',3:'1914',4:'Bugün'},
+ e:[[0,0,'duvarOsm',[[0,-3.6,0]],1.35],[0,0,'kure',[[-2.2,1.6,0]],1],[0,0,'mikroskop',[[2.2,1.6,0]],.9],[1,1,'konak',[[0,-3.4,0]],1.3],[2,2,'duvarOsm',[[0,-3.6,0]],1.35],[3,3,'tahtak',[[0,-1,0]],1],[4,4,'duvarOsm',[[0,-3.6,0]],1.35]],zt:{0:'13 Ocak 1863',1:'1870–1873',2:'1 Eylül 1900',3:'1914',4:'Bugün'},
  y:[['Halka açık ders','Derviş Paşa elektrik kıvılcımıyla fizik deneyi yapar. Yüzlerce kişi dinlemeye gelir. “Darülfünun”, fenler evi demektir.','o',[0,1.4]],
-  ['Açılır, kapanır','Binası yanar, parası yetmez. Efgani’nin bir konuşması tartışma yaratır, okul bir yıl sonra kapanır.','k',[0,1.6]],
+  ['Açılır, kapanır','Yeni binada ders başlar ama parası yetmez. Efgani’nin bir konuşması tartışma yaratır, okul birkaç yıl içinde kapanır.','k',[0,1.6]],
   ['Sürekli açılış','II. Abdülhamid’in yirmi beşinci yılında din, edebiyat ve fen bölümleriyle yeniden açılır.','o',[0,1.6]],
   ['Kadınlar üniversitede','İnas Darülfünunu kurulur. Kadınlar önce ayrı, 1920’lerin başında erkeklerle aynı sınıfta okur.','g',[0,1.6]],
   ['İstanbul Üniversitesi','1933 reformuyla İstanbul Üniversitesi olur.','o',[0,1.2]]]});
@@ -85,15 +85,15 @@ F('Meiji',{z:'kuru',deniz:DZ,orman:SD,b:[g(0,'samuray:x','0 0 0','0,0'),g(0,'cel
  e:[[0,4,'evJapon',[[-6.6,-.6,20],[6.6,-.6,-20]],1.4],[1,1,'duvarJapon',[[0,-1.6,0]],1.2],[2,2,'tahtak',[[3,-.4,0]],.9],[3,3,'fabrika',[[0,-1.4,0]],1],[4,4,'lokomotif',[[0,0,90]],1]],
  ek(s,S_,h){h.ekle('buharli',[[0,0,0],[1,0,0]],.6,(i,T,y,kk,r)=>{if(T>h.t[1])return[-60,0,.001];r[0]=-3+i*6;r[1]=-7;r[2]=1.571;return[.1+Math.sin(T+i)*.08,0,1]})},zt:{0:'1853',1:'1868',2:'1871–1890',3:'1872–1905',4:'1905'},
  y:[['Kara gemiler','İki yüz yıl dünyaya kapalı kalan Japonya’nın kıyısına Amerikan buharlı gemileri dayanır, ticaret kapısını zorla açtırır.','o',[0,1]],
-  ['On altı yaşında imparator','Şogun yönetimi biter, imparator Meiji, yani “aydın yönetim” dönemini başlatır. Başkent Tokyo olur.','o',[0,1.4]],
+  ['On beş yaşında imparator','Şogun yönetimi biter, imparator Meiji, yani “aydın yönetim” dönemini başlatır. Başkent Tokyo olur.','o',[0,1.4]],
   ['Dünyayı gezen öğrenciler','Devlet adamları iki yıl Avrupa ve Amerika’yı inceler. Kız erkek bütün çocuklara okul zorunlu olur.','g',[0,1.6]],
   ['Fabrika ve ordu','Samuraylık kalkar, zorunlu askerlik gelir. Kırk yıl içinde Japonya, Rusya’yı yenecek güce ulaşır.','o',[0,1.6]],
   ['“Neden biz değil?”','Osmanlı aydınları Japonya’ya hayran olur: Hem kendi kültürünü korumuş hem ilerlemiştir. Ancak Japonya da zamanla sömürgeci olur.','o',[0,1]]]});
 F('Hilal-i',{z:'cayir',orman:AG,b:[k(0,'Henri Dunant',S,'-1.6 2.6 40'),g(0,SK,'2.6 3.4 20','8,4','ara=1.4 1.3'),k(1,'Marko Paşa',FP,'0 1.6 0','1','olcek=1.6'),k(1,'Dr. Abdullah Bey',FS,'-2 2.2 30'),k(1,'Kırımlı Dr. Aziz Bey',FS,'2 2.2 330'),g(1,FS,'0 5 180','8,8'),k(2,'Hekimler',FS,'-3 2.4 50','2,2','ara=1.2 1;olcek=1.3'),g(2,NZ,'2 4 200','12,6','ara=1.3 1.1'),k(3,'Gönüllü hemşireler','carsafli','-2.6 2.4 40','4,4','ara=1.1 1;olcek=1.15'),g(3,'subay','3 3.6 220','8,4'),...ZY(4)],
  e:[[0,0,'cadirAvrx',[],1],[1,1,'duvarOsm',[[0,-3.6,0]],1.3],[2,4,'kizilayc',[[-5,-1.4,15],[0,-2.4,0],[5,-1.4,-15]],1.1]].filter(q=>q[3].length),zt:{0:'1859–1864',1:'11 Haziran 1868',2:'1877–1878',3:'1912–1922',4:'1935’ten bugüne'},
  y:[['Solferino’da bir tüccar','İsviçreli Henri Dunant savaş alanında bırakılmış kırk bin yaralıyı görür. Yaralıya bakanlara kimse dokunmasın diye sözleşme yapılmasını sağlar.','k',[0,1.8]],
-  ['İstanbul’da kuruluş','Askerî Tıbbiye’nin nazırı Marko Paşa ve arkadaşları cemiyeti kurar. Sabrıyla ünlü olduğundan “Derdini Marko Paşa’ya anlat” denir.','o',[0,1.8]],
-  ['Haç yerine hilal','Osmanlı, 93 Harbi’nde hastanelerinde kırmızı hilal kullanacağını duyurur. Hilal bugün bütün Müslüman ülkelerin yardım işaretidir.','o',[0,1]],
+  ['İstanbul’da kuruluş','Sonradan Askerî Tıbbiye’nin başına geçecek olan Marko Paşa ve arkadaşları cemiyeti kurar. Sabrıyla ünlü olduğundan “Derdini Marko Paşa’ya anlat” denir.','o',[0,1.8]],
+  ['Haç yerine hilal','Osmanlı, 93 Harbi’nde hastanelerinde kırmızı hilal kullanacağını duyurur. Hilal bugün Müslüman ülkelerin çoğunda yardım işaretidir.','o',[0,1]],
   ['Kadınlar cephe gerisinde','Balkan, Çanakkale ve Kurtuluş savaşlarında kadınlar hemşirelik kurslarından geçip yaralılara bakar.','g',[0,1.6]],
   ['Kızılay','Adını 1935’te Atatürk verir. Depremde, selde, savaşta çadır ve çorba onunla gelir.','g',[0,1]]]});
 F('Süveyş Kanalı aç',{z:'col',orman:[],b:[g(0,'arapsivil','-4 3.4 180','16,4','ara=1.3 1.1;vurus'),g(0,'arapsivil','5 3.8 180','12,3','ara=1.3 1.1;vurus'),k(0,'Ferdinand de Lesseps',S,'0 4.8 200'),k(2,'Hidiv İsmail Paşa',FP,'-1.6 4 200','1','olcek=1.6'),k(2,'İmparatoriçe Eugénie',HT,'1 4 170','1','olcek=1.45'),g(2,S,'6 4.6 190','8,4'),g(2,'arapsivil','-7 4.8 170','10,5'),k(3,'Disraeli',S,'-1.6 4 40'),k(3,'İsmail Paşa',FP,'1.6 4 320'),...ZY(4,6)],
@@ -113,7 +113,7 @@ F('Maarif-i Um',{z:'avlu',orman:AG,par:2,b:[k(0,'Hoca','alim','-2 2 40'),g(0,COC
   ['Kız öğretmenler','Darülmuallimat, yani kız öğretmen okulu 1870’te açılır. Kızların eğitimi için en önemli adımlardandır.','g',[0,1.4]]]});
 F('İtalya ve Alm',{z:'tas',orman:AG,par:3,b:[k(0,'Garibaldi','kasketli:#b92f26','-3 2.6 80'),g(0,'kasketli:#b92f26','-7 3.6 90>0 3.6 90','18,3','ara=1.2 1.3'),k(1,'Bismarck','sako','-1.5 2.2 40','1','olcek=1.6'),k(1,'I. Wilhelm','sako','1.5 2.2 320','1','olcek=1.5'),g(1,'sako','0 5 180','12,12'),g(2,'sako','-8 3.6 90>-1 3.6 90','24,4','ara=1.1 1.1'),g(2,'sako:#3a4a7a','6 3.6 270','16,4','ara=1.1 1.1'),g(3,'sako','-5 4 130','5,5'),...ZY(4)],
  e:[[0,0,'evTugla',EV,1.4],[1,1,'duvarBarok',[[0,-3.6,0]],1.3],[2,2,'top',[[-3,1.4,90],[-3,5.4,90]],1.3],[3,3,'duvarBarok',[[0,-3.6,0]],1.3],[4,4,'evMansart',EV,1.5]],carpis:[[2,2.6,3.6,3]],zt:{0:'1860',1:'1862–1870',2:'1 Eylül 1870',3:'18 Ocak 1871',4:'1871–1914'},
- y:[['Kırmızı Gömlekliler','Garibaldi bin gönüllüyle Sicilya’ya çıkar, güneyi ele geçirip krala bırakır. Başbakan Cavour birliği diplomasiyle tamamlar.','o',[0,2]],
+ y:[['Kırmızı Gömlekliler','Garibaldi bin gönüllüyle Sicilya’ya çıkar, güneyi ele geçirip krala bırakır. Başbakan Cavour birliğin yolunu diplomasiyle açar.','o',[0,2]],
   ['Kan ve demir','Prusya Başbakanı Bismarck, birliğin konuşmayla değil “kan ve demirle” kurulacağını söyler.','o',[0,1.8]],
   ['Sedan','Prusya, Danimarka ve Avusturya’dan sonra Fransa’yı da yener, İmparator III. Napolyon tutsak düşer.','k',[0,2]],
   ['Versay Sarayı’nda imparatorluk','Alman İmparatorluğu yenilen Fransa’nın sarayında ilan edilir.','o',[0,2]],
@@ -183,7 +183,7 @@ F('Mustafa Kemal doğ',{z:'avlu',orman:AG,b:[k(0,'Zübeyde Hanım',HT,'-1.2 2.4 
   ['Manastır’dan Harbiye’ye','Manastır’da Namık Kemal’i ve tarihi keşfeder. 1905’te Harp Akademisi’ni kurmay yüzbaşı olarak bitirir.','o',[0,1.4]]]});
 F('Osman Hamdi',{z:'avlu',orman:AG,b:[k(0,'Osman Hamdi Bey',FS,'-1.6 2.6 30','1','olcek=1.55'),k(1,'',FS,'-4 2.6 60'),g(1,'arapsivil','3.6 4 220','8,4','ara=1.3 1.1;vurus'),k(2,'',FS,'0 2.4 0','1','olcek=1.55'),g(2,FS,'0 5 180','8,8'),k(3,'',FS,'-2.6 2.2 40','1','olcek=1.55'),g(3,FS,'2.4 4 220','8,4'),...ZY(4)],
  e:[[0,0,'tosbaga',[[.6,3,20],[1.8,2.4,60],[2.6,3.4,-20],[3.6,2.6,40]],.4],[0,0,'duvarOsm',[[0,-3.4,0]],1.2],[1,1,'anaf',[],1],[1,1,'lahitx',[],1],[1,1,'mezarx',[],1],[1,1,'kazicuk',[[0,-.4,90]],1],[2,2,'tapinak',[[0,-4,0]],1.1],[3,3,'tablet',[[0,1,0]],.6],[3,3,'heykelm',[[4.6,0,-20]],1],[4,4,'tapinak',[[0,-4,0]],1.1]].filter(q=>q[3].length),zt:{0:'1906',1:'1887',2:'1884–1891',3:'1883',4:'Bugün'},
- y:[['Kaplumbağa Terbiyecisi','Paris’te hukuk okumaya gider, ressam olur. Ünlü tablosunda ney üfleyip kaplumbağaları eğitmeye çalışan adam, toplumu değiştirmek isteyen aydındır.','o',[.4,2]],
+ y:[['Kaplumbağa Terbiyecisi','Paris’te hukuk okumaya gider, ressam olur. Ünlü tablosunda elinde neyle kaplumbağaları eğitmeye çalışan adam, toplumu değiştirmek isteyen aydındır.','o',[.4,2]],
   ['İskender Lahdi','Lübnan’ın Sayda kentinde yerin altındaki mezar odalarına iner. Mermer lahitleri tüneller açıp gemiyle İstanbul’a getirir.','g',[0,1.4]],
   ['Dur diyen yasa','1884 tarihli nizamname eski eserlerin yurt dışına çıkmasını yasaklar. Lahitler için Arkeoloji Müzesi yapılır.','o',[0,1]],
   ['Güzel Sanatlar Okulu','Sanayi-i Nefise Mektebi’ni kurar, yirmi yedi yıl yönetir. Bugünkü Mimar Sinan Güzel Sanatlar Üniversitesi’dir.','g',[0,1.6]],
@@ -229,7 +229,7 @@ F('1894-1896',{z:'kuru',orman:AG,tepe:TP,muzik:'huzun',gece:[1,2],b:[g(0,'zimmi'
  y:[['Tutulmayan söz','Berlin Antlaşması’nda söz verilen ıslahat yapılmaz. Ermeni köylüler aşiret baskısından ve ağır vergiden yakınır, silahlı örgütler kurulur.','o',[0,2]],
   ['Sason’dan kentlere','Sason’daki ayaklanma ve bastırılması 1895’te birçok kente yayılan çatışma ve katliamlara dönüşür.','k',[0,1.8]],
   ['Osmanlı Bankası baskını','Taşnak örgütü bankayı basıp Avrupa’nın dikkatini çekmek ister. Ardından İstanbul’da Ermenilere saldırılır, binlerce kişi ölür.','k',[0,1.6]],
-  ['Sayılar ve tartışma','Ölen Ermeniler için tahminler on binlerden iki yüz bine uzanır. Müslümanlardan da ölenler vardır. Kaynaklar sayılarda ve sorumlulukta ayrılır.','o',[0,1.8]],
+  ['Sayılar ve tartışma','Ölen Ermeniler için tahminler on binlerden üç yüz bine uzanır. Müslümanlardan da ölenler vardır. Kaynaklar sayılarda ve sorumlulukta ayrılır.','o',[0,1.8]],
   ['Yıkılan güven','Avrupa’nın baskısıyla ıslahat programı hazırlanır ama uygulanmaz. Yüzyıllardır komşu olan toplumlar arasındaki güven sarsılır.','k',[0,1.8]]]});
 F('Darülaceze',{z:'avlu',orman:AG,b:[g(0,TS,'0 4 180','10,5'),k(0,'Halil Rıfat Paşa',FP,'-3 2 40'),g(1,'alim','-4 3 90','2,2','ara=1.2 1;olcek=1.2'),g(1,'papaz','0 2.6 180','2,2','ara=1.2 1;olcek=1.2'),g(1,'zimmi','4 3 270','2,2','ara=1.2 1;olcek=1.2'),k(2,'Hatice Sultan',COC,'0 3 20','1','kisi;olcek=1.2'),k(2,'II. Abdülhamid',PD,'-1.6 2 40','1','olcek=1.6'),k(3,'Dr. İbrahim Bey',FS,'-2 2.4 40'),g(3,COC,'2 4 210','8,4','ara=1.2 1.1;olcek=1'),...ZY(4)],
  e:[[0,0,'kisla',[[0,-4,0]],1],[1,1,'mescitn',[],1],[1,1,'camiTek',[[-5,-2,10]],.8],[1,1,'kiliseBizans',[[0,-3,0]],.8],[1,1,'evTugla',[[5,-2,-10]],1.7],[2,2,'samdan',[[1.6,2.4,0]],1.3],[3,3,'kisla',[[0,-4,0]],1],[3,3,'agac',[[-5,0,0],[5,0,0]],1.3],[4,4,'kuleSaat',[[0,-2,0]],1]].filter(q=>q[3].length),zt:{0:'31 Ocak 1896',1:'1896’dan beri',2:'1898',3:'5 Haziran 1899',4:'Bugün'},

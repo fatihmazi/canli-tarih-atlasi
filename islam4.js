@@ -46,7 +46,7 @@ FM('Harun Reşid',{z:'kuru',nehir:{yol:[[11,-18],[9.6,-8],[11,0],[9.4,8],[11,18]
   ['Kardeşler savaşı','809’da ölünce ülkeyi bölüşen oğulları Emin ile Memun savaşır. Bağdat kuşatılır, Memun kazanır. Türk askerlerinin önemi bundan sonra artar.','o',[-1,3]]]});
 imam('İmam Malik','#2f7a5b',[['Medine’den ayrılmayan bilgin','Malik b. Enes Medine’de doğar ve hac dışında neredeyse hiç ayrılmaz. Hz. Muhammed’in yaşadığı şehirde bilginin canlı durduğunu düşünür.','o',[0,2]],
  ['Muvatta','Hadisleri ve Medine halkının uygulamalarını kırk yıla yakın çalışıp kitaplaştırır. Günümüze ulaşan en eski hadis ve fıkıh kitaplarındandır.','o',[0,2]],
- ['“Bilmiyorum” demek','Uzaktan gelen biri kırk soru sorar, otuz ikisine “bilmiyorum” der. “Halkına git, Malik bilmiyor de” diye ekler.','o',[0,2]],
+ ['“Bilmiyorum” demek','Kendisine kırk sekiz soru sorulur, otuz ikisine “bilmiyorum” der. “Halkına git, Malik bilmiyor de” diye ekler.','o',[0,2]],
  ['Halifeye verilen ders','Harun Reşid sarayına ders vermesini ister. “İlim kimsenin ayağına gitmez, ilme gelinir” yanıtını verir. Halife gelip öğrencilerle birlikte oturur.','o',[0,2]],
  ['Batıya yayılan mezhep','Öğrencileri görüşlerini Kuzey Afrika’ya ve Endülüs’e taşır. Fas, Tunus, Cezayir ve Batı Afrika’da bugün de yaygındır.','k',[0,2]]],{4:'Bugün'},
  [[0,0,'hurmaa',[[-3,0,0],[3,0,0]],1.2],[1,1,'kitap',[[0,3,0]],1.1],[1,1,'kandil',[[-2.4,2.6,0]],1.2],[3,3,'rahleli',[[0,3.2,0]],1.3],[4,4,'kitap',[[0,2,0]],1]],
@@ -55,7 +55,7 @@ imam('İmam Şafii','#a06d10',[['Yedi yaşında hafız','Muhammed b. İdris 767�
  ['Çölde öğrenilen dil','En güzel Arapçayı öğrenmek için yıllarca çöl kabileleriyle yaşar. Okçulukta da ustadır: “On oktan onunu vururdum” der.','o',[0,2]],
  ['İki okulun öğrencisi','Medine’de İmam Malik’ten hadisi, Bağdat’ta Ebu Hanife’nin öğrencilerinden görüş yöntemini öğrenir. İkisini birleştirir.','o',[0,2]],
  ['Yöntemin kitabı','Er-Risale, hükme nasıl varılacağını sırayla anlatan ilk eserdir: Kur’an, sünnet, ortak görüş ve karşılaştırma.','o',[0,2]],
- ['“Benim görüşüm doğrudur ama…”','“Yanlış olabilir; başkasının görüşü yanlıştır ama doğru olabilir.” 820’de Mısır’da ölür. Mısır, Doğu Anadolu, Endonezya ve Doğu Afrika’da yaygındır.','o',[0,2]]],{1:'780’ler',2:'790’lar',3:'815 dolayı',4:'820'},
+ ['“Benim görüşüm doğrudur ama…”','“Yanlış olabilir; başkasının görüşü yanlıştır ama doğru olabilir” sözü ona bağlanır. 820’de Mısır’da ölür. Mezhebi Mısır, Doğu Anadolu, Endonezya ve Doğu Afrika’da yaygındır.','o',[0,2]]],{1:'780’ler',2:'790’lar',3:'815 dolayı',4:'820'},
  [[0,0,'rahleli',[[0,3,0]],1],[1,1,'cadirKara',[[-3.4,0,15],[1,-1,0],[4.4,0,-15]],1.3],[2,2,'terazi',[[0,.6,0]],1.5],[3,3,'kitap',[[0,2.8,0]],1.1],[4,4,'piramit',[[-7,-1,0]],.9]],
  [[0,0,'coc:|kisi:cocuk|1','0 1.8 0','olcek=1.8;kisi'],[0,0,'ann:|hatun|1','1.8 1.6 320','olcek=1.45'],[1,1,'g:|okcuAntik|1','0 3 90','olcek=1.5'],[1,1,'dv:|deve|4,2','5 5 250','ara=1.4 2'],[2,2,'i2:|alim:#a06d10|1','0 3 0','olcek=1.5'],[2,2,'m:|alim:#2f7a5b|3,3','-5 3 80','ara=1.2 1'],[2,2,'h:|alim:#34608f|3,3','5 3 280','ara=1.2 1'],[3,3,IM('#a06d10','İmam Şafii'),'0 1 0','olcek=1.6'],[4,4,'i4:|alim:#a06d10|1','0 2 0','olcek=1.6'],[4,4,`o:|${AR}|20,10`,'0 5.4 180','ara=1.3 1.3']],{ritim:[[3,'kalem',.4,.9]]});
 /* Beytü'l-Hikme */
@@ -72,7 +72,7 @@ FM('Samarra ve',{z:'kuru',nehir:{yol:[[-11,-18],[-9.6,-8],[-11,0],[-9.4,8],[-11,
  b:[[0,0,'mut:Halife Mutasım|halife:#22282c|1','-2 2 40','olcek=1.6'],[0,0,'tur:Türk askerler|turksivil|24,12','1 6 180','ara=1.2 1.2'],[1,1,'isc:|neo:#a8875a:#2b1a12:c|24,12','1 6 180','ara=1.2 1.3;vurus'],[2,2,'as:|gulam|40,10','1 6 180','ara=1.1 1.2'],[3,3,'afs:Afşin ve Aşnas|atliHun|2,2','-4 7 60','ara=2 1;olcek=1.2'],[3,3,'tr:|atliHun|24,8','-3 10 180>-1 4 170','ara=1.5 1.7'],[3,3,'biz:|bizansli|16,16','4 -3.4 0','ara=.8 1'],[4,4,'kom:|gulam|16,8','1 4 180','ara=1.2 1.2'],[4,4,'hal:|halife:#22282c|1','1 1 0','olcek=1.4']],
  e:[[1,2,'samarra',[[1,-4,0]],1,'y',.6],[4,4,'samarra',[[6,-7,0]],.7],[3,3,'surBizans',[[0,-5,0],[3,-5,0],[6,-5,0],[9,-5,0]],1.4],[3,3,'kuleBizans',[[-1.6,-5],[4.5,-5],[10.6,-5]],1.4],[3,3,'mancinik',[[-1,7,180],[5,8,180]],1],[4,4,'htaht',[[1,-.4,0]],1]],yan:[[3,3,-6,1.2,2.2]],ses:[[3,.3,'top',.7],[3,.6,'yikim',1]],ritim:[[1,'cekic',.35,.45]],zt:{2:'836–892',3:'838',4:'861 sonrası'},
  y:[['Türklerden bir ordu','Halife Mutasım’ın annesi de Türk’tür. Binlerce Türk askeri getirtir. Bağdat’ta halkla sorun çıkınca onlar için yeni bir şehir kurmaya karar verir.','o',[0,3]],
-  ['Sarmal minare','Samarra, Dicle boyunca otuz kilometre uzanır. Ulu Cami’nin dışından dolanarak çıkılan elli iki metrelik minaresi dünyada benzersizdir.','o',[1,-1]],
+  ['Sarmal minare','Samarra, Dicle boyunca otuz kilometre uzanır. Ulu Cami’nin dışından dolanarak çıkılan elli iki metrelik minaresinin dünyada çok az benzeri vardır.','o',[1,-1]],
   ['“Görenin sevindiği”','Şehrin adı “gören sevindi” sözüne bağlanır. Türkler ayrı mahallelerde, kendi töreleriyle yaşar. Elli altı yıl başkent kalır.','o',[1,1]],
   ['Ammuriye, 838','Afşin ve Aşnas gibi Türk komutanlar Afyon yakınındaki büyük Bizans kalesi Ammuriye’nin alınmasında öne çıkar.','o',[2,1]],
   ['Halifeleri belirleyen komutanlar','Türk komutanlar zamanla o kadar güçlenir ki halifeleri tahta çıkarıp indirir. Mısır’daki Tolunoğulları da buradan yetişmiştir.','o',[1,2]]]});

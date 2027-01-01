@@ -25,10 +25,10 @@ P('İzmir İktisat',{b:[k(0,MK,KS,'0 1.2 0'),g(0,KY,'-3.4 4.8 170','10,10','ara=
   ['Sözlerden işe','Ertesi yıl İş Bankası kurulur, 1925’te aşar kalkar, 1927’de Teşvik-i Sanayi Kanunu çıkar.','g',[0,1.8]]]});
 P('Lozan Ant',{z:'cayir',orman:SD,b:[k(0,'İsmet Paşa',KS,'-2 2.4 40'),k(0,'Lord Curzon',S,'0 1.8 0'),k(0,'Poincaré',S,'2 2.4 320'),k(1,'İsmet Paşa',KS,'0 1.8 0'),k(1,'Rıza Nur, Hasan Saka',KS,'-3 2.4 40','2,2','ara=1.3 1;olcek=1.35'),g(1,S,'3.4 3 300','5,5'),g(2,S,'4 4 220','5,5'),k(3,'İsmet Paşa',KS,'0 1.8 0'),g(3,TS,'-3 4.6 170','10,10'),g(3,KC,'4.6 4.6 190','8,8')],
  e:[[0,0,'sofra',[[0,3.4,0]],.9],[0,1,'evMansart',[[-6,-2.4,20],[0,-4,0],[6,-2.4,-20]],1.5],[1,1,'sofra',[[0,3.2,0]],.7],PA(3),[3,3,'bina1',[[0,-4,0]],1]],zt:{0:'20 Kasım 1922',1:'Şubat – Temmuz 1923',2:'24 Temmuz 1923',3:'Ağustos 1923'},
- y:[['Küçük sandalye','İsmet Paşa’ya ötekilerden alçak bir sandalye verilir. Aynısı getirilene kadar oturmaz: Türkiye eşit bir devlettir.','o',[0,1.8]],
+ y:[['Küçük sandalye','İsmet Paşa’ya ötekilerden alçak bir sandalye verilir. Aynısı getirilene kadar oturmadığı anlatılır: Türkiye eşit bir devlettir.','o',[0,1.8]],
   ['Duymayan kulak','Curzon kapitülasyonlarda direnir, görüşmeler iki ay kesilir. İsmet Paşa ağır işittiğini söyleyip her şeyi yeniden anlattırır, geri adım atmaz.','o',[0,1.8]],
   ['Lozan Antlaşması','Yeni Türkiye’yi bütün dünya tanır.','g',[0,2]],
-  ['Bitmemiş konular','Kapitülasyonlar kalkar, Yunanistan savaş tazminatı yerine Karaağaç’ı verir. Musul, Hatay ve Boğazlar sonraya kalır.','g',[0,1.6]]]});
+  ['Bitmemiş konular','Kapitülasyonlar kalkar, Yunanistan savaş tazminatı yerine Karaağaç’ı verir. Musul sonraya kalır. Hatay sınırın dışında, Boğazlar komisyon yönetiminde kalır.','g',[0,1.6]]]});
 F('Halk Fırkası',{b:[k(0,MK,KS,'0 1.8 0'),g(0,FS,'-3 3.6 130','5,5'),g(0,TS,'3.4 3.8 220','8,4'),k(1,MK,KS,'0 1.2 0'),g(1,KS,'0 4.8 180','16,8','ara=1.1 1'),k(2,'Kâzım Karabekir',SB,'-2.4 2.2 40'),k(2,'Rauf Bey',E,'2.4 2.2 320'),g(2,KS,'0 4.8 180','8,8'),k(3,'İsmet İnönü',E,'0 1.4 0'),g(3,E,'0 4.8 180','14,14','ara=1.1 1')],
  e:[[0,0,'evAnadolu',EV,1.3],[1,1,'kursus',[[0,-.8,0]],1],[1,1,'bina1',[[0,-4.4,0]],1],[2,2,'bina1',[[0,-4,0]],1],[3,3,'elma1',[[0,-1.6,0]],1.2]],zt:{0:'Nisan 1923',1:'9 Eylül 1923',2:'1923–1924',3:'1931–1950'},
  y:[['Dokuz Umde','Mustafa Kemal seçimden önce dokuz ilkelik bir program açıklar. Egemenlik ulusundur, saltanat geri gelmeyecektir.','o',[0,1.8]],
@@ -36,13 +36,13 @@ F('Halk Fırkası',{b:[k(0,MK,KS,'0 1.8 0'),g(0,FS,'-3 3.6 130','5,5'),g(0,TS,'3
   ['Ayrılan yollar','Mücadelenin kimi komutanları kararların hızından ve tek elde toplanmasından kaygılanır. 1924’te kendi partilerini kurarlar.','o',[0,1.8]],
   ['Altı oklu parti','Adı önce Cumhuriyet Halk Fırkası, sonra Partisi olur. Altı ok simgesini alır ve 1950’ye kadar ülkeyi yönetir.','o',[0,1.6]]]});
 F('Ankara başkent',{z:'bozkir',orman:[],tepe:TP,b:[k(0,'Elçiler',S,'2.6 3 240','4,4','ara=1.2 1;olcek=1.25'),g(0,TS,'-3 3.6 150','6,3'),k(1,'İsmet Paşa',KS,'0 1.2 0'),g(1,KS,'0 4.8 180','16,8','ara=1.1 1'),k(2,'Hermann Jansen',S,'-1.5 2.4 40'),k(2,AT,E,'1.5 2.4 320'),g(2,'isci','5 3.6 230','6,3'),...ZY(3)],
- e:[[0,0,'evAnadolu',EV,1.3],[1,1,'kursus',[[0,-.8,0]],1],[1,1,'bina1',[[0,-4.4,0]],1],[2,2,'kazicuk',[[0,-.4,0]],.5],[2,2,'evCumhuriyet',[[-6,-2,20],[6,-2,-20]],1.5],[3,3,'evApartman',[[-8,-2.6,20],[8,-2.6,-20]],1.5],[3,3,'anitkabir',[[0,-3.6,0]],1]],zt:{0:'1923',1:'13 Ekim 1923',2:'1927–1938',3:'Bugün'},
+ e:[[0,0,'evAnadolu',EV,1.3],[1,1,'kursus',[[0,-.8,0]],1],[1,1,'bina1',[[0,-4.4,0]],1],[2,2,'kazicuk',[[0,-.4,0]],.5],[2,2,'evCumhuriyet',[[-6,-2,20],[6,-2,-20]],1.5],[3,3,'evApartman',[[-8,-2.6,20],[8,-2.6,-20]],1.5],[3,3,'anitkabir',[[0,-3.6,0]],1]],zt:{0:'1923',1:'13 Ekim 1923',2:'1925–1938',3:'Bugün'},
  y:[['Bozkırda bir kasaba','Ankara’nın nüfusu yirmi beş bin kadardır, elektrik ve su azdır. Kimi elçiler İstanbul’dan gelmek istemez.','o',[0,1.8]],
   ['Tek cümlelik yasa','İsmet Paşa ve on üç arkadaşının önerisi kabul edilir: “Türkiye Devleti’nin makarrı idaresi Ankara şehridir.”','o',[0,1.6]],
   ['Baştan kurulan şehir','Yarışmayı kazanan Alman mimar Jansen geniş yollar ve yeşil alanlar çizer. Bataklık kurutulup Atatürk Orman Çiftliği kurulur.','g',[0,1.8]],
   ['Milyonların kenti','Yüz yılda Türkiye’nin ikinci büyük şehri olur. Başkent hükmü anayasanın değiştirilemez maddelerindendir.','o',[0,1.4]]]});
 F('Cumhuriyet ilan',{gece:[0,2],b:[k(0,MK,KS,'0 1.8 0'),k(0,'İsmet Paşa',KS,'-2 2.2 30'),k(0,'Fethi, Kâzım, Fuat',KS,'2.6 2.4 320','3,3','ara=1.2 1;olcek=1.3'),k(1,MK,KS,'0 1.2 0'),g(1,KS,'0 4.8 180','20,10','ara=1.1 1'),g(2,TS,'-3 4.4 165','14,7','ara=1.1 1'),g(2,KC,'4.6 4.4 195','10,5'),g(2,COC,'0 3 180','5,5','ara=1.1 1;olcek=.9'),k(3,'Cumhurbaşkanı Gazi Mustafa Kemal',KS,'0 1.4 0'),k(3,'Başbakan İsmet Paşa',KS,'-2.4 2 30'),k(3,'Meclis Başkanı Fethi Bey',KS,'2.4 2 330')],
- e:[[0,0,'sofra',[[0,3.4,0]],.8],[0,0,'kandil',[[-4,2.6,0]],1.2],[1,1,'kursus',[[0,-.8,0]],1],[1,3,'bina1',[[0,-4.4,0]],1.1],[2,2,'sahratopu',[[-5,1.4,-60],[5,1.4,60]],1],PA(2),PA(3)],ses:[[2,.1,'top',.8],[2,.45,'top',.8],[2,.75,'top',.8]],zt:{0:'28 Ekim 1923',1:'29 Ekim 1923, 20.30',2:'29 Ekim 1923 gecesi',3:'30 Ekim 1923'},
+ e:[[0,0,'sofra',[[0,3.4,0]],.8],[0,0,'kandil',[[-4,2.6,0]],1.2],[1,1,'kursus',[[0,-.8,0]],1],[1,3,'bina1',[[0,-4.4,0]],1.1],[2,2,'sahratopu',[[-5,1.4,-60],[5,1.4,60]],1],PA(2),PA(3)],ses:[[2,.1,'top',.8],[2,.45,'top',.8],[2,.75,'top',.8]],zt:{0:'28 Ekim 1923',1:'29 Ekim 1923, 20.30',2:'29 Ekim 1923 gecesi',3:'29 Ekim 1923, 20.45'},
  y:[['“Yarın cumhuriyeti ilan edeceğiz”','Hükûmet kurulamamaktadır. Çankaya’daki akşam yemeğinde Mustafa Kemal kararını açıklar, gece İsmet Paşa ile yasa taslağını yazar.','o',[0,1.8]],
   ['“Yaşasın Cumhuriyet!”','“Türkiye Devleti’nin hükûmet şekli cumhuriyettir” maddesi anayasaya eklenir. Milletvekilleri ayağa kalkıp üç kez bağırır.','g',[0,1.6]],
   ['Yüz bir pare top','Haber telgrafla bütün yurda yayılır. Gece fener alayları düzenlenir, toplar atılır.','g',[0,1.8]],
@@ -52,7 +52,7 @@ P('Halifeliğin',{b:[k(0,'Halife Abdülmecid Efendi',FP,'0 1.6 0','1','olcek=1.6
  y:[['Yetkisiz ama umut olan makam','Cumhuriyete karşı olanlar halifenin çevresinde toplanır. Yabancı elçiler de onu ziyaret eder. Devletin iki başı var gibidir.','o',[0,1.8]],
   ['Hukukçunun konuşması','Adalet Bakanı Seyid Bey mecliste saatlerce konuşur, halifeliğin dinî değil siyasi bir kurum olduğunu anlatır.','o',[0,1.6]],
   ['Halifelik kaldırıldı','Üç yasa aynı gün çıkar.','o',[0,2]],
-  ['Trenle sürgün','Abdülmecid Efendi sabaha karşı Çatalca’dan trene bindirilir. Hanedan üyeleri yurt dışına çıkarılır, kadınlar 1952’de, erkekler 1974’te dönebilir.','k',[0,1.8]]]});
+  ['Trenle sürgün','Abdülmecid Efendi sabaha karşı saraydan alınır, Çatalca’dan trene bindirilir. Hanedan üyeleri yurt dışına çıkarılır, kadınlar 1952’de, erkekler 1974’te dönebilir.','k',[0,1.8]]]});
 P('Tevhid-i',{b:[g(0,HF,'-4 2.8 40','4,4'),g(0,COC,'-2.4 4.4 180','6,3','ara=1.1 1;olcek=1'),k(0,'',S,'3 2.4 330','1','olcek=1.35'),g(0,COC,'4 4.4 180','6,3','ara=1.1 1;olcek=1'),k(1,'Vasıf Bey',KS,'0 1.2 0'),g(1,KS,'0 4.8 180','16,8','ara=1.1 1'),g(2,KS,'-4 4 140','5,5'),k(3,'Öğretmen',CK,'-2.8 1.6 40'),g(3,COC,'1.4 4.4 185','16,8','ara=1.1 1;olcek=1')],
  e:[[0,0,'medrese',[[-5,-3,15]],.9],[0,0,'evMansart',[[5,-3,-15]],1.8],[1,1,'kursus',[[0,-.8,0]],1],[3,3,'tahtak',[[0,-.8,0]],1],[3,3,'siraok',[[-1,2.6,180],[1.4,2.6,180],[3.8,2.6,180]],.8]],zt:{0:'1924 öncesi',1:'3 Mart 1924',2:'3 Mart 1924',3:'1924’ten sonra'},
  y:[['Bir ülkede üç ayrı okul','Medresede, yeni okulda ve yabancı okulda okuyan çocuklar birbirinden çok farklı düşünür.','o',[0,1.8]],
@@ -69,7 +69,7 @@ P('1924 Anayasası',{b:[g(0,KS,'-3.4 3.2 60','6,6','ara=1.1 1'),g(0,KS,'3.4 3.2 
  e:[[0,0,'sofra',[[0,3.2,0]],.9],[0,1,'meclisYeni',[[0,-4.4,0]],1],[1,1,'defter',[[1.6,1.6,0]],1],[3,3,'sandik',[[0,2,0]],1.1],[3,3,'defter',[[0,-1,0]],1.2]],zt:{0:'Mart – Nisan 1924',1:'20 Nisan 1924',2:'20 Nisan 1924',3:'1924–1960'},
  y:[['Padişaha benzemesin','Taslakta cumhurbaşkanına meclisi dağıtma yetkisi vardır. Milletvekilleri karşı çıkar, yetki metinden silinir.','o',[0,1.8]],
   ['Güç mecliste','Yasama da yürütme de mecliste toplanır, yürütmeyi cumhurbaşkanı ve hükûmet eliyle kullanır. Yargı bağımsızdır.','o',[0,1.8]],
-  ['1924 Anayasası','Türkiye’nin en uzun süre yürürlükte kalan anayasasıdır: otuz altı yıl.','o',[0,2]],
+  ['1924 Anayasası','Otuz altı yıl yürürlükte kalır. Bu süreyi sonradan 1982 Anayasası geçer.','o',[0,2]],
   ['Yıllar içinde değişti','1928’de devletin dini maddesi çıkar, 1934’te kadınlar milletvekili seçme ve seçilme hakkı alır, 1937’de altı ilke ve laiklik eklenir.','g',[0,1.6]]]});
 F('İş Bankası',{b:[k(0,MK,KS,'-1.5 2.2 30'),k(0,'Celal Bayar',KS,'1.5 2.2 330'),g(1,FS,'0 4.4 180','10,10'),k(1,'',KS,'0 1.6 0','2,2','ara=1.6 1;olcek=1.3'),g(2,'isci','-3 4 160','10,5'),g(2,E,'4 4 200','6,6'),g(3,COC,'-3 4.4 170','10,10','ara=1 1;olcek=1'),g(3,CK,'4.6 4.4 190','5,5')],
  e:[[0,0,'kasam',[[0,3.2,0]],.7],[0,1,'evCumhuriyet',[[-5,-2.6,20],[0,-4,0],[5,-2.6,-20]],1.6],[1,1,'sofra',[[0,2.8,0]],.6],[2,2,'fabrika',[[0,-3.8,0]],1.1],[3,3,'kumbara',[[0,1.2,0]],1.3]],zt:{0:'1924',1:'26 Ağustos 1924',2:'1925–1935',3:'1928’den sonra'},
@@ -94,7 +94,7 @@ F('Şeyh Said',{z:'kuru',tepe:TP,muzik:'huzun',b:[k(0,'Şeyh Said',HF,'0 1.8 0')
  e:[[0,0,'evAnadolu',EV,1.3],[1,1,'surSelcuk',[[4,-1.6,-20]],1],[2,2,'surSelcuk',[[3,-3,0]],1],[3,3,'kursus',[[0,-.8,0]],1],[3,3,'bina1',[[0,-4.4,0]],1]],zt:{0:'13 Şubat 1925',1:'Mart 1925',2:'Nisan – Haziran 1925',3:'4 Mart 1925 ve sonrası'},
  y:[['Piran’daki kıvılcım','Jandarmayla çıkan çatışma isyana döner. Halifeliğin kaldırılmasına tepki ile Kürtlük düşüncesi iç içedir, hangisinin ağır bastığı tartışılır.','o',[0,1.8]],
   ['Diyarbakır surları önünde','İsyancılar birçok ilçeyi alır ama Diyarbakır’a giremez. Bölgede yaşayan herkes onlara katılmaz.','k',[0,2]],
-  ['Bastırma ve idamlar','Ordu isyanı nisanda bastırır. Şeyh Said ve kırk yedi kişi İstiklal Mahkemesi kararıyla idam edilir, pek çok aile batıya sürülür.','k',[0,1.8]],
+  ['Bastırma ve idamlar','Ordu isyanı nisanda bastırır. Şeyh Said ve kırk altı kişi İstiklal Mahkemesi kararıyla idam edilir, pek çok aile batıya sürülür.','k',[0,1.8]],
   ['Takrir-i Sükûn','Hükûmete olağanüstü yetki verilir, gazeteler ve muhalefet partisi kapatılır. İngiltere’yle süren Musul görüşmelerinde Türkiye’nin eli zayıflar.','k',[0,1.6]]]});
 P('Aşar vergisi',{z:'cayir',b:[g(0,KY,'-3.4 3.4 60','6,3'),g(0,KC,'-5.4 4 60','4,2'),k(0,'Mültezim',FS,'2.4 2.4 300'),k(1,MK,KS,'0 1.2 0'),g(1,KS,'0 4.8 180','14,14','ara=1.1 1'),g(2,KS,'-4 4 140','4,4'),k(3,'',KY,'-3 3.6 90','6,3','ara=1.4 1.2;vurus'),k(3,'',KC,'3.4 3.8 270','6,3','ara=1.4 1.2;vurus')],
  e:[[0,0,'cuval',[[-.6,2,0],[.6,2.2,0],[0,3,0],[1.4,3,0]],1],[0,0,'evAnadolu',EV,1.3],[1,1,'kursus',[[0,-.8,0]],1],[3,3,'okuz',[[0,1.6,90]],1.1],[3,3,'evAnadolu',EV,1.3]],zt:{0:'Yüzyıllar boyunca',1:'17 Şubat 1925',2:'17 Şubat 1925',3:'1925’ten sonra'},
@@ -193,7 +193,7 @@ F('Serbest Cum',{z:'kuru',b:[k(0,MK,E,'-1.5 2.2 30'),k(0,'Fethi Okyar',E,'1.5 2.
  y:[['İstenen muhalefet','Bunalım halkı sıkıştırmaktadır. Mustafa Kemal yakın arkadaşı Fethi Bey’den hükûmeti eleştirecek bir parti kurmasını ister.','o',[0,1.8]],
   ['İzmir mitingi','On binler toplanır. Coşku taşkınlığa döner, çıkan olaylarda bir çocuk ölür. Kimileri partiyi rejime karşı bir fırsat sayar.','k',[0,1.6]],
   ['Tartışmalı seçim','Belediye seçimlerinde baskı ve usulsüzlük suçlamaları mecliste sert kavgalara yol açar.','o',[0,1.8]],
-  ['Doksan dokuz gün','Fethi Bey, Gazi’yle karşı karşıya kalmamak için partiyi kapatır. Çok partili yaşam on beş yıl daha bekleyecektir.','o',[0,1.8]]]});
+  ['Üç aylık parti','Fethi Bey, Gazi’yle karşı karşıya kalmamak için partiyi kapatır. Çok partili yaşam on beş yıl daha bekleyecektir.','o',[0,1.8]]]});
 F('Menemen',{z:'kuru',muzik:'huzun',b:[k(0,'Derviş Mehmed',HF,'0 1.8 0'),g(0,TS,'-3 4 150','5,5'),g(0,KY,'4 4.6 200','10,5'),k(1,'Kubilay',SB,'-2 2.6 60'),g(1,ER,'-4.4 3.4 70','6,3'),k(1,'',HF,'2 2 300','3,3','ara=1.2 1;olcek=1.25'),g(2,ER,'0 4.2 180','10,10'),...ZY(3)],
  e:[[0,2,'camiTek',[[0,-4,0]],1],[0,1,'evEge',[[-7,-2,20],[7,-2,-20]],1.4],[2,2,'perdet',[[0,0,0]],1],[3,3,'yazit',[[0,-.6,0]],2],PA(3)],ses:[[1,.5,'top',.3]],zt:{0:'23 Aralık 1930, sabah',1:'23 Aralık 1930',2:'Ocak – Şubat 1931',3:'1934’ten bugüne'},
  y:[['Camiden çıkan altı kişi','Mehdi olduğunu söyleyen Derviş Mehmed yeşil bayrakla meydana yürür. Kalabalığın bir bölümü seyreder, kimi alkışlar.','k',[0,1.8]],
@@ -207,8 +207,8 @@ F('Ölçü ve',{z:'kuru',b:[k(0,'Satıcı','esnaf','0 1.6 0','1','olcek=1.35'),g
   ['Yeni ölçüler derste','Çocuklar evdeki büyüklerine santimi, gramı anlatır. Alışmak yıllar alır, “okka” sözü bugün bile dilimizdedir.','g',[0,1.6]],
   ['Pazar günü tatil','Dünyayla ticaret haftada üç gün aksıyordu. 1935’te hafta tatili cumadan pazara alınır.','o',[0,1.6]]]});
 F('Türk Tarih ve',{b:[k(0,MK,E,'-1.5 2.2 30'),k(0,'Âfet İnan',CK,'1.5 2.2 330'),k(1,'Samih Rıfat, Ruşen Eşref',E,'-2 2 20','2,2','ara=1.3 1;olcek=1.4'),g(1,E,'1 4.6 185','14,7','ara=1.1 1'),g(2,E,'-3 3.6 150','5,5'),g(2,KC,'3.4 3.6 220','4,4'),g(3,E,'-3 4.4 165','8,8'),g(3,CK,'4 4.4 195','8,8')],
- e:[[0,0,'kitap',[[0,3.4,0]],.5],[0,0,'sofra',[[0,3.4,0]],.6],[1,1,'duvarModern',[[0,-4,0]],1.2],[2,2,'kazicuk',[[0,0,0]],.8],[2,2,'defter',[[0,2.6,0]],.7],[3,3,'bina1',[[0,-4,0]],1]],zt:{0:'15 Nisan 1931',1:'26 Eylül 1932',2:'1932–1938',3:'1938’den bugüne'},
- y:[['Genç öğretmenin sorusu','Âfet İnan, yabancı bir kitapta Türkleri aşağılayan satırları gösterir. Atatürk “Öyleyse tarihimizi belgeleriyle biz yazalım” der.','o',[0,1.8]],
+ e:[[0,0,'kitap',[[0,3.4,0]],.5],[0,0,'sofra',[[0,3.4,0]],.6],[1,1,'duvarModern',[[0,-4,0]],1.2],[2,2,'kazicuk',[[0,0,0]],.8],[2,2,'defter',[[0,2.6,0]],.7],[3,3,'bina1',[[0,-4,0]],1]],zt:{0:'1928–1931',1:'26 Eylül 1932',2:'1932–1938',3:'1938’den bugüne'},
+ y:[['Genç öğretmenin sorusu','Âfet İnan, yabancı bir kitapta Türkleri aşağılayan satırları gösterir. Atatürk “Hayır, böyle olamaz” der, konunun araştırılmasını ister.','o',[0,1.8]],
   ['İlk Dil Kurultayı','Dolmabahçe Sarayı’nda toplanır, radyodan yayımlanır. 26 Eylül bugün Dil Bayramı’dır.','g',[0,1.6]],
   ['Kazma ve fiş','Alacahöyük’te kazılar yapılır. Öğretmenler köylerden on binlerce sözcük derler, geometri terimlerinin çoğunu Atatürk kendisi türetir: üçgen, açı, çap.','g',[0,1.8]],
   ['Mirasındaki iki kurum','Vasiyetinde İş Bankası hisselerinin gelirini ikisine bırakır. 1983’te yapıları değiştirilip devlete bağlanırlar.','o',[0,1.6]]]});
@@ -216,7 +216,7 @@ F('Halkevleri',{b:[g(0,E,'-3 4.4 165','10,10','ara=1.1 1'),g(0,CK,'4.4 4.4 195',
  e:[[0,1,'bina1',[[0,-4.2,0]],1.1],[0,0,'kursus',[[0,-.8,0]],.9],PA(0),[2,2,'gramofon',[[0,3,0]],1],[2,2,'evAnadolu',EV,1.3],[3,3,'kitap',[[0,1.6,0]],.8]],zt:{0:'19 Şubat 1932',1:'1932–1950',2:'1937–1952',3:'1951'},
  y:[['On dört kapı birden açılır','Dil, tarih, güzel sanatlar, tiyatro, spor, köycülük… Dokuz kolda herkese parasız çalışma.','g',[0,1.6]],
   ['Köyde ilk tiyatro','Sayıları 478’e, köylerdeki Halkodaları 4322’ye çıkar. Piyano dersi de okuma yazma kursu da aynı çatı altındadır.','g',[0,1.8]],
-  ['Toplanan türküler','Derleyiciler dağ köylerinde on binlerce türküyü kaydeder. Bugün bildiğimiz pek çok ezgi bu sayede yaşar.','g',[0,1.8]],
+  ['Toplanan türküler','Derleyiciler dağ köylerinde binlerce türküyü kaydeder. Bugün bildiğimiz pek çok ezgi bu sayede yaşar.','g',[0,1.8]],
   ['Kapanış','Tek partinin kurumu sayıldığı için Demokrat Parti döneminde kapatılır, mallarına el konur. Değeri bugün de tartışılır.','o',[0,1.8]]]});
 P('Milletler Cem',{z:'cayir',orman:SD,b:[k(0,'Cemal Hüsnü Taray',E,'0 1.2 0'),g(0,S,'0 4.8 180','16,8','ara=1.1 1'),k(1,'Tevfik Rüştü Aras',E,'-1.5 2.2 30'),k(1,'Venizelos',S,'1.5 2.2 330'),g(2,S,'4 4 220','5,5'),k(3,'Haile Selassie',SB,'0 1.2 0'),g(3,S,'0 4.8 180','14,14','ara=1.1 1')],
  e:[[0,0,'kursus',[[0,-.8,0]],1],[0,0,'duvarModern',[[0,-4,0]],1.3],[1,1,'sofra',[[0,3.4,0]],.6],[1,1,'evMansart',EV,1.5],[3,3,'kursus',[[0,-.8,0]],1],[3,3,'duvarModern',[[0,-4,0]],1.3]],zt:{0:'18 Temmuz 1932',1:'1930–1932',2:'18 Temmuz 1932',3:'1936–1946'},
@@ -240,7 +240,7 @@ F('Onuncu yıl',{b:[k(0,MK,E,'0 1.2 0'),g(0,E,'-3.4 4.8 168','16,8','ara=1.1 1')
  e:[[0,0,'kursus',[[0,-.8,0]],1],PA(0),PA(1),[2,2,'fabrika',[[0,-3.8,0]],1.1],[3,3,'takr',[[0,-3,0]],.8],PA(3)],ek(s,S_,h){TREN(2,-11,9,.6)(s,S_,h);UC(1,-9,8,-1,4,6,.8)(s,S_,h)},ses:[[1,.1,'davul',1]],zt:{0:'29 Ekim 1933',1:'29 Ekim 1933',2:'1923–1933',3:'1933 – bugün'},
  y:[['“Ne mutlu Türküm diyene!”','Konuşmasını bitirirken sesi titrer: “Az zamanda çok ve büyük işler yaptık.” Ses kaydı bugün de dinlenir.','g',[0,1.6]],
   ['Hipodrom’daki geçit','Askerler, köylüler, öğrenciler ve sporcular geçer. Üç gün üç gece bayram yapılır.','g',[0,1.6]],
-  ['On yılda ne oldu?','Okul ve öğrenci sayısı iki katından çok artar, demir yolları doğuya ulaşır, üniversite yenilenir. Yoksulluk ise sürmektedir.','o',[0,1.8]],
+  ['On yılda ne oldu?','Okul sayısı artar, ilkokul öğrencileri bir buçuk katını aşar, demir yolları doğuya ulaşır, üniversite yenilenir. Yoksulluk ise sürmektedir.','o',[0,1.8]],
   ['Herkesin bildiği marş','Sözleri Faruk Nafiz Çamlıbel ile Behçet Kemal Çağlar’ın, bestesi Cemal Reşit Rey’indir. 29 Ekim’lerde hâlâ söylenir.','g',[0,1.6]]]});
 P('Balkan Ant',{z:'tas',b:[k(0,'Türkiye',E,'-3 2.4 40'),k(0,'Yunanistan',S,'-1 1.8 15'),k(0,'Yugoslavya',S,'1 1.8 345'),k(0,'Romanya',S,'3 2.4 320'),k(1,'Bulgaristan',S,'-2 2.6 60'),[1,1,'ba1:|celikkask|16,4','7 3.6 270>3 3.6 270','ara=1.2 1.2'],g(2,S,'4 4 220','4,4'),k(3,'Atatürk',E,'-1.5 2.2 30'),k(3,'Kral Aleksandar',SB,'1.5 2.2 330')],
  e:[[0,0,'sofra',[[0,3.4,0]],.9],[0,0,'tapinak',[[0,-3.8,0]],.8],[1,1,'evBalkan',EV,1.3],[3,3,'dolmabahce',[[0,-3.6,0]],.9]],zt:{0:'9 Şubat 1934',1:'1934',2:'9 Şubat 1934',3:'1933–1941'},
@@ -295,7 +295,7 @@ F('Atatürk\'ün ölümü',{z:'avlu',deniz:DZ,muzik:'huzun',b:[g(0,SB,'-3 3.4 15
  y:[['Dokuzu beş geçe','Aylarca süren hastalıktan sonra Dolmabahçe’deki odasında gözlerini yumar. Elli yedi yaşındadır. Saraydaki bayrak yarıya iner.','k',[0,1.2]],
   ['Sonu gelmeyen kuyruk','Yüz binlerce kişi katafalkın önünden ağlayarak geçer. İzdihamda ölenler olur.','k',[0,1.4]],
   ['Yavuz’un güvertesinde','Naaşı Yavuz zırhlısıyla İzmit’e, oradan trenle Ankara’ya taşınır. Rayların iki yanında köylüler meşaleyle bekler.','k',[0,-.2]],
-  ['Etnografya Müzesi’nde','Anıtkabir bitene kadar on beş yıl burada yatar. Ertesi gün cumhurbaşkanı seçilmiş olan İsmet İnönü onu “Eşsiz kahraman Atatürk” diye uğurlar.','o',[0,1.2]]]});
+  ['Etnografya Müzesi’nde','Anıtkabir bitene kadar on beş yıl burada yatar. 11 Kasım’da cumhurbaşkanı seçilmiş olan İsmet İnönü onu “Eşsiz kahraman Atatürk” diye uğurlar.','o',[0,1.2]]]});
 F('Hatay anav',{z:'kuru',b:[k(0,'Tayfur Sökmen',E,'0 1.8 0'),g(0,TS,'-3 4 150','8,4'),g(0,'adrianli','4 3.4 250','4,2'),[1,1,'hy1:|celikkask|20,4','-7 4 90>1 4 90','ara=1.2 1.2'],g(1,CK,'5 4.4 220','8,4'),k(2,'Abdurrahman Melek',E,'0 1.2 0'),g(2,E,'0 4.8 180','14,14','ara=1.1 1'),g(3,E,'-3 4.4 165','8,8'),g(3,CK,'4 4.4 195','8,8')],
  e:[[0,0,'evArap',EV,1.3],[1,1,'kopru',[[3.6,-1.4,0]],.8],PA(1),[2,2,'kursus',[[0,-.8,0]],1],[3,3,'evCumhuriyet',EV,1.6],PA(3)],zt:{0:'1921–1937',1:'5 Temmuz 1938',2:'2 Eylül 1938',3:'23 Temmuz 1939'},
  y:[['“Benim şahsi meselem”','İskenderun Sancağı Fransız yönetimindedir. Fransa Suriye’den çekilmeye hazırlanınca Atatürk konuyu ağır hastayken bile bırakmaz.','o',[0,1.8]],

@@ -21,7 +21,7 @@ Object.assign(M,{
  stadyum1:()=>birles([...[0,1,2,3].map(i=>[new T3.TorusGeometry(5+i*.7,.35,4,28,Math.PI).rotateX(-1.571).scale(1,1+i*.3,.75),'#e6ddc8',0,.3+i*.45,0]),[B(9,.06,3),'#c08a5a',0,.04,1]])});
 F('Vezüv',{z:'kuru',muzik:'huzun',b:[g(0,TG,'-3 3.6 150','6,6'),g(0,HT,'3.4 3.6 210','6,3'),g(1,TG,'0 4.6 0','12,6','ara=1.2 1'),yur(2,TG,-4,7,4.6,'14,2','ara=1.3 1.3'),k(3,'Genç Plinius',TG,'0 1.6 0'),...ZY(4,6)],gece:[2,2],
  e:[[0,4,'volkan',[[0,-9.5,0]],.9],[0,1,'evRoma',[[-7,-1.6,20],[-3,-2.6,0],[3.4,-2.6,0],[7,-1.6,-20]],1.4],[2,2,'yikik2',[[-7,-1.6,20],[-3,-2.6,0],[3.4,-2.6,0],[7,-1.6,-20]],1],[3,3,'sofra',[[0,3.2,0]],.5],[4,4,'duvarRoma',[[-5,-1,10],[0,-2,0],[5,-1,-10]],1]],dumn:[[1,0,-9,8,1,1.2],[1,.8,-9,9,1,1.4],[2,-1,-7,7,1,1.5],[2,1.4,-7,6,1,1.3]],ses:[[1,.1,'top',1],[2,.2,'top',.8]],zt:{0:'79 yılı',1:'79, öğle vakti',2:'79, ertesi sabah',3:'79 – 106',4:'1748’den bugüne'},
- y:[['Yanardağın eteğinde mutlu kent','Pompeii’de on binden fazla insan yaşar. Fırınlar, tiyatrolar, hamamlar doludur. Kimse Vezüv’ün bir yanardağ olduğunu bilmez.','o',[0,1]],
+ y:[['Yanardağın eteğinde mutlu kent','Pompeii’de on binden fazla insan yaşar. Fırınlar, tiyatrolar, hamamlar doludur. Dağ o kadar uzun süredir sessizdir ki çoğu kişi tehlikenin farkında değildir.','o',[0,1]],
   ['Göğe yükselen çam ağacı','Öğleyin dağ patlar. Kül bulutu otuz kilometreye çıkar, gökten taş yağar. Kentlilerin çoğu kaçar, kimileri evinde bekler.','k',[0,1]],
   ['Kızgın bulut','Sabaha karşı yamaçlardan kızgın gaz ve kül iner. Kalanlar birkaç dakikada ölür, kent metrelerce külün altında kalır.','k',[0,1]],
   ['Mektupla anlatan tanık','On yedi yaşındaki Plinius körfezin karşısından izler, yıllar sonra tarihçi Tacitus’a yazar. Amcası kurtarmaya giderken ölmüştür.','o',[0,1.6]],
@@ -41,7 +41,7 @@ F('Vikingler',{z:'kuru',deniz:DZ,b:[g(0,AK,'-3 3.6 180','8,8'),yur(1,PI,-6,0,3.4
 F('Şarlman',{z:'tas',b:[k(0,'Şarlman',KR2,'0 1.6 0','1','olcek=1.65'),yur(0,SV,-7,1,4.4,'16,4'),k(1,'Papa III. Leo','papaz','-1.2 1.6 60'),k(1,'Şarlman',KR2,'1.2 1.8 300','1','olcek=1.6'),g(1,AS,'0 4.8 180','14,14','ara=1.1 1'),k(2,'Alcuin','ruhban','-2 1.8 40'),g(2,COC,'1.6 4.2 190','8,8','ara=1.1 1;olcek=1.05'),g(3,AS,'0 4.4 180','3,3','ara=3 1;olcek=1.5')],
  e:[[0,0,'hisarTas',[[0,-4,0]],1],[1,1,'kiliseBizans',[[0,-4.4,0]],1.3],[2,2,'kitap',[[0,2.6,0]],.45],[2,2,'evMansart',[],1],[2,2,'kiliseBizans',[[0,-4.4,0]],1],[3,3,'taht',[[-3.4,0,0],[0,-.4,0],[3.4,0,0]],1]].filter(q=>q[3].length),zt:{0:'768–800',1:'25 Aralık 800',2:'800 dolayı',3:'843'},
  y:[['At sırtında kırk yıl','Frank kralı elliden çok sefer yapar. Saksonları zorla Hristiyan eder, ülkesi bugünkü Fransa, Almanya ve İtalya’nın çoğunu kaplar.','o',[0,1.8]],
-  ['Noel günü bir taç','Papa onu Roma’da imparator ilan eder. Batı, dört yüz yıla yakın aradan sonra yeniden bir imparatora kavuşur. Bizans buna kızar.','o',[0,1.6]],
+  ['Noel günü bir taç','Papa onu Roma’da imparator ilan eder. Batı, üç yüz yılı aşkın aradan sonra yeniden bir imparatora kavuşur. Bizans buna kızar.','o',[0,1.6]],
   ['Okuma öğrenen imparator','Okullar açar, kitap çoğaltır. Kendisi yazmayı ileri yaşta öğrenmeye çalışır. Harun Reşid ona bir fil armağan eder.','g',[0,1.6]],
   ['Üçe bölünen ülke','Torunları Verdun’da ülkeyi paylaşır. Batı parçası Fransa’nın, doğu parçası Almanya’nın başlangıcı olur.','o',[0,1.4]]]});
 F('Barut, pus',{z:'kuru',deniz:DZ,gece:[0,0],b:[k(0,'Simyacılar',CN,'-1.6 2.4 30','2,2','ara=1.3 1;olcek=1.35'),k(1,'Keşiş','ruhban:#c0762a','-1.6 2.2 40'),g(1,CN,'3 3.6 220','6,6'),k(2,'Kaptan',CN,'0 2 0'),g(3,'cinli','-4 4 90','8,4'),g(3,'mogollu','4 4 270','8,4')],
@@ -138,7 +138,7 @@ F('Büyük Petro',{z:'kuru',deniz:DZ,orman:SD,b:[k(0,'Çar Petro',AS,'0 2.2 0','
   ['Yükselen Rusya','İsveç’i yener, 1711’de Prut’ta Osmanlı’ya yenilir. 1721’de imparator unvanını alır.','o',[0,.4]]]});
 M.makasp=()=>birles([[B(.14,1.9,.06),'#9aa0a6',-.2,1.9,0,0,0,.2],[B(.14,1.9,.06),'#9aa0a6',.2,1.9,0,0,0,-.2],[new T3.TorusGeometry(.26,.07,6,12),'#3b3b42',-.42,.8,0],[new T3.TorusGeometry(.26,.07,6,12),'#3b3b42',.42,.8,0]]);
 F('Jenner',{b:[k(0,'Süt sağan kız','koylukadin','-1.4 2.2 40','1','olcek=1.35'),k(0,'Edward Jenner',PR,'1.6 2.2 320'),k(1,'Edward Jenner',PR,'-.9 2 60'),k(1,'James Phipps',COC,'.9 2.4 280','1','olcek=1.35'),k(1,'Babası',AK,'2.6 2.4 290','1','olcek=1.35'),k(2,'Lady Montagu','hatun:#8a6fb0','-1.4 2.2 40'),k(2,'Aşıcı kadın','carsafli','1.4 2.2 320','1','olcek=1.35'),...ZY(3)],
- e:[[0,0,'inek',[[0,1.2,80]],1.1],[0,1,'evTugla',EV,1.5],[2,2,'evCumba',EV,1.4],[3,3,'mikroskop',[[0,1.6,0]],1.2]],zt:{0:'1770’ler – 1796',1:'14 Mayıs 1796',2:'1717, İstanbul',3:'1980'},
+ e:[[0,0,'inek',[[0,1.2,80]],1.1],[0,1,'evTugla',EV,1.5],[2,2,'evCumba',EV,1.4],[3,3,'mikroskop',[[0,1.6,0]],1.2]],zt:{0:'1770’ler – 1796',1:'14 Mayıs 1796',2:'1717, Edirne',3:'1980'},
  y:[['Sütçü kızların sırrı','Hekim Jenner, ineklerden hafif bir hastalık kapan sütçülerin çiçeğe yakalanmadığını duyar.','o',[0,1.8]],
   ['Sekiz yaşındaki James','İnek çiçeğinden aldığı sıvıyı çocuğun koluna verir. Altı hafta sonra gerçek çiçek mikrobu verilir, James hastalanmaz. Bugün böyle bir deneye izin verilmez.','g',[0,1.8]],
   ['Yetmiş dokuz yıl önce Edirne’de','İngiliz elçisinin eşi Lady Montagu, Osmanlı’da yaşlı kadınların çiçeğe karşı aşılama yaptığını yazar, kendi oğlunu da aşılatır.','g',[0,1.8]],
@@ -176,7 +176,7 @@ F('Afyon Sav',{z:'kuru',deniz:DZ,savas:1,b:[k(0,'İngiliz tüccar',S,'1.6 2.4 32
   ['Eşitsiz antlaşma','Hong Kong İngiltere’ye bırakılır, limanlar açılır, tazminat ödenir. Ada ancak 1997’de Çin’e döner.','k',[0,.6]]]});
 F('İrlanda\'da',{muzik:'huzun',deniz:DZ,z:'cayir',b:[g(0,AK,'-3 3.4 140','6,3'),g(0,'koylukadin','3 3.4 220','4,2'),g(1,AK,'-1 3.6 170','6,3','ara=1.4 1.1'),k(1,'Ev sahibinin adamı',S,'4 2.6 260'),yur(2,AK,-6,2,3.6,'12,2','ara=1.5 1.3;yavas'),yur(2,'koylukadin',-7,1,5,'8,2','ara=1.5 1.3;yavas'),...ZY(3)],
  e:[[0,1,'evTugla',[[-7,-.4,15],[7,-.4,-15]],1.3],[0,0,'cuval',[[0,2.6,0]],.9],[1,1,'cuval',[[6,2,0],[6.8,2.6,0]],.9],[2,2,'iskelek',[[4,-2.4,0]],1.1],[2,2,'bavulg',[[3.2,3.2,20]],.6],[3,3,'yazit',[[0,0,0]],1.4]],ek:yuz('kalyona',2,0,4,-7,.9),gece:[1,1],zt:{0:'Eylül 1845',1:'1846–1849',2:'1847–1852',3:'Bugün'},
- y:[['Bir gecede çürüyen tarlalar','Yoksul halkın yarısı neredeyse yalnız patatesle beslenir. Bir mantar tarlaları karartır.','k',[0,1]],
+ y:[['Bir gecede çürüyen tarlalar','Yoksul halkın yarısı neredeyse yalnız patatesle beslenir. Mantara benzer bir mikrop tarlaları karartır.','k',[0,1]],
   ['Buğday ihraç edilirken açlık','İrlanda’dan İngiltere’ye tahıl ve et gitmeyi sürdürür. Kirasını ödeyemeyen aileler evlerinden atılır.','k',[0,1]],
   ['Tabut gemiler','Bir milyon kişi ölür, bir milyonu Amerika’ya kaçar. Sultan Abdülmecid’in para yardımı gönderdiği belgelidir, gemi yolladığı ise anlatılır.','k',[0,.2]],
   ['Hâlâ dolmayan boşluk','İrlanda’nın nüfusu bugün bile 1841’deki sayıya ulaşamamıştır. ABD’de otuz milyondan çok kişi İrlanda kökenlidir.','o',[0,1.2]]]});
@@ -190,7 +190,7 @@ F('Amerikan İç',{savas:1,b:[k(0,'Abraham Lincoln',S,'0 1.4 0','1','olcek=1.75'
 F('Bell ve tel',{z:'tas',b:[k(0,'Graham Bell',S,'-1.5 2.2 40'),g(0,COC,'2.6 3 250','5,5','ara=1.1 1;olcek=1.1'),k(1,'Graham Bell',S,'-3.4 2 80'),k(1,'Thomas Watson',E,'3.4 2 280'),g(2,'cagdaskadin:#3f4a6a','0 2.4 180','6,6','ara=1.1 1;olcek=1.15'),...ZY(3)],
  e:[[0,0,'tahtak',[[0,-1,0]],.9],[1,1,'telefonb',[[-2,2.6,0],[2.2,2.6,0]],1],[1,1,'duvarModern',[[0,1,90]],.01],[2,2,'duvarModern',[[0,-1,0]],1.1],[2,2,'telgraf',[[0,-4,0]],1],[3,3,'telefonb',[[0,2,0]],1.3],[3,3,'telgraf',[[0,-2,0]],1.1]],zt:{0:'1872–1875',1:'10 Mart 1876',2:'1878’den sonra',3:'Bugün'},
  y:[['Sesi görünür kılmak','Bell işitme engelli çocukların öğretmenidir, annesi ve eşi de duymaz. Sesi tele çevirmeyi düşünür.','g',[0,1.6]],
-  ['“Bay Watson, buraya gelin!”','Yandaki odadaki yardımcısı bu sözleri telden duyar. Aynı gün başvuran Elisha Gray’le patent için yıllarca tartışılır.','o',[0,1.8]],
+  ['“Bay Watson, buraya gelin!”','Yandaki odadaki yardımcısı bu sözleri telden duyar. 14 Şubat’ta aynı gün başvurdukları Elisha Gray’le patent için yıllarca tartışılır.','o',[0,1.8]],
   ['“Alo, santral?”','Kadın santral görevlileri hatları elle bağlar. Telefon kadınlara yeni bir iş alanı açar.','g',[0,1.4]],
   ['Cebe giren ses','Osmanlı başkentine 1881’de ilk hat çekilir, sonra II. Abdülhamid yasaklar. Bugün dünyadaki telefon sayısı insan sayısından fazladır.','o',[0,1.4]]]});
 F('Sinemanın',{z:'tas',gece:[0,1],b:[k(0,'Lumière kardeşler',S,'-2.4 3 60','2,2','ara=1.2 1;olcek=1.45'),g(0,S,'1 4.4 180','8,8'),g(1,S,'-1 4 180','8,8'),g(1,HT,'4.6 4 200','4,4'),k(2,'Georges Méliès',S,'-1.6 2 30'),g(2,'hatun:#b8452f','2 2.4 330','3,3','ara=1.2 1;olcek=1.25'),k(3,'Sigmund Weinberg',S,'-2.2 2.2 40'),g(3,'feslisivil','2 4 210','8,8')],

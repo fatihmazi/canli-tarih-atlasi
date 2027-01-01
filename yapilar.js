@@ -373,7 +373,8 @@ function cevir(d,H){if(!d||d._yapi)return d;d._yapi=1;
 const b0=Maket.Sahne.prototype.birlik;Maket.Sahne.prototype.birlik=function(b){const r=b0.call(this,b);boya(b.m,b.tip);return r};
 const ozel=(ad,y)=>{let H={};for(const[k,v]of OZ){const[a,yl]=k.split('~');if((ad.startsWith(a)||a.startsWith(ad))&&(!yl||yl==y)){(YAPI.esl=YAPI.esl||{})[k]=[...(YAPI.esl[k]||[]),ad];H={...H,...v}}}return H};
 const KAY={};for(const s of [...SAHNE,...SAHNE_]){const ad=nz(s.olay),t=TB[ad+(s.yil?'~'+s.yil:'')]||TB[ad]||(s.yil!=null&&s.lat!=null?[s.yil,s.lat,s.lon]:null),y=t?t[0]:s.yil;const H={...(t?bicem(...t):{}),...ozel(ad,y)};KAY[ad+'~'+y]=H;
- if(s.maketler){const D=ozel(ad,y);if(t&&t[0]>=622&&!('kerpic' in D))D.kerpic=KRP;s.maketler.forEach(m=>{const f=m.f;m.f=S=>cevir(f(S),D)})}
+ if(s.perdeler)s.perdeler.forEach(p=>cevir(p.d,H));
+ else if(s.maketler){const D=ozel(ad,y);if(t&&t[0]>=622&&!('kerpic' in D))D.kerpic=KRP;s.maketler.forEach(m=>{const f=m.f;m.f=S=>cevir(f(S),D)})}
  else if(s.birlik)cevir(s,H)}
 Object.assign(YAPI,{bicem,bol,KAY,cev});
 })();

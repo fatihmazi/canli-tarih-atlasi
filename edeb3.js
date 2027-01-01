@@ -66,7 +66,7 @@ F('Goethe',{z:'cayir',sabit:AV,orman:AG,gece:[2,2],b:[k(0,'Werther',A,'-1.8 2.6 
  y:[['Genç Werther’in Acıları','Nişanlı bir kızı seven Werther’in umutsuzluğunu mektuplarla anlatır. Gençler onun gibi mavi ceket, sarı yelek giyer.','k',[0,1.8]],
   ['Weimar’ın iki dostu','Goethe, Weimar’da bakan olur. Şair Schiller’le dostluğu Alman edebiyatının altın çağını yaratır.','o',[0,1.8]],
   ['Faust','Her şeyi bilmek isteyen Faust, şeytanla sözleşme yapar. Goethe bu oyunu gençliğinde başlar, ölümünden az önce bitirir.','k',[0,1.8]],
-  ['Doğu ile Batı','Yetmişine yaklaşırken Hâfız’ı okur, “ikiz kardeşim” diye seslenir. Doğu ile Batı artık birbirinden ayrılamaz der.','g',[0,1.6]],
+  ['Doğu ile Batı','Altmış beş yaşında Hâfız’ı okur, “ikiz kardeşim” diye seslenir. Doğu ile Batı artık birbirinden ayrılamaz der.','g',[0,1.6]],
   ['Dünya edebiyatı','“Dünya edebiyatı” sözünü yaygınlaştıran odur. Bugün Almanya’nın kültür merkezleri onun adını taşır.','o',[0,1.6]]]});
 F('Charles Dickens',{z:'tas',sabit:TU,gece:[1,1],b:[k(0,'Charles',COC,'-1.4 2.8 40','1','kisi;olcek=1.5'),g(0,COC,'2 3.4 270','8,4','ara=1.4 1.2;olcek=1;vurus'),k(1,'Scrooge',S,'-1.4 2.6 40'),k(1,'Hayalet','papaz','2 1.8 310','1','olcek=1.7'),k(2,'Oliver Twist',COC,'0 2.8 20','1','kisi;olcek=1.45'),g(2,COC,'-3.6 4 130','6,3','olcek=1;ara=1.1 1'),k(3,'Dickens',S,'0 1.6 0'),g(3,S,'-3.4 5 170','8,8'),g(3,'hatun','4 5 190','8,8'),...ZY(4)],
  e:[[0,0,'fabrika',[[0,-3.4,0]],1.1],[0,0,'fici',[[0,2.8,0],[.9,2.4,0]],1],[1,1,'kandil',[[0,2.4,0]],1.3],[1,1,'sandik',[[-3.4,2.4,20]],1],[2,2,'kazanu',[[2,1.8,0]],.9],[3,3,'samdan',[[1.4,1.8,0]],1.4],KT(4)],zt:{0:'1824',1:'19 Aralık 1843',2:'1837–1839',3:'1853–1870',4:'Bugün'},
@@ -83,7 +83,7 @@ F('Madam Bovary',{z:'tas',sabit:AV,b:[k(0,'Emma Bovary','hatun','0 2.4 20'),k(1,
   ['Gerçekçilik','Yazar duygusunu saklar, gördüğünü olduğu gibi anlatır. 11. sınıfta realizm akımının iki büyük adıdırlar.','o',[0,1.6]]]});
 F('Victor Hugo',{z:'kuru',deniz:DZ,orman:AG,gece:[1,1],b:[k(0,'Victor Hugo',S,'-1 2.6 170'),k(1,'Jean Valjean',V,'0 2.4 20','1','olcek=1.6'),g(1,'sako','3.6 3 280','4,2'),k(2,'Valjean',S,'-1.2 2.4 40'),k(2,'Cosette',COC,'.8 2.8 320','1','kisi;olcek=1.3'),k(3,'Gavroche',COC,'0 1.6 0','1','kisi;olcek=1.45'),g(3,V,'0 4.4 180','12,6'),g(4,S,'-5 4.6 90>1 4.6 90','24,8','ara=1.1 1.2;yavas'),...ZY(5)],
  e:[[0,0,'evMansart',[[6,0,-20]],1.6],[1,1,'somun',[[-1.8,2.6,0]],1.2],[2,2,'kova',[],1],[2,2,'kuyu',[[3,1.4,0]],1.2],[3,3,'kutuklu',[],1],[3,3,'fici',[[-3,1,0],[-2,.6,0],[2,.6,0],[3,1,0],[-2.4,1.8,40]],1.3],KT(5)].filter(q=>q[3].length),zt:{0:'1851–1870',1:'Sefiller',2:'Sefiller',3:'Haziran 1832',4:'5 Eylül 1870',5:'Bugün'},
- y:[['Denize bakan yazı odası','Hugo yapıtını çatı katında, ayakta, denize bakarak yazar. Her pazartesi adanın yoksul çocuklarına yemek verir.','o',[0,.8]],
+ y:[['Denize bakan yazı odası','Hugo yapıtını çatı katında, ayakta, denize bakarak yazar. Her hafta adanın yoksul çocuklarına yemek verir.','o',[0,.8]],
   ['Bir somun ekmek','Ablasının aç çocukları için ekmek çalan Valjean yıllarca kürek çeker. Gümüşlerini çaldığı piskopos onu bağışlar, yaşamı değişir.','k',[0,1.8]],
   ['Cosette','Ezilen küçük kızı kucaklar, kendi kızı gibi büyütür. Müfettiş Javert ise onu hiç bırakmaz.','g',[0,1.8]],
   ['Barikat','Paris’te gençler cumhuriyet için ayaklanır. Sokak çocuğu Gavroche şarkı söyleyerek mermi toplar.','k',[0,1.8]],

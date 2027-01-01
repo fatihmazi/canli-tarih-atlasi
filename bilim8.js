@@ -23,7 +23,7 @@ Object.assign(M,{
 FM('Euler ve',{z:'tas',sabit:AV,b:[[0,0,'hl:|avsoylu|8,4','-8 4.6 90>-1 4.6 90','ara=1.5 1.3'],[0,0,'hk:|hatun|6,3','3 4.8 90>8 4.8 90','ara=1.5 1.3'],[1,1,'eu:Leonhard Euler|peruklu|1','-3.6 3.4 40','olcek=1.5'],[2,2,'e2:|peruklu|1','-3.6 3.2 40','olcek=1.5'],[3,3,'e3:|peruklu|1','0 2 0','olcek=1.55'],[3,3,'og:|avsoylu|3,3','3.4 3.4 300','ara=1.4 1;olcek=1.1'],...ZY(4)],
  e:[[0,1,'yedik',[[0,0,0]],1.05],[2,2,'cizge',[[.6,0,0]],1.15],[3,3,'kitap',[[-2.6,1.6,10],[-3.4,2.4,40],[2.2,1,0]],.85],[4,4,'cizge',[[0,0,0]],1]],zt:{0:'1730’lar',1:'1735–1736',2:'1736',3:'1766–1783',4:'Bugün'},
  y:[['Pazar gezintisi','Königsberg’i nehir dörde böler, yedi köprü bağlar. Halk şunu sorar: Her köprüden yalnız bir kez geçerek gezilebilir mi?','g',[0,.4]],
-  ['Deneme yerine düşünmek','İsviçreli matematikçi Euler bütün yolları tek tek denemez. “Kıyıların büyüklüğü önemli değil, yalnızca bağlantılar önemli” der.','o',[0,.6]],
+  ['Deneme yerine düşünmek','İsviçreli matematikçi Euler bütün yolları tek tek denemez. Kıyıların büyüklüğünün değil, yalnızca bağlantıların önemli olduğunu görür.','o',[0,.6]],
   ['Dört nokta, yedi çizgi','Karalar nokta, köprüler çizgi olur. Bir noktaya girip çıkmak için çizgi sayısı çift olmalıdır. Burada hepsi tektir, öyleyse böyle bir yol yoktur.','g',[0,.4]],
   ['Görmeyen gözler','Yaşlılığında iki gözü de görmez olur. Hesapları aklından yapar, oğullarına yazdırır. Sekiz yüzden fazla çalışma bırakır.','o',[0,1.6]],
   ['Haritanın içindeki matematik','π, e ve f(x) gibi işaretleri yaygınlaştıran odur. Telefonundaki yol tarifi bugün onun açtığı çizge kuramıyla hesaplanır.','o',[0,.8]]]});
@@ -41,7 +41,7 @@ FM('Faraday',{z:'tas',sabit:AV,gece:[4,4],b:[[0,0,'fa:Michael Faraday|avsoylu|1'
  y:[['Ciltçi çırağı','Demircinin oğlu Faraday on üç yaşında işe girer. Ciltlediği ansiklopediden elektriği okur, şişelerle deney yapar.','o',[0,2]],
   ['Bir defterle gelen iş','Ünlü kimyacı Davy’nin derslerinde tuttuğu notları ciltleyip ona yollar. Davy onu yardımcısı yapar.','o',[0,1.8]],
   ['Demir halka','Halkanın bir yanındaki tele akım verir. Öbür yandaki telin ibresi bir an kıpırdar. Değişen mıknatıs, elektrik doğurmuştur.','g',[.4,1]],
-  ['İlk jeneratör','Mıknatısın arasında dönen bakır diskten sürekli akım alır. Bugünkü bütün santraller bu ilkeyle çalışır.','g',[0,1.4]],
+  ['İlk jeneratör','Mıknatısın arasında dönen bakır diskten sürekli akım alır. Bugünkü santrallerin çoğu bu ilkeyle çalışır.','g',[0,1.4]],
   ['Çocuklara Noel dersleri','Bir mumun yanışıyla bütün kimyayı anlatır. Derslerini çocuklar için yapar. Şövalyelik unvanını geri çevirir.','o',[0,1.6]],
   ['Evdeki her düğme','Elektrik motorunun da ilk örneğini o yapmıştır. Prizdeki elektrik onun halkasından gelir.','g',[0,1]]]});
 /* 1865 Maxwell */
@@ -101,12 +101,12 @@ FM('Orhan Pamuk',{z:'avlu',orman:AG,gece:[1,1],b:[[0,0,'or:Orhan Pamuk|cumerkek|
   ['Romandan müzeye','Romandaki eşyaları Çukurcuma’da gerçek bir müzede toplar. Masumiyet Müzesi 2014’te Avrupa’da Yılın Müzesi seçilir.','g',[0,1]]]});
 /* 2015 Aziz Sancar */
 FM('Aziz Sancar',{z:'avlu',orman:AG,gece:[1,1],b:[[0,0,'az:Aziz|kisi:cocuk|1','-.8 2.6 20','kisi;olcek=1.7'],[0,0,'ai:Ailesi|kasketkoylu|1','-2.6 1.6 30','olcek=1.45'],[0,0,'an:|koylukadin|1','1.2 1.6 340','olcek=1.4'],[1,1,'a1:Aziz Sancar|cumerkek|1','-3 2.8 50','olcek=1.5'],[2,2,'a2:|cumerkek|1','-3.4 2.8 50','olcek=1.5'],[3,3,'a3:Aziz Sancar|cumerkek|1','-1.6 2 30','olcek=1.5'],[3,3,'kr:|cumerkek|1','1.6 1.4 320','olcek=1.5'],[3,3,'da:|cumerkek|10,10','-4 5.4 170','ara=1.2 1'],[3,3,'d3:|cagdaskadin|10,10','4.4 5.4 190','ara=1.2 1'],[4,4,'a4:|cumerkek|1','0 2 0','olcek=1.5'],[4,4,'zy4:|cumerkek|6,6','-5 5 150','ara=1.3 1'],...ZY(5)],
- e:[[0,0,'evMardin',[[-5,-1.6,20],[0,-2.8,0],[5,-1.6,-20]],1.5],[1,1,'mikroskop',[[-.6,2,0]],1.3],[1,2,'dnak',[[2.2,.4,0]],1.1],[3,3,'merdnobel',[[0,-1.4,0]],1.1],[3,3,'nobelm',[[0,1.4,0]],.55],[4,4,'anitkabir',[[0,-3.4,0]],1.1],[4,4,'nobelm',[[1.6,1.8,0]],.7],[5,5,'dnak',[[0,1,0]],1.2]],zt:{0:'1946–1963',1:'1970’ler',2:'1983 – 2015',3:'10 Aralık 2015',4:'19 Mayıs 2016',5:'Bugün'},
+ e:[[0,0,'evMardin',[[-5,-1.6,20],[0,-2.8,0],[5,-1.6,-20]],1.5],[1,1,'mikroskop',[[-.6,2,0]],1.3],[1,2,'dnak',[[2.2,.4,0]],1.1],[3,3,'merdnobel',[[0,-1.4,0]],1.1],[3,3,'nobelm',[[0,1.4,0]],.55],[4,4,'anitkabir',[[0,-3.4,0]],1.1],[4,4,'nobelm',[[1.6,1.8,0]],.7],[5,5,'dnak',[[0,1,0]],1.2]],zt:{0:'1946–1969',1:'1970’ler',2:'1983 – 2015',3:'10 Aralık 2015',4:'19 Mayıs 2016',5:'Bugün'},
  y:[['Savur’da sekiz kardeş','Mardin Savur’da, okuma yazma bilmeyen ama çocuklarını okutan bir ailede doğar. İstanbul Tıp Fakültesi’ni birincilikle bitirir.','o',[0,1.4]],
   ['Laboratuvarda geçen geceler','Köy hekimliğinden sonra ABD’ye gider. Uzun süre laboratuvarda yatıp kalkar, ışığın onardığı DNA enzimini inceler.','o',[0,1.4]],
   ['DNA’nın tamircisi','Güneş ışını DNA’yı bozar. Hücre hasarlı parçayı makasla keser gibi çıkarır, yerine yenisini koyar. Sancar bu onarımı adım adım çözer.','g',[1,1.2]],
   ['Nobel Kimya Ödülü','Tomas Lindahl ve Paul Modrich ile paylaşır. Çalışmaları kanserin oluşumunu ve ilaçların etkisini anlamaya yardım eder.','g',[0,1]],
-  ['Madalya Anıtkabir’de','Ödülünü “Atatürk’ün ve Cumhuriyet’in eğitim devrimlerine borçluyum” diyerek Anıtkabir’e armağan eder.','o',[0,.6]],
+  ['Madalya Anıtkabir’de','“Atatürk ve Cumhuriyet’in bilimsel devrimlerine çok şey borçluyum” diyerek ödülünü Anıtkabir’e armağan eder.','o',[0,.6]],
   ['Çalışma sürüyor','Başlıca çalışmaları: fotoliyaz enzimi, nükleotit kesip onarma, biyolojik saat ve insan DNA’sının onarım haritası. Öğrenciler için Türk evi de kurmuştur.','g',[0,1.4]]]});
 /* 2024 Daron Acemoğlu */
 FM('Daron Acemo',{z:'avlu',orman:AG,b:[[0,0,'da:Daron Acemoğlu|cumerkek|1','0 2.4 0','olcek=1.5'],[0,0,'og:|cumerkek|8,8','0 5.2 180','ara=1.3 1'],[1,1,'n1:|cagdaskadin|8,8','-5 4 90','ara=1.2 1.1'],[1,1,'n2:|cumerkek|8,8','5 4 270','ara=1.2 1.1'],[2,2,'d2:|cumerkek|3,3','0 2.2 0','ara=1.8 1;olcek=1.4'],[3,3,'d3:|cumerkek|3,3','-1.6 2 20','ara=1.3 1;olcek=1.35'],[3,3,'kr:|cumerkek|1','2.2 1.4 320','olcek=1.5'],[3,3,'dl:|cumerkek|10,10','-4 5.4 170','ara=1.2 1'],[3,3,'d4:|cagdaskadin|10,10','4.4 5.4 190','ara=1.2 1'],...ZY(4)],

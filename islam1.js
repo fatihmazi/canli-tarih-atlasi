@@ -99,18 +99,18 @@ FM("Habeşistan'a hicret",{z:'kuru',deniz:(x,z)=>3.2-Math.abs(z+1+Math.sin(x*.3)
 /* Boykot */
 FM('Boykot yılları',{z:'kuru',tepe:[[-7,-7,5,5],[7,-7,5,5],[-13,4,4,4],[13,4,4,4]],gece:[2,2],
  b:[[0,0,'kur:Kureyş ileri gelenleri|arapli|12,6','0 4 180','ara=1.3 1.3'],[1,1,`has:Haşimoğulları|${AR}|24,8`,'0 9 180>0 1 180','ara=1.2 1.3'],[1,1,'kap:|arapli|8,8','0 7.6 0','ara=1.3 1'],[2,2,`ac:|${AR}|12,6`,'-2 1.6 160','ara=1.3 1.2'],[2,2,'coc:|kisi:cocuk|4,4','2 2.4 200','ara=1.2 1;kisi'],[2,2,'dev:Gizlice gelen yiyecek|deve|1','1 12 180>1 5 180','olcek=1'],[3,3,`iyi:|${AR}|5,5`,'-1 4 180','ara=1.5 1;olcek=1.25'],[4,4,`kur2:|${AR}|24,8`,'0 0 0>0 7 0','ara=1.2 1.3']],
- e:[[0,0,'kabe',[[0,-3,0]],1.3],[0,0,'sahife',[[3.4,1,-20]],1],[3,3,'kabe',[[0,-3,0]],1.3],[3,3,'sahife',[[3.4,1,-20]],1],[1,2,'cadirKara',[[-4,-2,20],[0,-3,0],[4,-2,-20]],1.2],[4,4,'cadirKara',[[-4,-2,20],[0,-3,0],[4,-2,-20]],1.2]],zt:{3:'619',4:'619'},
+ e:[[0,0,'kabe',[[0,-3,0]],1.3],[0,0,'sahife',[[3.4,1,-20]],1],[3,3,'kabe',[[0,-3,0]],1.3],[3,3,'sahife',[[3.4,1,-20]],1],[1,2,'cadirKara',[[-4,-2,20],[0,-3,0],[4,-2,-20]],1.2],[4,4,'cadirKara',[[-4,-2,20],[0,-3,0],[4,-2,-20]],1.2]],zt:{3:'620',4:'620'},
  y:[['Duvara asılan karar','Mekkeliler bütün Haşimoğulları’nı cezalandırır: Onlarla alışveriş, konuşma ve evlilik yasaktır. Karar yazılıp Kâbe’ye asılır.','o',[0,1]],
   ['Vadide sıkışan aile','Müslüman olmayan akrabalar da Hz. Muhammed’i yalnız bırakmaz. Hep birlikte Ebu Talib’in vadisine çekilirler.','o',[0,2]],
   ['Ağaç yaprağı yenilen günler','Yiyecek tükenir, çocukların ağlaması geceleri Mekke’den duyulur. Vicdanlı birkaç kişi gizlice yiyecek yüklü deve salar.','o',[0,3]],
-  ['Kurtların yediği yazı','Beş Mekkeli bu haksızlığa karşı çıkar. Rivayete göre asılı yazıyı kurtlar yemiş, yalnız Allah’ın adı kalmıştır.','o',[1,1]],
+  ['Kurtların yediği yazı','Beş Mekkeli bu haksızlığa karşı çıkar. Rivayete göre asılı yazıyı ağaç kurtları yemiş, yalnız Allah’ın adı kalmıştır.','o',[1,1]],
   ['Üç yıl sonra','Boykot biter, sonuç vermemiştir. Ama yorgunluk ağırdır: Hz. Hatice ve Ebu Talib kısa süre sonra ölecektir.','o',[0,2]]]});
 
 /* Taif */
 FM('Hüzün Yılı',{z:'kuru',tepe:[[-12,-9,6,5],[12,-9,6,5],[0,-15,6,5]],orman:[[9,3,3,9,'agac',.9],[-9,4,3,7,'hurmaa',.9]],gece:[0,0],
  b:[[0,0,`yas:|${AR}|12,6`,'0 5 180','ara=1.4 1.3'],[1,1,`tai:Taif önderleri|arapli|3,3`,'1 1 0','ara=1.5 1;olcek=1.35'],[2,2,`tas:|arapli|24,12`,'-3 3 90','ara=1.2 1.2;vurus'],[3,3,'add:Addas|neo:#8a5a3a|1','-2 3.4 120','olcek=1.55'],[4,4,`don:|${AR}|8,4`,'-10 4 90>2 5 90','ara=1.3 1.3']],
  e:[[1,2,'evArap',[[-5,-4,20],[-1.6,-5,0],[1.8,-5,0],[5,-4,-20]],1.5],[3,3,'filiz',[[2,1,0],[4,0,0],[3,2.6,0],[5,2,0]],1.6],[4,4,'kabe',[[3,-4,0]],1.1]],ses:[[2,.3,'nara',.8]],
- y:[['İki büyük kayıp','620’de önce koruyucusu Ebu Talib, birkaç gün sonra eşi Hz. Hatice ölür. Bu yıla Hüzün Yılı denir. Artık onu Mekke’de koruyacak kimse yoktur.','o',[0,2]],
+ y:[['İki büyük kayıp','620’de eşi Hz. Hatice ile koruyucusu Ebu Talib kısa arayla ölür. Hangisinin önce öldüğü kaynaklara göre değişir. Bu yıla Hüzün Yılı denir. Artık onu Mekke’de koruyacak kimse yoktur.','o',[0,2]],
   ['Yeni bir kapı: Taif','Hz. Muhammed, Zeyd b. Hârise ile yaklaşık yüz kilometre uzaktaki Taif’e gider. On gün kadar önderlerle konuşur, kimse dinlemez.','o',[0,0]],
   ['Taşlanan yolcu','Halkı kışkırtırlar, yol boyunca taş atılır. Ayakları kan içinde kalır. Zeyd bedenini siper eder.','o',[0,2]],
   ['Bir salkım üzüm','Bir bağa sığınırlar. Hristiyan köle Addas üzüm getirir, konuşmasından etkilenir. Taifliler için beddua istenince “Onlar bilmiyorlar” der, iyiliklerini diler.','o',[1,2]],

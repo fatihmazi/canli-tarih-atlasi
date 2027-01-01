@@ -68,7 +68,7 @@ FM('Tutulma savaşı',{savas:1,z:'bozkir',nehir:{yol:[[-18,-9],[-6,-10.6],[6,-9.
  y:[['Beş yıllık savaş','Batıda Lidyalılar, doğuda Medler Anadolu’ya hükmetmek ister. Kızılırmak yöresinde yıllarca savaşırlar, kimse üstün gelemez.','g',[0,2]],
   ['Altıncı yılın çarpışması','Ordular bir kez daha karşı karşıyadır. Herodotos’a göre savaşın tam ortasında kimsenin beklemediği bir şey olur.','o',[0,2.6]],
   ['Gündüz gece olur','Ay, Güneş’in önüne geçer. Yıldızlar görünür, kuşlar susar. Askerler bunu tanrıların uyarısı sayıp silahlarını indirir.','k',[0,1]],
-  ['Gökyüzünün yaptırdığı barış','İki kral barışır, Kızılırmak sınır olur. Lidya prensesi Med prensiyle evlenir. Andı pekiştirmek için kollarını çizip kanlarını karıştırırlar.','o',[0,3]],
+  ['Gökyüzünün yaptırdığı barış','İki kral barışır, Kızılırmak sınır olur. Lidya prensesi Med prensiyle evlenir. Andı pekiştirmek için iki taraf kollarını hafifçe çizer.','o',[0,3]],
   ['Günü belli olan en eski savaş','Gök bilimciler tutulmayı geriye doğru hesaplar: 28 Mayıs MÖ 585. Thales’in bunu önceden bildirdiği de anlatılır, ama bu tartışmalıdır.','o',[0,2.6]]],
  ek(s,S,{ekle,t}){ekle('tutul',[[0,-9,0]],1.7,(i,T,y,k)=>[7.6,0,k*sm(t[2]-.2,t[2]+1.4,T)*(1-sm(t[3]-1,t[3],T))]);ekle('gunes',[[7,-10,0]],2,(i,T,y,k,r)=>{const q=sm(t[1],t[2]+1,T);if(r)r[0]=lerp(7,0,q);return[8.6,0,k*(1-sm(t[2],t[2]+.8,T))]})}});
 
@@ -86,7 +86,7 @@ FM('Karun kadar',{z:'cayir',nehir:{yol:[[-18,9],[-8,11],[3,10],[18,12]],en:2.4},
 FM("Atina'da demokrasi",{z:'kuru',tepe:[[0,-12,6,4.4]],orman:[[-13,3,3,6,'agac',1],[13,3,3,6,'agac',1]],sabit:[['tapinak',[[0,-11.6,0]],1.1],['evYunan',[[-8,-5,20],[-10,-1.6,40],[8,-5,-20],[10,-1.6,-40]],1.2]],
  b:[[0,0,'tir:|hoplit:#5b4a6a|12,6','0 1 0','ara=1.2 1.2'],[0,0,'hal:Halk|togali|40,10','0 13 180>0 5 180','ara=1.15 1.3'],[1,1,'kon:Kleisthenes|togali:#c98a2b|1','0 .6 0','olcek=1.7'],[1,1,'mec:|togali|60,15','0 6.4 180','ara=1.1 1.2'],[2,2,'kur:|togali|10,5','-3 7 160>-1.4 4.4 170','ara=1.2 1.2'],[2,2,'ku2:|togali:#a8875a|10,5','4 7 190>3 4.6 190','ara=1.2 1.2'],[3,3,'oy:|togali|20,4','-10 5 90>-1 4 100','ara=1.2 1.4'],[3,3,'sur:Sürülen|togali:#8a4a3a|1','3 2 90>12 6 90','olcek=1.5'],[4,4,'kad:|hatun|8,4','-5 4 60','ara=1.3 1.3'],[4,4,'kol:|neo:#8a7a66|10,5','5 4 300','ara=1.3 1.3'],[4,4,'yur:|togali|14,7','0 -1 0','ara=1.1 1.2'],[5,5,'bug:|cumerkek|12,6','-3 6 170>-2 4 170','ara=1.2 1.2'],[5,5,'bu2:|cagdaskadin|12,6','4 6 190>3 4 190','ara=1.2 1.2']],
  e:[[1,1,'pniks',[[0,-.2,0]],1.1],[2,2,'kleros',[[0,1,0]],1.15],[3,3,'canakk',[[0,.6,0]],1.2,'d'],[3,3,'kupa2',[[-2.6,1.4],[2.6,1.4]],1.3],[5,5,'meclisYeni',[[0,-3,0]],1]],ses:[[0,.3,'nara',1],[1,.5,'nara',.6],[2,.5,'yikim',.3],[5,.5,'nara',.4]],zt:{5:'Bugün'},
- y:[['Tiran kovulur','Atina’yı tek başına yöneten tiranlara karşı halk ayaklanır. MÖ 508’de Kleisthenes, yurttaşlara yönetimde söz veren yeni bir düzen kurar.','o',[0,3]],
+ y:[['Tiran kovulur','Atina’yı tek başına yöneten tiran Hippias, MÖ 510’da Sparta’nın yardımıyla kovulur. MÖ 508’de Kleisthenes, yurttaşlara yönetimde söz veren yeni bir düzen kurar.','o',[0,3]],
   ['Herkesin söz hakkı','Yurttaşlar Pniks tepesinde toplanır. Savaşa, barışa, vergiye el kaldırarak karar verirler. Önemli oylamalarda altı bin kişi gerekir.','o',[0,3]],
   ['Yöneticiyi kura seçer','Beş yüz kişilik meclis ve yargıçlar taş bir kura düzeneğiyle belirlenir. Böylece zengin olan değil, şansı çıkan herkes görev alır.','o',[0,2.6]],
   ['Çömlek parçasıyla sürgün','Fazla güçlenen biri halk oyuyla on yıl sürülebilir. Adı kırık çömlek parçasına, ostrakona yazılır. “Ostrakismos” sözü buradan gelir.','o',[0,2]],
@@ -134,7 +134,7 @@ FM('Buda ve Budizm',{z:'cayir',nehir:{yol:[[-18,-9],[-6,-10],[6,-9],[18,-11]],en
   ['Bodhi ağacının altında','Bir incir ağacının altında uzun uzun düşünür. Geleneğe göre sabaha karşı gerçeği kavrar. Artık ona Buda, “uyanmış kişi” denir.','o',[0,1.6]],
   ['Dört gerçek','İlk dersini bir ceylan parkında verir: acı vardır, nedeni doymayan isteklerdir, sona erebilir. Bunun yolu doğru düşünmek, konuşmak ve davranmaktır.','o',[0,3]],
   ['Bir kralın pişmanlığı','İmparator Aşoka kanlı bir savaştan sonra bu öğretiyi benimser. Elçiler yollar, binlerce anıt yaptırır. Budizm Asya’ya yayılır.','k',[0,2]],
-  ['Bugün','Dünyada yaklaşık yarım milyar insan bu yolu izler. Eski Türkler, özellikle Uygurlar da Budizmi benimsemiş, kutsal metinlerini Türkçeye çevirmiştir.','o',[0,3]]]});
+  ['Bugün','Dünyada üç yüz milyondan çok insan kendini Budist sayar. Eski Türkler, özellikle Uygurlar da Budizmi benimsemiş, kutsal metinlerini Türkçeye çevirmiştir.','o',[0,3]]]});
 
 /* Konfüçyüs */
 FM('Konfüçyüs ve',{z:'cayir',nehir:{yol:[[18,-7],[9,-9],[0,-10.4],[-9,-9.6],[-18,-12]],en:2.6},tepe:[[-13,-9,5,4],[13,9,4,2.4]],orman:[[-12,5,3.4,8,'agac',1.2],[12.6,2,3,6,'agac',1.2]],gece:[3,3],sabit:[['evCin',[[-7,-5,20],[7,-5.4,-20],[9.6,-2,-40]],1.3]],mes:[3,3,[[-4,1],[4,1]]],

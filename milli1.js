@@ -33,7 +33,7 @@ F('Üçlü İttifak',{z:'tas',orman:AG,b:[k(0,'Almanya','sivrikask:#3d4a5c','-2.
   ['Barut fıçısı','Balkanlar “Avrupa’nın barut fıçısı” diye anılır. Küçük bir kıvılcım bütün bu anlaşmaları savaşa çevirecektir.','k',[0,1.8]]]});
 AN('Reval',{z:'kuru',deniz:DZ,b:[k(0,'VII. Edward',S,'-1.5 2.6 40','1','olcek=1.55'),k(0,'II. Nikola','kasketli:#5a6b4a','1.5 2.6 320'),k(1,'Hardinge',S,'-1.5 2.6 40'),k(1,'İzvolski',S,'1.5 2.6 320'),g(2,S,'4 4 220','4,4'),k(3,'Enver Bey',SB,'-1.4 2.2 30'),k(3,'Niyazi Bey',SB,'1.4 2.2 330'),g(3,SB,'0 5 180','10,10')],
  e:[[1,1,'sofra',[[0,3.4,0]],.6],[1,1,'kure',[[0,1,0]],1],[3,3,'evBalkan',[[-6,-.6,20],[6,-.6,-20]],1.4]],ek:yuz('zirhli',0,-5,2,-7),zt:{0:'9 Haziran 1908',1:'10 Haziran 1908',2:'Haziran 1908',3:'Haziran – Temmuz 1908'},
- y:[['Denizde buluşma','Dayı yeğen olan iki hükümdar yatlarında ağırlanır. Dışarıdan bir aile ziyareti gibi görünür.','o',[0,1.4]],
+ y:[['Denizde buluşma','Enişte yeğen olan iki hükümdar yatlarında ağırlanır. Dışarıdan bir aile ziyareti gibi görünür.','o',[0,1.4]],
   ['Makedonya konuşulur','Yanlarındaki diplomatlar Osmanlı Makedonya’sında yapılacak ıslahatı görüşür. İngiltere artık Rusya’nın yanındadır.','o',[0,1.8]],
   ['Reval Görüşmesi','Osmanlı’nın korunması siyaseti sona erer.','k',[0,2]],
   ['“Vatan elden gidiyor”','Haber Selanik’teki subaylara ulaşır. Beklemenin sonu bölünmedir diye düşünürler, harekete geçme kararı alırlar.','o',[0,1.8]]]});
@@ -61,7 +61,7 @@ F('31 Mart',{z:'avlu',orman:AG,b:[g(0,ER,'-3 4 160','12,6','ara=1.2 1.1'),g(0,'a
  y:[['Gece ayaklanan avcı taburları','Askerler subaylarını hapsedip Ayasofya Meydanı’na yürür, “Şeriat isteriz” der. Milletvekilleri ve subaylar öldürülür. Rumi takvimde gün 31 Mart’tır.','k',[0,1.8]],
   ['Hareket Ordusu','Selanik’ten trenle gelen orduya adını Mustafa Kemal verir. Taşkışla’da çatışılır, ayaklanma bir günde bastırılır.','o',[0,1.8]],
   ['Tahttan indiriliş','Meclis, II. Abdülhamid’in tahttan indirilmesine karar verir. Ayaklanmadaki payı bugün de tartışılır. Selanik’e sürülür.','k',[0,1.8]],
-  ['Meclisin padişahı','Altmış beş yaşındaki V. Mehmed Reşad’ın yetkileri azdır. Asıl güç meclise ve İttihat ve Terakki’ye geçer.','o',[0,1.6]]]});
+  ['Meclisin padişahı','Altmış dört yaşındaki V. Mehmed Reşad’ın yetkileri azdır. Asıl güç meclise ve İttihat ve Terakki’ye geçer.','o',[0,1.6]]]});
 AN('Uşi',{b:[yur(0,'kolonyal','-6 4 90>1 4 90','18,3'),g(0,'bedevi','6 3 270','8,4'),k(1,'Osmanlı kurulu',FS,'-2 2.4 40','2,2','ara=1.3 1;olcek=1.45'),k(1,'İtalyan kurulu',S,'2 2.4 320','2,2','ara=1.3 1;olcek=1.45'),g(2,S,'4 4 220','4,4'),k(3,'Enver Bey',SB,'-1.4 2.4 40'),k(3,'Şeyh Ahmed Senusi','bedevi','1.6 2.4 320','1','olcek=1.5')],
  e:[[0,0,'hurmaa',[[-5,-1,0],[5,-1,0]],1.3],[1,1,'sofra',[[0,3.2,0]],.7],[1,1,'konak',[[0,-3.4,0]],1.3],[3,3,'cadirDeri',[[0,-2,0],[5,-1,-20],[-5,-1,20]],1.3]],zt:{0:'1911–1912',1:'Ağustos – Ekim 1912',2:'18 Ekim 1912',3:'1912’den sonra'},
  y:[['Bitmeyen savaş','İtalya kıyıları alır ama Trablusgarp’ın içlerine giremez. Osmanlı’yı zorlamak için Rodos ve On İki Ada’yı işgal eder.','k',[0,2]],
@@ -189,19 +189,19 @@ TEL('Amasya Gen',{orman:SD,b:[k(0,MK,SB,'0 1.8 0'),k(0,'Rauf Bey',FS,'-2 2.2 30'
  y:[['Yeşilırmak kıyısındaki konak','Mustafa Kemal arkadaşlarını Amasya’da bekler. Kâzım Karabekir ve Cemal paşalara da telgrafla onaylatır.','o',[0,1.8]],
   ['Gece yazılan satırlar','Yaveri Cevat Abbas’a yazdırır. Belge gizlice bütün komutanlara gönderilir.','o',[0,1.8]],
   ['Amasya Genelgesi','Kurtuluş Savaşı’nın programıdır.','o',[0,2]],
-  ['Caminin içinden destek','Vaiz Abdurrahman Kâmil Efendi halkı millî birliğe çağırır. Her ilden üç temsilci Sivas’a yola çıkacaktır.','g',[0,1.6]]]});
+  ['Caminin içinden destek','Vaiz Abdurrahman Kâmil Efendi halkı millî birliğe çağırır. Her sancaktan üç temsilci Sivas’a yola çıkacaktır.','g',[0,1.6]]]});
 AN('Versay',{z:'tas',b:[k(0,'Clemenceau',S,'-1.4 2 30'),k(0,'Alman temsilciler',S,'2 2.8 320','2,2','ara=1.3 1;olcek=1.4'),g(0,AD,'-4 4 120','6,3'),g(1,E,'0 4.4 180','14,7'),g(2,S,'4 4 220','4,4'),k(3,'Hitler',E,'0 1.4 0','1','olcek=1.4'),g(3,'kasketli:#8a6a3a','0 4.8 180','18,9','ara=1.1 1')],
  e:[[0,0,'duvarBarok',[[-4,-3.6,10],[4,-3.6,-10]],1.2],[1,1,'sandik',[[-2,2,0],[0,1.6,0],[2,2,0]],.9],[3,3,'kursus',[[0,-.6,0]],1]],zt:{0:'28 Haziran 1919',1:'1921–1923',2:'28 Haziran 1919',3:'1923–1933'},
  y:[['Aynalar Salonu’nda','Alman temsilciler sanık gibi içeri alınır. Koşullarda tek bir sözcük değiştirmelerine izin verilmez.','k',[0,1.8]],
   ['El arabasıyla para','Tazminat ekonomiyi çökertir. 1923’te bir ekmek milyarlarca mark olur.','k',[0,1.8]],
   ['Versay Antlaşması','Almanya topraklarının bir bölümünü ve bütün sömürgelerini yitirir.','k',[0,2]],
-  ['Yeni savaşın tohumu','Mareşal Foch “Bu bir barış değil, yirmi yıllık ateşkestir” der. Hitler bu öfkeyi kullanarak yükselir.','k',[0,1.6]]]});
+  ['Yeni savaşın tohumu','Mareşal Foch’un “Bu bir barış değil, yirmi yıllık ateşkestir” dediği anlatılır. Hitler bu öfkeyi kullanarak yükselir.','k',[0,1.6]]]});
 TEL('Erzurum Kong',{b:[k(0,MK,SB,'-1.5 2.4 40'),k(0,'Kâzım Karabekir',SB,'1.5 2.4 320'),g(0,ER,'0 5 180','10,10'),k(1,MK,KS,'0 1.2 0'),g(1,TS,'-3 4.6 165','12,6'),g(1,'alim','3.6 4.6 195','8,4'),g(2,KS,'-4 4 140','5,5'),k(3,MK,KS,'0 1.8 0'),k(3,'Temsil Heyeti',KS,'0 3.8 180','8,8','ara=1.3 1;olcek=1.15')],
  e:[[0,0,'hisarTas',[[0,-3.6,0]],1],[1,1,'kongre',[[0,-3.4,0]],1],[1,1,'kursus',[[0,-.6,0]],.8],[3,3,'kongre',[[0,-3.4,0]],1]],zt:{0:'8–9 Temmuz 1919',1:'23 Temmuz 1919',2:'7 Ağustos 1919',3:'Ağustos 1919'},
- y:[['“Emrinizdeyim Paşam”','İstanbul görevine son verince Mustafa Kemal askerlikten ayrılır. Tutuklama emri alan Kâzım Karabekir ise ona esas duruşta selam verir.','o',[0,1.8]],
+ y:[['“Emrinizdeyim Paşam”','İstanbul görevine son verince Mustafa Kemal askerlikten ayrılır. Kâzım Karabekir ise ona esas duruşta selam verir, ay sonunda gelen tutuklama emrine de uymaz.','o',[0,1.8]],
   ['Okul salonunda','Doğu illerinden gelen çiftçi, hoca, tüccar temsilciler sıralara oturur. Mustafa Kemal ödünç sivil giysiyle başkan seçilir.','o',[0,1.6]],
   ['Erzurum Kongresi','Bölgesel toplanır ama bütün yurt için karar alır.','o',[0,2]],
-  ['Temsil Heyeti','Dokuz kişilik kurul, yeni bir hükûmet gibi çalışmaya başlar. Mustafa Kemal o günlerde Mazhar Müfit’e geleceğin devletinin cumhuriyet olacağını yazdırır.','g',[0,1.6]]]});
+  ['Temsil Heyeti','Dokuz kişilik kurul, yeni bir hükûmet gibi çalışmaya başlar. Mustafa Kemal, temmuz başında bir gece Mazhar Müfit’e geleceğin devletinin cumhuriyet olacağını yazdırmıştır.','g',[0,1.6]]]});
 F('Balıkesir ve Al',{z:'cayir',orman:AG,tepe:TP,b:[k(0,'Hacim Muhittin Bey',FS,'0 1.4 0'),g(0,TS,'0 4.6 180','14,7','ara=1.2 1'),yur(1,KV,'-7 4 90>1 4 90','16,4'),k(1,'Demirci Mehmet Efe','zeybek','3.4 2.6 300'),g(1,'zeybek','6 3.6 280','6,3'),g(2,TS,'-3 4 150','8,4'),g(2,KC,'4 4 210','6,3'),k(3,'Yörük Ali Efe','zeybek','-1.5 2.2 30'),k(3,'Çerkez Ethem',KV,'1.5 2.2 330'),g(3,KV,'0 5 180','10,10')],
  e:[[0,0,'kongre',[[0,-3.4,0]],1],[2,2,'cuval',[[0,1.8,0],[1.4,2,0]],1],[2,2,'sandik',[[-1.6,2,0]],.9],[3,3,'evEge',[[-6,-2,20],[6,-2,-20]],1.4]],zt:{0:'26 Temmuz 1919',1:'1919',2:'1919',3:'1919–1920'},
  y:[['Balıkesir toplanıyor','Yunan ordusu ilerlerken Batı Anadolu’nun ileri gelenleri bir araya gelir: Seferberlik ilan edilecek, cephe kurulacaktır.','o',[0,1.6]],
@@ -218,12 +218,12 @@ AN('Amasya Gör',{b:[k(0,'Ali Rıza Paşa',FP,'0 1.8 0'),g(0,FS,'0 5 180','8,8')
  e:[[0,0,'kapiSaray',[[0,-3.6,0]],1],[1,1,'evCumba',[[-6,-2,20],[0,-3.4,0],[6,-2,-20]],1.5],[1,1,'sofra',[[0,3.4,0]],.6],[3,3,'sandik',[[0,1.8,0]],1.1]],zt:{0:'2 Ekim 1919',1:'20–22 Ekim 1919',2:'22 Ekim 1919',3:'Aralık 1919'},
  y:[['Yeni hükûmet','Damat Ferit düşünce yerine gelen Ali Rıza Paşa, Anadolu ile uzlaşmak ister.','o',[0,1.8]],
   ['Bahriye Nazırı Amasya’da','Salih Paşa üç gün görüşür. İstanbul ilk kez Temsil Heyeti’yle resmen masaya oturur, böylece onu tanımış olur.','o',[0,1.8]],
-  ['Amasya Protokolleri','Beş protokol imzalanır, ikisi gizlidir.','o',[0,2]],
+  ['Amasya Protokolleri','Beş protokol hazırlanır. İkisi gizli tutulur ve imzalanmaz.','o',[0,2]],
   ['Yalnız seçim','Meclisin Anadolu’da toplanması kabul edilmez ama seçim yapılır. Mustafa Kemal yanlısı pek çok kişi milletvekili olur.','o',[0,1.8]]]});
 F('Temsil Heyeti',{z:'bozkir',orman:[],tepe:TP,b:[k(0,MK,KS,'0 2.4 0'),k(0,'Rauf Bey',KS,'-2 2.8 30'),g(0,KS,'3 3.4 250','4,2'),yur(1,'atliTimarli','-7 2 90>0 2 90','8,2','ara=2 2;olcek=1'),g(1,TS,'-2 5 180','12,12'),g(1,KC,'6 5 190','6,6'),k(2,MK,KS,'-1.6 2.4 40'),k(2,'Telgrafçı',FS,'1.6 2.6 300','1','olcek=1.35'),...ZY(3)],
  e:[[0,0,'otoac',[[3.4,1,-20]],1.1],[1,1,'hisarTas',[[0,-4,0]],1],[2,2,'telgrafm',[[0,3,0]],.9],[2,2,'bina1',[[0,-3.4,0]],1],[3,3,'bina1',[[0,-3.4,0]],1.1]],gece:[2,2],ses:[[1,.1,'davul',.8]],zt:{0:'18–27 Aralık 1919',1:'27 Aralık 1919',2:'1920',3:'Bugün'},
  y:[['Karlı bozkırda yol','Sivas’tan Ankara’ya üç otomobille dokuz günde gelinir. Ceplerinde neredeyse hiç para yoktur.','o',[0,1.8]],
-  ['Seğmenler karşılıyor','Dikmen sırtlarında binlerce kişi, atlı seğmenler davul zurnayla bekler. “Uğrunuza ölmeye geldik” derler.','g',[0,1.8]],
+  ['Seğmenler karşılıyor','Dikmen sırtlarında binlerce kişi, atlı seğmenler davul zurnayla bekler. “Millet yolunda kanımızı akıtmaya geldik” derler.','g',[0,1.8]],
   ['Ziraat Mektebi’nde','Küçük bir odada çalışır. Ankara hem cepheye yakın hem demir yoluna bağlıdır, ülkenin ortasındadır.','o',[0,1.8]],
   ['Başkente giden yol','Yirmi beş bin nüfuslu kasaba dört yıl sonra başkent olur. 27 Aralık her yıl Ankara’da kutlanır.','o',[0,1.4]]]});
 AN('Misak-ı',{z:'avlu',b:[g(0,FS,'0 4.6 180','18,9','ara=1.2 1'),k(0,'Rauf Bey',FS,'0 1.4 0'),k(1,MK,KS,'-1.5 2.4 40'),k(1,'Hasan Rıza Bey',FS,'1.5 2.6 320'),g(2,FS,'-4 4 140','6,6'),k(3,'',BR,'-4 3.4 90','12,4','ara=1.2 1.1;olcek=1'),g(3,FS,'3 3.6 270','6,3')],
@@ -240,7 +240,7 @@ F('Maraş, Urfa',{z:'kuru',savas:1,orman:AG,tepe:TP,b:[k(0,'Sütçü İmam',TS,'
   ['On bir ay açlık','Antep’e yetmiş bin mermi düşer. Halk acı çekirdekten ekmek yapar, altı binden fazla kişi ölür. Teslim olur ama yenilmez sayılır.','k',[0,1.8]],
   ['Gazi, Şanlı, Kahraman','Meclis Antep’e 1921’de “Gazi” unvanı verir. Maraş 1973’te “Kahraman”, Urfa 1984’te “Şanlı” olur.','g',[0,1.2]]]});
 F('İstanbul\'un resmen',{z:'avlu',orman:AG,deniz:DZ,muzik:'huzun',gece:[0,0],b:[yur(0,BR,'-7 4 90>1 4 90','16,4'),g(0,ER,'5 3 270','4,2'),yur(1,BR,'-7 4 90>0 4 90','20,4'),k(2,'Manastırlı Hamdi',FS,'1.4 2.6 300'),g(3,FS,'-3 3.6 90','8,4'),g(3,BR,'4 3.4 270','6,3')],
- e:[[0,0,'kisla',[[2,-1.8,0]],.9],[1,1,'kapiSaray',[[2,-1.6,0]],1],[2,2,'telgrafm',[[0,3,0]],1],[2,2,'telgraf',[[0,-1,0]],.9],[3,3,'iskelek',[[0,-2.4,0]],1.2]],ek(s,S_,h){yuz('zirhli',1,-6,-2,-7.4)(s,S_,h);yuz('buharli',3,0,8,-7)(s,S_,h)},ses:[[0,.4,'top',.3]],zt:{0:'16 Mart 1920, 05.45',1:'16 Mart 1920',2:'16 Mart 1920, 10.00',3:'Mart 1920 – 1921'},
+ e:[[0,0,'kisla',[[2,-1.8,0]],.9],[1,1,'kapiSaray',[[2,-1.6,0]],1],[2,2,'telgrafm',[[0,3,0]],1],[2,2,'telgraf',[[0,-1,0]],.9],[3,3,'iskelek',[[0,-2.4,0]],1.2]],ek(s,S_,h){yuz('zirhli',1,-6,-2,-7.4)(s,S_,h);yuz('buharli',3,0,8,-7)(s,S_,h)},ses:[[0,.4,'top',.3]],zt:{0:'16 Mart 1920, 05.45',1:'16 Mart 1920',2:'16 Mart 1920, 10.00',3:'1919 – 1921'},
  y:[['Uykuda basılan karakol','İngiliz askerleri Şehzadebaşı’ndaki Mızıka Karakolu’nu basar, yataklarındaki askerlere ateş açar. Şehitler verilir.','k',[0,1.8]],
   ['Resmî işgal','Harbiye Nezareti, postane, köprüler ele geçirilir. Meclise girilir, milletvekilleri tutuklanır.','k',[0,1.8]],
   ['Parmaklarını çekmeyen telgrafçı','Manastırlı Hamdi işgali dakika dakika Ankara’ya bildirir. Son anda “Telgrafhane işgal ediliyor” diye yazar.','o',[0,1.6]],
@@ -250,10 +250,10 @@ F('Büyük Millet',{z:'bozkir',orman:AG,b:[g(0,'alim','-3 4 170','8,4'),g(0,TS,'
  y:[['Hacı Bayram’dan meclise','Cuma namazından sonra dualarla yürünür. Bina yarımdır, çatının kiremitleri halkın evlerinden, sıralar öğretmen okulundan gelir.','g',[0,1.6]],
   ['“Egemenlik kayıtsız şartsız milletindir”','En yaşlı üye Sinop vekili Şerif Bey açar. Ertesi gün Mustafa Kemal başkan seçilir. Meclisin üstünde güç yoktur.','o',[0,1.6]],
   ['Gaz lambası altında','Elektrik yoktur, vekiller kışla koğuşunda yatar. Hem yasa yapar hem orduyu yönetir hem de sertçe tartışırlar.','o',[0,1.8]],
-  ['Çocukların bayramı','23 Nisan 1921’de bayram ilan edilir, 1929’dan beri çocuklara armağandır. Dünyanın ilk çocuk bayramıdır.','g',[0,1.4]]]});
+  ['Çocukların bayramı','23 Nisan 1921’de bayram ilan edilir, 1929’dan beri çocuklara armağandır. Dünyanın ilk çocuk bayramlarından sayılır.','g',[0,1.4]]]});
 F('TBMM\'ye karşı',{z:'kuru',orman:AG,tepe:TP,muzik:'huzun',b:[k(0,'Şeyhülislam Dürrizade','alim:#2f7a5b','-1.5 2 30'),k(0,'Damat Ferit',FP,'1.5 2 330'),g(0,TS,'0 5 180','10,10'),yur(1,'atliTimarli','-7 3 90>0 3 90','8,2','ara=2 2;olcek=.95'),yur(1,TS,'-9 5 90>-2 5 90','12,3'),k(2,'Rıfat Börekçi','alim','0 1.6 0'),g(2,TS,'0 4.8 180','14,7','ara=1.1 1'),yur(3,KV,'-7 4 90>0 4 90','18,3'),k(3,'Çerkez Ethem',KV,'1.4 2.4 80')],
  e:[[0,0,'kapiSaray',[[0,-3.6,0]],1],[0,0,'ucakx',[],1],[1,1,'evAnadolu',EV,1.3],[2,2,'camiTek',[[0,-4,0]],1],[3,3,'evAnadolu',EV,1.3]].filter(q=>q[3].length),carpis:[[3,2,4,2]],zt:{0:'10–11 Nisan 1920',1:'1919–1920',2:'16 Nisan 1920',3:'1920–1921'},
- y:[['İstanbul’un fetvası','Şeyhülislam, millî güçleri asi sayan bir fetva verir. Yunan ve İngiliz uçakları bunu köylere atar. Mustafa Kemal idama mahkûm edilir.','k',[0,1.8]],
+ y:[['İstanbul’un fetvası','Şeyhülislam, millî güçleri asi sayan bir fetva verir. Yunan ve İngiliz uçakları bunu köylere atar. Mustafa Kemal mayısta idama mahkûm edilir.','k',[0,1.8]],
   ['Kardeş kavgası','Düzce, Bolu, Yozgat, Konya. Kimi din duygusuyla, kimi savaştan bıktığı için, kimi çıkarı için ayaklanır. Anzavur’u İstanbul destekler.','k',[0,2]],
   ['Ankara’nın fetvası','Ankara Müftüsü Rıfat Efendi ve yüz elliden fazla müftü karşı fetva yayımlar: Yurdu savunmak görevdir.','o',[0,1.6]],
   ['Bastırılan ayaklanmalar','Hıyanet-i Vataniye Kanunu çıkar. Ayaklanmalar Kuvâ-yı Millîye ve ordu birlikleriyle bastırılır, savaş aylarca gecikir.','o',[0,1.8]]]});
@@ -271,10 +271,10 @@ F('İstiklal Mah',{z:'kuru',orman:AG,tepe:TP,muzik:'huzun',b:[yur(0,ER,'5 4 90>9
   ['İkinci dönem','1925’te Şeyh Said isyanı üzerine yeniden kurulur. Gazeteciler ve muhalifler de yargılanır, bu dönem bugün de tartışılır.','k',[0,1.6]]]});
 AN('Gümrü',{orman:SD,tepe:TP,b:[k(0,'Kâzım Karabekir',SB,'-4 2 90'),yur(0,ER,'-8 4 90>0 4 90','24,4'),k(1,'Karabekir',SB,'-1.5 2.4 40'),k(1,'Ermeni temsilciler',S,'2 2.4 320','2,2','ara=1.3 1;olcek=1.4'),g(2,KS,'-4 4 140','4,4'),k(3,'Karabekir',SB,'0 2 0'),g(3,COC,'0 4.6 180','16,8','ara=1.1 1;olcek=1')],
  e:[[0,0,'hisarTas',[[4,-2,-10]],1.1],[1,1,'sofra',[[0,3.4,0]],.7],[1,1,'kongre',[[0,-3.6,0]],1],[3,3,'kongre',[[0,-3.6,0]],1]],carpis:[[0,3,3.6,2]],zt:{0:'30 Ekim 1920',1:'Kasım 1920',2:'3 Aralık 1920',3:'1920’ler'},
- y:[['Kars’ın geri alınması','Karabekir’in kolordusu Sarıkamış’tan sonra Kars Kalesi’ne girer. Kentin kırk iki yıllık ayrılığı biter.','g',[0,2]],
+ y:[['Kars’ın geri alınması','Karabekir’in kolordusu Sarıkamış’tan sonra Kars Kalesi’ne girer. 1918’deki kısa dönüş sayılmazsa kent kırk iki yıldır ayrıdır.','g',[0,2]],
   ['Gümrü’de masa','Ermenistan ateşkes ister. TBMM hükûmeti ilk kez bir devletle masaya oturur.','o',[0,1.8]],
   ['Gümrü Antlaşması','Yeni Türk devletinin ilk siyasi başarısıdır.','g',[0,2]],
-  ['Yetimlerin paşası','Birkaç gün sonra Ermenistan Sovyet olur, antlaşmanın yerini Moskova ve Kars antlaşmaları alır. Karabekir binlerce savaş yetimini okutur.','g',[0,1.6]]]});
+  ['Yetimlerin paşası','O günlerde Ermenistan Sovyet olur, antlaşmanın yerini Moskova ve Kars antlaşmaları alır. Karabekir binlerce savaş yetimini okutur.','g',[0,1.6]]]});
 AN('Teşkilât-ı',{z:'bozkir',b:[k(0,MK,KS,'0 1.2 0'),g(0,KS,'0 4.8 180','18,9','ara=1.1 1'),g(1,KS,'-4 3.4 60','4,4'),g(1,'alim','4 3.4 300','4,4'),g(2,KS,'-4 4 140','5,5'),g(3,TS,'-3 4.6 170','8,8'),g(3,KC,'4 4.6 190','6,6'),k(3,MK,KS,'0 2 0')],
  e:[[0,0,'kursus',[[0,-.8,0]],1],[0,0,'bina1',[[0,-4.4,0]],1],[1,1,'sofra',[[0,3.2,0]],.8],[1,1,'kandil',[[0,1.6,0]],1.2],[3,3,'bina1',[[0,-4,0]],1]],gece:[1,1],zt:{0:'20 Ocak 1921',1:'Eylül 1920 – Ocak 1921',2:'20 Ocak 1921',3:'1921–1924'},
  y:[['Savaşırken yazılan anayasa','I. İnönü’den on gün sonra kabul edilir. Yirmi üç ana, bir geçici maddesiyle Türkiye’nin en kısa anayasasıdır.','o',[0,1.6]],
@@ -290,7 +290,7 @@ AN('Londra Kon',{z:'tas',b:[k(0,'Lloyd George',S,'0 1.4 0'),g(0,S,'0 5 180','8,8
 AN('Moskova Ant',{b:[k(0,'Ali Fuat Cebesoy',SB,'-1.5 2.4 40'),k(0,'Çiçerin',S,'1.5 2.4 320'),k(1,'Mehmet Âkif',KS,'-1.5 2.4 20'),k(1,'Hamdullah Suphi',KS,'1.6 1.4 340'),g(1,KS,'0 5 180','14,14','ara=1.1 1'),g(2,KS,'-4 4 140','4,4'),yur(3,CK,'-7 3.6 90>1 3.6 90','10,2','ara=1.5 1.6;yavas'),yur(3,TS,'-8 5.2 90>0 5.2 90','8,2','ara=1.5 1.5;yavas')],
  e:[[0,0,'kiliseRus',[[0,-4,0]],1],[0,0,'sofra',[[0,3.4,0]],.6],[1,1,'kursus',[[1.6,-.6,0]],.7],[1,1,'bina1',[[0,-4.4,0]],1],[3,3,'kagni',[[3.4,2.6,90],[6.4,2.8,90]],1.2],[3,3,'sandik',[[3.4,2.6,90]],.01]],zt:{0:'16 Mart 1921',1:'12 Mart 1921',2:'16 Mart 1921',3:'1920–1922'},
  y:[['İki yalnız ülke','Ankara da Moskova da Batı’yla savaşmaktadır. Ali Fuat Paşa haftalarca süren pazarlıkla dostluk antlaşmasını imzalar.','o',[0,1.8]],
-  ['“Korkma!”','Yedi yüzü aşkın şiir arasından Mehmet Âkif’inki seçilir. Hamdullah Suphi okur, meclis ayakta dört kez dinler.','g',[0,1.6]],
+  ['“Korkma!”','Yedi yüzü aşkın şiir arasından Mehmet Âkif’inki seçilir. Hamdullah Suphi okur, milletvekilleri ayakta alkışlar.','g',[0,1.6]],
   ['Moskova Antlaşması','Misak-ı Millî’yi tanıyan ilk Avrupa devleti Sovyet Rusya olur.','o',[0,2]],
   ['İnebolu yolu','Rusya’dan gelen silah ve altın İnebolu’ya iner. Kağnılarla İstiklal Yolu’ndan Ankara’ya taşınır, çoğunu kadınlar götürür.','g',[0,2]]]});
 F('Maarif Kong',{z:'bozkir',orman:AG,b:[k(0,MK,KS,'0 1.2 0'),g(0,E,'-3 4.8 170','10,10','ara=1.1 1'),g(0,'carsafli','4.6 4.8 190','6,6'),yur(1,ER,'-7 4 90>1 4 90','16,2'),k(1,'Öğretmenler',FS,'0 2 0','4,4','ara=1.3 1;olcek=1.2'),k(2,'Hamdullah Suphi',KS,'-2.6 2.4 40'),g(2,FS,'2 4.4 210','8,8'),k(3,'Öğretmen','cumkadin','-2.6 2 40'),g(3,COC,'1.6 4.4 190','14,14','ara=1.1 1;olcek=1')],
@@ -313,13 +313,13 @@ AN('Ankara ve Kars',{z:'bozkir',b:[k(0,MK,KS,'-1.5 2.4 40'),k(0,'Franklin-Bouill
   ['Yalnız kalan İngiltere','Fransa güneyden çekilirken silahlarının bir bölümünü bırakır. Hatay’a özel yönetim verilir, 1939’da anavatana katılacaktır.','g',[0,1.8]]]});
 F('İzmir\'in kurt',{z:'kuru',deniz:DZ,orman:AG,gece:[2,2],b:[yur(0,'atliKalpak','-8 3.4 90>1 3.4 90','16,2','ara=2 2;olcek=.95'),k(0,'Yüzbaşı Şerafettin','atliKalpak','2 2.6 90>4 2.6 90','1','olcek=1.2'),g(1,ER,'-3 4 170','10,5'),g(1,TS,'4 4 190','10,5'),k(1,'Teğmen Ali Rıza',SB,'0 1.8 0','1','olcek=1.35'),g(2,'bizsivil','-3 2.8 180','14,7','ara=1.1 1'),g(2,'zimmi','4 2.8 180','8,4'),k(3,MK,SB,'-1.4 2.4 20'),g(3,TS,'2.4 4.4 210','8,8')],
  e:[[0,1,'evEge',[[-8,-.4,20],[7.6,-.4,-20]],1.5],[0,1,'konak',[[2,-1.6,0]],1.2],[1,1,BY,[[0,.2,0]],1.6],[3,3,'evEge',[[-8,-.4,20],[7.6,-.4,-20]],1.5]],yan:[[2,-7,-.4,.4,1.6],[2,7.4,-.4,.9,1.6]],dumn:[[2,-6,-.4,2,1],[2,0,-.6,2,1],[2,6,-.4,2,1]],ek:yuz('zirhli',2,-2,1,-8),zt:{0:'9 Eylül 1922',1:'9 Eylül 1922',2:'13–18 Eylül 1922',3:'10 Eylül 1922 ve sonrası'},
- y:[['On dört günde dört yüz kilometre','Süvariler Dumlupınar’dan İzmir’e koşar. Kordon’da Yüzbaşı Şerafettin’e bomba atılır, yaralı hâlde ilerler.','g',[0,2]],
+ y:[['On dört günde dört yüz kilometre','Süvariler Afyon’dan İzmir’e koşar. Kordon’da Yüzbaşı Şerafettin’e bomba atılır, yaralı hâlde ilerler.','g',[0,2]],
   ['Hükûmet Konağı’nda bayrak','Üç yıl üç ay yirmi dört gün sonra bayrak yeniden çekilir.','g',[0,1.4]],
   ['Büyük yangın','Dört gün sonra çıkan yangın Rum ve Ermeni mahallelerini yok eder. Rıhtımda yüz binler gemi bekler. Kimin çıkardığı hâlâ tartışılır.','k',[0,1.4]],
   ['Çiğnenmeyen bayrak','Mustafa Kemal’in yoluna Yunan bayrağı serilir. “O bir milletin onurudur, kaldırın” dediği anlatılır.','o',[0,1.8]]]});
 AN('Mudanya',{z:'kuru',deniz:DZ,b:[yur(0,ER,'-7 3.8 90>-1.6 3.8 90','20,4'),g(0,BR,'4 3.6 270','10,5'),k(1,'İsmet Paşa',SB,'0 1.8 0'),k(1,'Harington',BR,'-2.4 2.6 50','1','olcek=1.5'),k(1,'Charpy',AD,'2.4 2.6 310','1','olcek=1.45'),k(1,'Mombelli','kolonyal','4.2 3.2 300','1','olcek=1.4'),g(2,SB,'-4 4 140','4,4'),k(3,'Refet Paşa',SB,'0 2 0'),g(3,FS,'0 4.8 180','18,9','ara=1.1 1')],
  e:[[0,0,'siper',[[2.6,2.6,90]],1],[1,1,'evCumba',[[0,-.8,0]],2],[1,1,'sofra',[[0,3.6,0]],.7],[3,3,'evCumba',[[-7,-.4,20],[7,-.4,-20]],1.4],[3,3,BY,[[-3,1.4,0],[3,1.4,0]],1.2]],ek:yuz('zirhli',0,-3,1,-8),zt:{0:'Eylül 1922',1:'3–11 Ekim 1922',2:'11 Ekim 1922',3:'19 Ekim 1922'},
- y:[['Çanakkale’de burun buruna','Türk süvarileri tüfekleri ters asılı, İngiliz tellerine kadar yürür. İngiltere savaşa hazırlanır ama ne dominyonlar ne müttefikleri istekli.','o',[0,1.8]],
+ y:[['Çanakkale’de burun buruna','Türk süvarileri tüfekleri ters asılı, İngiliz tellerine kadar yürür. İngiltere savaşa hazırlanır ama müttefikleri de dominyonların çoğu da isteksizdir.','o',[0,1.8]],
   ['Deniz kıyısındaki ev','İsmet Paşa üç generalle dokuz gün pazarlık eder. Yunan temsilci açıkta bekleyen gemidedir.','o',[0,1.8]],
   ['Mudanya Ateşkesi','Doğu Trakya tek kurşun atılmadan kurtulur.','g',[0,2]],
   ['İstanbul’da bayram','Refet Paşa sevinç gözyaşlarıyla karşılanır. İngiltere Başbakanı Lloyd George istifa eder, Lozan’ın yolu açılır.','g',[0,1.8]]]});

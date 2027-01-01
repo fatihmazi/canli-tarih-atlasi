@@ -11,7 +11,7 @@ const ykl=e=>e.k!='N'||e.y>=0?'':e.y<-900?' (temsilî tarih)':' (yaklaşık)';
 const zmn=y=>y%1?y:degis[y]?.t||y+.08;
 const reg=G.reg.map(k=>k.split(',').map(p=>{const m=p.match(/(\d*)-?(\d*)-(\d+)([fvot])/)||[];const[,a,b]=p.match(/^(-?[\d.]+)-(-?[\d.]+)\D$/)||[0,0,0];return[zmn(+a),zmn(+b),p.slice(-1)]}));
 /* --- üç boyutlu dünya --- */
-const cv=$('gl'),rn=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,preserveDrawingBuffer:false});rn.outputColorSpace=THREE.LinearSRGBColorSpace;rn.shadowMap.enabled=true;rn.shadowMap.type=THREE.PCFSoftShadowMap;
+const cv=$('gl');let rn;try{rn=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,preserveDrawingBuffer:false})}catch(e){$('yuk').textContent='Bu tarayıcı 3B haritayı çizemiyor. Sayfayı güncel bir Chrome, Safari veya Edge ile aç ya da tarayıcı ayarlarından donanım hızlandırmayı etkinleştir.';$('yuk').style.padding='0 24px';return}rn.outputColorSpace=THREE.LinearSRGBColorSpace;rn.shadowMap.enabled=true;rn.shadowMap.type=THREE.PCFSoftShadowMap;
 const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.5,900);
 const yon=(lo,la)=>{lo*=rad;la*=rad;return new THREE.Vector3(Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo))};
 const b64=(s,T)=>new T(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer);

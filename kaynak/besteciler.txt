@@ -1,5 +1,6 @@
-#Besteci padişahlar ve şehzadeler|15. – 19. yüzyıl|Osmanlı hanedanından beste yapanlar. III. Selim’in on eseri kendi adıyla ayrıca durur|IV\. Murad|II?\. Mahmud|Abdülaziz
+#Besteci padişahlar ve şehzadeler|15. – 19. yüzyıl|Osmanlı hanedanından beste yapanlar. III. Selim’in on üç eseri kendi adıyla ayrıca durur|IV\. Murad|II?\. Mahmud|Abdülaziz
 Kürdî Peşrev, Şehzade Korkut’a bağlanır|1500 dolayı (gelenek)|@kurdi--pesrev--devrikebir----sehzade_korkut
+Uyan Ey Gözlerim, III. Murad’a bağlanan ilahi|1590 dolayı (gelenek)|@irak--ilahi--yuruksemai--uyan_ey--iii_murat
 Beyati Yürük Semai, Gelse Nesîm-i, IV. Murad|1630’lar|@beyati--yuruksemai--senginsemai--gelse_nesim-i--iv_murad
 Şevkâver Peşrev, I. Mahmud|1740 dolayı|@sevkaver--pesrev--hafif----i_mahmut
 Suzidilara Peşrev, III. Selim|1800 dolayı|@suzidilara--pesrev--agirduyek----iii_selim
@@ -54,6 +55,9 @@ Bir Nevcivane|1800 dolayı|@sehnaz--sarki--aksak--bir_nevcivane--
 Gönül Verdim|1800 dolayı|@huzzam--sarki--aksak--gonul_verdim--
 Ne Ararsam|1800 dolayı|@mahur--tavsanca--duyek--ne_ararsam--
 Ey Serv-i|1800 dolayı|@sevkefza--sarki--aksak--ey_serv-i--
+Dinle Sözüm|1800 dolayı|@acemasiran--sarki--aksak--dinle_sozum--
+Bir Pür Cefâ Hoş Dilberdir|1800 dolayı|@buselik--sarki--evfer--bir_pur--
+Sen Şeh-i Hüsn|1800 dolayı|@mahur--sarki--agir_aksaksemai--sen_seh-i--
 #Dede Efendi|1778–1846|Osmanlı müziğinin en büyük bestecilerinden. Mevlevi dervişi|Dede Efendi
 Yine Bir Gülnihal|19. yüzyıl başı|@rast--sarki--semai--yine_bir_gulnihal--
 Gülizar Köçekçe|19. yüzyıl başı|@gulizar--kocekce--aksak--nazli_nazli--

@@ -6,6 +6,7 @@ const FM=(ad,o)=>{const{rnd,sm}=Maket,t=[0];o.y.forEach(q=>t.push(t[t.length-1]+
  const e=(o.e||[]).map(([a,z,tip,L,k=1,bic='y',g=0,ar])=>[tip,L,k,a<0?-9:t[a]-.3+g,z>=N-1?999:t[z+1]+.1,bic,ar]);
  const gc=o.gece==null?undefined:[o.gece[0]==0?-2:t[o.gece[0]]-.7,o.gece[0]==0?-1:t[o.gece[0]]+.7,o.gece[1]>=N-1?S+5:t[o.gece[1]+1]-.9,o.gece[1]>=N-1?S+6:t[o.gece[1]+1]+.5];
  const M=o.mes?[o.mes[0],o.mes[1],'mesale',o.mes[2].map(p=>[p[0],p[1],0]),1.2]:0;
+ /* haritada yol çizen eski sahne varsa maket sahnesine çevrilir */{const e=ad.replace(/’/g,"'");for(const L of[typeof SAHNE_!='undefined'?SAHNE_:[],typeof SAHNE!='undefined'?SAHNE:[]])for(const q of L)if(q.yolcu&&q.olay.replace(/’/g,"'").startsWith(e))for(const k of['yolcu','yollar','tip','say','kam','en','renk'])delete q[k]}
  return FILMKUR(ad,{S,zemin:o.z||'kuru',nehir:o.nehir,tepe:o.tepe,deniz:o.deniz,duz:o.duz,boya:o.boya,orman:o.orman,sabit:o.sabit,gece:gc,sakin:o.savas?0:1,muzik:o.muzik||(o.savas?'hucum':'huzun'),par:o.par!=null?t[o.par]+4.4:undefined,hava:o.hava,zt:o.zt&&Object.fromEntries(Object.entries(o.zt).map(([k,v])=>[o.y[k][0],v])),
   ates:(o.ates||[]).map(([c,a,d,h,tur='ok'])=>`${a} ${F(T(c,.2))} ${F(T(d,.8))} ${h} ${tur}`.replace(/^(\S+) /,'$1 ')).join(';'),carpis:(o.carpis||[]).map(([c,x,z,r=3.4])=>[x,z,T(c,.45),T(c,.95),r]),
   b,esya:[...e,...(M?[[M[2],M[3],M[4],t[M[0]]-.4,M[1]>=N-1?999:t[M[1]+1],'b']]:[])],

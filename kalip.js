@@ -1,6 +1,6 @@
 // Sahne kalıpları: her olay birkaç satırla tanımlanır. Koordinat: x doğu, z güney, yön 180 kuzeye bakar.
 const SAHNE_=[];const KLP=(()=>{const {sm,rnd,cl,lerp}=Maket,hyp=Math.hypot,tp=(x,z,a,b,r,h)=>h*Math.exp(-((x-a)**2+(z-b)**2)/(r*r));
-const AT=/^(sipahi|anadolu|akinci|sovalye|kral|suvari|atliokcu|savasar)/,GM=/^(kadirga|karaka|kalyon|galeas|buharli|zirhli|sandal|cikarma|mayin)/;
+const AT=/^(sipahi|anadolu|akinci|sovalye|kral|suvari|atliokcu|savasar)/,GM=/^(karavela|goke|kadirga|karaka|kalyon|galeas|buharli|zirhli|sandal|cikarma|mayin)/;
 // birlik kısaltması: [ad, etiket, tip, sayı, sıra, yol, ek]
 const B=([ad,etiket,tip,n,kol,yol,o={}])=>({ad,etiket,tip,n,kol,yol,at:AT.test(tip)?1:0,gemi:GM.test(tip)?1:0,ara:AT.test(tip)?[1.35,2]:GM.test(tip)?[2.4,4.6]:/^fil/.test(tip)?[3.2,4]:/top$|topu$/.test(tip)?[2,1]:[1,1.25],...o});
 const ekle=d=>{d.R??=15;d.olcek??=.3;d.birlik=(d.b||[]).filter(Boolean).map(B);d.sabit??=[];d.kam??=[[0,0,-1,54,31],[d.sure,0,0,40,26]];d.muzik??='';SAHNE_.push(d);return d};

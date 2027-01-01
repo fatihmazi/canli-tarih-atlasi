@@ -1,0 +1,106 @@
+NOTA KAYNAKLARI
+
+Ezgiler aşağıdaki kaynaklardan alındı. Çalgılama, eşlik ve vuruş kalıpları atlas için yapıldı.
+SymbTr: CC BY-NC-SA 4.0 (atlas daha önce de kullanıyordu). Dosya adları nota_yap.py ve yemek_yap.py içindedir.
+Mutopia: eserler kamu malı, dizgilerin lisansı parça başına CC0, CC BY ya da CC BY-SA 4.0; dizgici adı künyededir. LilyPond dosyalarından MIDI üretildi.
+GagakuXML: CC BY 4.0. Como Poden sayfası: CC BY-SA 3.0. hildegard-symphonia ve dunhuang-notation depolarında lisans belirtilmemiş; yalnız tarihî perde bilgisi alındı.
+
+== NOTADAN CANLANDIRILANLAR ==
+- Davet Valsi, saray orkestrasıyla, Sultan Abdülaziz | Sultan Abdülaziz | 1860’lar | Arman Artaç, 2018 | https://dergipark.org.tr/tr/download/article-file/611737
+    vals.py içindeki önceki çevriyazı (Artaç makalesi, s. 56-57). Bilinen parçanın yeni, orkestralı düzenidir.
+- Aziziye Marşı, Guatelli Paşa | Callisto Guatelli | 1861 dolayı | Okçu ve Yanar, Yegah Müzikoloji Dergisi, 2024 | https://dergipark.org.tr/en/download/article-file/4095397
+    Makaledeki Nota 4 (s. 409-411) ekrandan okundu: giriş, A, B, C ve üçlünün son 16 ölçüsü. D.C. ve tekrarlar süre için kısaltıldı.
+- Sultan Abdülmecid Marşı, Gioachino Rossini | Gioachino Rossini | 1852 | Schott basımı, 1854, Bavyera Devlet Kütüphanesi | http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00155022-0
+    bsb00155022, görüntü 3-6 (dört el, secondo ve primo s. 2-5). Fa majör üçlüden önceki kapalı bölüm çalındı, üçlü alınmadı.
+- Sultan’ın Marşı, arpla, Donizetti Paşa | Giuseppe Donizetti, arp düzeni Elias Parish-Alvars | 1831 dolayı | Lewis basımı, Londra, 19. yüzyıl, Brigham Young Üniversitesi | https://archive.org/details/sultansmarch00doni
+    Basımın ilk nota sayfası (32 ölçü) okundu, son 16 ölçü baştan alındı. IMSLP bu düzeni "Marche favorite du Sultan Mahmoud" (Ricordi 1831) altında gösterir. 7. ve 15. ölçüdeki Si, armoniye göre doğal okundu.
+- Sultanın Polkası, Charles d’Albert | Charles d’Albert | 1850 dolayı | Firth, Pond & Co. basımı, Toronto Halk Kütüphanesi | https://digitalarchive.tpl.ca/objects/377193/the-sultans-polka--polka-turc
+    Basımın bütün nota sayfaları (s. 3-5) okundu. Basım yılı kütüphanede 1848-1861 arası.
+- Beyati Peşrev, Şehzade Seyfeddin Efendi | Şehzade Mehmed Seyfeddin Efendi | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Evcârâ Saz Semaisi, Dilhayat Kalfa | Dilhayat Kalfa | 1730 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Eski Sipihr Peşrev, Dilhayat Kalfa | Dilhayat Kalfa | 1730 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Nigâr Saz Semaisi, Reftar Kalfa | Tanburi Reftar Kalfa | 17. yüzyıl (kesin değil) | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Nerdesin, Leyla Saz | Leyla Saz | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Peyk-i Neşat Peşrev, Nefîrî Behram Ağa | Nefîrî Behram Ağa | 16. yüzyıl (kesin değil) | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Ya Rabbi, Ali Ufkî derlemesinden | Ali Ufkî’nin yazdığı ilahi | 1650 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Uşşak Peşrev, Zurnazen İbrahim Ağa | Zurnazen İbrahim Ağa | 17. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Beyati Saz Semaisi, Nâyî Osman Dede | Nâyî Osman Dede | 1700 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Acemtarab Peşrev, Dimitri Kantemir | Dimitri Kantemir | 1700 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Rast Saz Semaisi, Dimitri Kantemir | Dimitri Kantemir | 1700 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Dök Zülfünü, Tavşanca, Tanburi Mustafa Çavuş | Tanburi Mustafa Çavuş | 18. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Segâh Peşrev “Karabatak”, Hızır Ağa | Kemani Hızır Ağa | 18. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Hicazkâr Sirto, Kemani Sebuh | Kemani Sebuh | 19. yüzyıl sonu | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Como Poden, Meryem’e şarkı, Kastilya kralı X. Alfonso | X. Alfonso’nun sarayı, 166. kantiga | 13. yüzyıl | Barnaby Walters’ın ABC çevriyazısı | https://waterpigs.co.uk/music/como-poden/
+    Sayfadaki ABC notasının tamamı.
+- Ey Bilgeliğin Gücü (O Virtus Sapientie), Hildegard von Bingen | Hildegard von Bingen | 12. yüzyıl | Riesencodex, hildegard-symphonia çevriyazısı | https://github.com/ftherese/hildegard-symphonia
+    o-virtus-sapientie.gabc (Riesencodex). Ses süreleri serbest söyleyiş için bizim yorumumuz.
+- Batı Irmağı’nda Ay (Şi Ciang Yue), Dunhuang pipa notası | Dunhuang mağaralarında bulunan pipa notası | 933 dolayı | P.3808 yazması, dunhuang-notation okuması | https://github.com/Skatophagos/dunhuang-notation
+    P.3808, 13. parça. Tel ve perde imleri data/p3808_rows.txt (Chen Yingshi 2005 okuması), akort Hayashi 1955, ritim "çe-pai" yorumu. Perde yazmadan, ritim yorumdur.
+- Şukoşi, İpek Yolu’ndan Japon sarayına | Japon saray müziği (gagaku) | Tang geleneği, nota 19. yüzyıl | GagakuXML, Shintaro Seki | https://github.com/sseki27skt/GagakuXML
+    g06_06_08.xml (hiçiriki, söcö). Parmak imi-perde tablosu: ja.wikipedia.org/wiki/篳篥. Şo, koto ve pipa eşliği sadeleştirildi.
+
+== YEMEK MÜZİĞİ ==
+- Üsküdar’a Gider İken (Kâtibim) | Anonim halk ezgisi | 19. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Fikrimden Geceler Yatabilmirem | Anonim halk ezgisi | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Sarı Gelin | Erzurum türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Gesi Bağlarında | Kayseri türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Drama Köprüsü | Rumeli türküsü | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Maya Dağdan Kalkan Kazlar | Rumeli türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- İndim Havuz Başına | İstanbul türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Fesleğen Ektim Gül Bitti, Tanburi Mustafa Çavuş | Tanburi Mustafa Çavuş | 18. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Yemenimde Hare Var | Anonim halk ezgisi | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Niksar’ın Fidanları | Tokat türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Elif Dedim Be Dedim | Kütahya türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Çarşamba’yı Sel Aldı | Samsun türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Çökertme’den Çıktım da | Bodrum türküsü | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Harmandalı Zeybeği | Ege zeybeği | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Kordon Zeybeği | Ege zeybeği | geleneksel | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Nikriz Zeybek, Tanburi Cemil Bey | Tanburi Cemil Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Nikriz Sirto, Tanburi Cemil Bey | Tanburi Cemil Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Nikriz Longa, Tanburi Cemil Bey | Tanburi Cemil Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Şehnaz Longa, Santuri Ethem Efendi | Santuri Ethem Efendi | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Kürdilihicazkâr Longa, Kemani Sebuh | Kemani Sebuh | 19. yüzyıl sonu | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Çeçen Kızı, Tanburi Cemil Bey | Tanburi Cemil Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Yine Bir Gülnihal, Dede Efendi | Dede Efendi | 19. yüzyıl başı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Vücud İkliminin Sultanısın Sen, Hacı Arif Bey | Hacı Arif Bey | 19. yüzyıl | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Gamzedeyim Devâ Bulmam, Tatyos Efendi | Tatyos Efendi | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Mani Oluyor Halimi Takrire Hicabım, Tatyos Efendi | Tatyos Efendi | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Ferahfeza Saz Semaisi, Tanburi Cemil Bey | Tanburi Cemil Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Acemkürdi Saz Semaisi, Muallim İsmail Hakkı Bey | Muallim İsmail Hakkı Bey | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Bin Gül Bitirir, Lemi Atlı | Lemi Atlı | 1900 dolayı | SymbTr derlemesi | https://github.com/MTG/SymbTr
+- Gymnopédie No. 1, gitar ve keman, Erik Satie | Erik Satie | 1888 | Mutopia, Evin Robertson | https://github.com/MutopiaProject/MutopiaProject
+- Gymnopédie No. 3, flüt ve piyano, Erik Satie | Erik Satie | 1888 | Mutopia, Evin Robertson | https://github.com/MutopiaProject/MutopiaProject
+- Gnossienne No. 1, çello ve piyano, Erik Satie | Erik Satie | 1890 dolayı | Mutopia, Knute Snortum | https://github.com/MutopiaProject/MutopiaProject
+- Gnossienne No. 2, klarnet ve gitar, Erik Satie | Erik Satie | 1890 dolayı | Mutopia, Frédéric Duperray | https://github.com/MutopiaProject/MutopiaProject
+- İspanyol Romansı | Anonim | 19. yüzyıl | Mutopia, jeff covey | https://github.com/MutopiaProject/MutopiaProject
+- Elhamra Hatıraları, Francisco Tárrega | Francisco Tárrega | 1896 | Mutopia, Stewart Holmes | https://github.com/MutopiaProject/MutopiaProject
+- Arap Kaprisi, Francisco Tárrega | Francisco Tárrega | 1892 | Mutopia, Glen Larsen | https://github.com/MutopiaProject/MutopiaProject
+- Adelita, Francisco Tárrega | Francisco Tárrega | 1900 dolayı | Mutopia, Stewart Holmes | https://github.com/MutopiaProject/MutopiaProject
+- Elise’ye, piyano ve gitar, Ludwig van Beethoven | Ludwig van Beethoven | 1810 | Mutopia, Stelios Samelis | https://github.com/MutopiaProject/MutopiaProject
+- Ay Işığı Sonatı, 1. bölüm, Ludwig van Beethoven | Ludwig van Beethoven | 1801 | Mutopia, Stewart Holmes | https://github.com/MutopiaProject/MutopiaProject
+- Patetik Sonat, 2. bölüm, çelloyla, Ludwig van Beethoven | Ludwig van Beethoven | 1799 | Mutopia, Chris Sawer | https://github.com/MutopiaProject/MutopiaProject
+- Si Minör Vals, Frédéric Chopin | Frédéric Chopin | 1829 | Mutopia, Roland Goretzki | https://github.com/MutopiaProject/MutopiaProject
+- Mi Minör Prelüd, çelloyla, Frédéric Chopin | Frédéric Chopin | 1838 | Mutopia, Magnus Lewis-Smith | https://github.com/MutopiaProject/MutopiaProject
+- La Bemol Vals, kemanla, Johannes Brahms | Johannes Brahms | 1865 | Mutopia, Brian D. Rude | https://github.com/MutopiaProject/MutopiaProject
+- Beşinci Nocturne, John Field | John Field | 1817 | Mutopia, Alex Schreiber | https://github.com/MutopiaProject/MutopiaProject
+- Pavane, flüt ve gitar, Gabriel Fauré | Gabriel Fauré | 1887 | Mutopia, Gabriel Hondet | https://github.com/MutopiaProject/MutopiaProject
+- Dolly’nin Ninnisi, Gabriel Fauré | Gabriel Fauré | 1893 | Mutopia, Mike Blackstock | https://github.com/MutopiaProject/MutopiaProject
+- Siciliano, flüt ve gitar, Johann Sebastian Bach’a bağlanır | Johann Sebastian Bach’a bağlanır | 1730’lar | Mutopia, Mike Blackstock | https://github.com/MutopiaProject/MutopiaProject
+- Goldberg Çeşitlemeleri, Arya, Johann Sebastian Bach | Johann Sebastian Bach | 1741 | Mutopia, JD Erickson | https://github.com/MutopiaProject/MutopiaProject
+- Ave Maria, keman ve piyano, Bach ve Charles Gounod | Bach ve Charles Gounod | 1853 | Mutopia, Mutopia dizgisi | https://github.com/MutopiaProject/MutopiaProject
+- Venedik Gondol Şarkısı, Felix Mendelssohn | Felix Mendelssohn | 1830 | Mutopia, Ryan Prince | https://github.com/MutopiaProject/MutopiaProject
+- Sözsüz Şarkı No. 1, Felix Mendelssohn | Felix Mendelssohn | 1830’lar | Mutopia, Nora Widdecke | https://github.com/MutopiaProject/MutopiaProject
+- Napoliten Dans, Pyotr İlyiç Çaykovski | Pyotr İlyiç Çaykovski | 1876 | Mutopia, Laurence Sardain | https://github.com/MutopiaProject/MutopiaProject
+- Eski Bir Fransız Şarkısı, Pyotr İlyiç Çaykovski | Pyotr İlyiç Çaykovski | 1878 | Mutopia, David McNamara | https://github.com/MutopiaProject/MutopiaProject
+- Bethena, konser valsi, Scott Joplin | Scott Joplin | 1905 | Mutopia, Magnus Lewis-Smith | https://github.com/MutopiaProject/MutopiaProject
+- Eugenia, Scott Joplin | Scott Joplin | 1906 | Mutopia, Jefferson dos Santos Felix | https://github.com/MutopiaProject/MutopiaProject
+- Greensleeves | Anonim İngiliz ezgisi | 16. yüzyıl | Mutopia, Ralf Axel Gehlert | https://github.com/MutopiaProject/MutopiaProject
+- Si Minör Etüt, Fernando Sor | Fernando Sor | 1828 | Mutopia, Glen Larsen | https://github.com/MutopiaProject/MutopiaProject
+
+== BULUNAMAYAN YA DA ALINMAYANLAR ==
+- Abdülaziz: La Gondole, La Harpe, Polka, Melancholy: Okçu ve Yanar (2024) notalarının günümüze ulaşmadığını yazıyor.
+- Abdülaziz, Hicaz Sirto ve Ey Nevbahar-ı Hüsn-ü Ân: el yazısı görüntüsü bulundu (Kurtçu 2022, s. 1001-1002), çözünürlük perdeleri kesin okumaya yetmedi.
+- V. Murad, Burhaneddin Efendi, Vahdeddin, Fehime Sultan: açık notası bulunamadı.
+- Guatelli, Osmaniye Marşı: basım görüntüsü çok küçük. Guatelli, La Prise de Domokos ve Isaac Strauss, Polka du Padischah: IMSLP onay penceresi istediği için açılmadı.
+- Jiang Kui: silkqin.com bot engeli koydu. Kassia, Süryani ve Gürcü ezgileri aranmadı ya da makinece okunur notası bulunmadı.
+- La Cumparsita, El Choclo, La Paloma, Napoliten şarkılar, Träumerei, Chopin Op. 9 No. 2: güvenilir, makinece okunur nota elde edilemedi (sonuncusunun gerçek kaydı listede).

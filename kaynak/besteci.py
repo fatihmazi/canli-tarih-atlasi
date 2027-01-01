@@ -1,6 +1,6 @@
 # besteciler.txt -> site/besteci.js (liste) + site/besteci_nota.json (bilgisayarın çaldığı Türk eserleri)
 import csv,json,hashlib,urllib.parse,os
-D='/home/claude/nota/SymbTr/txt/';G=[];N={}
+SR=json.load(open('besteci_sure.json'));D='/home/claude/nota/SymbTr/txt/';G=[];N={}
 def url(f):
     u=f.replace(' ','_');u=u[0].upper()+u[1:];h=hashlib.md5(u.encode()).hexdigest();q=urllib.parse.quote(u)
     return f'{h[0]}/{h[:2]}/{q}' if u.lower().endswith('.mp3') else f'transcoded/{h[0]}/{h[:2]}/{q}/{q}.mp3'
@@ -21,7 +21,7 @@ for l in open('besteciler.txt'):
             elif n and n[-1][0]==k and ms<70:n[-1][1]+=ms
             else:n.append([k,ms])
         N[a[0][:-4]]=[v for x in n for v in((x[0]-305 if x[0] else 99),round(x[1]/10))];G[-1][4].append([ad,y,'',a[0][:-4],round(sum(x[1] for x in n)/1000)])
-    else:G[-1][4].append([ad,y,url(f),f.replace(' ','_'),0])
+    else:G[-1][4].append([ad,y,url(f),f.replace(' ','_'),SR.get(f,0)])
 open('site/besteci.js','w').write('window.BESTE='+json.dumps(G,ensure_ascii=False,separators=(',',':'))+';')
 json.dump(N,open('site/besteci_nota.json','w'),separators=(',',':'))
 print(len(G),'besteci',sum(len(g[4]) for g in G),'eser',[(g[0],len(g[4])) for g in G if len(g[4])<6])

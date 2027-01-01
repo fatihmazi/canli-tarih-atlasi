@@ -110,16 +110,27 @@
 5~On iki kabile~On iki oğlunun soyu on iki kabileyi oluşturur. Yahudi adı, oğullarından Yahuda'dan gelir. Musa çölde on iki pınar fışkırdığında her kabile kendi suyunu bilir.
 #Hz. Yusuf
 0~Renkli giysi~Tevrat'a göre babası ona gösterişli bir kaftan yapar, kardeşlerin kıskançlığı büyür. Yusuf on yedi yaşındadır. Rüyasında kardeşlerinin buğday demetleri onunkinin önünde eğilir.
+0~Babasının öğüdü~Yakub rüyanın anlamını sezer. “Kardeşlerine anlatma, sana tuzak kurabilirler” der. Allah'ın Yusuf'u seçeceğini ve ona olayların yorumunu öğreteceğini söyler. Kıssanın sonunda bu sözlerin hepsi gerçekleşir.
+0~Kıskançlık büyür~Kardeşleri “Babamız Yusuf'u bizden çok seviyor” diye toplanır. Onu götürmek için izin ister, “Yarın bizimle gelsin, gezsin, oynasın” derler. Yakub “Onu kurdun yemesinden korkarım” diye çekinir, sonunda razı olur.
 1~Kuyudaki çocuk~Kardeşlerden biri “Öldürmeyin, kuyuya atın, bir kervan bulur” der. Kuyuda ona “Bir gün bu yaptıklarını kendilerine haber vereceksin” diye bildirilir. Kervancı kovasını sarkıtınca “Müjde, bir çocuk!” diye bağırır.
+1~Kanlı gömlek~Akşam ağlayarak döner, “Onu kurt yedi” derler. Gömleğe başka bir kan sürmüşlerdir. Yakub inanmaz. “Bana düşen güzel bir sabırdır” der, oğlunun yaşadığından umudunu hiç kesmez.
 2~Birkaç paraya~Değersiz bir fiyata, sayılı birkaç gümüşe satılır. Onu alan Mısırlı, eşine “Ona iyi bak” der. Kur'an bu kişiye Aziz der. Tevrat'taki adı Potifar'dır. Züleyha adı sonraki geleneğe aittir.
+2~Büyüdüğü ev~Evin sahibi “Belki bize yararı olur, belki evlat ediniriz” der. Yusuf bu evde büyür. Kur'an, olgunluk çağına gelince ona bilgelik ve bilgi verildiğini söyler. Tevrat'a göre bütün evin yönetimi ona bırakılır.
 2~Arkadan yırtılan gömlek~Evin hanımı kapıları kapatır, Yusuf kaçarken gömleği arkadan yırtılır. Bir tanık “Önden yırtıldıysa kadın doğru, arkadan yırtıldıysa Yusuf doğru” der. Kanıta bakan bu akıl yürütme onu aklar.
 2~Parmaklarını kesen kadınlar~Şehrin kadınları dedikodu edince hanım onları çağırır, ellerine bıçak verir. Yusuf'u görünce şaşkınlıktan ellerini keserler. Yusuf “Zindan, beni çağırdıkları şeyden iyidir” diye dua eder.
 3~İki rüya~Zindanda biri şarap sıktığını, öteki başında kuşların yediği ekmek taşıdığını görür. Yusuf önce onlara tek Allah'ı anlatır, sonra rüyaları yorumlar: biri kurtulacak, öteki asılacaktır. Kurtulan onu unutur.
 3~Yedi zayıf inek~Hükümdar yedi semiz ineği yedi zayıf ineğin yediğini görür. Yusuf yorumlar: yedi yıl bolluk, yedi yıl kıtlık. Zindandan hemen çıkmaz, önce suçsuzluğunun araştırılmasını ister.
+3~Suçsuzluğu ortaya çıkar~Hükümdar kadınları çağırıp sorar. “Onda hiçbir kötülük görmedik” derler. Vezirin karısı da gerçeği söyler: “Onu ben istedim, o doğru söylüyor.” Yusuf zindandan bağışlanmış olarak değil, aklanmış olarak çıkar.
 4~Başakta saklayın~“Biçtiğinizi başağında bırakın, azını yiyin” der. Başağında duran tahıl böcekten ve nemden daha iyi korunur. Bu kıssa, planlama ve tasarruf anlatılırken sık örnek verilir.
-4~Saklanan su kabı~Tahıl almaya gelen kardeşlerini tanır, onlar onu tanımaz. Küçük kardeşi Bünyamin'i yanında tutmak için yüküne su kabını koydurur. Büyük kardeş bu kez babasına verdiği söz yüzünden dönmez.
-5~Rüya gerçek olur~Annesi babası ve on bir kardeşi önünde eğilir: on bir yıldız, güneş ve ay. Gücünün doruğunda öç almaz. “Şeytan kardeşlerimle aramı bozmuştu” diyerek onların suçunu bile hafifletir.
-5~Yusuf'tan Musa'ya~Aile Mısır'da saygın konuk olarak yerleşir. Yüzyıllar geçer, yeni yöneticiler Yusuf'u tanımaz ve soyunu köleleştirir. Tevrat Mısır'da geçen süreyi 430 yıl olarak verir. Musa işte bu halkın içinde doğacaktır.
+4~Evliliği ve oğulları~Tevrat'a göre Asenat ile evlenir, Manasse ve Efrayim adında iki oğlu olur. Kur'an evliliğinden söz etmez. Züleyha ile evlendiği sonraki rivayetlerde ve halk hikâyelerinde anlatılır, kesin bilgi değildir.
+5~Geri konan para~Yusuf tahıllarını verir, ödedikleri bedeli de gizlice yüklerine koydurur. Giderken “Gelecek sefer küçük kardeşinizi getirin, yoksa size tahıl yok” der. Evde yüklerini açınca paralarını bulup şaşırırlar.
+5~Ayrı kapılardan girin~Yakub Bünyamin'i ancak geri getireceklerine söz verince bırakır. “Şehre tek kapıdan değil, ayrı kapılardan girin” der. Yusuf Bünyamin'i yanına alır ve fısıldar: “Ben senin kardeşinim, üzülme.”
+5~Saklanan su kabı~Bünyamin'i yanında tutmak için yüküne su kabını koydurur. Büyük kardeş bu kez babasına verdiği söz yüzünden dönmez. “Babam izin verene kadar buradan ayrılmam” der.
+5~Ağlamaktan solan gözler~İkinci acı haber Yakub'un eski yarasını açar. “Ah Yusuf!” der, üzüntüden gözleri görmez olur. Yine de oğullarını geri yollar: “Gidin, Yusuf'u ve kardeşini arayın, Allah'ın rahmetinden umut kesmeyin.”
+6~Gömleğin müjdesi~Yusuf gömleğini babasına yollar. Kervan daha yoldayken Yakub “Yusuf'un kokusunu duyuyorum” der, kimse inanmaz. Müjdeci gömleği yüzüne sürünce gözleri açılır. Bütün aile Mısır'a doğru yola çıkar.
+6~Rüya gerçek olur~Anne babasını tahtına oturtur, on bir kardeşiyle birlikte önünde eğilirler: on bir yıldız, güneş ve ay. “Babacığım, işte eski rüyamın yorumu” der. “Şeytan kardeşlerimle aramı bozmuştu” diyerek onların suçunu bile hafifletir.
+6~Son duası~En güçlü olduğu anda makamıyla övünmez. “Rabbim, bana yöneticilik verdin, olayların yorumunu öğrettin” diye şükreder. Müslüman olarak ölmeyi ve iyilerin arasına katılmayı ister.
+6~Yusuf'tan Musa'ya~Aile Mısır'da saygın konuk olarak yerleşir. Yüzyıllar geçer, yeni yöneticiler Yusuf'u tanımaz ve soyunu köleleştirir. Tevrat Mısır'da geçen süreyi 430 yıl olarak verir. Musa işte bu halkın içinde doğacaktır.
 #Hz. Eyyub
 0~Uts neresi?~Eski Ahit'teki Uts ülkesinin yeri tartışmalıdır. Havran, yani bugünkü Suriye'nin güneyi ile Ürdün'ün kuzeyi, en yaygın önerilerdendir. Bölgede onun adını taşıyan eski bir manastır ve pınar vardır.
 0~Varlıklı ve cömert~Eyüp Kitabı yedi oğlu, üç kızı, yedi bin koyunu ve üç bin devesi olduğunu söyler. Köre göz, topala ayak, yoksula baba olduğunu anlatır. Zenginliği onu kibirli yapmamıştır.

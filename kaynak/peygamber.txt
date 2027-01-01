@@ -90,7 +90,8 @@ I:Yuhanna 4, İsa'nın Samiriyeli kadınla Yakup'un kuyusu başında konuştuğu
 31.83 30.79~Avaris, Mısır~Sarayda~Vezirin evinde büyür. Vezirin karısının isteğini reddeder, iftiraya uğrar.
 31.25 29.85~Memfis~Zindan~Yıllarca hapis kalır, arkadaşlarının rüyalarını yorumlar. Hükümdarın yedi inek rüyasını çözer.
 31.4 30~Mısır~Hazinenin başında: bugünün maliye bakanı~Hükümdardan ülkenin hazinesini yönetmeyi ister: “Ben korurum ve bilirim.” Yedi bolluk yılında tahıl biriktirir, yedi kıtlık yılında halkı doyurur.
-31.8 30.7~Goşen~Bağışlama~Kardeşlerine “Bugün size kınama yok” der. Ailesi yanına yerleşir.
+31.5 30.2~Mısır ambarları~Kardeşler kapıda~Kıtlık Kenan'a da ulaşır. On kardeş tahıl almaya gelir. Yusuf onları hemen tanır, onlar karşılarındaki yöneticinin kuyuya attıkları çocuk olduğunu bilmez.
+31.8 30.7~Goşen~Bağışlama~Kardeşleri üçüncü kez gelince sorar: “Yusuf'a ne yaptığınızı hatırlıyor musunuz?” “Yoksa sen Yusuf musun?” derler. “Ben Yusuf'um, bu da kardeşim. Bugün size kınama yok.”
 K:Yûsuf suresi. Kur'an buna “kıssaların en güzeli” der, baştan sona tek surede anlatır.
 T:Yaratılış 37-50. Babasının verdiği renkli giysi, Potifar ve karısı geçer. Kemikleri sonradan Kenan'a taşınır.
 I:Elçilerin İşleri 7'de Stefanos konuşmasında onu anlatır.

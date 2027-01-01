@@ -13,10 +13,10 @@ async def main():
       q=await g.evaluate("a=>{const n=x=>x.replace(/’/g,\"'\");const e=__a.ev.find(e=>n(e.ad).startsWith(a)&&e.s&&e.s.cenk)||__a.ev.find(e=>n(e.ad).startsWith(a));return [e.i,e.s.yazi.map((y,i,L)=>[y[0],(L[i+1]||[e.s.sure])[0]])]}",a)
       I=[]
       for x,y in q[1]:
-        await g.evaluate(f"__a.ayarE({q[0]},{x+(y-x)*.8})");await g.wait_for_timeout(60);I.append(Image.open(io.BytesIO(await g.screenshot(timeout=120000))).convert('RGB').crop((0,0,W,H-118)))
+        await g.evaluate(f"__a.ayarE({q[0]},{x+(y-x)*.8})");await g.wait_for_timeout(60);I.append(Image.open(io.BytesIO(await g.screenshot(timeout=120000))).convert('RGB').crop((0,0,W,H-60)))
       R.append(I)
-    k=max(map(len,R));o=Image.new('RGB',(W*k,(H-118)*len(R)))
+    k=max(map(len,R));o=Image.new('RGB',(W*k,(H-60)*len(R)))
     for j,I in enumerate(R):
-      for i,m in enumerate(I):o.paste(m,(i*W,j*(H-118)))
+      for i,m in enumerate(I):o.paste(m,(i*W,j*(H-60)))
     o.save(sys.argv[2],quality=86);print(o.size);await b.close()
 asyncio.run(main())

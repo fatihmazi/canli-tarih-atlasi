@@ -1,0 +1,190 @@
+{
+ "ad": "Shakespeare'in hayatı",
+ "karakter": "Geniş alınlı, tepesi açık, kulaklarına inen kestane saçlı, ince bıyıklı; siyah yelek, beyaz yatık yaka, şişkin kısa pantolon. Çocukken eldiven renkli yelek.",
+ "perdeler": [
+  {
+   "mekan": "Stratford, Henley Sokağı: ahşap iskeletli evler, eldiven tezgâhı",
+   "bolum": [
+    {
+     "b": "Eldivencinin oğlu",
+     "m": "Stratford’da eldiven ustası John’un evi hep deri kokar. Oğlu William 26 Nisan 1564’te vaftiz edilir. O yaz kasabaya veba gelir, her kapıyı korku sarar; beşikteki bebek bu salgından sağ çıkar.",
+     "k": "Folger Kütüphanesi",
+     "z": "1564, Stratford",
+     "g": "Baba tezgâhta eldiven keser, çocuk William onu izler."
+    },
+    {
+     "b": "Davulla gelen dünya",
+     "m": "Babası kasabanın yöneticisiyken gezgin oyuncular davul çala çala gelir. Beş yaşındaki William’ın onları izlediği sanılır. Okulda ise sabahtan akşama Latince ezberler; kralları, tanrıları orada tanır.",
+     "k": "Folger; okul geleneği",
+     "z": "1569, Stratford",
+     "g": "Renkli giysili iki oyuncu sokakta oynar, çocuk öne sokulur."
+    },
+    {
+     "b": "Erken gelen sorumluluk",
+     "m": "On sekiz yaşında, kendinden sekiz yaş büyük Anne Hathaway’le evlenir. Önce Susanna, ardından ikizler Hamnet ile Judith doğar. Daha yirmi birine basmadan üç çocuk babasıdır ve evi geçindirmek zorundadır.",
+     "k": "Folger; kilise kayıtları",
+     "z": "1582–1585, Stratford",
+     "g": "Genç Shakespeare, Anne ve üç çocuk kapının önünde."
+    }
+   ]
+  },
+  {
+   "mekan": "Londra’da bir yazı odası, pencere, ocak, mum",
+   "bolum": [
+    {
+     "b": "Londra’daki karga",
+     "m": "Sonra izi yıllarca silinir, tarihçiler buna “kayıp yıllar” der. 1592’de Londra’dadır: hem oynar hem yazar. Üniversiteli bir yazar onu kıskanır, başkalarının tüyleriyle süslenen “sonradan görme karga” diye alay eder.",
+     "k": "Robert Greene, 1592",
+     "z": "1592, Londra",
+     "g": "Mum ışığında yazan Shakespeare, kapıda kibirli bir yazar."
+    },
+    {
+     "b": "Veba sessizliği",
+     "m": "Veba tiyatroların kapısını aylarca kapatır, oyuncular işsiz kalır. Shakespeare kalemine sarılır ve uzun bir aşk şiiri yazar: Venüs ve Adonis. Kitap elden ele gezer, adını okurlara duyurur.",
+     "k": "Folger",
+     "z": "1593, Londra",
+     "g": "Ocak başında tek başına yazar, pencerede kar gibi kül rengi bir gökyüzü."
+    },
+    {
+     "b": "Dostlarla bir topluluk",
+     "m": "1594’te oyuncu dostlarıyla bir topluluk kurar. O yazar, birlikte oynarlar, kazancı bölüşürler. Kraliçe Elizabeth de onları sarayında seyreder. Ömrünün sonuna kadar bu arkadaşlardan ayrılmaz.",
+     "k": "Folger",
+     "z": "1594, Londra",
+     "g": "Masanın çevresinde oyuncular rol kâğıtlarını okur."
+    }
+   ]
+  },
+  {
+   "mekan": "Verona’da ay ışığında bir balkon: Romeo ve Juliet’in içinden",
+   "bolum": [
+    {
+     "b": "Balkonun altında",
+     "m": "Kaleminden iki düşman ailenin çocukları doğar: Romeo ve Juliet. Ay ışığında, balkonun altında konuşurlar. Juliet sorar: bir ad nedir ki? Gül dediğimiz çiçek, adı başka olsa da aynı güzel kokmaz mı?",
+     "k": "Romeo ve Juliet, II. perde",
+     "z": "1595 dolayı, oyunun içinde",
+     "g": "Juliet balkonda, Romeo aşağıda elini uzatır. Yıldızlar."
+    },
+    {
+     "b": "Düşmanlığın bedeli",
+     "m": "Gizlice evlenirler, ama ailelerin kini ve geç kalan bir mektup onları hayattan koparır. İki baba ancak o zaman el sıkışır. Oyun dört yüz yıldır aynı soruyu sorar: nefret kime ne kazandırdı?",
+     "k": "Romeo ve Juliet, V. perde",
+     "z": "1595 dolayı, oyunun içinde",
+     "g": "İki baba balkonun altında el sıkışır, yerde bir gül."
+    }
+   ]
+  },
+  {
+   "mekan": "Stratford, Avon kıyısında Kutsal Üçlü Kilisesi’nin bahçesi",
+   "bolum": [
+    {
+     "b": "Hamnet",
+     "m": "1596 yazında oğlu Hamnet on bir yaşında ölür. Babası bu acı için tek satır açıklama bırakmaz. Ama o yıl yazdığı düşünülen bir oyunda, oğlunu yitiren anne kederin çocuğunun odasını doldurduğunu söyler.",
+     "k": "Kilise kaydı, 11 Ağustos 1596; Kral John",
+     "z": "Ağustos 1596, Stratford",
+     "g": "Yağmurda küçük mezarın başında baba ve anne."
+    },
+    {
+     "b": "Kasabanın büyük evi",
+     "m": "Ertesi yıl Stratford’un ikinci büyük evini satın alır. Babası artık soylu arması taşır. Shakespeare Londra ile ailesi arasında, at sırtında günler süren yolu yıllarca gidip gelir.",
+     "k": "Folger",
+     "z": "1597, Stratford",
+     "g": "Shakespeare ata yaklaşır, Anne ve kızları uğurlar."
+    }
+   ]
+  },
+  {
+   "mekan": "Globe Tiyatrosu, Thames’in güney kıyısı",
+   "bolum": [
+    {
+     "b": "Kışın taşınan tiyatro",
+     "m": "Arsa sahibi kirayı uzatmayınca topluluk, 1598 Aralık’ında eski tiyatrosunu kalas kalas söker. Keresteler ırmağın karşı kıyısına geçer. Birkaç ay sonra aynı ağaçlardan yepyeni bir tiyatro yükselir: Globe.",
+     "k": "Globe Tiyatrosu kayıtları",
+     "z": "28 Aralık 1598, Londra",
+     "g": "Karda oyuncular kalas taşır."
+    },
+    {
+     "b": "Bir peniye bütün dünya",
+     "m": "Halka biçimli Globe üç bin kişi alır. Bir peni veren ayakta izler; çırak da gelir, soylu da. Perde yoktur, ışık güneştir. “Bütün dünya bir sahnedir” diyen bir yazar için bundan uygun yer mi olur?",
+     "k": "Nasıl Hoşunuza Giderse, II. perde",
+     "z": "1599, Londra",
+     "g": "Sahnede oyuncular, avluda ayakta seyirciler."
+    },
+    {
+     "b": "Olmak ya da olmamak",
+     "m": "Danimarka prensi Hamlet, babasının hayaletinden korkunç bir sır öğrenir: onu kendi kardeşi öldürmüştür. Öç almalı mıdır, beklemeli mi? Sahnede tek başına düşünür: “Olmak ya da olmamak, işte mesele bu.”",
+     "k": "Hamlet, III. perde",
+     "z": "1600 dolayı, oyunun içinde",
+     "g": "Karanlık sahnede Hamlet, arkasında solgun hayalet."
+    },
+    {
+     "b": "Elindeki kafatası",
+     "m": "Hamlet mezarlıkta bir kafatası bulur. Çocukken onu sırtında taşıyan soytarı Yorick’indir. Prens o gülüşlerin nereye gittiğini sorar. Kral da soytarı da sonunda aynı toprağa karışır.",
+     "k": "Hamlet, V. perde",
+     "z": "1600 dolayı, oyunun içinde",
+     "g": "Hamlet kafatasını kaldırır, yanında dostu Horatio."
+    },
+    {
+     "b": "Fırtınada bir kral",
+     "m": "Arka arkaya büyük trajediler gelir: Othello, Kral Lear, Macbeth. Yaşlı Lear ülkesini güzel sözlere kanıp böler, sonra fırtınada kapı dışarı kalır. Yanında yalnız soytarısı vardır. İnsan olmayı orada öğrenir.",
+     "k": "Kral Lear, III. perde",
+     "z": "1606 dolayı, oyunun içinde",
+     "g": "Yağmur, şimşek; Lear kollarını göğe açar, soytarı yanında."
+    },
+    {
+     "b": "Globe yanıyor",
+     "m": "29 Haziran 1613’te oyun sırasında ateşlenen top, saz çatıyı tutuşturur. Kimse ölmez; pantolonu yanan bir seyirci birayla söndürülür. Globe kül olur, ertesi yıl kiremit çatıyla yeniden kurulur.",
+     "k": "Dönemin mektupları",
+     "z": "29 Haziran 1613, Londra",
+     "g": "Alev alan saz çatı, kaçışan seyirciler."
+    }
+   ]
+  },
+  {
+   "mekan": "Stratford, kilisenin içi: mezar taşı ve pencereler",
+   "bolum": [
+    {
+     "b": "Büyücünün vedası",
+     "m": "Son oyunlarından Fırtına’da büyücü Prospero değneğini kırar, kitabını denize bırakır, seyirciden alkışla özgürlük ister. Birçok okur bu sahnede sahneden çekilen yazarın sesini duyar.",
+     "k": "Fırtına, sonsöz",
+     "z": "1611 dolayı, oyunun içinde",
+     "g": "Uzun pelerinli Prospero değneğiyle öne çıkar, yaşlı Shakespeare izler."
+    },
+    {
+     "b": "Doğduğu günlerde",
+     "m": "23 Nisan 1616’da, doğum gününe denk geldiği sanılan günlerde elli iki yaşında ölür. Kasabasının kilisesine gömülür. Taşında bir uyarı vardır: kemiklerine dokunanı lanetler, dokunmayanı kutlar.",
+     "k": "Mezar yazıtı, Stratford",
+     "z": "23 Nisan 1616, Stratford",
+     "g": "Anne ve kızı mezar taşının başında, pencereden ışık iner."
+    },
+    {
+     "b": "Dostların topladığı kitap",
+     "m": "Yedi yıl sonra iki oyuncu arkadaşı otuz altı oyununu tek kitapta toplar. Yarısı daha önce hiç basılmamıştır; Macbeth ve Fırtına bu sayede kurtulur. Dostları olmasa bu oyunları bugün bilmeyecektik.",
+     "k": "Birinci Folyo, 1623",
+     "z": "1623, Londra",
+     "g": "İki yaşlı oyuncu dev kitabı kürsüye bırakır."
+    },
+    {
+     "b": "Perde hiç kapanmaz",
+     "m": "Oyunları yüzden fazla dile çevrilir. Hamlet’i Abdullah Cevdet 1908’de Türkçeye kazandırır. Dünyanın bir yerinde bu akşam da bir genç sahneye çıkıp onun sorusunu soracak: olmak ya da olmamak…",
+     "k": "çeviri tarihi",
+     "z": "Bugün",
+     "g": "Genç Hamlet kilisede ışığa çıkar, seyirciler çevresinde."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Olmak ya da olmamak, işte mesele bu.",
+   "Hamlet, III. perde, 1600 dolayı"
+  ],
+  [
+   "Bütün dünya bir sahnedir, kadın erkek hepimiz oyuncuyuz.",
+   "Nasıl Hoşunuza Giderse, 1599 dolayı"
+  ],
+  [
+   "Ad dediğin nedir ki? Gül, adı başka olsa da güzel kokardı.",
+   "Romeo ve Juliet, 1597"
+  ]
+ ]
+}

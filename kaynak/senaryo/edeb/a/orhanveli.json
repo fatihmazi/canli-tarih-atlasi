@@ -1,0 +1,162 @@
+{
+ "ad": "Orhan Veli’nin hayatı",
+ "karakter": "Uzun, ince, uzun çeneli, iri burunlu, arkaya taralı kara saçlı; bol ceketli, sonunda uzun paltolu",
+ "perdeler": [
+  {
+   "mekan": "Beykoz, Yalıköyü",
+   "bolum": [
+    {
+     "b": "Boğaz kıyısında doğan çocuk",
+     "m": "Orhan Veli, 13 Nisan 1914’te Beykoz Yalıköyü’nde doğar. Babası Veli Bey saray bandosunda klarnet çalar. Evde müzik, pencerede Boğaz vardır. Çocuk martıları, kayıkları, balıkçıları seyreder.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1914, Beykoz",
+     "g": "Boğaz, ahşap ev, baba, çocuk, martılar"
+    },
+    {
+     "b": "Yatılı okul ve ilk ayrılık",
+     "m": "Galatasaray’ın ilk kısmında yatılı okur. 1925’te babasının görevi nedeniyle annesiyle Ankara’ya taşınır. Denizden bozkıra giden trende aklı geride kalır. Boğaz ileride şiirlerinin baş köşesidir.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1925, İstanbul",
+     "g": "Küçük Orhan, valiz, annesi, vapur"
+    }
+   ]
+  },
+  {
+   "mekan": "Ankara Erkek Lisesi",
+   "bolum": [
+    {
+     "b": "Üç arkadaş",
+     "m": "Lisede Oktay Rifat ve Melih Cevdet’le tanışır. Üçü birlikte okur, yazar, güler, okul dergisi çıkarır. Bu dostluk yıllar sonra Türk şiirinin yönünü değiştirecek bir ekibe dönüşecektir.",
+     "k": "TDV; Melih Cevdet’in anıları",
+     "z": "1930’a doğru, Ankara",
+     "g": "Lise bahçesi, üç genç, dergi"
+    },
+    {
+     "b": "Öğretmeni Tanpınar",
+     "m": "Edebiyat öğretmenlerinden biri Ahmet Hamdi Tanpınar’dır. Orhan aruzu, heceyi ustaca öğrenir. Okul sahnesinde oyunlara çıkar. Kuralları sonra yıkacaktır ama önce hepsini iyi öğrenir.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1930-1933, Ankara",
+     "g": "Kara tahta önünde Tanpınar, sıralar"
+    },
+    {
+     "b": "Yarım kalan felsefe",
+     "m": "1933’te İstanbul Üniversitesi’nde felsefe okumaya başlar, bir okulda yardımcı öğretmenlik yapar. Derslerden çok sokakları, kahveleri, kitapçıları sever. Diplomayı almadan Ankara’ya döner.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1933-1936, İstanbul",
+     "g": "Kitaplı genç, sokak lambası, yürüyüş"
+    }
+   ]
+  },
+  {
+   "mekan": "Ankara, PTT ve Garip günleri",
+   "bolum": [
+    {
+     "b": "Mektuplar arasında bir şair",
+     "m": "1936’da PTT’de memur olur. Zarfların arasında şiir düşünür. Varlık dergisinde çıkan ilk şiirleri ölçülüdür. Bazılarını Mehmet Ali Sel takma adıyla yayımlar.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1936, Ankara",
+     "g": "PTT bankosu, mektuplar, Orhan Veli"
+    },
+    {
+     "b": "Ölçüsüz, kafiyesiz, süssüz",
+     "m": "Eylül 1937’de Varlık’ta bambaşka şiirleri çıkar. Ne ölçü vardır ne süs: sokaktaki adamın dili, günlük işleri. Kimi alay eder, kimi şiir bu mu diye sorar. Gençler ise şaşırıp sever.",
+     "k": "TDV; Varlık, 1937",
+     "z": "Eylül 1937, Ankara",
+     "g": "Dergi okuyan kalabalık, üç arkadaş"
+    },
+    {
+     "b": "Günlerce süren uyku",
+     "m": "1939’da Melih Cevdet’in kullandığı araba devrilir. Orhan günlerce komada kalır. Uyanınca arkadaşları başucundadır. Ölümle bu erken tanışma, şiirindeki gülümseyen hüznü derinleştirir.",
+     "k": "Melih Cevdet’in anıları",
+     "z": "1939, Ankara",
+     "g": "Hastane yatağı, iki arkadaş, sabah ışığı"
+    },
+    {
+     "b": "Garip ve nasırlı Süleyman Efendi",
+     "m": "1941’de üç arkadaş Garip’i çıkarır. Bir şiirin kahramanı, nasırından çeken sıradan Süleyman Efendi’dir. Edebiyat dünyası ayağa kalkar. Artık her insan, her küçük dert şiire girebilir.",
+     "k": "Garip, 1941; TDV",
+     "z": "Mayıs 1941, Ankara",
+     "g": "Dev kitap, üç arkadaş, şaşkın okurlar"
+    }
+   ]
+  },
+  {
+   "mekan": "Gelibolu, Kavak köyü",
+   "bolum": [
+    {
+     "b": "Köyde bir yedek subay",
+     "m": "1942’de askere gider, Gelibolu’nun Kavak köyünde üç yıl kalır. Dünya savaşın içindedir, gece ışıklar karartılır. Uzun nöbetlerde köylülerle konuşur, İstanbul’u özler, defterini doldurur.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1942-1945, Gelibolu",
+     "g": "Nöbetteki Orhan, çadır, yıldızlar"
+    },
+    {
+     "b": "Vazgeçemediği şeyler",
+     "m": "1945’te iki kitabı birden çıkar: Vazgeçemediğim ve yenilenmiş Garip. Deniz, güzel hava, aşk, avarelik. Ağır sözler etmeden insanı gülümseten, sonra düşündüren bir ses bulmuştur.",
+     "k": "TDV; Vazgeçemediğim, 1945",
+     "z": "1945, Gelibolu ve Ankara",
+     "g": "Kıyıda yürüyen Orhan, kuşlar, çiçekler"
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul, Boğaz ve Yaprak",
+   "bolum": [
+    {
+     "b": "İstanbul’u kulağıyla gören",
+     "m": "Tercüme Bürosu’nda Molière’den, Fransız şairlerinden çeviriler yapar, 1947’de ayrılır. İstanbul’u Dinliyorum’da gözünü kapatıp şehri sesleriyle çizer. Artık Boğaz’ın şairi denince o anılır.",
+     "k": "TDV; İstanbul’u Dinliyorum",
+     "z": "1947, İstanbul",
+     "g": "Kıyıda gözü kapalı şair, vapur, martılar"
+    },
+    {
+     "b": "Yaprak, on beş günde bir",
+     "m": "1 Ocak 1949’da Yaprak’ı çıkarır. İki sayfalık gazeteyi dostlarıyla hazırlar, kendi postalar. Para bitince paltosunu sattığı anlatılır. Haziran 1950’de, yirmi sekiz sayının ardından dergi susar.",
+     "k": "TDV; dostlarının anıları",
+     "z": "1949-1950, Ankara",
+     "g": "Dergi desteleri, daktilo, dağılan yapraklar"
+    }
+   ]
+  },
+  {
+   "mekan": "Rumelihisarı, Âşiyan",
+   "bolum": [
+    {
+     "b": "Küçük bir çukur",
+     "m": "Kasım 1950’de Ankara’da, gece karanlığında yol çalışması için açılmış bir çukura düşer. Başını çarpar, önemsemez, İstanbul’a döner. 14 Kasım’da beyin kanamasından ölür. Otuz altı yaşındadır.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "Kasım 1950, Ankara ve İstanbul",
+     "g": "Gece, sokak lambası, yürüyen Orhan, ışık"
+    },
+    {
+     "b": "Hisarda bir mezar",
+     "m": "Cebinden bir diş fırçası ve ona sarılı bitmemiş bir şiir çıktığı anlatılır. Dostları onu çok sevdiği Rumelihisarı’na, Boğaz’ı gören tepeye gömer. Mezarını Abidin Dino çizer.",
+     "k": "Dostlarının anıları; basın",
+     "z": "Kasım 1950, Rumelihisarı",
+     "g": "Hisar, mezar, dostları, Boğaz"
+    },
+    {
+     "b": "Herkesin şairi",
+     "m": "Otuz altı yılda şiiri kürsüden sokağa indirir. Bugün dizeleri duvarlarda, vapurlarda, sevgililerin dilindedir. Güzel bir havada işe gitmek istemeyen herkes biraz Orhan Veli’dir.",
+     "k": "Bütün Şiirleri, 1951",
+     "z": "Bugün, İstanbul",
+     "g": "Bankta okuyan gençler, güneş, martılar"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Garip: sıradan insanı ve günlük dili şiire sokan ortak kitap",
+   "1941"
+  ],
+  [
+   "Vazgeçemediğim: deniz, aşk ve güzel havalar üstüne şiirler",
+   "1945"
+  ],
+  [
+   "Karşı: İstanbul’u, özgürlüğü, yalın hayatı anlatan son kitabı",
+   "1949"
+  ]
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "ad": "Yaşar Kemal'in hayatı",
+ "karakter": "İri yarı, geniş yüz; gür dalgalı saç, kalın kaş, sağ gözü kör ve yarı kapalı, kalın çerçeveli koyu camlı gözlük; yaşlılıkta ak saç",
+ "perdeler": [
+  {
+   "mekan": "Hemite köyü, Osmaniye",
+   "bolum": [
+    {
+     "b": "Van’dan inen aile",
+     "m": "Ailesi 1915’te Van’dan göçer, aylarca yürüyüp Çukurova’ya iner. Kemal Sadık 1923’te Hemite’de doğar. Evde Kürtçe, köyde Türkçe konuşulur; akşamları destancıların sesi iki dilde yükselir.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1915–1923, Hemite",
+     "g": "Göç kafilesi köye iner"
+    },
+    {
+     "b": "Tek gözle bakan çocuk",
+     "m": "Küçükken bir kurban kesimi sırasında bıçağın çarpmasıyla sağ gözünü yitirir. Beş yaşındayken babası Sadık Ağa camide öldürülür. Çocuğun dili tutulur; uzun süre kekeleyerek konuşur.",
+     "k": "TDV; Encyclopedia.com",
+     "z": "1928 dolayı, Hemite",
+     "g": "Çocuk annesine sokulur, köy susar"
+    },
+    {
+     "b": "Türküye dönüşen ses",
+     "m": "Konuşurken takılan dil, türkü söylerken çözülür. Dağ bayır dolaşıp âşıkları dinler, kendisi de destan söyler. Köylüler ona Âşık Kemal der. Ezberindekiler uçup gitmesin diye okumaya karar verir.",
+     "k": "Yaşar Kemal’in anlatımı",
+     "z": "1930’lar, Hemite",
+     "g": "Çocuk köylülere destan söyler"
+    }
+   ]
+  },
+  {
+   "mekan": "Çukurova, pamuk tarlaları",
+   "bolum": [
+    {
+     "b": "Okula giden uzun yol",
+     "m": "Köyde okul yoktur, komşu köye her gün yürür. Kadirli’de ilkokulu bitirir; Adana’da ortaokulun son sınıfında parasızlıktan ayrılır. Diploması yarım kalır ama defteri hep doludur.",
+     "k": "TDV; Encyclopedia.com",
+     "z": "1932–1941",
+     "g": "Çocuk tarla yolunda yürür"
+    },
+    {
+     "b": "Kırk iş, bin insan",
+     "m": "Irgatlık, çeltik bekçiliği, ayakkabıcı çıraklığı, kütüphane memurluğu, vekil öğretmenlik… Kırka yakın işte çalışır. Sıcakta eğilen ırgatları, sıtmayı, ağaların gücünü içeriden tanır.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1940’lar, Çukurova",
+     "g": "Irgatlarla pamuk toplar, traktör geçer"
+    },
+    {
+     "b": "Ağıtların peşinde",
+     "m": "Köy köy gezip kadınların yaktığı ağıtları yazar. Yirmi yaşındayken, 1943’te ilk kitabı Ağıtlar Adana Halkevi’nce basılır. Halkın sözünü kaydeden genç, kendi sözünü de bulmaya başlamıştır.",
+     "k": "Ağıtlar, 1943",
+     "z": "1943, Adana",
+     "g": "Yaşlı kadınların sözünü deftere yazar"
+    }
+   ]
+  },
+  {
+   "mekan": "Kadirli çarşısı",
+   "bolum": [
+    {
+     "b": "Daktilolu arzuhâlci",
+     "m": "Kadirli’de küçük bir masa kurar, okuma yazma bilmeyen köylünün dilekçesini yazar. Biri tarlasını, biri suyunu, biri oğlunu anlatır. Daktilonun tuşlarından bütün Çukurova’nın derdi geçer.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1940’ların sonu, Kadirli",
+     "g": "Masada daktilo, sırada köylüler"
+    },
+    {
+     "b": "Kozan Cezaevi",
+     "m": "Nisan 1950’de komünist parti kurmaya çalışmakla suçlanıp tutuklanır, Kozan’da üç dört ay yatar. Serbest kalınca burada iş bulamaz. Bir bavula öykülerini koyar, İstanbul yolunu tutar.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1950, Kozan",
+     "g": "Jandarma eşliğinde, sonra bavulla yola"
+    }
+   ]
+  },
+  {
+   "mekan": "Cumhuriyet gazetesi, İstanbul",
+   "bolum": [
+    {
+     "b": "Yeni bir ad: Yaşar Kemal",
+     "m": "1951’de Cumhuriyet’e girer ve Yaşar Kemal adını kullanır. Anadolu’yu dolaşır; mağarada yaşayanları, balıkçıları, yanan ormanları yazar. Röportajları öykü gibi okunur, gazete kapışılır.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1951, Babıâli",
+     "g": "Yazı işleri odası, daktilo"
+    },
+    {
+     "b": "Thilda",
+     "m": "1952’de Thilda Serrero ile evlenir. Birkaç dil bilen Thilda onun ilk okuru, yol arkadaşı ve çevirmeni olur; on yedi kitabını İngilizceye çevirir. Masanın bir yanında o yazar, öbür yanında Thilda.",
+     "k": "TDV; Wikipedia",
+     "z": "1952, İstanbul",
+     "g": "İkisi masada karşılıklı"
+    },
+    {
+     "b": "İnce Memed doğuyor",
+     "m": "Soğuk bir odada, parmakları üşüyerek bir roman yazar. İnce Memed önce gazetede tefrika edilir, 1955’te kitap olup Varlık Roman Armağanı’nı alır. Bir köylü çocuğu dünya edebiyatına yürür.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1953–1955, İstanbul",
+     "g": "Gece yazar, pencerede kar"
+    }
+   ]
+  },
+  {
+   "mekan": "Toroslar, romanın dünyası",
+   "bolum": [
+    {
+     "b": "Dikenlidüzü’nde bir çocuk",
+     "m": "Romanında Memed, Abdi Ağa’nın zulmünden kaçar, sevdiği Hatçe’yi kurtarmak ister, sonunda dağa çıkar. Elinde tüfek, içinde korku ve adalet duygusu vardır. Serinin dört cildi otuz iki yılda tamamlanır.",
+     "k": "İnce Memed, 1955–1987",
+     "z": "Romandan",
+     "g": "Memed dağda, köylüler aşağıda"
+    },
+    {
+     "b": "Dağın, denizin, kuşun dili",
+     "m": "Orta Direk’te pamuğa yürüyen köylüleri, Ağrıdağı Efsanesi’nde bir atın peşindeki sevdayı anlatır. Otun, arının, rüzgârın adını bilir. Onun romanında doğa fon değil, konuşan bir kişidir.",
+     "k": "Romanları, 1960–1970",
+     "z": "Romanlardan",
+     "g": "Beyaz at tepede, yazar izler"
+    },
+    {
+     "b": "Kırktan çok dilde",
+     "m": "Kitapları kırktan çok dile çevrilir. 1973’te Nobel’e aday gösterilir, Fransa’da ve Almanya’da büyük ödüller alır. Yabancı okurlar Çukurova’yı haritada aramaya başlar.",
+     "k": "TDV; Wikipedia",
+     "z": "1961’den sonra",
+     "g": "Türlü ülkeden okurlar çevresinde"
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul, denize bakan son yıllar",
+   "bolum": [
+    {
+     "b": "Söz ve mahkeme",
+     "m": "Türkiye İşçi Partisi’nde çalışır, 12 Mart’ta tutuklanır, 1995’te bir yazısı yüzünden yargılanır ve cezası ertelenir. Kimi onu çok sever, kimi sert eleştirir. O barış ve kardeşlik sözünü sürdürür.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1962–1996, İstanbul",
+     "g": "Kürsüde konuşur, dinleyenler"
+    },
+    {
+     "b": "Barış Ödülü",
+     "m": "1997’de Frankfurt’ta Alman Yayıncılar Birliği Barış Ödülü’nü alır. 2008’de Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü verilir. Arada, 2001’de Thilda’yı yitirmiştir; en zor yılı odur.",
+     "k": "TDV, Yaşar Kemal",
+     "z": "1997–2008",
+     "g": "Kıyıda yaşlı yazar, çiçekler"
+    },
+    {
+     "b": "Son destan",
+     "m": "28 Şubat 2015’te İstanbul’da ölür. Binlerce kişi uğurlar; Zincirlikuyu’da Thilda’nın yanına gömülür. Destancıların peşinden koşan kekeme çocuk, sonunda kendisi bir destan olmuştur.",
+     "k": "TDV; Wikipedia",
+     "z": "2015, Zincirlikuyu",
+     "g": "Mezar, beyaz at, öğrenciler"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "İnce Memed: Ağanın zulmüne başkaldıran bir köylü gencinin dört ciltlik destanı",
+   "1955–1987"
+  ],
+  [
+   "Ağrıdağı Efsanesi: Kapıya gelen bir at yüzünden başlayan sevda ve inat",
+   "1970"
+  ],
+  [
+   "Yer Demir Gök Bakır: Kışın çaresiz köyün kendine bir ermiş yaratması",
+   "1963"
+  ]
+ ]
+}

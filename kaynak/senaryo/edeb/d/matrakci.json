@@ -1,0 +1,157 @@
+{
+ "ad": "Matrakçı Nasuh'un hayatı",
+ "karakter": "Çevik yapılı, kısa koyu sakallı, beyaz sarıklı; yeşil kaftan, belinde kılıç, elinde kâğıt ve kalem; yaşlılıkta ak sakallı.",
+ "perdeler": [
+  {
+   "mekan": "Topkapı Sarayı, Enderun avlusu",
+   "bolum": [
+    {
+     "b": "Başlangıcı bilinmeyen adam",
+     "m": "Ne doğum yılı ne de köyü kesin bilinir. Bosna kökenli bir aileden geldiği, dedesinin ya da babasının devşirme olduğu düşünülür. Küçük yaşta II. Bayezid’in sarayına alınır. Hikâyesi kayıtlarda bir öğrenci olarak başlar.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1480’ler sonrası, İstanbul",
+     "g": "Küçük çocuk saray kapısından içeri girer."
+    },
+    {
+     "b": "Kılıç dersi, kalem dersi",
+     "m": "Enderun’da sabah okuma ve hesap, öğleden sonra at, ok ve kılıç öğretilir. Çoğu öğrenci birinde parlar; Nasuh hepsini sever. Hocası Sâî’nin gözünden kaçmaz: Bu çocuk kılıcı da çizgiyi de aynı dikkatle tutar.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1500 dolayı, Enderun",
+     "g": "Öğrenciler rahlede, sonra avluda sopalarla çalışır."
+    },
+    {
+     "b": "Sayılarla kurulan dostluk",
+     "m": "1517’de hesap üzerine bir kitap yazar ve Yavuz Sultan Selim’e sunar. İçinde dört işlem, kesirler, ölçüler vardır; kâtiplerin işine yarar. Bir silahşorun kaleminden matematik çıkması herkesi şaşırtır.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1517, İstanbul",
+     "g": "Genç Nasuh kitabını padişaha uzatır."
+    }
+   ]
+  },
+  {
+   "mekan": "Kahire, talim meydanı; taş saray ve surlar",
+   "bolum": [
+    {
+     "b": "Matrak: sopayla düşünmek",
+     "m": "Bir oyun geliştirir: Bir elde deri kaplı sopa, öbür elde minder gibi küçük kalkan. Savaşmadan savaş öğretir, hız kadar akıl ister. Oyunun adı matrak, ustasının adı Matrakçı olur. Lakabı gerçek adını bile geçer.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1510’lar–1520’ler",
+     "g": "İki oyuncu sopa ve minderle karşılaşır."
+    },
+    {
+     "b": "Kahire’nin ustalarına karşı",
+     "m": "Mısır valisi Hayır Bey’in önünde oranın ünlü silahşorlarıyla yarışır ve hepsini yener. Vali eline Arapça bir belge verir: Mısır’ın ustaları onunla baş edememiştir. Bu başarı yıllar sonra padişahın ona verdiği beratta da anılır.",
+     "k": "TDV; 1530 tarihli berat",
+     "z": "1520 dolayı, Kahire",
+     "g": "Karşılaşma biter, vali belge uzatır, halk alkışlar."
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul Atmeydanı; şenlik, kâğıt kaleler",
+   "bolum": [
+    {
+     "b": "Meydanda yürüyen iki kale",
+     "m": "1530 yazında Kanuni’nin oğulları için büyük sünnet şenliği yapılır. Nasuh tekerlekli, kâğıttan iki kale kurar; içinde askerler, topçuklar vardır. Kaleler birbirine saldırır, duman yükselir, halk çığlık çığlığa izler.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1530, Atmeydanı",
+     "g": "İki renkli kâğıt kale birbirine yaklaşır, duman ve kıvılcım."
+    },
+    {
+     "b": "Ustalara verilen ustalık belgesi",
+     "m": "Padişah onu silahta eşi olmayan usta sayan bir berat verir. Nasuh aynı yıl ok, kılıç, kalkan ve at oyunlarını anlatan bir kitap yazar, kendi çizimleriyle süsler. Artık hareketi kâğıda geçirmenin yolunu aramaktadır.",
+     "k": "TDV; Tuhfetü’l-guzât",
+     "z": "1530, İstanbul",
+     "g": "Padişah beratı uzatır, Nasuh eğilir."
+    }
+   ]
+  },
+  {
+   "mekan": "Irakeyn Seferi yolu; konak yeri, çadırlar, uzakta şehir",
+   "bolum": [
+    {
+     "b": "Ordunun çizen askeri",
+     "m": "1533’te ordu İran ve Bağdat yönüne çıkar. Herkes konakta dinlenirken Nasuh tepeye tırmanır. Köprüyü, hanı, dereyi, dağı çizer; mesafeleri yazar. Kılıcı belindedir ama bu seferde en çok kalemini kullanır.",
+     "k": "TDV, Beyân-ı Menâzil",
+     "z": "1533–1534, Anadolu yolu",
+     "g": "Tepede oturup çadırları ve yolu çizer."
+    },
+    {
+     "b": "İnsansız şehirler",
+     "m": "Resimlerinde tek bir insan yoktur. Buna karşılık her kubbe, her kapı, her ağaç yerindedir; derede ördek, kırda tavşan bile vardır. Evleri hem önden hem yukarıdan gösterir. Bu, yeni bir resim dilidir.",
+     "k": "TDV, Beyân-ı Menâzil; sanat tarihi",
+     "z": "1534, Tebriz ve Sultaniye",
+     "g": "Kâğıtta renkli şehir, arkasında gerçek kubbeler."
+    },
+    {
+     "b": "Bağdat’ın iki yakası",
+     "m": "Kışın ordu Bağdat’a girer. Dicle şehri ikiye böler, arada kayıklardan bir köprü vardır. Nasuh surları, hurmaları, türbeleri sayar gibi çizer. Yıkılıp giden yapıların kimini bugün yalnız onun sayfasında görürüz.",
+     "k": "TDV, Beyân-ı Menâzil",
+     "z": "1534–1535, Bağdat",
+     "g": "Irmak kıyısında hurmalar arasında çizer."
+    },
+    {
+     "b": "Yolu kitaba dönüştürmek",
+     "m": "Dönüşte notlarını temize çeker. Kitap, İstanbul’dan Tebriz’e, Bağdat’a ve geriye konak konak ilerler; yüzden fazla resim içerir. Hem harita, hem gezi defteri, hem tarih olur. Tek nüshası İstanbul Üniversitesi’ndedir.",
+     "k": "TDV; İÜ Nadir Eserler, TY 5964",
+     "z": "1537 dolayı",
+     "g": "Çadırda lambayla sayfaları sıraya dizer."
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul; nakkaş odası, Haliç'e bakan pencere",
+   "bolum": [
+    {
+     "b": "İstanbul’u kuş gibi görmek",
+     "m": "En ünlü resmi İstanbul’dur: Ayasofya, Topkapı, Atmeydanı, surlar, karşıda Galata… Hiçbir tepe bu görüntüyü tek başına vermez; o, şehri dolaşıp parçaları kafasında birleştirmiştir. Tarihçiler bugün bu sayfayı sokak sokak okur.",
+     "k": "Beyân-ı Menâzil; TDV",
+     "z": "1537 dolayı, İstanbul",
+     "g": "Büyük İstanbul resmi masada, pencerede gerçek şehir."
+    },
+    {
+     "b": "Limanda bir donanma",
+     "m": "1543’te Barbaros’un donanması Fransa kıyılarına gider. Nasuh’a bağlanan resimlerde Nice, Toulon, Marsilya limanları ve kadırgalar görülür. Araştırmacılar hangilerini kendi gözüyle çizdiğini hâlâ tartışır.",
+     "k": "TDV; Topkapı Sarayı nüshası",
+     "z": "1543, Akdeniz",
+     "g": "Kadırga resmi açılır, pencerenin önünden gemi geçer."
+    },
+    {
+     "b": "Dünya tarihini Türkçe yazmak",
+     "m": "Taberî’nin büyük tarihini Türkçeye aktarır, kendi zamanına kadar getirir. Kanuni’nin seferlerini yazar. Bazı eserleri yüzyıllarca başkasının sanılır; el yazısı ve üslubu incelenince Nasuh’un imzası yeniden bulunur.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "1550’ler, İstanbul",
+     "g": "Kitap yığınları arasında yaşlanan Nasuh yazar."
+    },
+    {
+     "b": "Son sayfa",
+     "m": "28 Nisan 1564’te, ramazan ayında ölür. Ölürken saray ahırlarının kâhyası olduğu sanılır. Ne portresi ne de bilinen bir mezarı vardır. Şehirleri bu kadar özenle çizen adam, kendi yüzünü hiç çizmemiştir.",
+     "k": "TDV, Matrakçı Nasuh",
+     "z": "28 Nisan 1564, İstanbul",
+     "g": "Boş minder, açık defter, pencerede akşam ışığı."
+    },
+    {
+     "b": "Kılıç, sayı ve fırça",
+     "m": "Matematikçi, silahşor, tarihçi, hattat, haritacı, ressam… Çağımız böyle insanlara çok yönlü der. Öğrenciler onun matrak oyununu yeniden oynuyor, sayfalarında eski şehirlerini arıyor. Merak onu hâlâ canlı tutuyor.",
+     "k": "UNESCO 2014 anma yılı",
+     "z": "Bugün",
+     "g": "Çocuklar matrak oynar, bir öğrenci sayfaya bakar."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Cemâlü’l-küttâb: hesap öğreten kitap, Yavuz Sultan Selim’e sunulur",
+   "1517"
+  ],
+  [
+   "Tuhfetü’l-guzât: silah ve binicilik oyunları, kendi çizimleriyle",
+   "1530"
+  ],
+  [
+   "Beyân-ı Menâzil: İstanbul’dan Bağdat’a konak konak resimli yol",
+   "1537"
+  ]
+ ]
+}

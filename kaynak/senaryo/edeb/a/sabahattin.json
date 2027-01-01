@@ -1,0 +1,162 @@
+{
+ "ad": "Sabahattin Ali’nin hayatı",
+ "karakter": "Orta boylu, yuvarlak gözlüklü, arkaya taralı koyu saçlı, bıyıksız, güler yüzlü; sonunda saçı kırlaşmış",
+ "perdeler": [
+  {
+   "mekan": "Edremit, zeytinlikler",
+   "bolum": [
+    {
+     "b": "Bir subayın oğlu",
+     "m": "25 Şubat 1907’de Eğridere’de, bugünkü Bulgaristan’ın Ardino’sunda doğar. Babası piyade yüzbaşısı Salahattin Bey, annesi Hüsniye Hanım’dır. Babasının görevleri yüzünden aile sık sık taşınır, çocuk yeni yerlere alışmayı erken öğrenir.",
+     "k": "Biyografi",
+     "z": "1907, Eğridere",
+     "g": "Subay baba, anne, çocuk, ev"
+    },
+    {
+     "b": "Savaş kapıya gelince",
+     "m": "Babası askere alınınca Çanakkale’ye taşınırlar. Çocuk, okula top sesleri arasında gider. Savaştan sonra her şeylerini yitirip Edremit’e, dedesinin yanına sığınırlar. Yoksulluğu burada tanır.",
+     "k": "Biyografi",
+     "z": "1914-1918, Çanakkale ve Edremit",
+     "g": "Göç eden aile, araba, uzakta dumanlar"
+    },
+    {
+     "b": "Pazarda satıcı, gece okur",
+     "m": "Küçük yaşta pazarda öteberi satarak eve yardım eder. Gece lambada ne bulursa okur. Zeytinlikler, ağalar, suskun köylüler aklına yerleşir. Kuyucaklı Yusuf yıllar sonra bu kasabadan yola çıkar.",
+     "k": "Biyografi; Kuyucaklı Yusuf",
+     "z": "1918-1921, Edremit",
+     "g": "Pazar tezgâhı, çocuk, zeytin ağaçları"
+    }
+   ]
+  },
+  {
+   "mekan": "Almanya, Potsdam ve Berlin",
+   "bolum": [
+    {
+     "b": "Yirmi bir yaşında Almanya",
+     "m": "Öğretmen olur, Yozgat’ta bir yıl ders verir. 1928’de devlet onu Almanya’ya gönderir. Potsdam’da bir pansiyonda Almanca öğrenir, Berlin’in müzelerini, sokaklarını, yalnızlığını yaşar.",
+     "k": "Biyografi",
+     "z": "1928, Potsdam",
+     "g": "Karlı sokak, tren, valizli genç"
+    },
+    {
+     "b": "Kütüphaneden çıkmayan genç",
+     "m": "Rus ve Alman yazarlarını kaynağından okur, çeviriler yapar. Aklında bir roman tohumu kalır: Berlin’de bir tablo, bir kadın, içine kapanık bir Türk genci. 1930’da yurda Almanca öğretmeni olarak döner.",
+     "k": "Kürk Mantolu Madonna; biyografi",
+     "z": "1928-1930, Berlin",
+     "g": "Sergi salonu, tablo, Sabahattin Ali, kitaplar"
+    }
+   ]
+  },
+  {
+   "mekan": "Sinop Kale Cezaevi",
+   "bolum": [
+    {
+     "b": "Bir şiir yüzünden",
+     "m": "Konya’da öğretmenken bir toplantıda okuduğu şiir Atatürk’e hakaret sayılır. 1932 sonunda tutuklanır, bir yılı aşkın cezaya çarptırılır. Önce Konya’da, sonra denizin dövdüğü Sinop Kalesi’nde yatar.",
+     "k": "Biyografi; dava kayıtları",
+     "z": "1932-1933, Konya ve Sinop",
+     "g": "Kale duvarı, görevliler, Sabahattin Ali"
+    },
+    {
+     "b": "Duvarın ardında deniz",
+     "m": "Koğuşta denizi görmez, yalnız duyar. Dalga sesiyle Hapishane Şarkısı dizisini yazar. Biri yıllar sonra bestelenir, Aldırma Gönül adıyla herkesin diline düşer. Mahpusların öykülerini defterine toplar.",
+     "k": "Dağlar ve Rüzgâr, 1934",
+     "z": "1933, Sinop",
+     "g": "Duvar, ardında dalgalar, defter, mahpuslar"
+    },
+    {
+     "b": "Af ve yeniden başlamak",
+     "m": "Cumhuriyet’in onuncu yılında, 29 Ekim 1933’te çıkan aftan yararlanır. Öğretmenliğe dönmesi için yeni yazıları beklenir. Atatürk’e bağlılığını anlatan bir şiir yayımlar, görevine alınır.",
+     "k": "Biyografi",
+     "z": "1933-1934, Sinop ve Ankara",
+     "g": "Açılan kapı, ışık, bavullu genç"
+    }
+   ]
+  },
+  {
+   "mekan": "Ankara, kitaplarla dolu bir ev",
+   "bolum": [
+    {
+     "b": "Aliye ve küçük Filiz",
+     "m": "16 Mayıs 1935’te Aliye Hanım’la evlenir. Mektuplarında ona sevgiyle takılır. Kızları Filiz doğunca ev şenlenir. Babası ona masallar anlatır; Filiz Ali büyüyünce tanınmış bir müzikçi olur.",
+     "k": "Filiz Ali’nin anıları",
+     "z": "1935-1937, Ankara",
+     "g": "Aliye, küçük Filiz, piyano, baba"
+    },
+    {
+     "b": "Kuyucaklı Yusuf",
+     "m": "1937’de Kuyucaklı Yusuf çıkar. Kimsesiz bir çocuğun kasabaya, haksızlığa, parayla bozulan dünyaya sığamayışını anlatır. Edremit’in zeytinlikleri Türk romanına bu kitapla girer.",
+     "k": "Kuyucaklı Yusuf, 1937",
+     "z": "1937, Ankara",
+     "g": "Masada yazar, dev kitap, zeytin ağacı hayali"
+    },
+    {
+     "b": "Çadırda yazılan aşk",
+     "m": "1940’ta yeniden askere alınır. Kürk Mantolu Madonna’yı o günlerde yazar, gazeteye gün gün yetiştirir. Roman 1943’te kitap olur. O zaman az konuşulur, yetmiş yıl sonra en çok okunanlardan biri olur.",
+     "k": "Hakikat gazetesi, 1940-1941; kitap, 1943",
+     "z": "1940-1943",
+     "g": "Asker giysili yazar, sandık üstünde kâğıtlar, çadır"
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul, Marko Paşa matbaası",
+   "bolum": [
+    {
+     "b": "Gülmecenin gücü",
+     "m": "1946’da Aziz Nesin’le Marko Paşa’yı çıkarır, Rıfat Ilgaz da aralarındadır. Yöneticileri gülerek eleştiren gazete on binlerce satılır. Kapatılır, başka adla çıkar: Merhum Paşa, Malum Paşa, Ali Baba.",
+     "k": "Aziz Nesin’in anıları; basın tarihi",
+     "z": "1946-1947, İstanbul",
+     "g": "Baskı makinesi, üç yazar, gazete kapan halk"
+    },
+    {
+     "b": "Kapanan kapılar",
+     "m": "Yazıları yüzünden hapse girer, son öykü kitabı Sırça Köşk toplatılır. İş bulamaz, kitap bastıramaz. Geçinmek için bir kamyon alır, nakliyeciliğe başlar. Ülkesinden ayrılmayı düşünür.",
+     "k": "Sırça Köşk, 1947; biyografi",
+     "z": "1947-1948, İstanbul",
+     "g": "Boş masa, toplanan kitaplar, yazar"
+    }
+   ]
+  },
+  {
+   "mekan": "Kırklareli, Istranca yolu",
+   "bolum": [
+    {
+     "b": "Kamyonla sınıra doğru",
+     "m": "Pasaport verilmez. 31 Mart 1948’de Kırklareli’ye doğru yola çıkar. Yanında kendisini sınırdan geçireceğini söyleyen Ali Ertekin vardır. Geride karısı Aliye, on bir yaşına varmamış Filiz ve yarım kalmış yazıları vardır.",
+     "k": "Biyografi; dava kayıtları",
+     "z": "31 Mart 1948, Kırklareli",
+     "g": "Orman yolu, kamyon, yazar ve rehber"
+    },
+    {
+     "b": "Ormanda kalan gözlük",
+     "m": "1948 Nisan’ının başında ormanda öldürülür; bedenini haziranda bir çoban bulur. Ertekin suçunu üstlenir, az bir cezayla kurtulur. Cinayetin ardında kimlerin olduğu bugüne dek aydınlanmaz.",
+     "k": "Dava kayıtları; biyografi",
+     "z": "Nisan 1948, Istrancalar",
+     "g": "Boş yol, gözlük ve kitaplar, çoban, sis"
+    },
+    {
+     "b": "Mezarı yok, okuru milyon",
+     "m": "Bilinen bir mezarı yoktur. Doğduğu Ardino’da adı yaşar, romanları onlarca dile çevrilir. Gençler Kürk Mantolu Madonna’yı elden ele dolaştırır. Kırk bir yıllık ömür, bitmeyen bir okur kazanır.",
+     "k": "Yayınevi kayıtları; basın",
+     "z": "Bugün",
+     "g": "Ormanda kitap okuyan gençler, güneş"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Kuyucaklı Yusuf: haksız bir düzene sığamayan kimsesiz bir gencin romanı",
+   "1937"
+  ],
+  [
+   "Kürk Mantolu Madonna: Berlin’de başlayan, bir ömrü değiştiren sessiz bir aşk",
+   "1943"
+  ],
+  [
+   "Sırça Köşk: masal diliyle kurulmuş toplum eleştirisi öyküleri",
+   "1947"
+  ]
+ ]
+}

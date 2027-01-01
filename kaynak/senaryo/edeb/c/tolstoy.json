@@ -1,0 +1,188 @@
+{
+ "ad": "Tolstoy'un hayatı",
+ "karakter": "Gençken bıyıklı topçu subayı; sonra gür kaşlı, geniş burunlu, uzun beyaz sakallı, kemerli köylü gömleği ve çizme giyen yaşlı.",
+ "perdeler": [
+  {
+   "mekan": "Yasnaya Polyana: beyaz sütunlu konak ve huş ağaçları",
+   "bolum": [
+    {
+     "b": "Annesiz büyüyen kont",
+     "m": "1828’de Yasnaya Polyana konağında doğar. Annesini daha iki yaşına basmadan yitirir, yüzünü hatırlamaz, evde tek resmi yoktur. Dokuzuna basmadan babası da ölür. Onu ve dört kardeşini halaları büyütür.",
+     "k": "Anılar, Tolstoy",
+     "z": "9 Eylül 1828, Yasnaya Polyana",
+     "g": "Konak önünde küçük Lev ve kardeşleri."
+    },
+    {
+     "b": "Yeşil değnek",
+     "m": "Ağabeyi Nikolay bir sır verir: ormanda bir dere kıyısına yeşil bir değnek gömdüm; üstünde bütün insanların nasıl mutlu olacağı yazılı. Beş yaşındaki Lev bu değneği ömür boyu arayacaktır.",
+     "k": "Yasnaya Polyana Müzesi",
+     "z": "1833 dolayı, Yasnaya Polyana",
+     "g": "Ağabey elinde yeşil değnekle çocuklara anlatır."
+    },
+    {
+     "b": "Kazan’da Türkçe dersi",
+     "m": "Kazan Üniversitesi’nde Doğu dilleri okumaya başlar, Türkçe ve Arapça çalışır. Sonra hukuka geçer, sıkılır, okulu bırakır. Köyüne döner, günlüğüne sert kurallar yazar. Çoğunu ertesi gün bozar, yeniden yazar.",
+     "k": "Günlükler, 1847",
+     "z": "1844–1847, Kazan ve köyü",
+     "g": "Kitaplı genç Tolstoy bahçe yolunda yürür."
+    }
+   ]
+  },
+  {
+   "mekan": "Kafkasya dağları ve Sivastopol tabyası",
+   "bolum": [
+    {
+     "b": "Dağlarda yazılan ilk kitap",
+     "m": "1851’de kumar borçlarından bunalır, ağabeyinin ardından Kafkasya’ya gider, topçu olur. Dağlıların yaşamına hayran kalır. Çadırda ilk kitabını yazar: Çocukluk. 1852’de yayımlanınca herkes sorar: kim bu yazar?",
+     "k": "Çocukluk, 1852",
+     "z": "1851–1852, Kafkasya",
+     "g": "Çadır önünde yazan genç subay, arkada dağlar."
+    },
+    {
+     "b": "Sivastopol’da gerçek",
+     "m": "Kırım Savaşı’nda kuşatma altındaki Sivastopol’da top başındadır. Karşı safta Osmanlı, İngiliz ve Fransız askerleri vardır. Kahramanlık masalı anlatmaz: savaşın çamurunu, korkusunu yazar. “Kahramanım gerçektir” der.",
+     "k": "Sivastopol Mayısta, 1855",
+     "z": "1854–1855, Sivastopol",
+     "g": "Toplar ve duman arasında not alan Tolstoy."
+    }
+   ]
+  },
+  {
+   "mekan": "Yasnaya Polyana konağında bir oda",
+   "bolum": [
+    {
+     "b": "Cezasız okul",
+     "m": "Köyünde köylü çocukları için okul açar. Zorlama yoktur, dayak yoktur; isteyen gelir, isteyen gider, çoğu akşama kadar kalır. Çocuklar için alfabe kitabı ve masallar yazar. Kim kimden yazı öğrenmeli, diye sorar.",
+     "k": "Yasnaya Polyana dergisi, 1862",
+     "z": "1859–1862, Yasnaya Polyana",
+     "g": "Sıra yerine yerde, çevresinde çocuklarla Tolstoy."
+    },
+    {
+     "b": "Sofya’nın güzel yazısı",
+     "m": "1862’de Sofya’yla evlenir, on üç çocukları olur, sekizi büyür. Kocasının karalamalarını yalnız Sofya çözebilir. Çocuklar uyuyunca mum ışığında Savaş ve Barış’ın sayfalarını tekrar tekrar temize çeker.",
+     "k": "Sofya Tolstaya’nın günlüğü",
+     "z": "1862–1869, Yasnaya Polyana",
+     "g": "Gece masada yazan Sofya, yanında Tolstoy."
+    },
+    {
+     "b": "Beş yüzden çok insan",
+     "m": "Savaş ve Barış’ta Napolyon’dan kapıcıya beş yüzü aşkın kişi yaşar. Tolstoy savaş alanını gezer, belgeler okur, sayfaları bıkmadan yeniden yazar. Roman altı yılda biter ve bir ülkenin belleği olur.",
+     "k": "Savaş ve Barış, 1869",
+     "z": "1863–1869, Yasnaya Polyana",
+     "g": "Tolstoy yazar, kâğıtlar yere yayılır."
+    }
+   ]
+  },
+  {
+   "mekan": "1812: Austerlitz ve Borodino tepesi, Savaş ve Barış’ın içinden",
+   "bolum": [
+    {
+     "b": "Yüksek gökyüzü",
+     "m": "Prens Andrey şan peşindedir. Savaşta vurulup düşer, sırtüstü gökyüzünü görür: yüksek, sessiz, sonsuz. Nasıl da önceden görmemişim, diye düşünür. Yanına gelen Napolyon bile o göğün altında küçücüktür.",
+     "k": "Savaş ve Barış, I. cilt",
+     "z": "1805, romanın içinde",
+     "g": "Yerde yatan beyaz üniformalı Andrey, başında Napolyon."
+    },
+    {
+     "b": "Gözlüklü adam Borodino’da",
+     "m": "Gözlüklü, sakar Pierre, yeşil fraklı hâliyle Borodino’nun ortasına düşer. Topların arasında sıradan askerlerin sessiz yiğitliğini görür. Tolstoy’a göre tarihi komutanlar değil, bu adsız insanlar yapar.",
+     "k": "Savaş ve Barış, III. cilt",
+     "z": "1812, romanın içinde",
+     "g": "Top dumanı içinde silindir şapkalı Pierre."
+    }
+   ]
+  },
+  {
+   "mekan": "Yasnaya Polyana tarlaları",
+   "bolum": [
+    {
+     "b": "Saban süren kont",
+     "m": "Elli yaşında, ünlü ve zenginken durup sorar: niçin yaşıyorum? Yanıtı köylülerde arar. Köylü gömleği giyer, tarla sürer, çizmesini kendi diker. Mülkünden ve kitap gelirinden vazgeçmek ister; evde tartışmalar büyür.",
+     "k": "İtiraflarım, 1882",
+     "z": "1879’dan sonra, Yasnaya Polyana",
+     "g": "Beyaz sakallı Tolstoy atla saban sürer."
+    },
+    {
+     "b": "Açlara aş",
+     "m": "1891’de kıtlık gelince köylere gider, kızlarıyla aşevleri kurar. Yüzlerce mutfakta binlerce insan doyar. Öykülerinden biri sorar: insan ne ile yaşar? Yanıt kısadır: sevgiyle.",
+     "k": "İnsan Ne ile Yaşar, 1885",
+     "z": "1891–1893, Ryazan",
+     "g": "Uzun masalarda yemek yiyen köylüler, kepçeyle Tolstoy."
+    },
+    {
+     "b": "Gandhi’ye mektup",
+     "m": "Devleti ve kiliseyi eleştirir, 1901’de kilise onu dışlar. Evi bütün dünyadan gelen konuklarla dolar. Güney Afrika’daki bir avukat, Gandhi, ona yazar. Son yılında kötülüğe şiddetsiz direnmeyi konuşurlar.",
+     "k": "Tolstoy–Gandhi mektupları",
+     "z": "1901–1910, Yasnaya Polyana",
+     "g": "Bahçe masasında mektup okuyan yaşlı Tolstoy."
+    },
+    {
+     "b": "Kırılmayan devedikeni",
+     "m": "Yolda ezilmiş ama ayakta bir devedikeni görür, Kafkasya’da tanıdığı bir ad aklına gelir: Hacı Murat. Yetmişine yaklaşırken bu Avar savaşçısını saygıyla yazar. Kitap ancak ölümünden sonra basılır.",
+     "k": "Hacı Murat, 1912",
+     "z": "1896–1904, Yasnaya Polyana",
+     "g": "Tarlada çiçeğe eğilen Tolstoy, uzakta Hacı Murat."
+    }
+   ]
+  },
+  {
+   "mekan": "Astapovo tren istasyonu, kar",
+   "bolum": [
+    {
+     "b": "Bir garda geçen roman",
+     "m": "Yıllar önce Anna Karenina’yı da bir garda başlatmıştır: karlı peronda Anna ile Vronski’nin bakışları karşılaşır. Toplum erkeği bağışlar, kadını dışlar. Roman bu haksızlığı hiç bağırmadan gösterir.",
+     "k": "Anna Karenina, 1877",
+     "z": "1877, romanın içinde",
+     "g": "Buharlar içinde siyah giysili Anna ve subay Vronski."
+    },
+    {
+     "b": "Gece yarısı kaçışı",
+     "m": "10 Kasım 1910 gecesi, seksen iki yaşında, doktoruyla gizlice evden çıkar. Sofya’ya veda mektubu bırakır; ömrünün son günlerini yalnızlık ve sessizlikte geçirmek ister. Üçüncü mevki vagonda üşütür, zatürre olur.",
+     "k": "Veda mektubu, 28 Ekim 1910",
+     "z": "10 Kasım 1910",
+     "g": "Karda bastonlu Tolstoy trene yürür."
+    },
+    {
+     "b": "İstasyon şefinin odası",
+     "m": "Astapovo’da trenden indirilir, istasyon şefi ona evini verir. Küçük gar gazetecilerle dolar. Sofya’yı son saatlere kadar içeri almazlar, pencereden bakar. 20 Kasım 1910 sabahı Tolstoy ölür.",
+     "k": "Dönemin telgrafları; RBTH",
+     "z": "20 Kasım 1910, Astapovo",
+     "g": "Peronda bekleyen gazeteciler, yalnız duran Sofya."
+    }
+   ]
+  },
+  {
+   "mekan": "Yasnaya Polyana, Stari Zakaz Ormanı",
+   "bolum": [
+    {
+     "b": "Yeşil değneğin yanında",
+     "m": "İsteği yerine gelir: çocukken değneğin gömülü olduğu söylenen dere kıyısına gömülür. Taş yoktur, yazı yoktur, yalnızca çimenli bir tümsek. Binlerce köylü ve öğrenci sessizce yürür.",
+     "k": "Yasnaya Polyana Müzesi",
+     "z": "22 Kasım 1910, Yasnaya Polyana",
+     "g": "Huş ormanında yeşil tümsek, köylüler."
+    },
+    {
+     "b": "Değneği arayanlar",
+     "m": "Savaş ve Barış, Anna Karenina, İnsan Ne ile Yaşar bugün her dilde okunur. Değnek bulunmadı. Ama küçük bir çocuk kitabını kapatıp “İnsanlar nasıl mutlu olur?” diye sorunca, arayış yeniden başlar.",
+     "k": "Yasnaya Polyana Müzesi",
+     "z": "Bugün, Yasnaya Polyana",
+     "g": "Tümseğin başında elinde yeşil dalla bir çocuk."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Bütün mutlu aileler birbirine benzer; her mutsuz aile kendince mutsuzdur.",
+   "Anna Karenina, 1877"
+  ],
+  [
+   "Öykümün kahramanı, bütün ruhumla sevdiğim, her zaman güzel olan: gerçektir.",
+   "Sivastopol Mayısta, 1855"
+  ],
+  [
+   "Nasıl da önceden görmemişim bu yüksek göğü?",
+   "Savaş ve Barış, I. cilt, 1869"
+  ]
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "ad": "Hz. Şuayb",
+ "karakter": "Elli yaşlarında başlar, son perdede yetmişini aşmış görünür; kır düşmüş uzun sakal, sakin duruş. Toprak rengi kaftan, krem sarık; elinde zeytin ağacından düz bir değnek.",
+ "perdeler": [
+  {
+   "mekan": "Medyen çarşısı, Kızıldeniz’e yakın vaha kenti, öğle, parlak güneş",
+   "bolum": [
+    {
+     "b": "Yolların kavşağı",
+     "m": "Yemen’in tütsüsü ile Mısır’ın keteni Medyen’de buluşur. Kervanlar geldikçe kent zenginleşir. Çarşı kalabalıktır, ama tezgâhların altında bir sır saklanır.",
+     "k": "Tarihsel bağlam; A’râf 85",
+     "z": "Medyen, Kızıldeniz’in kuzeydoğusu",
+     "g": "Develer çarşıya girer, tüccarlar çuvalları indirir. Kamera kalabalıktan süzülüp tek bir teraziye yaklaşır."
+    },
+    {
+     "b": "Hileli terazi",
+     "m": "Satıcı alırken bol ölçer, satarken eksik tartar. Herkes böyle yaptığı için kimse utanmaz. Küçük bir hile, bütün kentin alışkanlığı olur. Güçlü kazanır, yoksul susar.",
+     "k": "Hûd 84-85; Şuarâ 181-183",
+     "z": "Medyen çarşısı",
+     "g": "Tüccar kefenin altına gizlice taş yapıştırır. Yoksul bir kadın yarım dolu torbasına bakıp başını eğer."
+    },
+    {
+     "b": "İçlerinden biri",
+     "m": "Allah onlara yabancı birini değil, kendi kardeşleri Şuayb’ı gönderir. Halk onu çocukluğundan tanır. Bazı âlimlere göre soyu Hz. İbrahim’e uzanır.",
+     "k": "Hûd 84; A’râf 85; soyu için rivayet",
+     "z": "Medyen’e gönderilen peygamber",
+     "g": "Şuayb kalabalığın arasından yürür, yanından geçenler selam verir. Hileli terazinin önünde durur ve elini kefeye koyar."
+    },
+    {
+     "b": "“Ölçüyü tam yapın”",
+     "m": "Şuayb çağrısını çarşının ortasında yapar: “Allah’a kulluk edin, ölçüyü ve tartıyı eksik tutmayın.” Ona göre doğru terazi de ibadet kadar ciddi bir iştir.",
+     "k": "Hûd 84-86; A’râf 85",
+     "z": "Medyen çarşısı",
+     "g": "Şuayb teraziyi havaya kaldırır, iki kefe yavaşça dengelenir. Gürültülü çarşı bir anda susar."
+    }
+   ]
+  },
+  {
+   "mekan": "Medyen dışında kervan yolu, dar kaya geçidi ve ilerideki ağaçlık Eyke, ikindi, sıcak rüzgâr",
+   "bolum": [
+    {
+     "b": "Yol kesenler",
+     "m": "Kentin dışında da düzen bozulmuştur. Silahlı adamlar yol başlarını tutar, yolcuyu korkutur. Şuayb karşılarına çıkar: “Her yolun başına oturup tehdit etmeyin.”",
+     "k": "A’râf 86",
+     "z": "Medyen’in kervan yolu",
+     "g": "Kayaların üstünde mızraklı adamlar belirir, develer ürker. Şuayb tek başına kervan ile haydutların arasına girer."
+    },
+    {
+     "b": "Korkutulan inananlar",
+     "m": "Ona inananların yolu da kesilir. Gelen vazgeçsin diye peygamber kötülenir. Yine de küçük bir topluluk Şuayb’ın çevresinde toplanır. Az olmak onları yıldırmaz.",
+     "k": "A’râf 86-87",
+     "z": "İlk inananlar",
+     "g": "Genç bir çift geçitte durdurulur, geri dönmez. Kayanın öbür yanında Şuayb ve birkaç kişi onları kollarını açarak karşılar."
+    },
+    {
+     "b": "“Az idiniz, çoğaldınız”",
+     "m": "Şuayb onlara geçmişlerini hatırlatır: Bir zamanlar küçük bir topluluktular, Allah onları çoğalttı. Nimet artınca şükür azalmıştır. Sözü suçlama değil, uyandırma gibidir.",
+     "k": "A’râf 86",
+     "z": "Geçmişi hatırlatan öğüt",
+     "g": "Şuayb yere birkaç çakıl bırakır, sonra avucuyla çoğaltır. Çocuklar yaklaşır, yetişkinler uzaktan kulak verir."
+    },
+    {
+     "b": "Eyke’nin ağaçları",
+     "m": "Kur’an, Şuayb’ı yalanlayan Eyke halkını da anlatır. Eyke sık ağaçlık demektir. Kimi âlim burayı ayrı bir topluluk sayar, kimi Medyen halkının kendisi olduğunu söyler.",
+     "k": "Şuarâ 176-184; TDV İslam Ansiklopedisi",
+     "z": "Eyke, ağaçlık vadi",
+     "g": "Şuayb gölgeli korunun kenarında konuşur. Halk ağaçların altında serin serin oturur, sırtını dönüp güler."
+    }
+   ]
+  },
+  {
+   "mekan": "Medyen meydanı, taş evler ve sütunlu toplantı yeri, akşamdan şafağa, gökyüzü gittikçe kararır",
+   "bolum": [
+    {
+     "b": "“Namazın mı buyuruyor?”",
+     "m": "İleri gelenler alay eder: “Malımızı dilediğimizce kullanmamamızı sana namazın mı buyuruyor?” Onlara göre inanç evde kalmalı, kazanca karışmamalıdır.",
+     "k": "Hûd 87",
+     "z": "Medyen meydanı",
+     "g": "İpek giysili zenginler yarım daire kurup güler. Şuayb ortada tek başına durur, yüzünde öfke değil üzüntü vardır."
+    },
+    {
+     "b": "Sözü özü bir",
+     "m": "Şuayb kendini onlardan üstün tutmaz: “Size yasakladığımı kendim yapmak istemem.” Tek isteği, gücü yettiğince düzeltmektir. Başarıyı da yalnız Allah’tan bekler.",
+     "k": "Hûd 88",
+     "z": "Peygamberlerin hatibi",
+     "g": "Şuayb kendi küçük tezgâhındaki teraziyi meydana getirir, herkesin önünde tartar. Gülenlerden biri bakışını kaçırır."
+    },
+    {
+     "b": "Eski kavimlerin sesi",
+     "m": "Gece ilerler, Şuayb’ın sesi yumuşar. Nuh, Hûd ve Salih’in kavimlerini anar, Lût kavminin de uzak olmadığını söyler. “Rabbim çok merhametlidir, çok sever” der.",
+     "k": "Hûd 89-90",
+     "z": "Son çağrılardan biri",
+     "g": "Meşale ışığında Şuayb konuşurken arkasındaki duvarda sular altında bir gemi ve yıkık kentler gölge olarak belirir."
+    },
+    {
+     "b": "Taşlama tehdidi",
+     "m": "Kalabalık sertleşir: “Kabilen olmasaydı seni taşlardık.” Şuayb’ın yanıtı kısadır: “Kabilem gözünüzde Allah’tan daha mı değerli?” Taşı tutan eller bir an duraksar.",
+     "k": "Hûd 91-92",
+     "z": "Medyen meydanı, gece",
+     "g": "Adamlar yerden taş alır, halka daralır. Şuayb geri çekilmez; taşlardan biri yere düşer ve sesi meydanda yankılanır."
+    },
+    {
+     "b": "Ya dön ya git",
+     "m": "Önderler iki yol bırakır: Ya eski dine dönecekler ya da yurtlarından sürülecekler. Şuayb dönmeyi reddeder ve dua eder: “Rabbimiz, bizimle kavmimiz arasında adaletle hükmet.”",
+     "k": "A’râf 88-89",
+     "z": "Sürgün tehdidi",
+     "g": "Kent kapısı gıcırdayarak açılır, inananlar bohçalarıyla bekler. Şuayb ellerini göğe kaldırır, meşaleler rüzgârda titrer."
+    },
+    {
+     "b": "Gölge günü",
+     "m": "Kur’an sonu üç sözle anlatır: Medyen’de sarsıntı ve korkunç bir ses, Eyke’de gölge günü. Rivayete göre halk bunaltıcı sıcakta bir buluta sığınır. Şuayb ile inananlar kurtulur.",
+     "k": "A’râf 91; Hûd 94; Şuarâ 189; rivayet",
+     "z": "Şafak vakti",
+     "g": "Koyu bir bulut kentin üstüne yayılır, yer titrer, sütunlar devrilir. Uzak tepede Şuayb ve inananlar arkaları dönük yürür."
+    }
+   ]
+  },
+  {
+   "mekan": "Medyen vahasında taş ağızlı kuyu, hurmalıklar ve çoban evi, sabah, berrak gökyüzü",
+   "bolum": [
+    {
+     "b": "“Nasıl üzülürüm?”",
+     "m": "Şuayb sessiz kalan yurda dönüp bakar: “Size öğüt verdim; inkârcı bir topluma nasıl üzüleyim?” Görevini yapmıştır. Yine de bu soru bir vedaya benzer.",
+     "k": "A’râf 92-93",
+     "z": "Yıkımdan sonra",
+     "g": "Şuayb yıkıntılara bakan tepede durur, rüzgâr kaftanını savurur. Yerdeki kırık teraziyi alır, sonra usulca bırakır."
+    },
+    {
+     "b": "Kuyuda bir yabancı",
+     "m": "Yıllar sonra Mısır’dan kaçan Musa kuyuya gelir, iki kız kardeşin sürüsünü sular. Kur’an babalarının adını vermez. Pek çok âlim Şuayb der, kimileri buna katılmaz.",
+     "k": "Kasas 22-25; TDV İslam Ansiklopedisi",
+     "z": "Medyen kuyusu",
+     "g": "Genç Musa ağır taşı iter, koyunlar suya koşar. Evin kapısında yaşlı Şuayb değneğine dayanıp uzaktan izler."
+    },
+    {
+     "b": "“Korkma, kurtuldun”",
+     "m": "Yaşlı baba konuğunu dinler ve onu yatıştırır: “Korkma, zalim kavimden kurtuldun.” Sekiz yıllık iş anlaşması yaparlar, on yıla tamamlamak Musa’nın gönlüne kalır.",
+     "k": "Kasas 25-28",
+     "z": "Musa’nın sığınağı",
+     "g": "Ocağın başında iki kişi ekmeği bölüşür. Yaşlı adam elini uzatır, Musa tutar; kızlar kapıdan gülümser."
+    },
+    {
+     "b": "Tevrat’ta Yitro",
+     "m": "Tevrat’ta Musa’nın kayınpederi Medyen kâhini Yitro’dur. Çölde damadını ziyaret eder, ona işleri güvenilir yardımcılarla paylaşmayı öğütler. Şuayb ile aynı kişi olduğu kesin değildir.",
+     "k": "Çıkış 3:1; 18:5-27",
+     "z": "Medyen kâhini Yitro (Tevrat)",
+     "g": "Çadırın önünde uzun bir kuyruk, ortada yorgun Musa oturur. Yaşlı konuk eğilip kulağına öğüt verir, kuyruk küçük gruplara ayrılır."
+    },
+    {
+     "b": "Vefatı ve makamları",
+     "m": "Kur’an vefatını anlatmaz. Bir rivayete göre Mekke’ye göçer ve orada vefat eder. Ürdün’deki Vadi Şuayb ile Hıttin yakınındaki makam da ona ait sayılır.",
+     "k": "Rivayet; yerel gelenek",
+     "z": "Vadi Şuayb, Ürdün (geleneksel)",
+     "g": "Akşam ışığında boş bir değnek kaya duvara yaslanır. Görüntü yeşil vadideki sade türbeye açılır, kuşlar havalanır."
+    },
+    {
+     "b": "Dengede duran kefe",
+     "m": "Şuayb’dan geriye saray ya da kitap değil, bir ölçü kalır: Kimsenin hakkını yeme, yolu güvenli tut, önce kendin uygula. Her dürüst terazi onun çağrısını sürdürür.",
+     "k": "A’râf 85-86; Hûd 85-88",
+     "z": "Mirası ve mesajı",
+     "g": "Kuyunun başındaki çocuk küçük bir teraziyle hurma tartar, eksik kefeye bir hurma ekler. Kefeler güneşte eşitlenir."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Ölçüyü ve tartıyı adaletle tam yapın.",
+   "Hûd 85"
+  ],
+  [
+   "Gücüm yettiğince düzeltmekten başka bir şey istemem.",
+   "Hûd 88"
+  ],
+  [
+   "Her yolun başına oturup tehdit etmeyin.",
+   "A’râf 86"
+  ]
+ ],
+ "yanki": "Dürzîler her nisan Hıttin yakınındaki Nebi Şuayb makamında toplanır; kıssası bugün tüketici hakkı ve ticaret ahlakı konuşulurken örnek verilir."
+}

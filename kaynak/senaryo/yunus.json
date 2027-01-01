@@ -1,0 +1,198 @@
+{
+ "ad": "Hz. Yunus",
+ "karakter": "Kırk yaşlarında, orta boylu, zayıf; kısa kıvırcık siyah saçlı, kır düşmüş sakallı, kaygılı bakışlı. Deniz yeşili hırka, krem entari, omzunda küçük bir azık torbası; kıyıda yırtık entariyle, yalınayak.",
+ "perdeler": [
+  {
+   "mekan": "Asur’un büyük kenti Ninova; dev surlar, kanatlı boğa heykelleri, kalabalık çarşı, kızgın güneş, gündüz",
+   "bolum": [
+    {
+     "b": "Korkulan kent",
+     "m": "Ninova, Dicle kıyısında Asur’un büyük kentidir. Asur kralları zaferlerini ve cezalarını taşlara kazıtır. Halk putlara tapar, güçlü olan zayıfı ezer. Bu kenti uyarma görevi bir kişiye verilir: Amittay oğlu Yunus.",
+     "k": "Sâffât 139; Yunus 1:1-2; tarih bilgisi",
+     "z": "MÖ 760 dolayı, Ninova",
+     "g": "Dev surların ve kanatlı boğaların önünde küçücük kalan Yunus, torbasını omzuna alıp kapıdan girer. Askerler zincirli tutsakları geçirir, kimse ona bakmaz."
+    },
+    {
+     "b": "Dinlemeyen kulaklar",
+     "m": "Rivayete göre Yunus yıllarca çağırır, yalnız iki kişi inanır. Çarşıda alay ederler, kapılar yüzüne kapanır. O yine anlatır ama içinde bir kırgınlık büyür: bu kadar söz boşa mı gitmiştir?",
+     "k": "rivayet (Sa’lebî)",
+     "z": "Ninova çarşısı",
+     "g": "Yunus tezgâhların arasında konuşur, tüccarlar güler, biri arkasını döner. Yalnız yaşlı bir adamla bir genç durup dinler; akşam Yunus basamakta tek başına oturur."
+    },
+    {
+     "b": "Kızıp giden elçi",
+     "m": "Kur’an’a göre kızar ve izin beklemeden çekip gider, sıkıştırılmayacağını sanır. Eski Ahit’te ise görevi alır almaz ters yöne, dünyanın öbür ucu sayılan Tarşiş’e kaçar. İki anlatıda da sırtını görevine döner.",
+     "k": "Enbiyâ 87; Yunus 1:3",
+     "z": "Ninova kapısı, akşam",
+     "g": "Yunus hızlı adımlarla kapıdan çıkar, bir an durup geriye bakar, yumruğunu sıkar ve gider. Ardında kentin ışıkları birer birer yanar."
+    }
+   ]
+  },
+  {
+   "mekan": "Akdeniz’de yüklü bir yelkenli; Yafa kıyısı gözden yiter, önce sakin akşam, sonra karanlık ve azgın fırtına",
+   "bolum": [
+    {
+     "b": "Dolu gemi",
+     "m": "Yafa’da yol parasını öder, tıka basa dolu bir gemiye biner. Halatlar çözülür, kıyı küçülür. Yunus kaçtığını sanır, ambara inip derin bir uykuya dalar. Oysa deniz de gök de aynı Rabbin elindedir.",
+     "k": "Sâffât 140; Yunus 1:3, 5",
+     "z": "Yafa açıkları",
+     "g": "Tayfa küpleri ve denkleri istifler. Yunus parasını sayıp güverteye çıkar, kıyıya son kez bakar; ambarda torbasını başının altına koyup uyur."
+    },
+    {
+     "b": "Deniz ayağa kalkar",
+     "m": "Birden fırtına kopar, tahtalar çatırdar. Denizciler yükleri suya atar, herkes kendi tanrısına yalvarır. Kaptan ambarda uyuyan Yunus’u sarsar: “Nasıl uyursun? Kalk, Tanrına yalvar!”",
+     "k": "Yunus 1:4-6",
+     "z": "Fırtına gecesi",
+     "g": "Dağ gibi dalga pruvayı yutar, yelken yırtılır, küpler denize yuvarlanır. Kaptan elinde sallanan fenerle ambara iner, Yunus irkilerek uyanır."
+    },
+    {
+     "b": "Kura kime çıkacak?",
+     "m": "Gemiyi kurtarmak için kura çekilir. Kur’an bunu tek sözle anlatır: kaybeden o olur. Eski Ahit’te denizciler onu soru yağmuruna tutar. Yunus saklamaz: denizi ve karayı yaratan Tanrı’dan kaçmıştır.",
+     "k": "Sâffât 141; Yunus 1:7-10",
+     "z": "Kura",
+     "g": "Fener ışığında ıslak eller bir keseden işaretli taşlar çeker. Çizikli taş Yunus’un avucunda görünür; bütün yüzler ona döner, şimşek çakar."
+    },
+    {
+     "b": "Bırakmak istemeyen denizciler",
+     "m": "“Beni denize atın, sular durulur” der. Denizciler buna kıyamaz, kıyıya varmak için var güçleriyle kürek çeker. Deniz daha da azar. Tanımadıkları bir yolcu için çabalayan bu insanlar çaresiz kalır, af dilerler.",
+     "k": "Yunus 1:11-14",
+     "z": "Son çaba",
+     "g": "Kürekçiler dişlerini sıkıp asılır, biri Yunus’un kolunu bırakmak istemez. Yunus elini onun omzuna koyar, başıyla denizi gösterir."
+    },
+    {
+     "b": "Sulara iniş",
+     "m": "Yunus karanlık suya düşer. Eski Ahit’e göre deniz o anda durulur, denizciler şaşkınlıkla dua eder. Derinden dev bir gölge yükselir: büyük bir balık onu yutar. Kur’an, kendini kınayacak bir iş yaptığını söyler.",
+     "k": "Sâffât 142; Yunus 1:15-17",
+     "z": "Fırtına diner",
+     "g": "Yunus yeşil hırkası açılarak suya gömülür, yukarıda geminin feneri küçülür. Altından dev bir silüet yükselir, ağzı kapanır; yüzeyde deniz çarşaf gibi olur."
+    }
+   ]
+  },
+  {
+   "mekan": "Dev balığın karnı ve çevresindeki derin deniz; kaburga kemerleri, karanlık su, hafif mavi ışıltı",
+   "bolum": [
+    {
+     "b": "Karanlık üstüne karanlık",
+     "m": "Gözünü açar, hiçbir şey göremez. Yorumcular üç karanlık sayar: gece, deniz ve balığın karnı. Kimsenin sesi ulaşmaz. Eski Ahit’teki duasında yosunlar başına dolanır, dağların dibine kadar inmiştir.",
+     "k": "Enbiyâ 87 ve yorumu; Yunus 2:2-6",
+     "z": "Balığın karnı",
+     "g": "Kemer gibi yükselen kaburgaların altında Yunus dizlerini karnına çeker. Solgun ışık titrer; uzaktan balığın ağır kalp atışı ve suyun uğultusu duyulur."
+    },
+    {
+     "b": "Karanlıkta yakarış",
+     "m": "Kimseyi suçlamaz, hatasını kendinde bulur: “Senden başka ilah yoktur, sen yücesin. Ben haksızlık edenlerdenim.” Bir zamanlar kızarak giden adam şimdi pişmanlıkla döner. Müslümanlar bu duayı darda kalınca okur.",
+     "k": "Enbiyâ 87",
+     "z": "Yunus duası",
+     "g": "Yunus secdeye kapanır, gözyaşı suya damlar. Sözleriyle birlikte çevresinde küçük ışık noktaları belirir, karanlık yavaş yavaş maviye döner."
+    },
+    {
+     "b": "Kaç gün sürdü?",
+     "m": "Eski Ahit ve İncil üç gün üç gece der. İslam rivayetlerinde üç, yedi, yirmi ve kırk gün geçer. Kur’an süre vermez, nedeni söyler: Rabbini ananlardan olmasaydı orada kalırdı. Duası kabul edilir.",
+     "k": "Sâffât 143-144; Enbiyâ 88; Yunus 1:17; Matta 12:40; rivayet",
+     "z": "Derin deniz",
+     "g": "Dışarıdan bakış: dev balık ayışığı sızan sularda süzülür, çevresinde küçük balıklar döner. Birden yönünü değiştirip yukarıya, ışığa doğru yükselir."
+    }
+   ]
+  },
+  {
+   "mekan": "Issız ve çıplak bir deniz kıyısı; ak kum, sakin dalgalar, şafak ve parlak gündüz",
+   "bolum": [
+    {
+     "b": "Yeniden ışık",
+     "m": "Balık onu ıssız kıyıya bırakır. Derisi incelmiş, bedeni bitkindir; ayağa kalkacak gücü yoktur. Ama nefes alır, güneşi görür. Kur’an, Rabbinin lütfu yetişmeseydi kınanmış olarak kalacağını söyler.",
+     "k": "Sâffât 145; Kalem 49; Yunus 2:10",
+     "z": "Şafak, ıssız kıyı",
+     "g": "Dev balık köpükler içinde sığlığa yaklaşır, Yunus kuma yuvarlanır. Parmakları kumu kavrar; ilk güneş ışığı yüzüne değince gözlerini kısıp gülümser."
+    },
+    {
+     "b": "Kabak yaprağının gölgesi",
+     "m": "Gölgesiz kumda üstüne kabak türünden geniş yapraklı bir bitki bitirilir. Yakıcı güneşten korunur, günbegün toparlanır. Kendisi bir kentten umudunu kesmiştir, oysa ondan umut kesilmemiştir.",
+     "k": "Sâffât 146",
+     "z": "Kıyıda iyileşme",
+     "g": "Hızlandırılmış zaman: kumdan bir filiz çıkar, sarmaşır, iri yaprakları Yunus’un üstünde çatı olur. Yunus bir yaprağa dokunur, sonra doğrulup oturur."
+    },
+    {
+     "b": "İkinci kez aynı yol",
+     "m": "Görev yeniden verilir: “Kalk, Ninova’ya git.” Kur’an, Rabbinin onu seçip iyilerden kıldığını bildirir. Yunus bu kez ters yöne bakmaz. Yırtık giysisini bağlar, doğuya yürür; adımları yavaş ama kararlıdır.",
+     "k": "Kalem 50; Sâffât 147; Yunus 3:1-3",
+     "z": "Dönüş kararı",
+     "g": "Yunus bitkinin sapından bir değnek keser, denize son kez bakar. Kumda ayak izleri kıyıdan içeriye, doğan güneşe doğru uzanır."
+    }
+   ]
+  },
+  {
+   "mekan": "Ninova yeniden; aynı surlar, saray basamakları ve doğudaki tepe, ağır kara bulutlar, sonra açan gök",
+   "bolum": [
+    {
+     "b": "Kırk gün kaldı",
+     "m": "Eski Ahit’e göre kente girer ve seslenir: “Kırk gün sonra Ninova yıkılacak!” Bu kez sesi başkadır; kızgın değil, kaygılıdır. Ufukta bulutlar koyulaşır. Çarşıdaki gülüşler kesilir, insanlar birbirinin yüzüne bakar.",
+     "k": "Yunus 3:3-5; Yûnus 98; belirtiler rivayet",
+     "z": "Ninova’ya dönüş",
+     "g": "Yalınayak Yunus aynı çarşıdan geçer. Bulut gölgesi surlardan aşağı iner; bir tüccar terazisini bırakır, bir asker mızrağını indirir."
+    },
+    {
+     "b": "Kral tahtından iner",
+     "m": "Eski Ahit’e göre kral kaftanını çıkarır, çula bürünür, küle oturur. Herkese kötülüğü ve zorbalığı bırakmayı buyurur, hayvanlar bile oruç tutar. Korkudan doğan sessizlik içten bir pişmanlığa dönüşür.",
+     "k": "Yunus 3:6-9",
+     "z": "Saray basamakları",
+     "g": "Kral tacını basamağa bırakıp halkın arasına oturur. Tutsakların zincirleri çözülür; kadınlar, çocuklar, koyunlar meydanda toplanır, eller göğe açılır."
+    },
+    {
+     "b": "Kurtulan tek kent",
+     "m": "Azap kalkar. Kur’an, son anda inanıp bundan yararlanan tek halkın Yunus’un kavmi olduğunu söyler. Yüz bin kişi, hatta daha çoğu inanır ve bir süre daha yaşatılır. Kimsenin dinlemediği adamın sözü bir kenti kurtarır.",
+     "k": "Yûnus 98; Sâffât 147-148; Yunus 3:10",
+     "z": "Bulutlar açılır",
+     "g": "Kara bulut ortasından yarılır, ışık surlara dökülür. İnsanlar ağlayarak sarılır, biri Yunus’un elini tutar; o şaşkın, sonra sevinçle güler."
+    },
+    {
+     "b": "Bir bitkiye acıyan yürek",
+     "m": "Eski Ahit’te kent bağışlanınca Yunus gücenir. Gölgesinde oturduğu asma bir gecede kuruyunca üzülür. Tanrı sorar: “Sen bitkiye acıyorsun, ben yüz yirmi bin insana acımayayım mı?” Kitap bu soruyla biter.",
+     "k": "Yunus 4:1-11",
+     "z": "Doğudaki tepe",
+     "g": "Yunus çardağında kurumuş asmaya bakar, sonra başını kaldırıp aşağıda oynayan çocukların olduğu kenti görür. Yüzündeki sertlik yavaşça çözülür."
+    }
+   ]
+  },
+  {
+   "mekan": "Bugünkü Musul, Nebi Yunus Tepesi; minare, eski Ninova surları, Dicle, ılık akşam",
+   "bolum": [
+    {
+     "b": "Yıkılan ve kalkan türbe",
+     "m": "Vefatını kaynaklar anlatmaz. Musul’daki türbe ona ait sayılır, Celile’de de bir kabri gösterilir. Türbe 2014’te DEAŞ’ça yıkılır, altından Asur sarayının izleri çıkar. Onarılan cami 2026’da yeniden açılır.",
+     "k": "yerel gelenek; 2. Krallar 14:25; haber kaynakları",
+     "z": "2014-2026, Musul",
+     "g": "Boş bir tepe ve taş yığınları görünür; zaman hızlanır, iskeleler kurulur, minare yeniden yükselir. Toprağın altında kanatlı boğa kabartması belirir."
+    },
+    {
+     "b": "Bir salkım üzüm",
+     "m": "Siyere göre Taif’te taşlanan Hz. Muhammed’e Addas adlı köle üzüm sunar. Ninovalı olduğunu duyunca Peygamber ona “kardeşim Yunus”un kentini hatırlatır. Yunus’un adı, zor bir günde iki yabancıyı dost eder.",
+     "k": "İbn Hişâm, Sîre; rivayet",
+     "z": "Yüzyıllar sonra, kıssanın yankısı",
+     "g": "Yalnız bir bağ duvarı ve tabakta bir salkım üzüm görünür, üstüne asma gölgesi düşer. Hiçbir kişi gösterilmez; görüntü yeniden Musul’un akşam ışığına karışır."
+    },
+    {
+     "b": "Dönüş kapısı",
+     "m": "Yahudiler onun kitabını Kefaret Günü’nde okur. İsa, Ninovalıların tövbesini örnek gösterir. Kur’an bir sureye adını verir, sabırda acele etmemeyi öğütler. Mesajı hep aynıdır: dönen insana da dönen kente de kapı açıktır.",
+     "k": "Yunus suresi; Kalem 48; Matta 12:41; Yahudi geleneği",
+     "z": "Mirası",
+     "g": "Dicle’de akşam ışığı, kıyıda bir çocuk kâğıttan gemi yüzdürür. Suyun altından büyük, sakin bir balık gölgesi geçer; kamera göğe yükselir."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Senden başka ilah yoktur, sen yücesin. Ben haksızlık edenlerdenim.",
+   "Enbiyâ 87"
+  ],
+  [
+   "Sıkıntımda Tanrı’ya seslendim, bana yanıt verdi.",
+   "Yunus 2:2"
+  ],
+  [
+   "Sen bir bitkiye acıyorsun, ben Ninova’ya acımayayım mı?",
+   "Yunus 4:10-11"
+  ]
+ ],
+ "yanki": "Dara düşen Müslümanların okuduğu “Yunus duası”, Yahudilerin Kefaret Günü okuması ve Musul’da 2026’da yeniden açılan Nebi Yunus Camii bu kıssayı yaşatır."
+}

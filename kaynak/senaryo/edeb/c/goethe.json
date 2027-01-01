@@ -1,0 +1,181 @@
+{
+ "ad": "Goethe'nin hayatı",
+ "karakter": "Kemerli burunlu, iri koyu gözlü; gençken arkada bağlı kestane saç, mavi ceket, sarı yelek; İtalya’da beyaz pelerin, geniş şapka; yaşlılıkta arkaya taranmış ak saç, koyu redingot, nişan.",
+ "perdeler": [
+  {
+   "mekan": "Frankfurt, aile evinde bir oda",
+   "bolum": [
+    {
+     "b": "Büyükannenin armağanı",
+     "m": "28 Ağustos 1749’da Frankfurt’ta doğar. Dört yaşındayken bir Noel akşamı büyükannesi kapıyı açar: içeride bir kukla tiyatrosu vardır. Küçük Johann artık perdenin önünde değil, arkasında olmak ister.",
+     "k": "Şiir ve Hakikat, I. kitap",
+     "z": "1753, Frankfurt",
+     "g": "Kukla tiyatrosunun önünde çocuk ve büyükanne."
+    },
+    {
+     "b": "Hukuk kitabının altındaki şiir",
+     "m": "Babası onu hukuk okumaya yollar; o şiir, resim ve kimyayla uğraşır. Strasbourg’da Herder’le tanışır. Herder ona halk türkülerini, Shakespeare’i, Kur’an okumasını öğütler. Goethe’nin ufku bir anda genişler.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1765–1771, Leipzig ve Strasbourg",
+     "g": "Herder ile kitap başında konuşan genç Goethe."
+    }
+   ]
+  },
+  {
+   "mekan": "Wetzlar yakınında köy meydanı, ıhlamur ağacı",
+   "bolum": [
+    {
+     "b": "Lotte’nin ekmeği",
+     "m": "1772’de Wetzlar’da bir baloya giderken Charlotte Buff’la tanışır. Genç kız çevresindeki küçük kardeşlerine ekmek dilimlemektedir. Goethe o an vurulur. Ama Lotte nişanlıdır. Birkaç ay sonra vedasız ayrılır.",
+     "k": "Genç Werther’in Acıları, 16 Haziran",
+     "z": "1772, Wetzlar",
+     "g": "Ekmek dilimleyen Lotte, çevresinde çocuklar, kapıda Goethe."
+    },
+    {
+     "b": "Mavi ceket, sarı yelek",
+     "m": "Acısını birkaç haftada romana döker: Genç Werther’in Acıları. Mutsuz âşığın mektupları Avrupa’yı sarsar, gençler onun gibi mavi ceket, sarı yelek giyer. Goethe kurtulur: yazmak ona iyi gelmiştir.",
+     "k": "Şiir ve Hakikat, XIII. kitap",
+     "z": "1774, Frankfurt",
+     "g": "Mavi ceketli gençler ellerinde kitapla meydanda."
+    }
+   ]
+  },
+  {
+   "mekan": "Ilmenau, Kickelhahn tepesindeki ahşap av kulübesi",
+   "bolum": [
+    {
+     "b": "Weimar’ın genç bakanı",
+     "m": "1775’te on sekiz yaşındaki dük onu Weimar’a çağırır. Birkaç haftalığına gider, ömür boyu kalır. Yollara, madenlere, okullara bakar; soyluluk unvanı alır. Gündüz devlet işi, gece şiir.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "7 Kasım 1775, Weimar",
+     "g": "Dük ile Goethe dağ yolunda yürür."
+    },
+    {
+     "b": "Kulübenin duvarındaki sekiz dize",
+     "m": "1780’de bir eylül akşamı dağdaki av kulübesinde geceler. Kurşun kalemle tahta duvara küçücük bir şiir yazar: “Bütün doruklarda sessizlik.” Alman dilinin en bilinen şiirlerinden biri bir duvarda doğar.",
+     "k": "Gezginin Gece Şarkısı II, 1780",
+     "z": "6 Eylül 1780, Ilmenau",
+     "g": "Gece, kulübe duvarına yazan Goethe, yıldızlar."
+    },
+    {
+     "b": "Çenedeki küçük kemik",
+     "m": "1784’te insan çenesinde, hayvanlarla ortak sanılan ara kemiği bulur ve çok sevinir: doğa bir bütündür. Sonra bitkileri ve renkleri inceler. Onun için şiir de bilim de aynı merakın iki yüzüdür.",
+     "k": "TDV İslâm Ansiklopedisi; Britannica",
+     "z": "1784, Jena",
+     "g": "Kulübe önündeki masada kemik inceleyen Goethe."
+    }
+   ]
+  },
+  {
+   "mekan": "İtalya kırları, eski Roma kalıntıları",
+   "bolum": [
+    {
+     "b": "Kimseye söylemeden",
+     "m": "3 Eylül 1786’da sabaha karşı, kimseye haber vermeden posta arabasına atlar. Takma adla İtalya’ya gider. Görevden, sarayın fısıltısından kaçmaktadır. Roma’ya varınca yeniden doğduğunu yazar.",
+     "k": "İtalya Yolculuğu",
+     "z": "3 Eylül 1786",
+     "g": "Beyaz pelerinli Goethe sütunların arasına gelir."
+    },
+    {
+     "b": "Limonların çiçeklendiği ülke",
+     "m": "İki yıla yakın kalır. Yüzlerce resim çizer, taşlara, bitkilere, heykellere bakar. “Limonların çiçek açtığı ülkeyi bilir misin?” diye yazmıştı; artık onun içinde yürümektedir. Oyunlarını burada yeni baştan yazar.",
+     "k": "Wilhelm Meister, 1795",
+     "z": "1786–1788, Roma ve Sicilya",
+     "g": "Kalıntıda oturup resim yapan Goethe, limon ağaçları."
+    }
+   ]
+  },
+  {
+   "mekan": "Weimar’daki evinde kitaplıklı oda",
+   "bolum": [
+    {
+     "b": "Schiller’le on yıl",
+     "m": "1794’te şair Schiller’le dost olur. İkisi birbirine hiç benzemez ama binden çok mektup yazarlar, birbirini yazmaya kışkırtırlar. 1805’te Schiller ölünce Goethe varlığımın yarısını yitirdim, der.",
+     "k": "Goethe–Schiller mektupları",
+     "z": "1794–1805, Weimar ve Jena",
+     "g": "İki şair masada hararetle konuşur."
+    },
+    {
+     "b": "Napolyon’un okuduğu roman",
+     "m": "1808’de Erfurt’ta Napolyon onu kabul eder. İmparator, Werther’i yedi kez okuduğunu söyler, bir yerini de eleştirir. Goethe’yi görünce “İşte bir adam!” dediği anlatılır.",
+     "k": "Goethe’nin notları",
+     "z": "2 Ekim 1808, Erfurt",
+     "g": "Napolyon ile ayakta konuşan Goethe."
+    },
+    {
+     "b": "Hafız’a uzanan el",
+     "m": "Altmış beşinde, Hafız’ın şiirlerini çeviriden okur ve gençleşir. Arap harfleri çalışır, Doğu’yu kitaplardan gezer, Marianne’e âşık olur. Doğu-Batı Divanı’nı yazar: Doğu ile Batı artık ayrılamaz.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1814–1819, Weimar ve Frankfurt",
+     "g": "Goethe kitap okur, karşısında hayal gibi Hafız belirir."
+    }
+   ]
+  },
+  {
+   "mekan": "Faust’un çalışma odası: tragedyanın içinden",
+   "bolum": [
+    {
+     "b": "Her şeyi okumuş mutsuz adam",
+     "m": "Goethe’nin altmış yıl yanında taşıdığı eser Faust’tur. Yaşlı bilgin felsefe, hukuk, tıp okumuştur. Gece yarısı kitaplar arasında yakınır: bunca bilgiye rağmen hiçbir şey bilmiyorum. Hayatın özünü istemektedir.",
+     "k": "Faust I, Gece",
+     "z": "1808, eserin içinde",
+     "g": "Karanlık odada kitap yığınları arasında yaşlı Faust."
+    },
+    {
+     "b": "Kara köpeğin sırrı",
+     "m": "Peşine takılan kara köpek dumanlar içinde Mephisto’ya dönüşür. Anlaşma yapılır: şeytan ona hizmet edecek, Faust bir an “Dur, öyle güzelsin ki!” derse ruhunu verecektir. İmza kanla atılır.",
+     "k": "Faust I, Çalışma Odası",
+     "z": "1808, eserin içinde",
+     "g": "Köpek dumana karışır, kızıl giysili Mephisto belirir."
+    },
+    {
+     "b": "Gretchen’in yalnızlığı",
+     "m": "Gençleşen Faust, saf Gretchen’i sever ve onu felakete sürükler. Bütün kent genç kızı suçlar. Goethe burada yalnız bırakılan kadınların acısını duyurur. Yıllar sonra, II. bölümde, Faust’u onun sevgisi kurtaracaktır.",
+     "k": "Faust I, Çıkrık Başında",
+     "z": "1808, eserin içinde",
+     "g": "Elinde gülle Gretchen, genç Faust, geride Mephisto."
+    }
+   ]
+  },
+  {
+   "mekan": "Kickelhahn kulübesi ve Weimar’da veda",
+   "bolum": [
+    {
+     "b": "Elli yıl sonra aynı duvar",
+     "m": "Ağustos 1831’de, seksen iki yaşına girmeden bir gün önce kulübeye yeniden çıkar. Duvardaki dizeleri bulur, gözleri dolar, son dizeyi yineler: “Bekle, yakında sen de dinleneceksin.”",
+     "k": "Mahr’ın anlattıkları; mektup",
+     "z": "27 Ağustos 1831, Ilmenau",
+     "g": "Yaşlı Goethe duvardaki yazının önünde durur."
+    },
+    {
+     "b": "Mühürlenen paket",
+     "m": "O yaz Faust’un ikinci bölümünü bitirir, paketleyip mühürler: ben öldükten sonra açılsın. Altmış yıl önce başladığı iş tamamdır. Bundan sonra yaşayacağım günler armağandır, der dostuna.",
+     "k": "Eckermann’la Konuşmalar",
+     "z": "1831, Weimar",
+     "g": "Masada el yazmasını bağlayan yaşlı Goethe."
+    },
+    {
+     "b": "Biraz daha ışık",
+     "m": "22 Mart 1832’de Weimar’da, koltuğunda ölür. Son sözünün “Daha çok ışık” olduğu anlatılır; bu kesin değildir. Weimar’da, dostu Schiller’in adının yanında yatar. Şiirleri ise Doğu ile Batı arasında kurduğu köprüde yürür.",
+     "k": "Weimar Klasik Vakfı",
+     "z": "22 Mart 1832, Weimar",
+     "g": "Koltukta ışığa bakan Goethe; pencere gibi açılan sabah."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Bütün doruklarda sessizlik… Bekle, yakında sen de dinleneceksin.",
+   "Gezginin Gece Şarkısı II, 1780"
+  ],
+  [
+   "Dur ey an, öyle güzelsin ki!",
+   "Faust, 1808 ve 1832"
+  ],
+  [
+   "Kendini ve başkalarını bilen, burada da anlar: Doğu ile Batı artık ayrılamaz.",
+   "Doğu-Batı Divanı, 1827 eki"
+  ]
+ ]
+}

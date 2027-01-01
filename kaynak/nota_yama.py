@@ -23,6 +23,8 @@ def dosyalar():
     for f in YENI: shutil.copy(KOD / f, S / f)
     (S / 'yemek').mkdir(exist_ok=True)
     for f in (KOD / 'yemek').glob('*.json'): shutil.copy(f, S / 'yemek' / f.name)
+    (S / 'ornek').mkdir(exist_ok=True)
+    for f in (KOD / 'ornek').iterdir(): shutil.copy(f, S / 'ornek' / f.name)
 assert len(json.loads((KOD / 'nota.json').read_text())) == 23
 if 'src="nota.js"' in (S / 'index.html').read_text(encoding='utf-8'):
     assert 'nkKapat' in (S / 'ses.js').read_text(encoding='utf-8') and 'yemAl' in (S / 'muzikler.js').read_text(encoding='utf-8'), 'yama yarım kalmış, ses.js ya da muzikler.js üzerine yazılmış'

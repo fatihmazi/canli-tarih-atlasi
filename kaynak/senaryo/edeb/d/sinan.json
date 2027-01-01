@@ -1,0 +1,202 @@
+{
+ "ad": "Mimar Sinan'ın hayatı",
+ "karakter": "Gençken kısa kahverengi sakallı acemi oğlan; olgunlukta kır, yaşlılıkta uzun ak sakallı; büyük beyaz sarık, kahverengi ve yeşil kaftan, elde arşın ve çizim.",
+ "perdeler": [
+  {
+   "mekan": "Kayseri'nin Ağırnas köyü; taş evler, bozkır",
+   "bolum": [
+    {
+     "b": "Taşın konuştuğu köy",
+     "m": "Sinan, Kayseri’nin Ağırnas köyündendir. Burada evler yumuşak taştan yapılır, yer altına odalar oyulur. Doğum yılı yazılmamıştır; araştırmacılar 1490 dolaylarını düşünür. Çocuk, taşın nasıl kesilip üst üste durduğunu seyrederek büyür.",
+     "k": "TDV, Sinan; yıl tahminî",
+     "z": "Ağırnas, Kayseri, 1490 dolayı",
+     "g": "Küçük Sinan taş ustasının yanında çekiç tutar."
+    },
+    {
+     "b": "Köyden ayrılan genç",
+     "m": "Yavuz Sultan Selim döneminde devşirme olarak seçilir. Yaşı öteki çocuklardan büyüktür. Ailesine, taş evlere son kez bakıp İstanbul yoluna çıkar. Ne o ne de köylüler, bir gün adının bütün dünyada bilineceğini tahmin eder.",
+     "k": "TDV, Sinan",
+     "z": "1512 dolayı, Ağırnas",
+     "g": "Kafile yola dizilir, annesi kapıda bakar."
+    }
+   ]
+  },
+  {
+   "mekan": "Sefer yolu: su kıyısında ordugâh, kereste ve köprü",
+   "bolum": [
+    {
+     "b": "Elinde keser, gözünde yapı",
+     "m": "Ocakta bir zanaat seçmesi istenince dülgerliği, yani marangozluğu seçer. Rende, pergel ve cetvelle çalışır. Büyük yapılara bakıp onların nasıl ayakta durduğunu anlamaya uğraşır. Acemi ocağı onun ilk mühendislik okulu olur.",
+     "k": "TDV, Sinan; Tezkiretü’l-bünyân",
+     "z": "İstanbul, acemi ocağı",
+     "g": "Genç Sinan tezgâhta tahta rendeler, usta izler."
+    },
+    {
+     "b": "Savaş yollarında öğrenmek",
+     "m": "Yeniçeri olarak Belgrad’a, Rodos’a, Mohaç’a gider. Her kentte kemerlere, kubbelere, köprülere bakar. Kılıç kuşanır ama aklı yapılardadır. Yıllar sonra bu yolculukların kendisine bir ders kitabı gibi geldiği anlaşılacaktır.",
+     "k": "TDV, Sinan",
+     "z": "1521–1526, sefer yolları",
+     "g": "Askerler yürürken Sinan durup deftere kemer çizer."
+    },
+    {
+     "b": "Van Gölü’ne inen üç gemi",
+     "m": "1534’te ordu Van Gölü’ne varır, karşı kıyıdan haber almak gerekir. Sinan Tatvan’da üç kadırga yapar, toplarla donatır ve kaptanlığını da üstlenir. Denizi olmayan yerde donanma kurmuştur; adı artık komutanların dilindedir.",
+     "k": "TDV, Sinan",
+     "z": "1534, Tatvan",
+     "g": "Kızakta gemi iskeleti yükselir, sonra göle iner."
+    },
+    {
+     "b": "On üç günde bir köprü",
+     "m": "1538’de ordu Prut Irmağı’nda durur; bataklıkta kurulan köprüler çöker. İşi Sinan’a verirler. Kazıklar çakılır, kalaslar dizilir ve köprü on üç günde biter. Kısa süre sonra, kırk sekiz yaşlarında, imparatorluğun başmimarı olur.",
+     "k": "TDV, Sinan",
+     "z": "1538, Prut Irmağı",
+     "g": "Köprü ayak ayak uzar, asker üstünden geçer."
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul Şehzadebaşı; yükselen cami şantiyesi",
+   "bolum": [
+    {
+     "b": "Başmimarın kalabalık ordusu",
+     "m": "Sinan’ın emrinde mimarlar, taşçılar, su yolcuları, marangozlar vardır. Camiden çeşmeye, hamamdan kervansaraya kadar her iş ona sorulur. Yarım yüzyıla yakın bu görevde kalacak, üç padişahla çalışacaktır.",
+     "k": "TDV, Sinan",
+     "z": "1539’dan sonra, İstanbul",
+     "g": "Sinan çizim masasında, ustalar çevresinde toplanır."
+    },
+    {
+     "b": "Bir babanın acısı",
+     "m": "1543’te Kanuni’nin oğlu Şehzade Mehmed yirmi iki yaşında ölür. Padişah onun adına bir cami ister. Sinan yas tutan bir babaya taştan bir teselli yapmak zorundadır; temel, şehzadenin türbesinin yanında yükselir.",
+     "k": "TDV, Sinan; Şehzade Külliyesi",
+     "z": "1543–1544, Şehzadebaşı",
+     "g": "Padişah başı eğik durur, arkada duvarlar yükselir."
+    },
+    {
+     "b": "Çıraklık eserim dediği cami",
+     "m": "1548’de Şehzade Camii biter. Ortadaki kubbeyi dört yandan dört yarım kubbe tutar, her yön birbirine eşittir. Herkes hayranken Sinan için bu yalnızca bir başlangıçtır; söylendiğine göre ona çıraklık eseri der.",
+     "k": "TDV, Sinan; söz gelenekte",
+     "z": "1548, İstanbul",
+     "g": "İskele sökülür, kubbe parlar, Sinan başını kaldırır."
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul'un üçüncü tepesi; Süleymaniye şantiyesi",
+   "bolum": [
+    {
+     "b": "Haliç’e bakan tepe",
+     "m": "13 Haziran 1550 sayılan günde Süleymaniye’nin temeli atılır. Sinan önce yapıyı taşıyacak toprağı hazırlar, çünkü cami tek başına değildir: okullar, hastane, aşevi, hamam da yapılacaktır. Koca tepe bir şehir gibi planlanır.",
+     "k": "TDV, Süleymaniye Külliyesi",
+     "z": "1550, İstanbul",
+     "g": "Temel taşları dizilir, Sinan iplerle çizgi çeker."
+    },
+    {
+     "b": "Uzaktan gelen dört direk",
+     "m": "İç mekân için dört dev sütun aranır ve uzak yerlerden getirilir. Yüzlerce kişi halat çeker, gemiler ve kızaklar taşır. Taşçıların çekiç sesi yıllarca susmaz; gider ve gündelikler defter defter yazılır.",
+     "k": "TDV; Süleymaniye inşaat defterleri",
+     "z": "1550–1557, İstanbul",
+     "g": "Öküzler ve işçiler uzun sütunu kızakla çeker."
+    },
+    {
+     "b": "Padişahın sabrı tükenince",
+     "m": "Kendi anlattığına göre işin uzadığını söyleyenler çıkar ve Kanuni şantiyeye gelip ne zaman biteceğini sorar. Sinan iki ayda diye söz verir. Gece gündüz çalışırlar. Kubbe kapanınca alaycılar susar.",
+     "k": "Tezkiretü’l-bünyân",
+     "z": "1557, şantiye",
+     "g": "Padişah ile Sinan karşı karşıya, arkada meşaleli iskele."
+    },
+    {
+     "b": "Anahtarı geri veren sultan",
+     "m": "15 Ekim 1557 Cuma günü cami açılır. Sinan anahtarı padişaha uzatır; Kanuni açma onurunu ona bırakır. Sinan “Yâ Fettâh” diyerek kapıyı açar. İçeride kandillerin isi bir odaya çekilir, duvarlar kararmaz.",
+     "k": "TDV, Süleymaniye Külliyesi",
+     "z": "15 Ekim 1557",
+     "g": "Anahtar elden ele geçer, kapıdan ışık taşar."
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul dışında dere ve göl kıyısı; su kemeri, uzun köprü",
+   "bolum": [
+    {
+     "b": "Susuz şehre su",
+     "m": "Sinan, Belgrad ormanındaki suların İstanbul’a ulaşıp ulaşmayacağını hesaplar ve olur der. Vadileri aşan dev kemerler yapılır. 1563’te bir sel kemerlerin bir bölümünü yıkar; usta yılmaz, onarır ve çeşmeler yeniden akar.",
+     "k": "TDV, Kırkçeşme Suları",
+     "z": "1554–1564, İstanbul",
+     "g": "İki katlı kemer vadide yükselir, testilerle su alınır."
+    },
+    {
+     "b": "Denize basan yirmi sekiz göz",
+     "m": "Büyükçekmece’de eski köprü batmıştır. Sinan nedenini arar: Temel bataklığa oturmuştur. Yenisini deniz tarafına kurar. Yirmi sekiz gözlü, altı yüz metreyi aşan köprü 1567’de biter; kitabede adı Yusuf bin Abdullah diye geçer.",
+     "k": "Büyükçekmece Köprüsü incelemesi, DergiPark",
+     "z": "1567, Büyükçekmece",
+     "g": "Kemerler birer birer tamamlanır, kervan geçer."
+    }
+   ]
+  },
+  {
+   "mekan": "Edirne; düz ovada Selimiye şantiyesi",
+   "bolum": [
+    {
+     "b": "Seksenine yakın bir düş",
+     "m": "II. Selim Edirne’de bir cami ister. 1568’de işe başlandığında Sinan yetmiş sekiz yaşlarındadır. Kimileri Ayasofya gibi bir kubbenin artık yapılamayacağını söyler. Yaşlı usta bu söze içerler, kalemini alır ve yeni bir plan çizer.",
+     "k": "TDV, Sinan; Tezkiretü’l-bünyân",
+     "z": "1568, Edirne",
+     "g": "Ak sakallı Sinan boş alanda çizimini açar."
+    },
+    {
+     "b": "Sekiz ayağın tuttuğu gökyüzü",
+     "m": "Kubbe otuz bir metreyi aşar ve yalnız sekiz ayağa oturur. Ayaklar duvara yaklaştığı için içeride sütun kalabalığı yoktur; giren herkes tek bir kubbenin altında durur. Dört minare yetmiş metreyi geçer.",
+     "k": "Selimiye ölçüleri; UNESCO",
+     "z": "1568–1575, Edirne",
+     "g": "Kubbe kasnağı ve minareler aşama aşama yükselir."
+    },
+    {
+     "b": "Ustalık eserim",
+     "m": "Cami biterken Sinan seksen üç yaşındadır. II. Selim açılışı göremeden ölür. Geleneğe göre Sinan bu yapıya ustalık eserim der. Ters duran küçük bir lale motifi için anlatılan öyküler ise kanıtlanmamış halk söylentisidir.",
+     "k": "TDV, Sinan; söz gelenekte",
+     "z": "1575, Edirne",
+     "g": "Bitmiş cami önünde Sinan, elinde değneğiyle durur."
+    }
+   ]
+  },
+  {
+   "mekan": "Süleymaniye'nin köşesi; küçük türbe, Haliç",
+   "bolum": [
+    {
+     "b": "Anılarını yazdıran usta",
+     "m": "Yaşlılığında hayatını şair dostu Sâî Mustafa Çelebi’ye anlatır. Köprüleri, kavgaları, korkuları bir bir sıralar. Böylece çağının pek çok mimarından farklı olarak onu kendi ağzından tanırız. Yapılarının listesi dört yüzü aşar.",
+     "k": "TDV, Sinan; Tezkiretü’l-bünyân",
+     "z": "1586–1587, İstanbul",
+     "g": "Sinan sedirde anlatır, Sâî yazar."
+    },
+    {
+     "b": "Köşede küçük bir türbe",
+     "m": "1588’de, yüz yaşına yakın ölür. Kendine gösterişli bir mezar yapmamıştır; Süleymaniye’nin köşesinde, sokağa bakan sade bir türbede yatar. Türbenin ucunda, gelip geçen içsin diye bir çeşme vardır.",
+     "k": "TDV, Sinan",
+     "z": "1588, İstanbul",
+     "g": "Küçük türbenin başında çiçek bırakan öğrenciler."
+    },
+    {
+     "b": "Depremlere dayanan miras",
+     "m": "Yaptığı kubbeler yüzlerce yıldır ayaktadır. Mimarlık öğrencileri hâlâ Selimiye’nin altında durup yukarı bakar. Marangoz tezgâhından başlayan yol, bir imparatorluğun gökyüzü çizgisine dönüşmüştür.",
+     "k": "UNESCO; değerlendirme",
+     "z": "Bugün",
+     "g": "Öğrenciler camiyi çizer, gün batar."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Geçti bu demde cihândan pîr-i mi‘mârân Sinân",
+   "Sâî Mustafa Çelebi, türbe kitabesi, 1588"
+  ],
+  [
+   "Şehzade Camii: dört yarım kubbeli, tam simetrik ilk büyük selâtin eseri",
+   "1548"
+  ],
+  [
+   "Selimiye Camii: sekiz ayak üstünde tek büyük kubbe",
+   "1575"
+  ]
+ ]
+}

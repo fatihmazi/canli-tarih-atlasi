@@ -1,0 +1,3 @@
+# kullanım: s18.sh boyut önek "ad@sn" ...
+sz=$1;pf=$2;shift 2;a=();for q in "$@";do n="${q%@*}";t="${q##*@}";a+=("{const n=\"$n\".replace(/’/g,\"'\"),e=__a.ev.find(e=>e.ad.replace(/’/g,\"'\").startsWith(n));if(!e)throw n;const t=$t;__a.ayarE(e.i,t<0?e.s.sure+t:t)}");done
+python3 shot.py $sz $pf "${a[@]}" 2>&1|cut -c1-400

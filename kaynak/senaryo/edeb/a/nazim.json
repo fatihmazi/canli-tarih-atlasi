@@ -1,0 +1,266 @@
+{
+ "ad": "Nâzım Hikmet’in hayatı",
+ "karakter": "Uzun boylu, mavi gözlü, kızıla çalan dalgalı sarı saçlı; olgunlukta bıyıklı, Moskova’da saçı solmuş, takım elbiseli",
+ "perdeler": [
+  {
+   "mekan": "Celile Hanım’ın resim odası",
+   "bolum": [
+    {
+     "b": "Selanik’te mavi gözlü bir bebek",
+     "m": "Nâzım Hikmet, Kasım 1901’de Selanik’te doğar. Ailesi doğum gününü 15 Ocak 1902 diye söyler ki çocuk bir yaş büyük görünmesin. Beşiğin başında ressam annesi Celile Hanım vardır.",
+     "k": "TDV İslâm Ansiklopedisi; yaşam öyküsü",
+     "z": "1901, Selanik",
+     "g": "Beşik, Celile Hanım, şövale, Hikmet Bey"
+    },
+    {
+     "b": "Resim kokan evde ilk dizeler",
+     "m": "Annesi portre çizer, dedesi Nâzım Paşa şiir okur. Çocuk iki sanatın arasında büyür. On bir yaşında, savaş haberlerinin etkisiyle bir deftere vatan üstüne ilk şiirini yazar.",
+     "k": "Yaşam öyküsü; İlk Şiirler",
+     "z": "1913, İstanbul",
+     "g": "Masada yazan çocuk, resim yapan anne, dede"
+    }
+   ]
+  },
+  {
+   "mekan": "Boğaz kıyısında bir iskele",
+   "bolum": [
+    {
+     "b": "Heybeliada’nın bahriyelisi",
+     "m": "On altı yaşında Heybeliada Bahriye Mektebi’ne girer. Edebiyat öğretmeni Yahya Kemal’dir, genç şairin dizelerine bakar. Mezun olunca Hamidiye gemisine verilir ama ağır bir göğüs hastalığı denizciliğini bitirir.",
+     "k": "TDV; yaşam öyküsü",
+     "z": "1917-1920, Heybeliada",
+     "g": "Bahriye üniformalı Nâzım, savaş gemisi"
+    },
+    {
+     "b": "Sisli bir sabah, kaçak bir yolcu",
+     "m": "İstanbul işgal altındadır. 1 Ocak 1921’de arkadaşı Vâlâ Nureddin’le Sirkeci’den bir vapura biner. Cebinde az para, aklında tek düşünce vardır: Anadolu’ya geçip Millî Mücadele’ye katılmak.",
+     "k": "Yaşam öyküsü; Vâlâ Nureddin’in anıları",
+     "z": "1 Ocak 1921, Sirkeci",
+     "g": "İki genç, valiz, sis içinde vapur"
+    }
+   ]
+  },
+  {
+   "mekan": "İnebolu yolundan Ankara’ya",
+   "bolum": [
+    {
+     "b": "Karlı dağlarda yürüyüş",
+     "m": "İnebolu’dan Ankara’ya dağları günlerce yürüyerek aşarlar. Kağnılar cepheye yük taşır, köylüler yamalı giysilerle yoldadır. Nâzım Anadolu insanını ilk kez bu kadar yakından görür ve hiç unutmaz.",
+     "k": "Vâlâ Nureddin’in anıları",
+     "z": "Ocak 1921, Kastamonu dağları",
+     "g": "Kar, kağnılar, iki yolcu"
+    },
+    {
+     "b": "Mustafa Kemal’in öğüdü",
+     "m": "Ankara’da iki genç şairi Mustafa Kemal’in karşısına çıkarırlar. Vâlâ’nın anlattığına göre Paşa onlara amacı olan şiirler yazmalarını öğütler. Bir telgraf gelir, konuşma yarıda kalır.",
+     "k": "Vâlâ Nureddin, Bu Dünyadan Nâzım Geçti",
+     "z": "1921, Ankara",
+     "g": "Kalpaklı Mustafa Kemal, iki genç, telgraf"
+    },
+    {
+     "b": "Bolu’da öğretmen, sonra Batum",
+     "m": "Cepheye gönderilmez, Bolu’ya öğretmen atanır. Aynı yılın güzünde iki arkadaş Trabzon üzerinden Batum’a geçer. Nâzım yeni kurulan Sovyet ülkesinde neler olduğunu kendi gözüyle görmek ister.",
+     "k": "TDV; yaşam öyküsü",
+     "z": "1921, Bolu ve Batum",
+     "g": "Sınıf çocukları, yola çıkan iki genç"
+    }
+   ]
+  },
+  {
+   "mekan": "Moskova, Kızıl Meydan",
+   "bolum": [
+    {
+     "b": "Kar altında bir öğrenci",
+     "m": "1922’de Moskova’dadır. Doğu Emekçileri Komünist Üniversitesi’nde, kısa adıyla KUTV’da okur. Kıtlık yıllarıdır, oda soğuk, ekmek azdır. Çin’den Hindistan’a pek çok ülkeden arkadaş edinir.",
+     "k": "TDV İslâm Ansiklopedisi",
+     "z": "1922-1924, Moskova",
+     "g": "Karlı meydan, katedral, paltolu öğrenciler"
+    },
+    {
+     "b": "Dizeler basamak basamak iner",
+     "m": "Burada yeni tiyatroyu, afişleri ve serbest şiiri tanır. Hece ölçüsü artık ona dar gelir. Dizeleri kırar, sesi büyütür: makine gibi, alay gibi, dalga gibi yürüyen bambaşka bir Türkçe şiir kurar.",
+     "k": "Sanat yaşamı üstüne incelemeler",
+     "z": "1922-1928, Moskova",
+     "g": "Kalabalığa şiir okuyan genç Nâzım, uçuşan kâğıtlar"
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul, Babıâli’de bir matbaa",
+   "bolum": [
+    {
+     "b": "835 Satır ortalığı sallar",
+     "m": "1929’da çıkan 835 Satır edebiyat dünyasını karıştırır. Kimi bu gür sesi alkışlar, kimi ölçü nerede diye sorar. Ertesi yıl şiirlerini kendi sesiyle plağa okur, şarkı gibi dinlenir.",
+     "k": "Kitap, 1929; TDV 1928 yazar",
+     "z": "1929, İstanbul",
+     "g": "Baskı makinesi, kitap, okurlar"
+    },
+    {
+     "b": "Kızıl saçlı Piraye",
+     "m": "1930’da Piraye’yle tanışır, 1935’te evlenirler. Nâzım geçinmek için takma adla gazete yazıları yazar, film stüdyosunda çalışır. En güzel aşk mektuplarını ileride hep bu kadına gönderecektir.",
+     "k": "Yaşam öyküsü; Piraye’ye Mektuplar",
+     "z": "1930-1935, İstanbul",
+     "g": "Nâzım ve Piraye, daktilo, film kamerası"
+    },
+    {
+     "b": "Yirmi sekiz yıl",
+     "m": "Şiirleri yüzünden sık sık mahkemeye çıkar. 1938’de iki askerî davada orduyu isyana kışkırtmakla suçlanır, toplam 28 yıl 4 ay hapse mahkûm edilir. Pek çok hukukçu bu kararı adli hata sayacaktır.",
+     "k": "TDV; yaşam öyküsü",
+     "z": "1938, İstanbul",
+     "g": "Görevliler arasında Nâzım, dağılan kâğıtlar"
+    }
+   ]
+  },
+  {
+   "mekan": "Çankırı ve Bursa cezaevi",
+   "bolum": [
+    {
+     "b": "Karanlıkta yazılan destan",
+     "m": "Çankırı’da, sonra Bursa’da Kuvâyi Milliye Destanı’nı sürdürür. Kurtuluş Savaşı’nı paşalardan çok isimsizlerle anlatır: kağnı süren kadınlar, kamyon şoförü, köylü erler koğuşun gecesine dolar.",
+     "k": "Kuvâyi Milliye; TDV",
+     "z": "1939-1941, Çankırı ve Bursa",
+     "g": "Gece koğuşta yazan Nâzım, hayalde kağnılar"
+    },
+    {
+     "b": "Koğuş bir okula döner",
+     "m": "Nâzım tezgâhta kumaş dokur, mahpuslara ders verir. Genç Orhan Kemal’i şiirden romana yönlendirir, köylü İbrahim Balaban’a resmi öğretir. İkisi de buradan büyük birer sanatçı olarak çıkar.",
+     "k": "Orhan Kemal, Nâzım Hikmet’le Üç Buçuk Yıl",
+     "z": "1940’lar, Bursa Cezaevi",
+     "g": "Dokuma tezgâhı, Orhan Kemal, Balaban, şövale"
+    },
+    {
+     "b": "İnsan manzaraları",
+     "m": "Binlerce dizelik Memleketimden İnsan Manzaraları burada doğar. Tren yolcuları, mahpuslar, askerler, bir ülkenin yüzleri art arda geçer. Yazdıklarını mektuplarla Piraye’ye, dışarıdaki dostlara yollar.",
+     "k": "Memleketimden İnsan Manzaraları",
+     "z": "1941-1950, Bursa",
+     "g": "Pencere önünde Nâzım, geçen insan yüzleri, mektuplar"
+    },
+    {
+     "b": "Açlık grevi ve açılan kapı",
+     "m": "Nisan 1950’de açlık grevine başlar. Görmesi zayıflamış annesi Galata Köprüsü’nde imza toplar, dünyadan yazarlar destek verir. Af yasasıyla 15 Temmuz’da, on iki yıl yedi ay sonra özgürdür.",
+     "k": "TDV; yaşam öyküsü",
+     "z": "1950, Bursa ve İstanbul",
+     "g": "Karyola, doktor, annesi, açılan kapıdan ışık"
+    }
+   ]
+  },
+  {
+   "mekan": "Karadeniz, açık deniz",
+   "bolum": [
+    {
+     "b": "Sürat motoruyla denize",
+     "m": "Münevver’le kurduğu evde oğlu Mehmet üç aylıktır. Kırk dokuz yaşında askere çağrılır, hayatından endişe eder. 17 Haziran 1951’de genç Refik Erduran’ın motoruyla Boğaz’dan Karadeniz’e açılır.",
+     "k": "Refik Erduran’ın anıları; yaşam öyküsü",
+     "z": "17 Haziran 1951, Karadeniz",
+     "g": "Dalgalarda küçük motor, iki adam"
+    },
+    {
+     "b": "Dalgaların ortasında bir şilep",
+     "m": "Karşılarına bir Rumen şilebi çıkar. Bağırır, adını söyler, uzun süre bekletilirler. Sonunda merdiven iner. Nâzım tırmanırken arkasında karısı, üç aylık oğlu ve bir daha göremeyeceği ülkesi kalır.",
+     "k": "Refik Erduran’ın anıları",
+     "z": "17 Haziran 1951, Karadeniz",
+     "g": "Büyük şilep, motor, güvertedeki şair"
+    }
+   ]
+  },
+  {
+   "mekan": "Moskova’da büyük bir salon",
+   "bolum": [
+    {
+     "b": "Moskova şairini karşılar",
+     "m": "29 Haziran 1951’de Moskova’ya iner. Yazarlar onu çiçeklerle karşılar. Yıllarca özgürlüğü için imza toplanan şair artık karşılarındadır. Ünü kısa sürede bütün ülkeye yayılır.",
+     "k": "Sovyet basını; yaşam öyküsü",
+     "z": "29 Haziran 1951, Moskova",
+     "g": "Çiçekler, yazarlar, alkışlayan kalabalık"
+    },
+    {
+     "b": "Dolu salonlar, ayakta alkış",
+     "m": "Nâzım Türkçe okur, ardından Rusça çevirisi gelir. Sözcükleri anlamayan dinleyici bile sesindeki ezgiye kapılır. Salonlar dolar, kitapları büyük sayılarda basılır, gençler onu sokakta tanır.",
+     "k": "Çağdaşlarının anıları",
+     "z": "1950’ler, Moskova",
+     "g": "Kürsüde Nâzım, dolu koltuklar, avize, çiçek"
+    },
+    {
+     "b": "Barış ödülü ve uzun yollar",
+     "m": "Dünya Barış Konseyi ödülünü Picasso ve Neruda gibi adlarla aynı yıl kazanmıştır. Şimdi konseyin yöneticilerindendir. Viyana’dan Pekin’e, Havana’ya dek gider, atom bombasına karşı şiirler okur.",
+     "k": "TDV; yaşam öyküsü",
+     "z": "1950-1962",
+     "g": "Ödül, güvercinler, kürsü"
+    },
+    {
+     "b": "Perde açılır, oyunları sahnede",
+     "m": "Ferhad ile Şirin’den Bir Aşk Masalı balesi doğar. İvan İvanoviç Var mıydı Yok muydu? ise bürokrasiyi alaya aldığı için 1957’de Moskova’da birkaç temsil sonra yasaklanır. Nâzım orada da susmaz.",
+     "k": "Moskova Satir Tiyatrosu; yaşam öyküsü",
+     "z": "1953-1961, Moskova",
+     "g": "Sahnede oyuncular, kenarda Nâzım"
+    }
+   ]
+  },
+  {
+   "mekan": "Moskova, Peşçanaya Sokağı’ndaki ev",
+   "bolum": [
+    {
+     "b": "Memleketin uzağında",
+     "m": "25 Temmuz 1951’de Türk vatandaşlığından çıkarılır. Evini Anadolu işleriyle, kilimle, kitapla doldurur. Radyoda Türkçe arar, İstanbul’dan gelenlere sorular sorar. Özlem şiirlerinin ana sesi olur.",
+     "k": "Bakanlar Kurulu kararı; Moskova ev müzesi",
+     "z": "1951-1959, Moskova",
+     "g": "Karlı pencere, radyo, kilim, yazan Nâzım"
+    },
+    {
+     "b": "Saçları saman sarısı Vera",
+     "m": "1955’te bir çizgi film için ona danışmaya gelen Vera Tulyakova’ya âşık olur. 1960’ta evlenirler. Saman Sarısı şiirini ona adar; birlikte Paris’i, Berlin’i gezerler, evde hep konuk vardır.",
+     "k": "Vera Tulyakova’nın anıları",
+     "z": "1955-1962, Moskova",
+     "g": "Nâzım ve Vera, pencere, çiçek"
+    },
+    {
+     "b": "Kapıda biten sabah",
+     "m": "3 Haziran 1963 sabahı erkenden uyanır, gazetelerini almak için kapıya gider. Kalbi orada durur. Altmış bir yaşındadır. Masasında yarım işler, pencerede yaz ışığı, kapıda o günün gazeteleri kalır.",
+     "k": "Vera Tulyakova’nın anıları; TDV",
+     "z": "3 Haziran 1963, Moskova",
+     "g": "Açık kapı, gazeteler, ışık"
+    }
+   ]
+  },
+  {
+   "mekan": "Novodeviçi Mezarlığı, Moskova",
+   "bolum": [
+    {
+     "b": "Moskova ona veda eder",
+     "m": "Yazarlar Birliği’ndeki törende insanlar tabutun önünden sessizce geçer. Çehov’un, Gogol’ün yattığı Novodeviçi’ye gömülür. Oysa bir şiirinde Anadolu’da bir köy mezarlığını ve bir çınarı istemiştir.",
+     "k": "Yaşam öyküsü; Vasiyet şiiri, 1953",
+     "z": "Haziran 1963, Moskova",
+     "g": "Kızıl beyaz surlar, huşlar, çiçekli kalabalık"
+    },
+    {
+     "b": "Rüzgâra karşı yürüyen adam",
+     "m": "Mezarında kara bir granit yükselir. Üstüne, başı önde, rüzgâra karşı yürüyen bir adam işlenmiştir. Türkiye’den gelenler taşın dibine kırmızı karanfil ve memleket toprağı bırakır.",
+     "k": "Novodeviçi Mezarlığı; basın",
+     "z": "Novodeviçi",
+     "g": "Kara granit, yürüyen adam kabartması, karanfil"
+    },
+    {
+     "b": "Kırk altı yıl sonra yeniden",
+     "m": "Türkiye’de yıllarca basılamayan kitapları 1965’ten sonra elden ele dolaşır. Ocak 2009’da vatandaşlığı geri verilir. Bugün elliden çok dilde okunur; okurları her 3 Haziran’da bu taşın başındadır.",
+     "k": "Bakanlar Kurulu kararı, 2009; TDV",
+     "z": "2009 ve bugün",
+     "g": "Kar, mezar başında gençler, kitap"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Kuvâyi Milliye: Kurtuluş Savaşı’nı adsız kahramanların gözünden anlatan destan",
+   "1939-1941"
+  ],
+  [
+   "Memleketimden İnsan Manzaraları: trenlerde, koğuşlarda bir ülkenin insanlarını anlatan dev şiir",
+   "1941-1950"
+  ],
+  [
+   "Ferhad ile Şirin: sevdiği için dağı delen, suyu halka getiren Ferhad’ın oyunu",
+   "1948"
+  ]
+ ]
+}

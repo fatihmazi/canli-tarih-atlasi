@@ -1,0 +1,157 @@
+{
+ "ad": "Levnî'nin hayatı",
+ "karakter": "İnce yapılı, kısa kahverengi sakallı nakkaş; beyaz sarık, turuncu ve mor kaftan, elinde ince fırça; yaşlılıkta kır sakallı.",
+ "perdeler": [
+  {
+   "mekan": "Edirne; Selimiye görünümlü çarşı",
+   "bolum": [
+    {
+     "b": "Renk adını taşıyan çocuk",
+     "m": "Asıl adı Abdülcelil’dir, Edirne’de doğar. Doğum yılı bilinmez, 1680’ler tahmin edilir. Sonradan seçtiği Levnî adı, renk anlamındaki levn sözünden gelir. Kumaşların, çinilerin, bahçelerin şehrinde gözü renge alışır.",
+     "k": "TDV, Levnî; yıl tahminî",
+     "z": "1680’ler, Edirne",
+     "g": "Çocuk çarşıda renkli kumaşlara bakar."
+    },
+    {
+     "b": "Sarayın gölgesindeki şehir",
+     "m": "O yıllarda padişahlar uzun süre Edirne’de oturur; nakkaşlar, kâğıtçılar, ciltçiler de buradadır. Genç Abdülcelil bir ustanın fırçasını izler. Sonra bohçasını toplayıp daha büyük bir atölyeye, İstanbul’a gider.",
+     "k": "TDV, Levnî",
+     "z": "1690’lar, Edirne",
+     "g": "Genç, ustanın tezgâhı başında; sonra yola çıkar."
+    }
+   ]
+  },
+  {
+   "mekan": "Topkapı Sarayı nakkaşhanesi; alçak masalar, boya kapları",
+   "bolum": [
+    {
+     "b": "Altın ezen çırak",
+     "m": "Nakkaşhanede önce tezhip öğrenir: Altın varak balla ezilir, kâğıt parlatılır, tek kıllı fırçayla çizgi çekilir. Nefesini tutmadan düz çizgi olmaz. Günlerce aynı yaprağı çizer. Sabır, renkten önce gelir.",
+     "k": "TDV, Levnî; nakkaşhane geleneği",
+     "z": "1690’lar, İstanbul",
+     "g": "Çırak boya ezer, usta çizgisini düzeltir."
+    },
+    {
+     "b": "Nakkaşların başı",
+     "m": "II. Mustafa zamanında nakkaşbaşı olur, III. Ahmed zamanında da bu görevi sürdürür. Atölyede onlarca usta çalışır. Levnî eski kalıpları ezbere bilir ama onları olduğu gibi yinelemek istemez; gözü sokaktaki insandadır.",
+     "k": "TDV, Levnî",
+     "z": "1695’ten sonra, İstanbul",
+     "g": "Levnî atölyede dolaşır, ustaların işine bakar."
+    },
+    {
+     "b": "Yirmi üç padişahın yüzü",
+     "m": "Osman Gazi’den III. Ahmed’e kadar padişahların portrelerini yapar. Her birini aynı kalıba sokmaz: Biri gül tutar, biri kitap, biri yana eğilir. Tahttaki adamın da bir huyu, bir bakışı olduğunu hissettirir.",
+     "k": "TDV, Levnî; Topkapı Sarayı Müzesi",
+     "z": "1703–1720’ler",
+     "g": "Duvarda padişah resimleri, III. Ahmed bakar."
+    }
+   ]
+  },
+  {
+   "mekan": "Okmeydanı ve Haliç kıyısı, 1720 şenliği; çadırlar",
+   "bolum": [
+    {
+     "b": "On beş gün süren bayram",
+     "m": "1720 sonbaharında III. Ahmed dört oğlu için sünnet şenliği yapar. Binlerce yoksul çocuk da sünnet edilir, hediyeler alır. Okmeydanı çadırlarla dolar. Şair Vehbî olanları yazar, resimleri yapma işi Levnî’ye düşer.",
+     "k": "Sûrnâme-i Vehbî; TDV",
+     "z": "Eylül 1720, Okmeydanı",
+     "g": "Çadırlar, padişah, çocuklar; Levnî defteriyle köşede."
+    },
+    {
+     "b": "Esnafın renkli yürüyüşü",
+     "m": "Fırıncılar, kuyumcular, dokumacılar, bahçıvanlar arabalarıyla geçer. Her lonca hünerini gösterir; şekerden bahçeler, dev nahıllar taşınır. Levnî her takkeyi, her araba tekerleğini aklına yazar, kâğıda küçük notlar düşer.",
+     "k": "Sûrnâme-i Vehbî",
+     "z": "Eylül 1720, Okmeydanı",
+     "g": "Geçit alayı: arabalar, nahıllar, esnaf."
+    },
+    {
+     "b": "Haliç’te ışıklı gece",
+     "m": "Gece olunca sallar üstünde cambazlar, çalgıcılar çıkar. Havai fişekler suda ikiye katlanır. Levnî bu geceleri de boyar. Eski nakkaşlar her şeyi aynı meydanda gösterirken o, sarayı, kıyıyı, suyu ayrı ayrı sahneler.",
+     "k": "TDV, Levnî",
+     "z": "Eylül 1720, Haliç",
+     "g": "Suda kayıklar, gökte fişekler, kıyıda halk."
+    },
+    {
+     "b": "Yüz otuz yedi sahne",
+     "m": "Şenlik biter, asıl iş başlar. Levnî ve yardımcıları 137 minyatür hazırlar. Sayfalarda yüzlerce insan vardır ama kimse kimseye benzemez: Biri esner, biri komşusunu dürter. Bir bayram, kâğıtta hiç bitmemek üzere durur.",
+     "k": "TDV, Levnî",
+     "z": "1720’den sonra, İstanbul",
+     "g": "Çadırda yayılan sayfaları padişaha gösterir."
+    }
+   ]
+  },
+  {
+   "mekan": "Lale Devri bahçesi; havuz, laleler, köşk",
+   "bolum": [
+    {
+     "b": "Bahçede yeni bir zaman",
+     "m": "Bu yıllara sonradan Lale Devri denir. Köşkler, çeşmeler, lale yarışları, ilk Türk matbaası… Levnî bahçelerde çalışır. Sert renkleri bırakır; açık mor, sarı, turuncu sürer, altını azaltır, gölgeyi dener.",
+     "k": "TDV, Levnî",
+     "z": "1718–1730, İstanbul",
+     "g": "Havuz başında lalelerin arasında resim yapar."
+    },
+    {
+     "b": "Tek başına bir insan",
+     "m": "Kalabalıkların ressamı, şimdi bir kişiye bir sayfa ayırır: Gül koklayan kadın, şerbet sunan genç, uykuya dalan biri. Padişah ya da kahraman değildirler. Sıradan bir insanın duruşu, resmin konusu olmaya yeter.",
+     "k": "TDV; Topkapı Sarayı Müzesi",
+     "z": "1710–1730, İstanbul",
+     "g": "Model kadın çiçek tutar, Levnî çizer."
+    },
+    {
+     "b": "Çalgıcı kızlar",
+     "m": "Albümünde tambur, ney, daire çalan kadınlar yan yana oturur. Parmakların tele basışı, başın hafif eğilişi görülür; bakınca sanki ses duyulur. Kırk üç resmi imzası ve üslubuyla ona bağlanır.",
+     "k": "TDV, Levnî",
+     "z": "1720’ler, İstanbul",
+     "g": "Dört kadın çalar, Levnî karşılarında çalışır."
+    },
+    {
+     "b": "Nakkaşın şiirleri",
+     "m": "Levnî şiir de yazar; yirmi kadarı günümüze kalır. Atasözlerini dizen destanı dilden dile dolaşır. Saray diliyle de yazar ama halkın ölçüsünde daha rahattır. Fırçasındaki sadelik kaleminde de vardır.",
+     "k": "TDV, Levnî",
+     "z": "1720’ler, İstanbul",
+     "g": "Akşam bahçede dostlarına şiir okur."
+    }
+   ]
+  },
+  {
+   "mekan": "Ayvansaray kıyısı ve bugünün müzesi",
+   "bolum": [
+    {
+     "b": "Bahçeler susunca",
+     "m": "1730’da Patrona Halil İsyanı çıkar, III. Ahmed tahttan iner, köşkler yıkılır. Levnî’nin boyadığı dünya birkaç günde dağılır. Yaşlanan nakkaş sessiz odasında kâğıtlarını toplar. Renkler duvarlarda değil, sayfalarda kurtulmuştur.",
+     "k": "TDV, Levnî; dönem tarihi",
+     "z": "1730, İstanbul",
+     "g": "Dumanlı ufuk, Levnî kâğıtları sandığa koyar."
+    },
+    {
+     "b": "Ayvansaray’da bir mezar",
+     "m": "1732’de ölür. Ayvansaray’daki mezarlığa gömüldüğü sanılır; taşı bugün belli değildir. Hayatı hakkında bildiklerimiz birkaç satırdır. Çağının insanlarını bu kadar iyi tanıtan ressam, kendisi için az iz bırakmıştır.",
+     "k": "TDV, Levnî",
+     "z": "1732, Ayvansaray",
+     "g": "Serviler altında eski mezar taşları, yağmur sonrası."
+    },
+    {
+     "b": "Müzede bayram sürüyor",
+     "m": "Resimleri Topkapı Sarayı Müzesi’nde korunur. Tarihçiler giysileri, çalgıları, oyunları ondan öğrenir. Çocuklar sayfaya eğilip arayan gözlerle bakar ve üç yüz yıl önce esneyen birini bulup güler.",
+     "k": "Topkapı Sarayı Müzesi",
+     "z": "Bugün",
+     "g": "Vitrin önünde çocuklar, duvarda büyük minyatür."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Sûrnâme-i Vehbî resimleri: on beş günlük şenlik, 137 minyatür",
+   "1720’den sonra"
+  ],
+  [
+   "Padişah portreleri: Osman Gazi’den III. Ahmed’e",
+   "1703–1730"
+  ],
+  [
+   "Tek figürler albümü: çalgıcılar, rakkaseler, gül koklayan gençler",
+   "1710–1730 dolayı"
+  ]
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "ad": "Hz. Hud",
+ "karakter": "Orta yaşlı, esmer, gür koyu saçlı ve sakallı, uzun boylu; kum rengi keten giysi ve koyu yeşil omuz örtüsü giyer. Elinde düz bir çoban asası taşır. Yüzü silüet hâlinde, sesi ve duruşu sakindir.",
+ "perdeler": [
+  {
+   "mekan": "Âd kenti: kum tepeleri arasında yüksek sütunlar, köşkler, sulanan bahçeler; parlak öğle güneşi",
+   "bolum": [
+    {
+     "b": "Kumların güçlü halkı",
+     "m": "Nuh’tan sonra Âd kavmi yükselir. Yurtları Ahkaf, yani uzun kum tepeleridir; Umman ile Hadramut arasında gösterilir. Boylu poslu, güçlü insanlardır. Pınarları, sürüleri ve bahçeleri çölü süsler.",
+     "k": "A’râf 69; Ahkâf 21; Şuarâ 133-134",
+     "z": "Ahkaf, Umman-Hadramut arası",
+     "g": "Kamera altın kum tepelerini aşar, birden yeşil bahçeler ve su kanalları açılır. Doruk: iri yapılı taşçılar dev bir sütunu halatlarla tek hamlede ayağa kaldırır."
+    },
+    {
+     "b": "Sütunlu İrem",
+     "m": "Kur’an “benzeri yaratılmamış” sütunlu İrem’i anar. Kimine göre kenttir, kimine göre boy adı. Kral Şeddad’ın cennet yarışına girdiği öyküsü yaygındır, ama TDV bu rivayetin sahih bulunmadığını belirtir.",
+     "k": "Fecr 6-8; TDV, İrem maddesi",
+     "z": "İrem",
+     "g": "Güneş iki sıra dev sütunun arasından süzülür, kervan aralarından karınca gibi geçer. Doruk: kamera sütun boyunca yükselir, tepedeki altın başlık göz alır."
+    },
+    {
+     "b": "Bizden güçlü kim var?",
+     "m": "Bolluk şükür değil kibir doğurur. “Bizden daha güçlü kim var?” diye övünürler. Zayıfa acımaz, yakaladıklarını zorbaca ezerler. Kendilerini yaratanın daha güçlü olduğunu düşünmezler.",
+     "k": "Fussılet 15; Şuarâ 130",
+     "z": "Gücün sarhoşluğu",
+     "g": "Geniş avluda güçlüler taş kaldırma yarışı yapar, alkış kopar; kenarda yük taşıyan zayıflar itilir. Doruk: devrilen testinin suyunu kimse umursamaz, yaşlı bir adam eğilir."
+    },
+    {
+     "b": "Taştan tanrılar",
+     "m": "Nuh’un öğrettiği unutulur, sütunların dibine putlar dikilir. Rivayet adlarını da verir: Sadâ, Samûd, Hebâ. Yağmuru birinden, sağlığı ötekinden beklerler. Kalabalığın içinde bir kişi sessizce geri durur.",
+     "k": "A’râf 70-71; rivayet: Taberî",
+     "z": "Put alayı",
+     "g": "Davullarla üç taş put omuzlarda taşınır, tütsü dumanı sütunları sarar. Doruk: herkes eğilirken yeşil örtülü Hud ayakta kalır, yüzünde kaygı vardır."
+    }
+   ]
+  },
+  {
+   "mekan": "Anıtlı tepe: kente bakan rüzgârlı yükselti, yarım kalmış dev kule, taş yığınları; ikindi ışığı",
+   "bolum": [
+    {
+     "b": "Kardeşleri Hud",
+     "m": "Kur’an ona “kardeşleri” der: Yabancı değil, içlerinden biridir. Hud tepeye çıkar: “Ey kavmim, Allah’a kulluk edin.” O’ndan başka tanrıları olmadığını söyler. Sesi kentin gürültüsünü bir an bastırır.",
+     "k": "Hûd 50; A’râf 65",
+     "z": "Elçilik başlar",
+     "g": "Hud rüzgârda uçuşan örtüsüyle taş yığınına çıkar, ustalar çekiçlerini indirir. Doruk: aşağıdaki kentten yüzlerce yüz aynı anda tepeye döner."
+    },
+    {
+     "b": "Boş yere anıtlar",
+     "m": "“Her yüksek yere boş yere anıt mı dikiyorsunuz?” diye sorar. Hiç ölmeyecekmiş gibi köşkler yaparlar. Sorun yapı ustalığı değildir; gösteriş için harcanan emek ve ezilen insandır.",
+     "k": "Şuarâ 128-131",
+     "z": "Yarım kule",
+     "g": "Hud elini kulenin boş kapısına koyar; içeride ne oda vardır ne ocak. Doruk: bitkin işçiler gölgeye çöker, tepede usta hâlâ daha yükseğe diye işaret eder."
+    },
+    {
+     "b": "Karşılık istemeyen elçi",
+     "m": "Halk çıkarının ne olduğunu merak eder. Hud yanıtlar: “Ben sizden bir ücret istemiyorum.” Karşılığını yaratanından bekler. Kur’an yanında inananların da bulunduğunu bildirir; sayılarını vermez.",
+     "k": "Hûd 51; Şuarâ 127; A’râf 72",
+     "z": "İlk inananlar",
+     "g": "Bir ileri gelen Hud’un önüne altın kesesi atar, Hud almadan geçer. Doruk: genç bir taşçı çekicini bırakıp onun yanına yürür, iki kişi daha izler."
+    },
+    {
+     "b": "Tanrılarımız seni çarpmış",
+     "m": "İleri gelenler onu akılsızlıkla suçlar, putların onu çarptığını söyler. Hud sakindir: “Bende akılsızlık yok, ben bir elçiyim.” Hepsine meydan okur: Ellerinden geleni yapsınlar, o Allah’a dayanmıştır.",
+     "k": "A’râf 66-67; Hûd 53-56",
+     "z": "Tek başına",
+     "g": "Öfkeli kalabalık çember olup daralır, Hud ortada asasına yaslanır. Doruk: bir adım öne çıkar, en iri adam istemeden geriler; rüzgâr örtüsünü bayrak gibi açar."
+    },
+    {
+     "b": "Haydi, getir o azabı!",
+     "m": "Sabırları taşan büyükler bağırır: Doğruysa söylediği azabı getirsin. Atalarının taptığını bırakmayacaklardır. Hud zamanı yalnız Allah’ın bildiğini, kendisinin yalnızca iletmekle görevli olduğunu söyler.",
+     "k": "A’râf 70; Ahkâf 22-23",
+     "z": "Meydan okuma",
+     "g": "Kollar havada, taş kulenin önünde bağırışlar; sonra hepsi kahkahayla iner. Doruk: gece olur, tepede tek başına kalan Hud’un karşısında kent bin kandille parlar."
+    }
+   ]
+  },
+  {
+   "mekan": "Kuruyan vadi: çatlamış dere yatağı, sararan hurmalar, boş kanallar; titreyen sıcak, solgun gök",
+   "bolum": [
+    {
+     "b": "Susan pınarlar",
+     "m": "Rivayete göre yağmur yıllarca kesilir. Kanallar boşalır, dillere destan bahçeler sararır. Güçleriyle övünenler tek bir bulut için ufku gözler. Ama kimse Hud’un sözlerini hatırlamak istemez.",
+     "k": "Rivayet: Taberî; TDV, Âd maddesi",
+     "z": "Kuraklık yılları (rivayet)",
+     "g": "Son su damlası taş oluktan düşer, toprakta hızla bir çatlak ilerler. Doruk: iri yapılı bir savaşçı kuru kuyuya kova sarkıtır, kova boş çıkar."
+    },
+    {
+     "b": "Gökten bol yağmur",
+     "m": "Hud kızgınlıkla değil umutla gelir: Bağışlanma dilerlerse Allah bol yağmur gönderecek, güçlerine güç katacaktır. Kapı hâlâ açıktır. Yanıt soğuktur: Öğüt versen de vermesen de bizim için birdir.",
+     "k": "Hûd 52; Şuarâ 136-138",
+     "z": "Son umut",
+     "g": "Hud kuru dere yatağında susamış bir çocuğa kendi kırbasını uzatır, büyüklere seslenir. Doruk: çocuk ona doğru adım atar, babası kolundan çekip götürür."
+    },
+    {
+     "b": "Üç buluttan kara olanı",
+     "m": "Rivayete göre yağmur duası için Mekke’ye bir kurul yollarlar. Gökte üç bulut görünür: ak, kızıl, kara. Kurulun başı, suyu en çok onda sanıp karayı seçer. Kara bulut yurtlarına doğru yola çıkar.",
+     "k": "Rivayet: Taberî; İbn Kesîr",
+     "z": "Mekke’ye kurul (rivayet)",
+     "g": "Deve kervanı vadiden uzaklaşır; gökte üç renkli bulut yan yana süzülür. Doruk: uzaktaki bir el karayı gösterir, öbür ikisi dağılır, kara olan büyür."
+    }
+   ]
+  },
+  {
+   "mekan": "Fırtınaya tutulan kent girişi: dev kapı, sütunlar, hurmalık, karşıda alçak taş ağıl; kara bulut, kum duvarı",
+   "bolum": [
+    {
+     "b": "Yağmur geliyor, sevinin!",
+     "m": "Ufukta koca bir bulut belirir. Halk sokağa dökülür: “Bu bize yağmur getirecek bulut!” Testiler dizilir, çocuklar dans eder. Yalnız Hud ile inananların yüzü gülmez; rüzgârın sesi yağmur sesi değildir.",
+     "k": "Ahkâf 24",
+     "z": "Kara bulut",
+     "g": "Kadınlar damlara kap dizer, davul çalınır, herkes kollarını göğe açar. Doruk: bulutun gölgesi kenti örter, ilk düşen şey su değil kum taneleridir."
+    },
+    {
+     "b": "Acele istediğiniz şey",
+     "m": "Hud gerçeği söyler: Bu, çabuk gelmesini istedikleri şeydir; içinde can yakan bir rüzgâr vardır. Rivayete göre inananlarla taşla çevrili bir yere sığınır, orada yalnız serin bir esinti duyarlar.",
+     "k": "Ahkâf 24; Hûd 58; rivayet",
+     "z": "Sığınak",
+     "g": "Küçük topluluk el ele alçak ağıla koşar, Hud en son yaşlı bir kadını içeri alır. Doruk: ağılın çevresinde kum döner, içeride bir kandil alevi bile titremez."
+    },
+    {
+     "b": "Yedi gece, sekiz gün",
+     "m": "Dondurucu, uğuldayan rüzgâr yedi gece sekiz gün durmadan eser. Övündükleri kapılar sökülür, putlar devrilir. Kur’an kavmin sonunu kökünden devrilmiş içi boş hurma kütüklerine benzetir.",
+     "k": "Hâkka 6-7; Kamer 18-20",
+     "z": "7 gece 8 gün",
+     "g": "Kum duvarı sütunları yutar, putlar yuvarlanır, hurmalar köklerinden sökülüp uçar; insan görünmez. Doruk: güneş ve ay yedi kez solgunca geçer, son sütun da yıkılır."
+    },
+    {
+     "b": "Geride kalan evler",
+     "m": "Sekizinci günün sonunda sessizlik olur. Kur’an, evlerinden başka bir şey görünmediğini söyler. Hud kumların arasında yürür, sevinmez. Uyardığı insanlar kendi kavmi, kendi komşularıdır.",
+     "k": "Ahkâf 25; Hûd 58-60",
+     "z": "Sabah",
+     "g": "Ağılın kapısı açılır, kör edici durgun ışık. Hud kuma yarı gömülü bir çocuk testisini eline alır. Doruk: kamera yükselir, koca kent birkaç duvar çizgisine inmiştir."
+    }
+   ]
+  },
+  {
+   "mekan": "Hadramut vadisi: yüksek sarı kayalıklar arasında yeşil dere, beyaz badanalı küçük yerleşim; serin akşam",
+   "bolum": [
+    {
+     "b": "Yeniden kurulan yaşam",
+     "m": "Hud ve yanındakiler Allah’ın rahmetiyle kurtulur. Bir rivayet onları Mekke’ye, biri Hadramut’a götürür. Bu kez gösteriş için değil, barınmak için duvar örerler. İlk yağmur sessizce yağar, herkes şükreder.",
+     "k": "Hûd 58; rivayet: Ezrakî, İbn Kuteybe",
+     "z": "Göç (rivayet)",
+     "g": "Küçük kafile yeşil vadiye iner, genç taşçı alçak bir evin ilk taşını koyar. Doruk: ince yağmur başlar, Hud yüzünü göğe çevirip gülümser."
+    },
+    {
+     "b": "Yaşlı elçinin vedası",
+     "m": "Kur’an ölümünü anlatmaz. Rivayete göre 150 yıl yaşar. Çevresinde görkemli köşkler değil, iyilikte yan yana duran insanlar vardır. Kalabalığa değil doğruya güvenmeyi öğrenmiş bir topluluk bırakır.",
+     "k": "Rivayet: Sa’lebî",
+     "z": "150 yaşında (rivayet)",
+     "g": "Kır sakallı Hud dere kıyısındaki ağacın altında oturur, asasını genç taşçıya verir. Doruk: akşam ışığı kayalıklardan çekilir, ağacın altı boş kalır, su akmayı sürdürür."
+    },
+    {
+     "b": "Kabri, suresi, sözü",
+     "m": "Hadramut’taki kabir ona ait sayılır; Mekke ve Şam da anılır. Tevrat’ta adı geçmez, bazıları Ever’le eşleştirir. Kur’an’da bir sure adını taşır. Mesajı açıktır: Gücünle övünme, zayıfı ezme.",
+     "k": "Hûd suresi; Yaratılış 10:21-25; rivayet",
+     "z": "Hadramut (ait sayılır)",
+     "g": "Kayalık yamaçta beyaz kubbeli sade türbe ve ona çıkan basamaklar. Doruk: gün doğarken vadiden ziyaretçi silüetleri ağır ağır yukarı yürür, çöl rüzgârı diner."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Bizden daha güçlü kim var?",
+   "Âd kavminin sözü, Fussılet 15"
+  ],
+  [
+   "Ben sizden bir ücret istemiyorum.",
+   "Hûd 51"
+  ],
+  [
+   "Bu bize yağmur getirecek bulut!",
+   "Âd kavminin sözü, Ahkâf 24"
+  ]
+ ],
+ "yanki": "Yemen’in Hadramut vadisinde yılın çoğunda boş duran küçük köy, Hz. Hud’u ziyaret günlerinde binlerce kişiyle dolar."
+}

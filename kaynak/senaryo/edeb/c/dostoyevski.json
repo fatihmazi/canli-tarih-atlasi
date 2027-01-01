@@ -1,0 +1,188 @@
+{
+ "ad": "Dostoyevski'nin hayatı",
+ "karakter": "Geniş alınlı, arkaya taranmış seyrek kumral saçlı, uzun kızılımsı sakallı, çukur gri gözlü, solgun; koyu redingot. Gençken sakalsız.",
+ "perdeler": [
+  {
+   "mekan": "Moskova, yoksullar hastanesi ve bahçesi",
+   "bolum": [
+    {
+     "b": "Hastane bahçesinde bir çocuk",
+     "m": "1821’de Moskova’da bir yoksullar hastanesinde doğar; babası oranın hekimidir. Parmaklığın ardında soluk yüzlü hastalar gezinir. Yasak olsa da Fyodor onlarla konuşur, dertlerini dinler. Bu yüzleri hiç unutmaz.",
+     "k": "Kardeşi Andrey’in anıları",
+     "z": "11 Kasım 1821, Moskova",
+     "g": "Hastane önünde küçük Fyodor bir hastayla konuşur."
+    },
+    {
+     "b": "Köylü Marey’in eli",
+     "m": "Yazın köyde, ormanda kurt var diye bir ses duyar gibi olur, korkuyla tarlaya koşar. Saban süren köylü Marey toprak bulaşmış parmağıyla yanağına dokunur: korkma. Bu şefkat, yıllar sonra sürgünde imdadına yetişecektir.",
+     "k": "Bir Yazarın Günlüğü, 1876",
+     "z": "1830 dolayı, Darovoye",
+     "g": "Köylü eğilip korkmuş çocuğu yatıştırır."
+    }
+   ]
+  },
+  {
+   "mekan": "Petersburg’da bir çatı katı odası",
+   "bolum": [
+    {
+     "b": "İstifa eden mühendis",
+     "m": "Annesi öldüğünde on beşindedir; babası onu Petersburg’daki askerî mühendis okuluna verir. Haritaların kenarına roman kişileri çizer. 1844’te istifa eder: borcu vardır, geliri yoktur, yalnızca kalemi vardır.",
+     "k": "Mektuplar, 1844",
+     "z": "1838–1844, Petersburg",
+     "g": "Mum ışığında genç Dostoyevski yazar."
+    },
+    {
+     "b": "Sabahın dördünde kapı",
+     "m": "İlk romanı İnsancıklar’ı iki arkadaş bir gecede, nöbetleşe okuyup bitirir. Sabahın dördünde, beyaz gecede kapısını çalıp boynuna sarılırlar. Hayatımın en coşkulu anıydı, diye anlatacaktır.",
+     "k": "Bir Yazarın Günlüğü, 1877",
+     "z": "Mayıs 1845, Petersburg",
+     "g": "Nekrasov ve Grigoroviç odaya girip sarılır."
+    },
+    {
+     "b": "Gece gelen jandarmalar",
+     "m": "Petraşevski’nin evinde gençler serfliği, özgürlüğü, yasak kitapları konuşur. Dostoyevski orada yasak bir mektubu yüksek sesle okur. 23 Nisan 1849 gecesi jandarmalar onu yatağından kaldırır.",
+     "k": "Soruşturma belgeleri, 1849",
+     "z": "23 Nisan 1849, Petersburg",
+     "g": "Kapıda mavi üniformalı jandarmalar, yazar ayakta."
+    }
+   ]
+  },
+  {
+   "mekan": "Semyonov Meydanı, kar altında",
+   "bolum": [
+    {
+     "b": "Karlı meydan",
+     "m": "Sekiz ay hücrede kalır. 22 Aralık 1849 sabahı karlı bir meydana getirilirler. Hüküm okunur: kurşuna dizilerek ölüm. İlk üç kişi direklere götürülür. Dostoyevski sıradaki üçlünün içindedir, bir dakikası kalmıştır.",
+     "k": "Kardeşine mektup, 22 Aralık 1849",
+     "z": "22 Aralık 1849, Petersburg",
+     "g": "Beyaz gömlekli tutuklular, direkler, sıra sıra asker."
+    },
+    {
+     "b": "Geri dönen hayat",
+     "m": "Trampet çalar, bir atlı af haberini getirir. Her şey baştan planlanmış bir gösteridir: ceza sürgüne çevrilmiştir. O akşam kardeşine yazar: “Hayat bir armağandır, hayat mutluluktur.”",
+     "k": "Kardeşine mektup, 22 Aralık 1849",
+     "z": "22 Aralık 1849, Petersburg",
+     "g": "Askerler silah indirir, atlı gelir, mahkûmlar sarılır."
+    }
+   ]
+  },
+  {
+   "mekan": "Omsk, Sibirya: çitli sürgün kampı ve bozkır",
+   "bolum": [
+    {
+     "b": "On rublelik kitap",
+     "m": "Ayağında prangayla, kızakla Sibirya’ya götürülür. Tobolsk’ta eski sürgünlerin eşleri ona bir İncil verir; kapağının içinde on ruble gizlidir. O kitabı ömrünün sonuna kadar yanından ayırmaz.",
+     "k": "Bir Yazarın Günlüğü, 1873",
+     "z": "Ocak 1850, Tobolsk",
+     "g": "Karda kızak, şallı kadın ona kitap uzatır."
+    },
+    {
+     "b": "Ölüler evi",
+     "m": "Omsk’ta dört yıl, yazması yasak, yüzlerce mahkûmla aynı koğuşta yaşar. Dağıstanlı genç Ali’ye Rusça okuma yazma öğretir. En sert sandığı insanlarda iyilik bulur ve bunu bir kitapta anlatır: Ölüler Evinden Anılar.",
+     "k": "Ölüler Evinden Anılar, 1862",
+     "z": "1850–1854, Omsk",
+     "g": "Kütük taşıyan mahkûmlar; yazar Ali’ye okuma öğretir."
+    },
+    {
+     "b": "Bozkırdaki dost",
+     "m": "Cezası bitince Semey’de er olarak askerlik yapar. Kazak bilgin Çokan Velihanov’la dost olur, ona halkını dünyaya anlatmasını öğütler. Birlikte çektirdikleri fotoğraf bugün de durur.",
+     "k": "Mektuplar; Astana Times",
+     "z": "1854–1859, Omsk ve Semey",
+     "g": "Bozkırda asker kaputlu yazar ile Çokan yan yana."
+    }
+   ]
+  },
+  {
+   "mekan": "Petersburg, kanal kıyısı: Suç ve Ceza’nın sokakları",
+   "bolum": [
+    {
+     "b": "En karanlık yıl",
+     "m": "On yıl sonra Petersburg’a döner. 1864’te önce eşi Mariya’yı, üç ay sonra ağabeyi Mihail’i yitirir. Ağabeyinin borçlarını üstüne alır. Alacaklılar kapıdadır, sara nöbetleri sıklaşır. O yine yazar.",
+     "k": "Mektuplar, 1864–1865",
+     "z": "1864, Petersburg",
+     "g": "Yağmurlu sokakta yalnız yürüyen yazar."
+    },
+    {
+     "b": "Raskolnikov",
+     "m": "Romanında yoksul bir öğrenci, üstün insanların suç işlemeye hakkı olduğuna inanır ve yaşlı bir tefeciyi öldürür. Kimse görmemiştir. Asıl ceza o an başlar: uykusuz geceler, korku ve susmayan bir vicdan.",
+     "k": "Suç ve Ceza, 1866",
+     "z": "1866, romanın içinde",
+     "g": "Silindir şapkalı genç, gece sokakta kendi gölgesinden ürker."
+    },
+    {
+     "b": "Sonya’nın ışığı",
+     "m": "Sırrını, ailesi için kendini feda eden Sonya’ya açar. Genç kız onu kovmaz, yol gösterir: git, dört yol ağzında toprağı öp ve suçunu söyle. Raskolnikov diz çöker. Roman, sevginin insanı ayağa kaldırabileceğini anlatır.",
+     "k": "Suç ve Ceza, 5. ve 6. bölüm",
+     "z": "1866, romanın içinde",
+     "g": "Raskolnikov diz çöker, Sonya elinde mumla bekler."
+    }
+   ]
+  },
+  {
+   "mekan": "Petersburg’da çalışma odası, yeşil abajurlu lamba",
+   "bolum": [
+    {
+     "b": "Yirmi altı günde bir roman",
+     "m": "Bir yayıncıya söz vermiştir: roman ay sonuna yetişmezse eserlerinin hakkını yitirecektir. Yirmi yaşındaki stenograf Anna gelir. O söyler, Anna yazar. Kumarbaz yirmi altı günde biter; kısa süre sonra evlenirler.",
+     "k": "Anna Dostoyevskaya’nın anıları",
+     "z": "Ekim 1866, Petersburg",
+     "g": "Odada dolaşarak söyleyen yazar, masada yazan Anna."
+    },
+    {
+     "b": "Kumar, borç, küçük Sonya",
+     "m": "Dört yıl Avrupa’da gezerler. Rulette alyansları bile rehin bırakır, sonra pişman olur. Cenevre’de ilk çocukları Sonya üç aylıkken ölür. Bu acının içinden Budala çıkar. Anna hesapları ele alır, kumar biter.",
+     "k": "Anna Dostoyevskaya’nın anıları",
+     "z": "1867–1871, Avrupa",
+     "g": "Anna başı eğik oturan yazarın omzuna dokunur."
+    },
+    {
+     "b": "Üç kardeş, bir soru",
+     "m": "1878’de henüz üçüne basmamış oğlu Alyoşa ölür. Dostoyevski onun adını en temiz yürekli kahramanına verir: Karamazov Kardeşler. Kitap sorar: herkes herkesten sorumlu değil midir? Bu soru bütün romanlarının özüdür.",
+     "k": "Karamazov Kardeşler, 1880",
+     "z": "1878–1880, Petersburg",
+     "g": "Yazarın ardında üç Karamazov kardeş belirir."
+    },
+    {
+     "b": "Lambanın söndüğü gece",
+     "m": "1880’de Puşkin anıtı için yaptığı konuşmada salon ağlayarak ayağa kalkar. Birkaç ay sonra akciğeri kanar. Sürgünde aldığı kitabı açtırır, çocuklarını yanına çağırır. 9 Şubat 1881’de elli dokuz yaşında ölür.",
+     "k": "Anna Dostoyevskaya’nın anıları",
+     "z": "9 Şubat 1881, Petersburg",
+     "g": "Koltukta kitapla oturan yazar, yanında Anna ve çocuk; lamba kısılır."
+    }
+   ]
+  },
+  {
+   "mekan": "Aleksandr Nevski Manastırı, Tihvin Mezarlığı",
+   "bolum": [
+    {
+     "b": "On binlerin yürüyüşü",
+     "m": "Tabutu saatlerce omuzlarda taşınır. Öğrenciler, memurlar, yoksullar, on binlerce kişi peşinden yürür. Bir sürgünün cenazesi, Petersburg’un gördüğü en büyük vedalardan biri olur.",
+     "k": "Dönemin gazeteleri",
+     "z": "Şubat 1881, Petersburg",
+     "g": "Karda tabutun ardında uzun bir kalabalık."
+    },
+    {
+     "b": "Toprağa düşen buğday",
+     "m": "Mezar taşında Karamazov Kardeşler’in başındaki söz yazar: buğday tanesi toprağa düşüp ölmezse yalnız kalır, ölürse çok ürün verir. Freud’dan Orhan Pamuk’a pek çok kişi onun insan bilgisinden beslendi.",
+     "k": "Yuhanna 12:24; mezar yazıtı",
+     "z": "Bugün, Petersburg",
+     "g": "Karlı mezarda bir genç, kucağında kitapla durur."
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Hayat bir armağandır, hayat mutluluktur; her dakika bir mutluluk yüzyılı olabilirdi.",
+   "Kardeşine mektup, 22 Aralık 1849"
+  ],
+  [
+   "İnsan bir sırdır. Onu çözmek gerekir.",
+   "Kardeşine mektup, 16 Ağustos 1839"
+  ],
+  [
+   "Her birimiz herkesin önünde, her şeyden sorumluyuz.",
+   "Karamazov Kardeşler, 1880"
+  ]
+ ]
+}

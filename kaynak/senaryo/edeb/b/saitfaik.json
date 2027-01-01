@@ -1,0 +1,162 @@
+{
+ "ad": "Sait Faik'in hayatı",
+ "karakter": "Zayıf uzun yüz, geriye taralı kumral saç, çökük yanak, bazen kısa bıyık; gömlek, buruşuk ceket, kasket",
+ "perdeler": [
+  {
+   "mekan": "Adapazarı",
+   "bolum": [
+    {
+     "b": "Kereste kokulu bir kasaba",
+     "m": "18 Kasım 1906’da Adapazarı’nda doğar. Babası Mehmed Faik Bey hatırı sayılır bir tüccardır, annesi Makbule Hanım oğluna çok düşkündür. Sait ise eşrafın çocuklarıyla değil sokaktakilerle oynar.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "1906, Adapazarı",
+     "g": "Küçük Sait annesiyle ev önünde"
+    },
+    {
+     "b": "Sokağı seyreden çocuk",
+     "m": "Kurtuluş Savaşı yıllarında babası Müdafaa-i Hukuk’ta çalışır, bir süre belediye başkanlığı yapar. Sait arabacıları, hamalları, kuşçuları izler. Öykülerinin insanları daha o günlerde yanına gelmiştir.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "1919–1922, Adapazarı",
+     "g": "Çocuk arabaları, satıcıları izler"
+    }
+   ]
+  },
+  {
+   "mekan": "Bursa Lisesi",
+   "bolum": [
+    {
+     "b": "İğneciler sınıfı",
+     "m": "İstanbul Erkek Lisesi’nde, 1925’te biri Arapça öğretmeninin minderine iğne koyar. Kimse arkadaşını ele vermez, bütün sınıf okuldan çıkarılır. Sait de arkadaşlarıyla Bursa Lisesi’ne yollanır.",
+     "k": "TDV; İğneciler Sınıfı, 1925",
+     "z": "1925, İstanbul–Bursa",
+     "g": "Öğrenciler bavullarla okulun önünde"
+    },
+    {
+     "b": "Ödev olarak bir öykü",
+     "m": "Bursa’da edebiyat ödevi için İpekli Mendil’i yazar: Sevdiğine mendil götürmek isterken fabrikadan çalan bir çocuk. Öğretmeni şaşırır. Haylaz öğrencinin içinden bir yazar çıkmıştır.",
+     "k": "İpekli Mendil; NTV, Darüşşafaka",
+     "z": "1925–1928, Bursa",
+     "g": "Sırada yazar, mendil uçar"
+    }
+   ]
+  },
+  {
+   "mekan": "Grenoble, Fransa",
+   "bolum": [
+    {
+     "b": "İktisat okuyacaktı",
+     "m": "Babası onu ticaret öğrensin diye İsviçre’ye yollar. Lozan’da kısa süre durur, sonra Fransa’nın Grenoble kentinde üç yıl kalır. Derslere az, kahvelere, köprülere ve insanlara çok gider.",
+     "k": "TDV; NTV",
+     "z": "1931–1934, Grenoble",
+     "g": "Karlı dağlar altında köprüde"
+    },
+    {
+     "b": "Diplomasız dönüş",
+     "m": "Babası masrafı kesip geri çağırır. Bavulunda diploma yoktur; Gide ve Lautréamont okumuş bir genç, bir de dolu defterler vardır. 1934’te İstanbul’a iner. Artık ne olacağını o da bilir: yazar.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "1934",
+     "g": "Garda bavulla tren bekler"
+    }
+   ]
+  },
+  {
+   "mekan": "Galata rıhtımı, İstanbul",
+   "bolum": [
+    {
+     "b": "Beceremediği işler",
+     "m": "Bir okulda Türkçe öğretir, kısa sürer. Babası ona tahıl dükkânı açar; birkaç ayda kapanır. Hesap defterinin kenarına öykü yazan bir tüccardan başka ne beklenir? 1936’da ilk kitabı Semaver çıkar.",
+     "k": "TDV; NTV",
+     "z": "1934–1936, İstanbul",
+     "g": "Çuvallı dükkân önünde deftere yazar"
+    },
+    {
+     "b": "Mahkeme kapısında",
+     "m": "1940’larda Haber gazetesi için adliyeye gider, duruşmaları öykü gibi yazar. Kendisi de yargılanır: Medarı Maişet Motoru 1944’te toplatılır. Gülerek anlatır ama uzun süre az yazar.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "1942–1944, İstanbul",
+     "g": "Gazete okur, polis geçer"
+    },
+    {
+     "b": "Lüzumsuz Adam’ın sokakları",
+     "m": "Kentin kıyısında oturur, geçenlere bakar: hamal, simitçi, işsiz, garson. 1948’de Lüzumsuz Adam çıkar. Büyük olay yoktur onun öyküsünde; bir bakış, bir an, bir insan vardır.",
+     "k": "Lüzumsuz Adam, 1948",
+     "z": "1948, Beyoğlu",
+     "g": "Kalabalık akar, o durur"
+    }
+   ]
+  },
+  {
+   "mekan": "Burgazada kıyısı",
+   "bolum": [
+    {
+     "b": "Balıkçılarla aynı sandalda",
+     "m": "Babası ölünce annesiyle yazları Burgazada’daki köşkte oturur. Sabah karanlığında Rum ve Türk balıkçılarla denize açılır, ağ çeker, aynı ekmeği böler. Onların adlarını öykülerine yazar.",
+     "k": "TDV; Sait Faik Müzesi",
+     "z": "1940’lar, Burgazada",
+     "g": "Sandalda balıkçılarla"
+    },
+    {
+     "b": "Yazmasa olmazdı",
+     "m": "Bir gün yazmayı bırakmaya karar verir. Ada’da gördüğü bir haksızlık içine dert olunca tütüncüden kâğıt kalem alır. Haritada Bir Nokta bu ânı anlatır: Yazmak onun için nefes almak gibidir.",
+     "k": "Haritada Bir Nokta, Son Kuşlar",
+     "z": "1950 dolayı, Burgazada",
+     "g": "Kayaya oturup yazar"
+    },
+    {
+     "b": "Son Kuşlar",
+     "m": "1952’de çıkan Son Kuşlar’da ökseyle tutulan kuşlara, sökülen çimenlere ağlar. Doğanın yok oluşunu kimse konuşmazken o görür. Çocuklara bunları artık göremeyeceklerini üzülerek söyler.",
+     "k": "Son Kuşlar, 1952",
+     "z": "1952, Burgazada",
+     "g": "Kuş sürüsü göçer, o izler"
+    },
+    {
+     "b": "Adada bir dünya yazarı",
+     "m": "Karaciğeri hastadır; 1951’de Paris’e tedaviye gider, hastaneden korkup birkaç günde döner. 1953’te Amerika’daki Mark Twain Derneği onu onur üyesi seçer. O yine iskeledeki balıkçıların yanına oturur.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "1951–1953",
+     "g": "Mektup elinde, çevresinde balıkçılar"
+    }
+   ]
+  },
+  {
+   "mekan": "Burgazada’daki köşk",
+   "bolum": [
+    {
+     "b": "Mayıs sabahı",
+     "m": "Alemdağ’da Var Bir Yılan’ı yeni çıkmıştır. 11 Mayıs 1954’te kırk yedi yaşında İstanbul’da hastanede ölür, Zincirlikuyu’ya gömülür. Ada’da bir iskele, bir sandal ve bir anne onsuz kalır.",
+     "k": "TDV, Sait Faik Abasıyanık",
+     "z": "11 Mayıs 1954",
+     "g": "Boş sandal, kasket ve defter, annesi"
+    },
+    {
+     "b": "Bir annenin armağanı",
+     "m": "Makbule Hanım oğlunun adını yaşatmak ister. 1955’te Sait Faik Hikâye Armağanı’nı başlatır, 1959’da köşkü müze yapar. Varlığını ve kitap gelirlerini Darüşşafaka’nın öğrencilerine bırakır.",
+     "k": "NTV; Darüşşafaka",
+     "z": "1955–1964, Burgazada",
+     "g": "Anne köşkün kapısını çocuklara açar"
+    },
+    {
+     "b": "Odası olduğu gibi",
+     "m": "Bugün vapurdan inen herkes o beyaz köşke çıkabilir. Yatağı, kitapları, mektupları yerindedir. En üstteki odada ziyaretçiler ona mektup yazar. Kısa öykümüzün yolu bu bahçeden geçer.",
+     "k": "Sait Faik Abasıyanık Müzesi",
+     "z": "Bugün, Burgazada",
+     "g": "Gençler bahçede, kitaplar"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Semaver: Fabrikada çalışan Ali ile annesinin küçük mutluluğu ve ani bir ayrılık",
+   "1936"
+  ],
+  [
+   "Son Kuşlar: Ada’da yok olan kuşlar ve çimenler için bir üzüntü",
+   "1952"
+  ],
+  [
+   "Alemdağ’da Var Bir Yılan: Yalnız bir adamın gerçekle düş arasındaki İstanbul’u",
+   "1954"
+  ]
+ ]
+}

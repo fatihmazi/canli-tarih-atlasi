@@ -1,0 +1,2396 @@
+{
+ "liste": [
+  [
+   "İstanbul’un Tarihî Alanları",
+   1985
+  ],
+  [
+   "Göreme Millî Parkı ve Kapadokya",
+   1985
+  ],
+  [
+   "Divriği Ulu Camii ve Darüşşifası",
+   1985
+  ],
+  [
+   "Hattuşa: Hitit Başkenti",
+   1986
+  ],
+  [
+   "Nemrut Dağı",
+   1987
+  ],
+  [
+   "Hierapolis-Pamukkale",
+   1988
+  ],
+  [
+   "Ksanthos-Letoon",
+   1988
+  ],
+  [
+   "Safranbolu Şehri",
+   1994
+  ],
+  [
+   "Troya Arkeolojik Alanı",
+   1998
+  ],
+  [
+   "Edirne Selimiye Camii ve Külliyesi",
+   2011
+  ],
+  [
+   "Çatalhöyük Neolitik Alanı",
+   2012
+  ],
+  [
+   "Bursa ve Cumalıkızık: Osmanlı İmparatorluğunun Doğuşu",
+   2014
+  ],
+  [
+   "Bergama Çok Katmanlı Kültürel Peyzaj Alanı",
+   2014
+  ],
+  [
+   "Diyarbakır Kalesi ve Hevsel Bahçeleri Kültürel Peyzajı",
+   2015
+  ],
+  [
+   "Efes",
+   2015
+  ],
+  [
+   "Ani Arkeolojik Alanı",
+   2016
+  ],
+  [
+   "Aphrodisias",
+   2017
+  ],
+  [
+   "Göbeklitepe",
+   2018
+  ],
+  [
+   "Arslantepe Höyüğü",
+   2021
+  ],
+  [
+   "Gordion",
+   2023
+  ],
+  [
+   "Anadolu’nun Ortaçağ Dönemi Ahşap Hipostil Camileri",
+   2023
+  ],
+  [
+   "Sardes ve Bintepeler Lidya Tümülüsleri",
+   2025
+  ]
+ ],
+ "film": [
+  {
+   "ad": "Göbeklitepe nasıl yapıldı?",
+   "yil": -9500,
+   "yer": "Şanlıurfa",
+   "lat": 37.2233,
+   "lon": 38.9225,
+   "unesco": 2018,
+   "var": "Göbeklitepe",
+   "neden": "Avcı toplayıcı topluluklar buluşmak ve törenlerini yapmak için kalıcı, büyük bir yer ister.",
+   "sonuc": "Metal, tekerlek ve çanak çömlek yokken anıtsal yapı kurulabildiği anlaşılır.",
+   "bolum": [
+    {
+     "b": "Temel yerine kaya",
+     "m": "Ustalar önce toprağı sıyırıp ana kayaya iner. Kayayı düzler, iki dev taşın oturacağı kaideleri aynı kayadan yontar. Yapının tabanı da temeli de bu kireçtaşıdır.",
+     "z": "MÖ 9500 dolayı",
+     "k": "DAI Tepe Telegrams",
+     "g": "Dizlerinin üstünde altı kişi çakmaktaşı kazmayla kaya tabanı düzler; ortada iki dikdörtgen kaide yükselir."
+    },
+    {
+     "b": "Ocakta kalan dev",
+     "m": "Dikilitaşın çevresine çakmaktaşı kazmalarla oluk açılır, blok ahşap kamalar ve kaldıraçlarla kopar. Bitmemiş bir taş hâlâ ocaktadır: yedi metre, yaklaşık elli ton.",
+     "z": "MÖ 9500 dolayı",
+     "k": "DAI Tepe Telegrams",
+     "g": "Plato üstünde T biçimli oluğun içinde dört usta vurur; iki kişi ağaç kaldıraçla bloğun ucunu kaldırır."
+    },
+    {
+     "b": "Yüz metreden beş yüze",
+     "m": "Ocaklar yapıya 100 ile 500 metre uzaktadır. Sekiz on tonluk taş büyük olasılıkla ahşap kızakta, halatla çekilir. Kaç kişi gerektiği bilinmez, bu iş kalabalık ister.",
+     "z": "MÖ 9500 dolayı",
+     "k": "DAI Tepe Telegrams",
+     "g": "Kızağa bağlı T taşı iki sıra insan halatla çeker; öndekiler yola tahta serer, arkadakiler kaldıraçla iter."
+    },
+    {
+     "b": "En zor an: taşı dikmek",
+     "m": "Beş buçuk metrelik taş, yalnız 15 santimetre kadar derin bir yuvaya oturur. Taş devrilmesin diye büyük olasılıkla ahşap desteklerle tutulur, ayağı küçük taşlarla sıkılır.",
+     "z": "MÖ 9500 dolayı",
+     "k": "DAI Tepe Telegrams",
+     "g": "Taş halatlar ve çatal direklerle dikilir; bir usta kaidedeki yuvaya kama taşları çakar."
+    },
+    {
+     "b": "Duvar, seki, belki çatı",
+     "m": "Küçük T taşlar çamur harçlı duvarın içine dizilir, önlerine taş sekiler yapılır. Duvarlar birkaç kez yenilenir. Üstünün ahşap ve sazla örtülü olup olmadığı tartışılır.",
+     "z": "MÖ 9500–8200",
+     "k": "DAI, UNESCO",
+     "g": "Ustalar duvarı çamurla örer; yarı saydam bir ahşap çatı belirip kaybolur, olasılık olduğunu gösterir."
+    },
+    {
+     "b": "Dolan çukurlar",
+     "m": "Yapılar zamanla moloz ve toprakla dolar. Eskiden bilerek gömüldüğü düşünülürdü. Yeni araştırmalar yamaçtan kayan toprağın da büyük payı olduğunu gösterir.",
+     "z": "MÖ 8200 dolayı",
+     "k": "DAI araştırmaları",
+     "g": "Yağmurla yamaçtan inen toprak ve taş çemberlerin içine akar, T taşların yalnız başı görünür."
+    },
+    {
+     "b": "Bugün çatının altında",
+     "m": "2018’de (i), (ii) ve (iv) ölçütleriyle Dünya Mirası olur. Çelik ayaklı geniş bir çatı taşları yağmurdan korur. Kazı sürer, tepenin büyük bölümü henüz açılmamıştır.",
+     "z": "2018’den bugüne",
+     "k": "UNESCO 1572",
+     "g": "Arkeologlar fırçayla çalışır; kamera çelik çatının altındaki dairesel yapıların üstünden geçer."
+    }
+   ],
+   "not": "Ana filmden farkı ocak, kaide, duvar ve çatı sorularıdır. Taşıma yöntemi doğrudan izle kanıtlanmış değildir, benzer toplulukların yöntemlerinden çıkarılır."
+  },
+  {
+   "ad": "Çatalhöyük evi nasıl yapıldı?",
+   "yil": -7100,
+   "yer": "Çumra, Konya",
+   "lat": 37.6667,
+   "lon": 32.8281,
+   "unesco": 2012,
+   "var": "Çatalhöyük",
+   "neden": "Tarıma geçen kalabalık bir topluluk, ovada yıl boyu oturacağı sağlam evler ister.",
+   "sonuc": "Aynı yerde yenilenen evler, yirmi metreyi bulan bir tepeye dönüşür.",
+   "bolum": [
+    {
+     "b": "Çamurdan başlayan ev",
+     "m": "Konya Ovası’nda yapı taşı azdır, kil ise boldur. Topluluk, killi toprağı suyla ve saman gibi bitki katkılarıyla yoğurur. Güneş, kalıptan çıkan kerpici kurutur.",
+     "z": "MÖ 7400–6200",
+     "k": "Çatalhöyük Araştırma Projesi",
+     "g": "Kadın ve erkekler çukurda ayakla çamur yoğurur; yan yana dizilmiş uzun kerpiçler güneşte kurur."
+    },
+    {
+     "b": "Eski evin duvarı üstüne",
+     "m": "Yeni ev çoğu kez eskisinin tam üstüne kurulur. Eski damın direkleri sökülür, duvarların üstü kesilir, oda toprakla dolar. Kısalan duvar yeni evin temeli olur.",
+     "z": "MÖ 7400–6200",
+     "k": "Çatalhöyük Araştırma Projesi",
+     "g": "Bir ekip damı söker, odayı sepetle taşınan toprakla doldurur, eski duvarın üstüne yeni kerpiç dizer."
+    },
+    {
+     "b": "Direkler ve dam",
+     "m": "Meşe ve ardıç gövdeleri uzaktaki yamaçlardan gelir. Kirişlerin üstüne saz ve dal serilir, en üste kalın kil basılır. Dam hem örtü hem sokaktır, sağlam olmak zorundadır.",
+     "z": "MÖ 7400–6200",
+     "k": "Çatalhöyük Araştırma Projesi",
+     "g": "Dört kişi ağaç gövdesini omuzlar; damda saz demetleri yayılır, üstüne çamur sıvanıp ayakla bastırılır."
+    },
+    {
+     "b": "Kapı yerine delik",
+     "m": "Evlerin arasında çoğu kez boşluk yoktur. Giriş damdaki açıklıktır, içeri ahşap merdivenle inilir. Aynı delikten ocağın dumanı çıkar, ışık da buradan girer.",
+     "z": "MÖ 7400–6200",
+     "k": "UNESCO 1405",
+     "g": "Bir çocuk damdaki delikten merdivenle iner; kesit açılınca ocak, sekiler ve tahıl kutuları görünür."
+    },
+    {
+     "b": "Yüzlerce kat ak sıva",
+     "m": "Duvarlar ince beyaz kille sıvanır. Duman kararttıkça üstüne yenisi sürülür. Bazı duvarlarda yüzlerce kat sayılmıştır. Boyalı resimler de bu katların arasında saklı kalır.",
+     "z": "MÖ 7400–6200",
+     "k": "Çatalhöyük Araştırma Projesi",
+     "g": "Bir el düz taşla sıvayı parlatır; duvar kesiti kitap sayfaları gibi açılır, arada kırmızı resim belirir."
+    },
+    {
+     "b": "Zor olan: ayakta tutmak",
+     "m": "Kerpiç suyla erir, duvarlar yana yatar. Ev halkı her yıl sıvar, eğilen duvara payanda ve direk koyar. Yaklaşık iki üç kuşak sonra evi yenileme sırası gelir.",
+     "z": "MÖ 7400–6200",
+     "k": "Çatalhöyük Araştırma Projesi",
+     "g": "Yağmur sonrası iki kişi yatan duvara ağaç direk dayar, biri çatlağa çamur basar."
+    },
+    {
+     "b": "Bugün: korunan çamur",
+     "m": "1958’de keşfedilir, 2012’de (iii) ve (iv) ölçütleriyle Dünya Mirası olur. Açılan kerpiç hızla kuruyup çatlar. Bu yüzden kazı alanları büyük çatılarla örtülüdür.",
+     "z": "1958’den bugüne",
+     "k": "UNESCO 1405",
+     "g": "Koruma çatısının altında uzmanlar duvara ince fırçayla sağlamlaştırıcı sürer."
+    }
+   ],
+   "not": "Kat kat sıva, araştırmacılara bir evin yıllarını ağaç halkası gibi okuma olanağı verir."
+  },
+  {
+   "ad": "Hattuşa surları nasıl yapıldı?",
+   "yil": -1300,
+   "yer": "Boğazkale, Çorum",
+   "lat": 40.0197,
+   "lon": 34.6153,
+   "unesco": 1986,
+   "var": "Hititler ve Pankuş Meclisi",
+   "neden": "Hitit kralları, kayalık ve dik bir arazideki başkentlerini akınlara karşı korumak ister.",
+   "sonuc": "Sekiz kilometreyi aşan surlar, başkenti Anadolu’nun en güçlü kalelerinden biri yapar.",
+   "bolum": [
+    {
+     "b": "Kayalara çizilen sınır",
+     "m": "Başkentin güneyi ile kuzeyi arasında 300 metre kot farkı vardır. Hititler kayalıkları yok etmez, sura katar. Bütün kenti saran duvar 8 kilometreyi aşar.",
+     "z": "MÖ 16–13. yüzyıl",
+     "k": "UNESCO 377",
+     "g": "Kamera dik arazide döner; ölçü ipi tutan görevliler kayalıklar arasında sur hattını kazıklarla işaretler."
+    },
+    {
+     "b": "Kutu kutu duvar",
+     "m": "Altta iri taş temel vardır. Üstte iki kerpiç duvar, aralarındaki bölmelerle birbirine bağlanır. Bölmeler toprakla dolar. Böylece az malzemeyle kalın ve sağlam bir sur çıkar.",
+     "z": "MÖ 16–13. yüzyıl",
+     "k": "Alman Arkeoloji Enstitüsü",
+     "g": "Kesitte iki paralel duvar ve kutu bölmeler görünür; işçiler sepetle toprak döker, tokmakla sıkıştırır."
+    },
+    {
+     "b": "Kumla delinen taş",
+     "m": "Kapı taşları birbirine ahşap ve metal bağlarla tutunur. Ustalar bunun için boru biçimli bir matkabı kumla birlikte döndürüp deler. Açtıkları yuvarlak delikler bugün de seçilir.",
+     "z": "MÖ 14–13. yüzyıl",
+     "k": "Alman Arkeoloji Enstitüsü",
+     "g": "Yaylı matkabı iki kişi çevirir, biri deliğe ıslak kum döker; taş bloğun üstünde yuvarlak oyuklar açılır."
+    },
+    {
+     "b": "Dağın altındaki geçit",
+     "m": "Yerkapı’da yapay bir tepe yığılır, yüzü taşla kaplanır. Altından 71 metrelik tünel geçer. Taşlar içe doğru taşırılıp tepede birleşir, kemer taşı olmadan ayakta durur.",
+     "z": "MÖ 13. yüzyıl",
+     "k": "UNESCO 377, DAI",
+     "g": "İşçiler rampadan toprak taşır; tünel kesitinde iki yandan yaklaşan taşlar tepede birbirine yaslanır."
+    },
+    {
+     "b": "En zor iş: kerpiç ordusu",
+     "m": "Yalnız 65 metrelik sur parçasının denemesi için 2.700 ton killi toprak gerekir. Kilometrelerce duvar düşünülünce ustaların, suyun ve yemeğin düzeni de bir zafer sayılır.",
+     "z": "Deneme: 2003–2005",
+     "k": "DAI İstanbul",
+     "g": "Sıra sıra kerpiç kalıbı; bir ekip yoğurur, öbürü taşır, üçüncüsü iki kuleli suru yükseltir."
+    },
+    {
+     "b": "Boşalan başkent",
+     "m": "MÖ 1200’e doğru devlet çöker, kent boşalır. Saray ve tapınaklarda yangın izleri kalır. Çatısız kerpiç yağmurda erir, geriye taş temeller ve kapılar durur.",
+     "z": "MÖ 1200 dolayı",
+     "k": "UNESCO 377, DAI",
+     "g": "Boş sokaklardan son kafile çıkar; hızlandırılmış zamanda kerpiç duvarlar eriyip taş temele iner."
+    },
+    {
+     "b": "Aslanların nöbeti",
+     "m": "1834’te gezginler kalıntıları bulur, 1906’da büyük kazılar başlar. Aslanlı Kapı hâlâ yerindedir. Hattuşa 1986’da (i), (ii), (iii) ve (iv) ölçütleriyle listeye girer.",
+     "z": "1834’ten bugüne",
+     "k": "UNESCO 377",
+     "g": "Aslanlı Kapı önünde bir arkeolog defterine çizim yapar; arkada yenilenen iki kuleli sur yükselir."
+    }
+   ],
+   "not": "Surun 65 metresi 2003–2005 arasında Hitit yöntemiyle yeniden yapıldı. Bu deney, taş temel üstündeki kerpiç bölümün nasıl yükseldiğini gösterdi."
+  },
+  {
+   "ad": "Nemrut heykelleri nasıl yapıldı?",
+   "yil": -50,
+   "yer": "Kâhta, Adıyaman",
+   "lat": 37.9808,
+   "lon": 38.7408,
+   "unesco": 1987,
+   "var": "Nemrut Dağı'nın dev heykelleri",
+   "neden": "Kommagene kralı I. Antiokhos, mezarını ve tanrılarını göğe en yakın yere koymak ister.",
+   "sonuc": "Dağın zirvesinde, taş kırıklarından bir tepe ve dev heykellerle çevrili bir kutsal alan doğar.",
+   "bolum": [
+    {
+     "b": "Zirveyi düzlemek",
+     "m": "İşçiler 2.150 metrelik dağın tepesinde kayayı kırar, doğu, batı ve kuzeyde üç teras açar. Çıkan taş atılmaz. Ortadaki yapay tepe için kullanıldığı düşünülür.",
+     "z": "MÖ 69–34",
+     "k": "UNESCO 448",
+     "g": "Rüzgârda onlarca işçi demir kazma ve kamayla kayayı kırar, sepetle taşı ortaya yığar."
+    },
+    {
+     "b": "Taş dağdan, kabartma aşağıdan",
+     "m": "Oturan tanrılar dağın kendi kireçtaşından yapılır. Ataları gösteren kabartmalar ise kumtaşındandır. Bu taşın daha aşağıdan çıkarılıp yukarı taşınması gerekir.",
+     "z": "MÖ 69–34",
+     "k": "UNESCO 448",
+     "g": "Dik patikada öküzler ve halat çeken adamlar yassı kumtaşı levhayı kızakla yukarı çıkarır."
+    },
+    {
+     "b": "Blok blok bir tanrı",
+     "m": "Heykeller tek taş değildir. Ağırlığı dokuz tonu bulan bloklar üst üste dizilir. Önce taht ve bacaklar, sonra gövde, en son baş yerine konur. Boyları sekiz metreyi aşar.",
+     "z": "MÖ 69–34",
+     "k": "UNESCO 448",
+     "g": "Yan yana iki heykel, biri yarım: bloklar taş ve toprak rampadan kaldıraçla itilir, üstte yontucular bekler."
+    },
+    {
+     "b": "En zor an: başı oturtmak",
+     "m": "İki metreye varan baş en yükseğe çıkar. Kışın kar bastırır, çalışma mevsimi kısadır. Nasıl kaldırıldığı yazılı değildir. Rampa, kaldıraç ve halat en güçlü olasılıktır.",
+     "z": "MÖ 69–34",
+     "k": "UNESCO 448; araştırma yorumu",
+     "g": "Dev baş kızakla rampanın ucuna gelir; onlarca kişi halatı gerer, ustabaşı elini kaldırıp durdurur."
+    },
+    {
+     "b": "Yumruk kadar taştan tepe",
+     "m": "Ortaya küçük taş kırıkları yığılır. Tepenin çapı 145 metre, ilk yüksekliği yaklaşık 60 metredir. Gevşek taş, kazan kişinin üstüne aktığı için mezarı da korur.",
+     "z": "MÖ 69–34",
+     "k": "UNESCO 448",
+     "g": "İnsan zinciri elden ele sepet verir; kesitte bir tünel denemesi açılır, taşlar akıp kapatır."
+    },
+    {
+     "b": "Düşen başlar",
+     "m": "Deprem, don ve rüzgâr başları gövdeden ayırır. Yığma tepe bugün yaklaşık 50 metreye inmiştir. Mezar odası, yapılan araştırmalara karşın bulunamaz.",
+     "z": "1881’den bugüne",
+     "k": "UNESCO 448",
+     "g": "Sarsıntıda bir baş yuvarlanır; 1881 giysili mühendis başın yanında ölçü alır."
+    },
+    {
+     "b": "Bugün: kara ve güneşe karşı",
+     "m": "1987’de (i), (iii) ve (iv) ölçütleriyle Dünya Mirası olur. Uzmanlar taşlardaki çatlakları izler. En büyük düşman artık yağmacı değil, donup çözülen sudur.",
+     "z": "1987’den bugüne",
+     "k": "UNESCO 448",
+     "g": "Uzman başın çatlağına ince enjektörle dolgu verir; gün doğarken yüzler kızıla döner."
+    }
+   ],
+   "not": "Ana filmden farkı ocak, blok dizme ve yığma tepedir. Yapım yılı kesin değildir, kral MÖ 69–34 arasında hüküm sürer."
+  },
+  {
+   "ad": "Ksanthos anıtları nasıl yapıldı?",
+   "yil": -480,
+   "yer": "Kaş, Antalya; Seydikemer, Muğla",
+   "lat": 36.3561,
+   "lon": 29.3186,
+   "unesco": 1988,
+   "var": null,
+   "neden": "Likyalılar, önderlerini ve ailelerini kentin ortasında, yüksekte yatan mezarlarla onurlandırmak ister.",
+   "sonuc": "Ahşap ev biçimini taşa çeviren mezarlar, Likya’nın en tanınan imzası olur.",
+   "bolum": [
+    {
+     "b": "Ölüler kentin içinde",
+     "m": "Çoğu Yunan kenti ölüleri surların dışına gömer. Likyalılar ise önderlerine kentin içinde, göz önünde mezar yapar. Mezar ne kadar yüksekse, onur o kadar büyüktür.",
+     "z": "MÖ 6–4. yüzyıl",
+     "k": "UNESCO 484",
+     "g": "Ksanthos meydanında insanlar alışveriş yaparken arkalarında kule gibi bir mezar yükselir."
+    },
+    {
+     "b": "Tek taştan direk",
+     "m": "Direk mezar için ocaktan dev bir kireçtaşı gövde çıkarılır. Oluk açılır, kamalar çakılır, taş kopar. Kızakla gelir, çukura kaydırılır ve halatlarla ayağa kalkar.",
+     "z": "MÖ 480 dolayı",
+     "k": "UNESCO 484; yapı incelemeleri",
+     "g": "Ocakta ahşap kamalara su dökülür; taş gövde kızaktan çukura kayar, iki yandan halat gerilir."
+    },
+    {
+     "b": "Göğe konan oda",
+     "m": "Direğin üstüne mermer levhalardan küçük bir oda oturur. Kanatlı varlıkların küçük insanları taşıdığı sahneler yüzünden Harpy Anıtı diye tanınır. Kapak taşı en son gelir.",
+     "z": "MÖ 480 dolayı",
+     "k": "British Museum, UNESCO",
+     "g": "Ahşap iskelede yontucu kanatlı figürü bitirir; iki ayaklı vinçle kapak taşı yavaşça iner."
+    },
+    {
+     "b": "Ahşabı taklit eden taş",
+     "m": "Likyalı ustalar ahşap ev yapmayı iyi bilir. Taş mezarda da kirişi, tahtayı ve geçme yerini aynen yontar. Ağaç çürümüş, onun taştan kopyası bugüne ulaşmıştır.",
+     "z": "MÖ 5–4. yüzyıl",
+     "k": "UNESCO 484",
+     "g": "Ekran bölünür: solda marangoz kiriş geçirir, sağda taşçı aynı kirişi kayaya oyar."
+    },
+    {
+     "b": "En zor an: tek parça oymak",
+     "m": "Kaya mezarında hata onarılamaz. Usta yukarıdan başlar, aşağı iner, yüzeyi bitirdikçe iskeleyi alçaltır. Yanlış vuruş bir sütunu koparırsa yerine yenisi konamaz.",
+     "z": "MÖ 4. yüzyıl",
+     "k": "UNESCO 484; kaya mezarı incelemeleri",
+     "g": "Usta kayaya asılı ahşap iskelede ince keskiyle çalışır, altta çırak moloz toplar, sütun belirir."
+    },
+    {
+     "b": "Gemilerle giden mermerler",
+     "m": "1840’larda Charles Fellows birçok kabartmayı Londra’ya götürür. Nereidler Anıtı bugün British Museum’da durur. Harpy Anıtı’nın yerinde ise kopya kabartmalar vardır.",
+     "z": "1842’den bugüne",
+     "k": "UNESCO 484, British Museum",
+     "g": "Denizciler sandıkları kıyıdaki kayıklara yükler; direk mezarın tepesi boş kalır."
+    },
+    {
+     "b": "Suya karşı Letoon",
+     "m": "Kutsal alan Letoon’da üç tapınak yan yanadır, zemin sürekli su alır. 2000–2007’de Leto Tapınağı kendi taşlarıyla ayağa kaldırılır. Alan 1988’de (ii) ve (iii) ile listeye girmiştir.",
+     "z": "1988’den bugüne",
+     "k": "UNESCO 484",
+     "g": "Vinç eski sütun tamburunu yerine koyar; temeldeki suda kaplumbağalar yüzer."
+    }
+   ],
+   "not": "Likya dili, Letoon’daki üç dilli yazıt sayesinde daha iyi okunur. Yazıt MÖ 337’ye tarihlenir ve Fethiye Müzesi’ndedir."
+  },
+  {
+   "ad": "Hierapolis nasıl yapıldı?",
+   "yil": -180,
+   "yer": "Pamukkale, Denizli",
+   "lat": 37.925,
+   "lon": 29.1258,
+   "unesco": 1988,
+   "var": null,
+   "neden": "Bergama kralları, şifalı sıcak suların çıktığı düzlüğe bir kent kurmak ister.",
+   "sonuc": "Su ile taşın iç içe olduğu bir kaplıca kenti doğar, yüzyıllarca hasta ve gezgin çeker.",
+   "bolum": [
+    {
+     "b": "Kendi taşını yapan su",
+     "m": "Sıcak su 200 metreye yakın bir yamaçtan çıkar. İçindeki kireç hava alınca çöker, beyaz havuzlar oluşur. Kentin üstünde durduğu zemin de, yapı taşı da bu travertendir.",
+     "z": "Kuruluş: MÖ 2. yüzyıl",
+     "k": "UNESCO 485",
+     "g": "Yakın çekimde su taşın kenarından akar, hızlandırılmış zamanda beyaz kabuk kalınlaşıp havuz olur."
+    },
+    {
+     "b": "Bir kralın kaplıcası",
+     "m": "Bergama kralları kenti MÖ 2. yüzyılda kurar. Sokaklar birbirini dik keser. Traverten ocakları yakındadır, bu yüzden ağır bloklar kısa yolda öküz arabalarıyla taşınır.",
+     "z": "MÖ 2. yüzyıl",
+     "k": "UNESCO 485",
+     "g": "Ölçücüler ip ve çekülle sokağı çizer; öküz arabaları gözenekli blokları ocaktan indirir."
+    },
+    {
+     "b": "Her şeyi yıkan gün",
+     "m": "MS 60’ta büyük bir deprem kenti yıkar. Halk kenti Roma döneminde yeniden kurar. Kemerli kapılar, sütunlu cadde ve büyük hamamlar çoğunlukla bu ikinci yapımdan kalır.",
+     "z": "MS 60 ve sonrası",
+     "k": "UNESCO 485",
+     "g": "Sütunlar devrilir, toz kalkar; aynı yerde ahşap kalıp üstünde yeni bir kemerin kilit taşı konur."
+    },
+    {
+     "b": "Suyla çalışan testere",
+     "m": "Mermer levha kesmek günler sürer. Hierapolisli Ammianos’un lahdinde bir makine görülür: su çarkı döner, kollar iki testereyi ileri geri iter. Aradaki kum taşı aşındırır.",
+     "z": "MS 3. yüzyıl",
+     "k": "Ritti, Grewe, Kessener 2007",
+     "g": "Su çarkı döner, krank kolu testereyi iter; bir işçi kesiğe ıslak kum döker, mermer levha ayrılır."
+    },
+    {
+     "b": "Yamaca yaslanan tiyatro",
+     "m": "Tiyatronun basamakları yamaca oturur. Mermer kabartmalı sahne duvarı ise kat kat sütunlarla yükselir. Bloklar makaralı vinçle kaldırılır, demir kenetlerle birbirine bağlanır.",
+     "z": "MS 2–3. yüzyıl",
+     "k": "UNESCO 485",
+     "g": "Ayak çarkı içinde yürüyen iki işçi vinci çevirir; kabartmalı mermer sahne duvarına iner."
+    },
+    {
+     "b": "En zor sınav: fay hattı",
+     "m": "Apollon Tapınağı bir kırığın üstündedir. Aşağıdan zehirli gaz sızar, yanındaki Plutonion’a giren hayvanlar ölür. Aynı fay kente sıcak suyu da depremi de verir.",
+     "z": "Antik Çağ",
+     "k": "UNESCO 485; Plutonion kazıları",
+     "g": "Yer kesitinde kırıktan sıcak su ve gaz yükselir; rahipler küçük kapının önünde uzakta bekler."
+    },
+    {
+     "b": "Bugün: parça parça ayağa",
+     "m": "1957’den beri İtalyan ekip kazar. Tiyatronun sahnesi kendi taşlarıyla yeniden kurulur. Hierapolis-Pamukkale 1988’de (iii), (iv) ve (vii) ölçütleriyle listeye girer.",
+     "z": "1957’den bugüne",
+     "k": "UNESCO 485",
+     "g": "Çağdaş vinç eski sütunu yerine koyar; aşağıda beyaz havuzlarda yalınayak yürüyenler görünür."
+    }
+   ],
+   "not": "Kentteki Ammianos lahdinde, suyla çalışan taş kesme makinesi kabartması vardır. Krank ile biyel kolunun birlikte görüldüğü bilinen en eski örnek sayılır."
+  },
+  {
+   "ad": "Kapadokya kiliseleri nasıl oyuldu?",
+   "yil": 1000,
+   "yer": "Göreme, Nevşehir",
+   "lat": 38.64,
+   "lon": 34.845,
+   "unesco": 1985,
+   "var": "Derinkuyu Yeraltı Şehri",
+   "neden": "Keşişler ve köylüler, sessiz, serin ve güvenli ibadet yerleri ve evler ister.",
+   "sonuc": "Kayadan eksiltilerek yapılan yüzlerce kilise, ev ve yeraltı sığınağı ortaya çıkar.",
+   "bolum": [
+    {
+     "b": "Külden doğan malzeme",
+     "m": "Milyonlarca yıl önce yanardağlar bölgeyi kalın külle örter. Kül sıkışıp yumuşak tüf olur. Yağmur ve rüzgâr onu aşındırır, sert taştan şapkalı peribacaları kalır.",
+     "z": "Milyonlarca yıl önce",
+     "k": "UNESCO 357",
+     "g": "Yanardağdan kül yağar, katmanlar sertleşir; hızlandırılmış yağmurda vadi ve peribacaları belirir."
+    },
+    {
+     "b": "Yapmak değil, eksiltmek",
+     "m": "Burada duvar örülmez, kaya boşaltılır. Usta önce yamaçta küçük bir delik açar, içeri girip kazmayla genişler. Yumuşak tüf havayla karşılaşınca yüzeyi sertleşir.",
+     "z": "4. yüzyıldan başlayarak",
+     "k": "UNESCO 357",
+     "g": "Keşiş kısa saplı kazmayla deliğin içine girer; kesitte kaya içinde boşluk büyür, moloz sepetle çıkar."
+    },
+    {
+     "b": "Tavandan tabana",
+     "m": "Kazı çoğu kez yukarıdan aşağı iner. Böylece iskele gerekmez, moloz da ayak altından dışarı atılır. Önce kubbe ve tonoz, sonra kemer, en son taban ve sıra oturaklar biçimlenir.",
+     "z": "10–11. yüzyıl",
+     "k": "Kaya mimarisi incelemeleri",
+     "g": "Kesit: usta moloz yığınının üstünde kubbeyi yontar, zemin alçaldıkça sütunların gövdesi açılır."
+    },
+    {
+     "b": "Yük taşımayan sütunlar",
+     "m": "Kaya kiliselerde sütun ve kemer çoğu kez binayı taşımaz. Usta, taş kiliselere benzesin diye onları da oyar. Bazı sütunların altı kırılmış, üstü tavandan sarkmaktadır.",
+     "z": "10–13. yüzyıl",
+     "k": "UNESCO 357",
+     "g": "Kamera sütunu kopmuş kiliseye girer; kemer havada asılı durur, yapı yine de ayaktadır."
+    },
+    {
+     "b": "Karanlıkta boyanan duvar",
+     "m": "Duvara ince sıva sürülür, ressam kandil ışığında boyar. Karanlık Kilise’nin penceresi küçüktür, içeri az ışık girer. Renkleri bu yüzden bugün de canlıdır.",
+     "z": "12–13. yüzyıl",
+     "k": "UNESCO 357; Kültür Bakanlığı",
+     "g": "Ressam kandille duvara lacivert sürer; çırak kapta toprak boyayı ezer, yüzler ışıkta belirir."
+    },
+    {
+     "b": "En zor an: kayayı okumak",
+     "m": "Usta kayanın içini göremez. Gizli bir çatlak tavanı indirebilir. Bu yüzden aralara kalın duvar bırakır. Dışarıdaki aşınma ise hiç durmaz, yüzyıllar sonra cepheler kopar.",
+     "z": "10. yüzyıldan bugüne",
+     "k": "UNESCO 357",
+     "g": "Usta kayaya vurup sesi dinler; sonra zaman hızlanır, kilisenin ön duvarı kopup iç resimler açıkta kalır."
+    },
+    {
+     "b": "Bugün: eriyen müze",
+     "m": "Göreme ve Kapadokya 1985’te (i), (iii), (v) ve (vii) ölçütleriyle listeye girer. Kayayı yapan yağmur onu yıkar da. Uzmanlar çatlakları doldurur, ziyaretçi sayısını izler.",
+     "z": "1985’ten bugüne",
+     "k": "UNESCO 357",
+     "g": "Onarımcı ipe bağlı hâlde peribacasının çatlağını doldurur; vadinin üstünde balonlar yükselir."
+    }
+   ],
+   "not": "Yer altı kenti Derinkuyu atlasta ayrı filmdir. Burada Göreme’deki kaya kiliseleri anlatılır."
+  },
+  {
+   "ad": "Ayasofya’nın kubbesi nasıl kuruldu?",
+   "yil": 537,
+   "yer": "İstanbul",
+   "lat": 41.0086,
+   "lon": 28.98,
+   "unesco": 1985,
+   "var": "Ayasofya",
+   "neden": "Yanan kilisenin yerine Justinianus, gücünü gösterecek ve hızla bitecek dev bir yapı ister.",
+   "sonuc": "Kare bir mekâna oturan dev kubbe, yüzyıllarca mimarlara örnek olur.",
+   "bolum": [
+    {
+     "b": "Kareye daire oturtmak",
+     "m": "Yuvarlak kubbe kare bir mekânın üstünde nasıl durur? Anthemios ve İsidoros köşelere üçgen biçimli eğri yüzeyler koyar. Bunlara pandantif denir, yükü dört ayağa indirir.",
+     "z": "532",
+     "k": "TDV Ayasofya maddesi",
+     "g": "Havada şeffaf bir kare belirir; dört kemer kurulur, köşelerdeki üçgenler dolup daireye dönüşür."
+    },
+    {
+     "b": "Toplanan bir imparatorluk",
+     "m": "Mısır’dan porfir, Efes ve Baalbek’ten sütun geldiği yazılır. Renkli mermerler de ayrı ocaklardan çıkar. Gemiler Haliç’e yanaşır, sütunlar silindirler üstünde çekilir.",
+     "z": "532–537",
+     "k": "TDV Ayasofya maddesi",
+     "g": "Limanda gemi vinci kızıl sütunu indirir; öküzler onu ağaç silindirlerin üstünde yokuş yukarı çeker."
+    },
+    {
+     "b": "Tuğladan hafif gökyüzü",
+     "m": "Ayaklar kesme taştır, kemer ve kubbe ise tuğladır. Harç katları neredeyse tuğla kadar kalındır. Harca katılan kırık tuğla onu sağlam tutar ama kuruması uzun sürer.",
+     "z": "532–537",
+     "k": "Yapı araştırmaları",
+     "g": "İskelede ustalar yassı tuğla dizer, arasına kalın pembe harç sürer; kubbenin halkası daralır."
+    },
+    {
+     "b": "Acelenin bedeli",
+     "m": "On bin işçinin çalıştığı aktarılır, yapı altı yıla varmadan açılır. Harç tam kurumadan yük biner. Dev kemerler yana açılır, ayaklar dışa eğilir. Ustalar durumu görür, iş sürer.",
+     "z": "532–537",
+     "k": "TDV; yapı araştırmaları",
+     "g": "Ustabaşı çekül sarkıtır, ip ile ayak arasındaki açıklık büyür; yukarıda tuğla taşıyanlar sürer."
+    },
+    {
+     "b": "En zor an: gök çöküyor",
+     "m": "Depremlerle yorulan kubbenin doğusu 7 Mayıs 558’de çöker. Genç İsidoros yenisini 6 metre kadar daha dik yapar. Dik kubbe yana daha az iter. Yapı 562’de yeniden açılır.",
+     "z": "558–562",
+     "k": "TDV Ayasofya maddesi",
+     "g": "Eski basık kubbe kesitte yana iter ve çöker; üstüne daha dik yeni kubbenin çizgisi yükselir."
+    },
+    {
+     "b": "Bin yıllık bakım",
+     "m": "Kubbe 10. yüzyıl sonunda ve 1346’da yine kısmen çöker. Anili mimar Tridat 994’te biten onarımı yapar. Osmanlı döneminde Mimar Sinan dışarıya güçlü payandalar ekler.",
+     "z": "10–16. yüzyıl",
+     "k": "TDV Ayasofya maddesi",
+     "g": "Yapı döner: önce Tridat’ın iskelesi, sonra Sinan’ın ekibi dış duvara dev payanda örer."
+    },
+    {
+     "b": "Bugün: 31 metrelik düş",
+     "m": "Çapı 31 ile 33 metre arasında değişir, çünkü kubbe artık tam daire değildir. Ayasofya, 1985’te (i)–(iv) ölçütleriyle listeye giren İstanbul’un Tarihî Alanları içindedir.",
+     "z": "1985’ten bugüne",
+     "k": "TDV; UNESCO 356",
+     "g": "Kırk pencereden ışık girer; uzmanlar lazerle kubbenin bozulmuş dairesini ölçer."
+    }
+   ],
+   "not": "Ana film yapının bütün öyküsünü anlatır. Bu film yalnız kubbenin tekniğine ve onarımlarına bakar."
+  },
+  {
+   "ad": "Süleymaniye nasıl yapıldı?",
+   "yil": 1557,
+   "yer": "İstanbul",
+   "lat": 41.0162,
+   "lon": 28.964,
+   "unesco": 1985,
+   "var": "Süleymaniye Camii",
+   "neden": "Kanuni, adını yaşatacak ve binlerce kişiye hizmet verecek bir külliye ister.",
+   "sonuc": "Bir cami çevresinde okul, hastane, aşevi ve hamamdan oluşan bir mahalle yükselir.",
+   "bolum": [
+    {
+     "b": "Yamaca kurulan düzlük",
+     "m": "Seçilen tepe Haliç’e dik iner. Sinan önce kalın istinat duvarları ve tonozlu alt katlarla geniş bir düzlük kurar. 1550’de törenle ilk taşı Ebussuud Efendi koyar.",
+     "z": "1550",
+     "k": "TDV Süleymaniye maddesi",
+     "g": "Yamaç kesitinde tonozlar sıra sıra örülür, üstü toprakla dolar; törenle ilk taş yerine iner."
+    },
+    {
+     "b": "Defterdeki ustalar",
+     "m": "Her kalem deftere geçer: taşçı, duvarcı, marangoz, demirci. Ücretli ustaların yanında acemi oğlanlar ve kürekliler de çalışır. Müslüman ve Hristiyan ustalar yan yanadır.",
+     "z": "1550–1557",
+     "k": "Ö. L. Barkan, inşaat defterleri",
+     "g": "Kâtip masada akçe sayar, adları yazar; arkada taşçılar sıra hâlinde keskiyle blok yontar."
+    },
+    {
+     "b": "Uzaktan gelen dört sütun",
+     "m": "Yanlardaki dört dev sütunun uzak ülkelerden getirildiği belgelerde yazar. Tek parça granit, gemiyle İstanbul’a iner. Kıyıdan tepeye kızak, makara ve yüzlerce kolla çıkar.",
+     "z": "1550’ler",
+     "k": "TDV Süleymaniye maddesi",
+     "g": "Gemiden inen granit sütun yağlı kızakta yokuşu çıkar; bocurgatları çeviren işçiler halatı sarar."
+    },
+    {
+     "b": "Dört ayak, iki yarım kubbe",
+     "m": "Ana kubbe dört büyük ayağa oturur. Önde ve arkada birer yarım kubbe yükü alır. Yanlardaki itmeyi payandalar karşılar, Sinan onları galerilerin arkasında gizler.",
+     "z": "1550–1557",
+     "k": "TDV Süleymaniye maddesi",
+     "g": "Yarı saydam modelde kubbenin yükü kırmızı oklarla yarım kubbeye, ayağa ve temele akar."
+    },
+    {
+     "b": "En zor an: kubbeyi kapatmak",
+     "m": "Kubbe 27,4 metre çapındadır, yerden yüksekliği 50 metreyi geçer. Ustalar tuğlayı halka halka içe yaklaştırır. 16 Ağustos 1557’de son boşluk kapanır.",
+     "z": "16 Ağustos 1557",
+     "k": "TDV Süleymaniye maddesi",
+     "g": "Yüksek ahşap iskelede ustalar son tuğla halkasını kapatır; Sinan aşağıdan başını kaldırıp bakar."
+    },
+    {
+     "b": "Sesi ve isi yönetmek",
+     "m": "Kubbeye ağzı açık 64 küp yerleştirilir, sesin yayılmasına yardım eder. Kandil isi hava akımıyla giriş üstündeki odaya çekilir. Bu isten mürekkep yapıldığı aktarılır.",
+     "z": "1550’ler",
+     "k": "TDV Süleymaniye maddesi",
+     "g": "Usta küpleri ağzı içeri bakacak biçimde örer; kandil dumanı ince bir akımla küçük odaya süzülür."
+    },
+    {
+     "b": "Bugün: ayakta kalan kent",
+     "m": "1660 yangını ve 1766 depremi yapıyı hırpalar, onarımlar izler. Süleymaniye çevresi 1985’ten beri Dünya Mirası’dır. Kitaplığı ve avlusu hâlâ kullanılır.",
+     "z": "1660’tan bugüne",
+     "k": "UNESCO 356; TDV",
+     "g": "Onarımcılar kurşun levhayı kubbeye çakar; akşam ışığında Haliç’ten külliye görünür."
+    }
+   ],
+   "not": "TDV’ye göre ana kubbe 16 Ağustos 1557’de kapanır, cami 15 Ekim 1557’de açılır. Gider defterlerini Ömer Lütfi Barkan yayımlamıştır."
+  },
+  {
+   "ad": "İstanbul surları nasıl yapıldı?",
+   "yil": 413,
+   "yer": "İstanbul",
+   "lat": 41.022,
+   "lon": 28.923,
+   "unesco": 1985,
+   "var": "Surlar İstanbul'u kuşatır",
+   "neden": "Hızla büyüyen başkentin batısı açıktır, kara tarafını kapatacak bir engel gerekir.",
+   "sonuc": "Hendekten ana sura yükselen basamaklı savunma, yaklaşık bin yıl örnek alınır.",
+   "bolum": [
+    {
+     "b": "Denizden Haliç’e bir çizgi",
+     "m": "Yeni sur, Constantinus’un duvarının batısına çekilir. Marmara’dan Haliç’e uzanan hat yaklaşık 6.650 metredir. İçeride bahçe ve sarnıç için de yer bırakılır.",
+     "z": "413 dolayı",
+     "k": "UNESCO 356",
+     "g": "Ölçücüler tarlada sırık ve ip gerer; haritada eski surun dışına yeni bir çizgi akar."
+    },
+    {
+     "b": "İçi dolgu, yüzü taş",
+     "m": "Duvarın iki yüzüne kesme kireçtaşı örülür. Arası kırık taş ve kireç harcıyla dolar. Ana sur yaklaşık beş metre kalınlıkta, on iki metre yüksekliktedir.",
+     "z": "413 dolayı",
+     "k": "Yapı araştırmaları; UNESCO",
+     "g": "Kesitte iki taş yüz yükselir, işçiler araya moloz atar, kovalarla harç döker."
+    },
+    {
+     "b": "Kırmızı tuğla kuşakları",
+     "m": "Birkaç sıra taştan sonra duvarı boydan boya geçen tuğla sıraları gelir. Bu kuşaklar iki yüzü birbirine bağlar, duvarı düzler. Kırmızı beyaz çizgiler buradan doğar.",
+     "z": "413–447",
+     "k": "Yapı araştırmaları",
+     "g": "Ustalar yassı tuğlayı duvarın bir yüzünden öbürüne dizer, üstüne kalın harç yayıp teraziyle bakar."
+    },
+    {
+     "b": "Ayrı duran kuleler",
+     "m": "Ana surda 96 kule vardır. Kule ile duvar çoğu yerde ayrı ayrı örülür. Zemin oturduğunda ya da yer sarsıldığında biri ötekini her zaman birlikte yıkmaz.",
+     "z": "413 dolayı",
+     "k": "Yapı araştırmaları",
+     "g": "Kule ile duvar arasındaki derz yakınlaşır; hafif sarsıntıda ikisi ayrı ayrı salınır."
+    },
+    {
+     "b": "En zor an: altmış gün",
+     "m": "447 depremi surları ve 57 kuleyi yıkar, Attila yaklaşır. Kentin yarış takımları işçi olur. İki ay gibi kısa sürede duvarlar onarılır, dış sur da tamamlanır.",
+     "z": "447",
+     "k": "UNESCO 356; surdaki yazıtlar",
+     "g": "Mavi ve yeşil giysili kalabalık yarışarak taş taşır; yıkık kulelerin çevresi iskeleyle dolar."
+    },
+    {
+     "b": "Toprağın altı da savunur",
+     "m": "En dışta taş kaplı, yaklaşık yirmi metre enli hendek vardır. Kazıdan çıkan toprak surlar arasındaki terası yükseltir. Aynı iş hem çukur açar hem duvarı güçlendirir.",
+     "z": "5. yüzyıl",
+     "k": "Yapı araştırmaları",
+     "g": "İşçiler hendeği kazar, sepetlerdeki toprak hemen arkadaki terasa dökülür ve sıkıştırılır."
+    },
+    {
+     "b": "Bugün: yeniden örülen duvar",
+     "m": "Surlar 1985’te İstanbul’un Tarihî Alanları içinde listeye girer. Bazı onarımlar fazla yeni göründüğü için eleştirilir. Uzmanlar artık eski harca uygun kireç arar.",
+     "z": "1985’ten bugüne",
+     "k": "UNESCO 356",
+     "g": "Onarımcı kireç harcı örneğini eskisiyle yan yana tutar; surun dibinde bostanlar yeşildir."
+    }
+   ],
+   "not": "Ana film surların tarihini anlatır. Bu film duvarın nasıl örüldüğünü ve neden sarsıntıya dayandığını gösterir."
+  },
+  {
+   "ad": "Divriği nasıl yapıldı?",
+   "yil": 1228,
+   "yer": "Divriği, Sivas",
+   "lat": 39.3714,
+   "lon": 38.1219,
+   "unesco": 1985,
+   "var": "Divriği Ulu Camii ve Şifahanesi",
+   "neden": "Mengücekli Ahmed Şah bir cami, Turan Melek ise hastalar için bir şifahane yaptırmak ister.",
+   "sonuc": "Ortak duvarı paylaşan iki yapı, Anadolu taş oymacılığının doruğu sayılır.",
+   "bolum": [
+    {
+     "b": "Bir duvar, iki kapı",
+     "m": "Cami ile şifahane sırt sırta, aynı anda planlanır. 1228’de başlayan yapıda baş usta Ahlatlı Hürremşah’tır. Camiyi bey, şifahaneyi Turan Melek yaptırır.",
+     "z": "1228–1229",
+     "k": "UNESCO 358",
+     "g": "Turan Melek ve Ahmed Şah serili planın başındadır; Hürremşah iki yapının ortak duvarını gösterir."
+    },
+    {
+     "b": "Sarı taşın seçimi",
+     "m": "Yöreden çıkan sarımsı taş ince oymaya uygundur. Bloklar ocakta kabaca kesilir, arabayla gelir. Duvarda yerine oturunca yüzüne desen çizilir, ince iş ondan sonra başlar.",
+     "z": "1228 sonrası",
+     "k": "UNESCO 358; taş incelemeleri",
+     "g": "Ocakta kamayla kopan blok kağnıya biner; şantiyede taşçı yüzeyi tarakla düzeltir."
+    },
+    {
+     "b": "Pergelin ördüğü ağ",
+     "m": "Usta pergel ve cetvelle daire ağı kurar. Kesişen çizgilerden yıldız, yaprak ve geçme doğar. Çizgi taşa kazınır, sonra zemin derinleşir. Desen gölgeyle öne çıkar.",
+     "z": "1228 sonrası",
+     "k": "UNESCO 358",
+     "g": "Pergel taşa daire çizer, çizgiler ışıkla birleşir; keski zemini oydukça yapraklar kabarır."
+    },
+    {
+     "b": "Her usta kendi kapısını",
+     "m": "Kuzey, batı ve şifahane kapıları aynı elden çıkmış gibi değildir. UNESCO da farklı usta gruplarının çalıştığını düşünür. Birinde yapraklar duvardan taşar, öbüründe desen kumaş gibidir.",
+     "z": "1228 sonrası",
+     "k": "UNESCO 358",
+     "g": "Üç kapı yan yana açılır, her birinde ayrı bir ekip iskelede çalışır, yontma sesleri karışır."
+    },
+    {
+     "b": "En zor an: farklı tonozlar",
+     "m": "Camide on altı ayak, beş sahın kurar. Bölmelerin taş tonozları birbirinden farklıdır. Her biri için ahşap kalıp yapılır, son taş kilitlenince kalıp sökülür.",
+     "z": "1228 sonrası",
+     "k": "UNESCO 358",
+     "g": "Tavandan bakışta tonozlar sırayla kurulur; marangoz kalıbın kamasını çeker, taş örgü ayakta kalır."
+    },
+    {
+     "b": "Taşın hastalığı",
+     "m": "Su ve don sekiz yüz yılda taşı soyar. Yapı 15. yüzyıldan başlayarak birçok kez onarılır. Kuzey Kapı’nın yaprakları en çok nem ve tuzdan zarar görür.",
+     "z": "15–20. yüzyıl",
+     "k": "UNESCO 358",
+     "g": "Kar suyu taşa sızar, donar; ince bir yaprak kopar, sonraki sahnede usta çatlağı doldurur."
+    },
+    {
+     "b": "Bugün: ilklerden biri",
+     "m": "1985’te (i) ve (iv) ölçütleriyle listeye girer. Türkiye’nin ilk Dünya Mirası alanları arasındadır. Uzun onarımdan sonra 2024’te kapıları yeniden açılır.",
+     "z": "1985’ten bugüne",
+     "k": "UNESCO 358",
+     "g": "Koruma çatısı sökülür, güneş taç kapıya vurur; öğrenciler deseni deftere çizer."
+    }
+   ],
+   "not": "Ana film anıtı genel olarak tanıtır. Burada taşın çizilmesi, oyulması ve tonozların kurulması anlatılır."
+  },
+  {
+   "ad": "Safranbolu evi nasıl yapılır?",
+   "yil": 1800,
+   "yer": "Safranbolu, Karabük",
+   "lat": 41.2436,
+   "lon": 32.6917,
+   "unesco": 1994,
+   "var": null,
+   "neden": "Kervan yolunda zenginleşen aileler, kış ve yaz yaşanacak geniş evler ister.",
+   "sonuc": "Taş, ahşap ve kerpici birleştiren, komşusunun ışığını kesmeyen bir kent dokusu doğar.",
+   "bolum": [
+    {
+     "b": "Kervanın kurduğu kent",
+     "m": "Karadeniz ile iç bölge arasındaki yol buradan geçer. Dericilik, demircilik ve ticaret para getirir. Aileler kışın çukurdaki Şehir’de, yazın serin Bağlar’da oturur.",
+     "z": "13–19. yüzyıl",
+     "k": "UNESCO 614",
+     "g": "Katırlı kervan Cinci Hanı’na girer; aynı aile yazın eşyasını yükleyip bağ evine çıkar."
+    },
+    {
+     "b": "Önce taş duvar",
+     "m": "Zemin kat eğri sokağa uyar, kalın moloz taşla örülür. Burası ahır, depo ve giriştir. Sokağa pencere açılmaz. Duvara belli aralıklarla yatay ahşap hatıl konur.",
+     "z": "18–19. yüzyıl",
+     "k": "UNESCO 614; Kültür Bakanlığı",
+     "g": "Duvarcı moloz taşı çamur harçla örer, iki sıra arasına uzun ahşap hatıl yatırır."
+    },
+    {
+     "b": "Ahşap iskelet yükselir",
+     "m": "Marangoz direk, kiriş ve çapraz destekleri geçme ve çiviyle çatar. Araları kerpiç ya da taşla dolar. Buna hımış denir, hafif gövde yer sarsıntısında esner.",
+     "z": "18–19. yüzyıl",
+     "k": "UNESCO 614; ahşap yapı araştırmaları",
+     "g": "Dört kişi direkleri dikip çapraz çakar; arkadan gelenler boşluklara kerpiç yerleştirir."
+    },
+    {
+     "b": "Sokağın üstüne uzanan oda",
+     "m": "Alt kat eğri arsaya uyar, üst kat dışa taşar. Ahşap payandalar çıkmayı taşır. Böylece odalar dik köşeli olur, pencereler sokağı iki yönden görür.",
+     "z": "18–19. yüzyıl",
+     "k": "Kültür Bakanlığı",
+     "g": "Kuş bakışı eğri taş kat üstüne dik köşeli ahşap kat oturur; payandalar tek tek takılır."
+    },
+    {
+     "b": "En zor iş: ahşap tavan",
+     "m": "Başodanın tavanını usta çivisiz görünecek biçimde kurar. Küçük çıtalar yıldız ve göbek oluşturur. Dolap, ocak ve sedir duvara gömülür. Gündüz oturulan oda gece yatak odası olur.",
+     "z": "18–19. yüzyıl",
+     "k": "UNESCO 614",
+     "g": "Usta sırtüstü iskelede yatar, son çıtayı göbeğe oturtur; dolaptan yatak çıkar, oda değişir."
+    },
+    {
+     "b": "Demiryolu gelince",
+     "m": "20. yüzyılda kervan ticareti biter. Karabük’teki demir çelik fabrikası gençleri çeker. Safranbolu büyüyüp yıkılmadığı için eski sokaklar yerinde kalır.",
+     "z": "1937 sonrası",
+     "k": "UNESCO 614",
+     "g": "Uzakta fabrika bacası tüter, son katır kervanı geçer; konakların kepenkleri sessizce kapanır."
+    },
+    {
+     "b": "Bugün: ustası azalan ev",
+     "m": "1994’te (ii), (iv) ve (v) ölçütleriyle listeye girer. Evler otel ve müze olur. UNESCO’ya göre en büyük kaygılardan biri, onarımı bilen ustaların azalmasıdır.",
+     "z": "1994’ten bugüne",
+     "k": "UNESCO 614",
+     "g": "Yaşlı usta gence çivi ve keserle geçmeyi gösterir; arkada yenilenmiş cephe boyanır."
+    }
+   ],
+   "not": "Kentin en eski yapıları 1322 tarihlidir. Bugün gezilen konakların çoğu ise 18 ve 19. yüzyıldandır. 1800 yaklaşık bir yıldır."
+  },
+  {
+   "ad": "Troya surları nasıl yapıldı?",
+   "yil": -1400,
+   "yer": "Tevfikiye, Çanakkale",
+   "lat": 39.9575,
+   "lon": 26.2389,
+   "unesco": 1998,
+   "var": "Truva Savaşı",
+   "neden": "Boğaz girişindeki zengin kent, kalesini düşmana ve sarsıntıya karşı korumak ister.",
+   "sonuc": "Eğik yüzlü taş surlar üç bin yılı aşkın süre ayakta kalır.",
+   "bolum": [
+    {
+     "b": "Rüzgârın zengin ettiği kent",
+     "m": "Çanakkale Boğazı’na giren gemiler çoğu kez uygun rüzgârı bekler. Troya bu yolun başındadır. Tepede kalesi, güneyinde 30 hektara yaklaşan aşağı kenti vardır.",
+     "z": "MÖ 1750–1300",
+     "k": "UNESCO 849",
+     "g": "Kıyıda yelkenliler rüzgâr bekler; tüccarlar tepedeki kaleye doğru yük taşır."
+    },
+    {
+     "b": "Kat kat tepe",
+     "m": "Yeni kale boş arazide yükselmez. Altında bin yıldan eski kentlerin yıkıntısı vardır. Halk tepeyi teraslara böler, eskisinden çok daha geniş bir sur halkası çizer.",
+     "z": "MÖ 1700 dolayı",
+     "k": "UNESCO 849",
+     "g": "Tepenin kesitinde renkli katmanlar görünür; işçiler eski duvarların dışına yeni temel kazar."
+    },
+    {
+     "b": "İçe yatan duvar",
+     "m": "Kireçtaşı bloklar özenle yontulur, harçsız oturtulur. Duvarın dış yüzü yukarı çıktıkça içe yatar. Dört beş metrelik kalınlık duvarı oturaklı yapar, tırmananı da zorlar.",
+     "z": "MÖ 1400 dolayı",
+     "k": "Troya kazıları",
+     "g": "Taşçılar bloğun yüzünü çekiç taşla düzeltir; eğik duvar çekül ipinden geriye doğru ayrılır."
+    },
+    {
+     "b": "Küçük dikey çıkıntılar",
+     "m": "Sur boyunca belli aralıklarla ince dikey kırılmalar vardır. Kavis böyle düz parçalarla dönülür. Gölgeleri duvara ritim verir. Asıl amacı hâlâ tartışılır.",
+     "z": "MÖ 1400 dolayı",
+     "k": "Troya kazıları",
+     "g": "Yandan gelen ışık kırılmaları gölgeyle belirtir; usta yeni parçayı birkaç santim kaydırarak başlar."
+    },
+    {
+     "b": "En zor an: sallanan kale",
+     "m": "Taş bölümün üstünde kerpiç bir duvar yükselir. MÖ 1300 dolayında kale ağır hasar görür. Çatlak kuleler yüzünden birçok araştırmacı büyük bir depremden kuşkulanır.",
+     "z": "MÖ 1300 dolayı",
+     "k": "Troya kazıları",
+     "g": "Kerpiç üst duvar dalgalanıp dökülür, taş bölüm durur; halk avluya koşar."
+    },
+    {
+     "b": "Savaştan önce onarım",
+     "m": "Halk kenti bırakmaz. Surları yamar, içeriye küçük evler sıkıştırır, tabana büyük küpler gömer. Truva Savaşı öyküsüyle çoğunlukla bu sonraki kent ilişkilendirilir.",
+     "z": "MÖ 1300–1180",
+     "k": "Troya kazıları; UNESCO",
+     "g": "Aileler sur dibine ev örer; büyük küpler zemine gömülür, kapaklarının üstünden yürünür."
+    },
+    {
+     "b": "Yarılan tepe, korunan sur",
+     "m": "Schliemann 1870’te kazmaya başlar, geniş yarması birçok katı yok eder. Troya 1998’de (ii), (iii) ve (vi) ölçütleriyle listeye girer. Eğik surlar hâlâ görülür.",
+     "z": "1870’ten bugüne",
+     "k": "UNESCO 849",
+     "g": "1870’lerin işçileri kazmayla derin yarma açar; bugün ziyaretçiler ahşap yoldan surlara bakar."
+    }
+   ],
+   "not": "Kazılarda dokuz ana yerleşme katı ayırt edilir. Bu film, Geç Tunç Çağı’nın görkemli kalesi Troya VI’nın surlarını anlatır."
+  },
+  {
+   "ad": "Selimiye nasıl yapıldı?",
+   "yil": 1575,
+   "yer": "Edirne",
+   "lat": 41.6781,
+   "lon": 26.5594,
+   "unesco": 2011,
+   "var": "Selimiye Camii",
+   "neden": "II. Selim, Edirne’nin her yerinden görünecek bir cami ister.",
+   "sonuc": "Sinan, tek büyük kubbe altında bölünmeyen bir mekân kurar.",
+   "bolum": [
+    {
+     "b": "Kentin en yüksek yeri",
+     "m": "Sinan seksen yaşına yakındır. Kavak Meydanı denen yüksek düzlüğü kullanır. Uzaktan gelen yolcu önce dört minareyi, sonra kubbeyi görür. Yapı daha yolda konuşmaya başlar.",
+     "z": "1568",
+     "k": "UNESCO 1366; Kültür Bakanlığı",
+     "g": "Yaşlı Sinan asasıyla düzlükte durur, kalfalar ip gerer; havada dört minarenin çizgisi belirir."
+    },
+    {
+     "b": "Temelin sabrı",
+     "m": "Dev yük sağlam zemin ister. Temel kazılır, taş ve horasan harcıyla doldurulur. Yapının yıllar içinde oturması hesaba katılır. Ölçü yanlışsa kubbe bunu çatlakla söyler.",
+     "z": "1568 sonrası",
+     "k": "Osmanlı yapı tekniği incelemeleri",
+     "g": "Derin çukurda işçiler iri taşları dizer, kazandan pembe harç dökülür; kalfa su terazisine bakar."
+    },
+    {
+     "b": "Sekiz ayaklı gökyüzü",
+     "m": "Kubbe yaklaşık 31,5 metre çapındadır ve sekiz ayağa oturur. Sinan ayakları duvara yaklaştırır. Ortada sütun ormanı kalmaz, 45’e 36 metrelik tek bir salon açılır.",
+     "z": "1568–1574",
+     "k": "UNESCO 1366",
+     "g": "Saydam modelde sekiz ayak kenara çekilir, kemerler birleşir; yük okları dış payandalara iner."
+    },
+    {
+     "b": "Tuğla halka, kurşun örtü",
+     "m": "Ahşap kalıbın üstünde tuğlalar halka halka kapanır. Dışı kurşun levhayla kaplanır. Kurşun, suyu keser ve sıcakta soğukta esner. Cami 1575’te ibadete açılır.",
+     "z": "1568–1575",
+     "k": "UNESCO 1366; Kültür Bakanlığı",
+     "g": "İskelede ustalar tuğla halkasını daraltır; dışta kurşuncular levhaları tokmakla kıvırıp birleştirir."
+    },
+    {
+     "b": "En zor iş: üç ayrı merdiven",
+     "m": "Minareler 70 metreyi aşar ama gövdeleri incedir. İkisinin içinde üç ayrı merdiven döner. Her biri başka şerefeye çıkar. Taşlar birbirine demir ve kurşunla kenetlenir.",
+     "z": "1570’ler",
+     "k": "Kültür Bakanlığı",
+     "g": "Minarenin kesitinde üç renkli merdiven birbirine dolanır; üç kişi çıkar, hiç karşılaşmaz."
+    },
+    {
+     "b": "İznik’ten gelen bahçe",
+     "m": "Duvarların belli yerleri İznik çinisiyle kaplanır. Beyaz zeminde kabarık kırmızı parlar. Çiniler fırından sandıkla gelir, duvarda ayrılan yerlerine desen sırasıyla oturur.",
+     "z": "1570’ler",
+     "k": "UNESCO 1366",
+     "g": "İznik’te fırından çini çıkar, samanlı sandığa dizilir; Edirne’de usta son karoyu mihrap duvarına koyar."
+    },
+    {
+     "b": "Bugün: ustalık mirası",
+     "m": "1913’teki kuşatmada kubbeye top mermisi değer, yapı ayakta kalır. 2011’de (i) ve (iv) ölçütleriyle listeye girer. Son yıllarda kurşunu ve bezemesi kapsamlı onarım görür.",
+     "z": "1913’ten bugüne",
+     "k": "Edirne tarihi; UNESCO 1366",
+     "g": "Kubbede eski mermi izi; ardından çağdaş iskele ve iç bezemeyi temizleyen onarımcılar."
+    }
+   ],
+   "not": "Ana film Sinan’ın sözlerini ve ters lale söylencesini anlatır. Bu film yük, temel, minare ve çini tekniğine bakar."
+  },
+  {
+   "ad": "Bursa ve Cumalıkızık nasıl kuruldu?",
+   "yil": 1339,
+   "yer": "Bursa",
+   "lat": 40.1844,
+   "lon": 29.0622,
+   "unesco": 2014,
+   "var": "Bursa'nın alınması",
+   "neden": "Orhan Gazi, yeni alınan kenti surların dışına taşırıp canlı bir başkente çevirmek ister.",
+   "sonuc": "Külliye, han, çarşı ve vakıf köyü birbirini besleyen bir kent düzeni kurar.",
+   "bolum": [
+    {
+     "b": "Kent surdan dışarı çıkar",
+     "m": "Orhan Gazi hisarın doğusundaki boşluğa cami, imaret, hamam ve han yaptırır. Halk bu yapıların çevresine yerleşir. Böylece sur değil, hizmet kent kurar.",
+     "z": "1339 dolayı",
+     "k": "UNESCO 1452",
+     "g": "Boş düzlükte önce cami, sonra imaret ve han yükselir; çevresinde evler çoğalır."
+    },
+    {
+     "b": "Taş ile tuğla elbirliği",
+     "m": "Ustalar duvarda bir sıra taşı birkaç sıra tuğlayla bağlar. Tuğla duvarı düzler, kireç harcı tutar. Bu örgü Bizans ustalığından tanınır, yeni yapılarda sürer.",
+     "z": "14. yüzyıl",
+     "k": "Erken Osmanlı mimarisi araştırmaları",
+     "g": "Bizanslı ve Türk ustalar aynı iskelede taş ve tuğla sıralarını dönüşümlü örer."
+    },
+    {
+     "b": "Ters T’nin sırrı",
+     "m": "Camiler yalnız namaz için değildir. Ortadaki mekâna yanlardan odalar açılır, plan ters T’yi andırır. Odalarda yolcu kalır, görüşme yapılır. Kubbeler bölümleri ayrı ayrı örter.",
+     "z": "14–15. yüzyıl",
+     "k": "UNESCO 1452",
+     "g": "Üstten bakışta duvarlar ters T çizer; yan odada yolcu ocağa oturur, ortada namaz kılınır."
+    },
+    {
+     "b": "Çiniyle giyinen Yeşil",
+     "m": "1419’da Çelebi Mehmed’in camisi yükselir. Mimarı Hacı İvaz Paşa’dır. Renkli sır desenle birlikte pişer, duvar koyu yeşile döner. Ustalar çiniye adlarını da yazar.",
+     "z": "1419–1424",
+     "k": "UNESCO 1452; Yeşil Camii yazıtları",
+     "g": "Çinici desen çizgisini mumlu karışımla çeker, sırları doldurur; fırından parlak yeşil karo çıkar."
+    },
+    {
+     "b": "Köy kenti besler",
+     "m": "Cumalıkızık bir vakıf köyüdür, geliri külliyeye gider. Evlerin altı yerel taş, üstü ahşap iskelet ve kerpiçtir. Dar sokağın ortasından su akar.",
+     "z": "14. yüzyıldan bugüne",
+     "k": "UNESCO 1452",
+     "g": "Köylüler çuval yükler, araba Bursa’ya gider; ahşap çıkmalı evler taş sokağın üstünde yaklaşır."
+    },
+    {
+     "b": "En zor sınav: 1855",
+     "m": "1855 depremleri kubbeleri çökertir, minareleri kırar. Kent yangınla da sarsılır. Külliyeler onarılır, Yeşil’in kaplamaları sökülüp yenilenir, çarşı hayatı geri döner.",
+     "z": "1855 ve sonrası",
+     "k": "UNESCO 1452",
+     "g": "Sarsıntıda minare külahı düşer; sonraki sahnede iskeleler kurulur, ustalar çini parçalarını ayırır."
+    },
+    {
+     "b": "Bugün: yaşayan miras",
+     "m": "Alan 2014’te (i), (ii), (iv) ve (vi) ölçütleriyle listeye girer. Hanlarda hâlâ ipek satılır. Cumalıkızık evlerinde ise köylüler oturmaya devam eder.",
+     "z": "2014’ten bugüne",
+     "k": "UNESCO 1452",
+     "g": "Koza Han avlusunda çay içilir; köyde bir usta çatlayan sıvayı toprak ve samanla yeniler."
+    }
+   ],
+   "not": "UNESCO, Orhan’dan II. Murad’a uzanan külliyeleri ve Cumalıkızık köyünü tek bir miras olarak kabul eder."
+  },
+  {
+   "ad": "Bergama yamaca nasıl kuruldu?",
+   "yil": -180,
+   "yer": "Bergama, İzmir",
+   "lat": 39.1325,
+   "lon": 27.1842,
+   "unesco": 2014,
+   "var": "Bergama Kütüphanesi ve parşömen",
+   "neden": "Attalos kralları, dik bir tepeyi Atina’yla yarışan bir başkente çevirmek ister.",
+   "sonuc": "Teraslar, dik tiyatro ve basınçlı su hattı kenti mühendislik harikası yapar.",
+   "bolum": [
+    {
+     "b": "Ovada değil, tepede",
+     "m": "Kale Tepesi ovadan yaklaşık 300 metre yükselir. Savunması kolaydır ama düz yeri azdır. Mimarlar yamacı teraslara böler. Kent, yelpaze gibi tiyatronun çevresine açılır.",
+     "z": "MÖ 3–2. yüzyıl",
+     "k": "UNESCO 1457",
+     "g": "Çıplak tepe kesilip doldurulur; teraslar basamak basamak açılır, üstlerine yapılar oturur."
+    },
+    {
+     "b": "Toprağı tutan duvar",
+     "m": "Dolgu toprağı yağmurla şişer ve duvarı iter. Ustalar andezit bloklarla kalın istinat duvarı örer, arkasına payanda koyar. Duvardaki delikler suyu dışarı bırakır.",
+     "z": "MÖ 3–2. yüzyıl",
+     "k": "Pergamon kazıları",
+     "g": "Kesitte dolgu duvarı iter; işçiler payanda örer, deliklerden yağmur suyu fışkırır."
+    },
+    {
+     "b": "Uçurum gibi tiyatro",
+     "m": "Tiyatro yamaca oyulur. 78 sıra basamak 36 metre yükselir, yaklaşık on bin kişi alır. Sahne ahşaptır. Oyun bitince sökülür, direk delikleri bugün de terasta durur.",
+     "z": "MÖ 2. yüzyıl",
+     "k": "Pergamon kazıları; UNESCO",
+     "g": "Marangozlar sahneyi delikler üstüne kurar; oyun biter, aynı ekip direkleri söker, teras yol olur."
+    },
+    {
+     "b": "En zor an: suyu yukarı çıkarmak",
+     "m": "Su 40 kilometreyi aşan yoldan, Madra Dağı’ndan gelir. Son vadide basınçlı boruya girer. Aşağı hızla iner, öbür yanda tepeye tırmanır. Kaynak daha yüksekte olduğu için akar.",
+     "z": "MÖ 2. yüzyıl",
+     "k": "Pergamon su yolu araştırmaları",
+     "g": "Vadi kesitinde mavi su hızla iner, borunun eki titrer, sonra akropole doğru yükselir."
+    },
+    {
+     "b": "Taştan bir savaş",
+     "m": "Büyük Sunak’ın tabanı 36’ya 33 metredir. Dışını 113 metrelik kabartma sarar. Yontucular tanrılarla devlerin savaşını öyle derin oyar ki bazı figürler basamağa taşar.",
+     "z": "MÖ 2. yüzyıl",
+     "k": "Pergamon Müzesi",
+     "g": "İskelede yontucular yan yana çalışır; bir devin dizi merdivenin üstüne basar gibi belirir."
+    },
+    {
+     "b": "Boşluğa kurulan tapınak",
+     "m": "Roma döneminde Trajan Tapınağı için tepe yetmez. Mühendisler kemerli tonozlarla boşluğun üstüne bir düzlük kurar. Beyaz mermer tapınak bu yapay zeminde yükselir.",
+     "z": "MS 2. yüzyıl başı",
+     "k": "UNESCO 1457",
+     "g": "Tonoz kalıpları sökülür; üstteki düzlükte vinç mermer sütun tamburunu kaldırır."
+    },
+    {
+     "b": "Berlin’deki sunak",
+     "m": "Carl Humann’ın 1878’de başlayan kazısından sonra kabartmalar Osmanlı izniyle Berlin’e gider. Bergama 2014’te (i), (ii), (iii), (iv) ve (vi) ölçütleriyle listeye girer.",
+     "z": "1878’den bugüne",
+     "k": "UNESCO 1457",
+     "g": "Öküz arabaları sandıkları kıyıya taşır; bugün sunağın yerinde basamaklar ve iki ağaç kalır."
+    }
+   ],
+   "not": "Ana film kütüphane ve parşömeni anlatır. Bu film teras, tiyatro, su hattı ve sunağın yapımını gösterir."
+  },
+  {
+   "ad": "Diyarbakır surları nasıl yapıldı?",
+   "yil": 349,
+   "yer": "Diyarbakır",
+   "lat": 37.9106,
+   "lon": 40.2367,
+   "unesco": 2015,
+   "var": null,
+   "neden": "Roma, Dicle kıyısındaki sınır kentini Sasani akınlarına karşı güçlendirmek ister.",
+   "sonuc": "Kara bazalt surlar, on beş yüzyıl boyunca her yönetimin elinde büyür.",
+   "bolum": [
+    {
+     "b": "Sınırdaki kara kent",
+     "m": "İmparator II. Constantius 349’da kenti surla çevirtir. Roma ile Sasaniler arasında kalan Amida artık büyük bir kaledir. Doğusunda Dicle, altında Hevsel Bahçeleri uzanır.",
+     "z": "349",
+     "k": "TDV Diyarbakır maddesi",
+     "g": "Romalı subay haritada kenti gösterir; aşağıda Dicle, yukarıda sur temeli kazan askerler."
+    },
+    {
+     "b": "Lavdan gelen taş",
+     "m": "Karacadağ’ın eski lavları burada biter. Lav soğuyunca sert ve kara bazalt olur. Taş yakındadır ama keskiyi çabuk köreltir. Demirciler sürekli uç biler.",
+     "z": "4. yüzyıl",
+     "k": "TDV; yapı taşı incelemeleri",
+     "g": "Yavaşça lav akıp kararır; sonra taşçı bazalta vurur, yanındaki demirci körelen keskiyi ateşe sokar."
+    },
+    {
+     "b": "İki yüz, bir dolgu",
+     "m": "Dışa ve içe kesme bazalt örülür, ortası moloz ve kireç harcıyla dolar. Kalınlık yer yer beş metreyi bulur. Üstte askerlerin yürüdüğü bir devriye yolu vardır.",
+     "z": "4–6. yüzyıl",
+     "k": "TDV Diyarbakır maddesi",
+     "g": "Kesitte iki kara duvar yükselir, arası dolar; tamamlanan bölümde nöbetçi yürür."
+    },
+    {
+     "b": "Seksen kadar burç",
+     "m": "Surda 78 kadar burç sayılır. Çoğu yuvarlak ya da köşelidir, birbirini görür. Duvara yaklaşan düşman iki yandan ok altında kalır. İçleri depo ve kışla olur.",
+     "z": "4. yüzyıldan sonra",
+     "k": "TDV Diyarbakır maddesi",
+     "g": "Üstten bakışta burçlardan çıkan görüş çizgileri kesişir; burcun içinde askerler ok istifler."
+    },
+    {
+     "b": "En zor an: 359 kuşatması",
+     "m": "Sasani kralı II. Şapur 359’da kente saldırır. Kuşatma 73 gün sürer. İçeriden toprak yığan savunucuların seti çöker, düşman bu rampadan kente girer.",
+     "z": "359",
+     "k": "Ammianus Marcellinus",
+     "g": "Sur önünde kuşatma kuleleri; içerideki toprak set dışa yıkılır, tozun içinden askerler geçer."
+    },
+    {
+     "b": "Taştan kartal ve aslan",
+     "m": "Artuklular 1208 dolayında Ulu Beden ve Yedi Kardeş burçlarını yaptırır. Ustalar kara taşa kartal, aslan ve yazı kuşağı işler. Burç hem savunur hem güç gösterir.",
+     "z": "1208 dolayı",
+     "k": "Yazıtlar; TDV",
+     "g": "Yontucu iskelede çift başlı kartalı bitirir; burcun çevresinde yazı kuşağı dolanır."
+    },
+    {
+     "b": "Bugün: bahçesiyle miras",
+     "m": "1930’da hava girsin diye surun bir bölümü yıkılır, yıkım sonra durdurulur. 5,8 kilometrelik sur, Hevsel Bahçeleri’yle 2015’te (iv) ölçütüyle listeye girer.",
+     "z": "1930’dan bugüne",
+     "k": "UNESCO 1488",
+     "g": "İşçiler surdan taş sökerken biri karşı çıkar; bugün bahçelerden bakınca kara sur uzanır."
+    }
+   ],
+   "not": "Surlarda farklı dönemlerden 63 yazıt vardır. Duvar, taşa yazılmış bir kent arşivi gibidir."
+  },
+  {
+   "ad": "Efes Celsus Kitaplığı nasıl yapıldı?",
+   "yil": 117,
+   "yer": "Selçuk, İzmir",
+   "lat": 37.939,
+   "lon": 27.3408,
+   "unesco": 2015,
+   "var": "Artemis Tapınağı'nı yakan adam",
+   "neden": "Aquila, babası Celsus’u hem bir mezar hem bir kitaplıkla anmak ister.",
+   "sonuc": "Kitapla anıt mezarı birleştiren cephe, Efes’in simgesi olur.",
+   "bolum": [
+    {
+     "b": "Kitaplıkta yatan baba",
+     "m": "Celsus, Roma’da konsüllüğe yükselen Anadolulu bir yöneticidir. Oğlu Aquila onun için bir kitaplık yaptırır. Mezar, okuma salonunun altındaki odadadır.",
+     "z": "110’lar",
+     "k": "Avusturya Arkeoloji Enstitüsü",
+     "g": "Aquila planın başında mimarla konuşur; kesitte salonun altına mermer lahit iner."
+    },
+    {
+     "b": "Sıkışık arsada büyük cephe",
+     "m": "Yer dardır, iki yanında başka yapılar vardır. Mimar ortadaki sütunları ve başlıkları kenardakilerden iri yapar. Göz aldanır, cephe olduğundan geniş görünür.",
+     "z": "110’lar",
+     "k": "Avusturya Arkeoloji Enstitüsü",
+     "g": "Cephenin üstüne iki çizgi gelir, sütun boyları karşılaştırılır; kamera önde durunca yapı genişler."
+    },
+    {
+     "b": "Vinçle giyinen duvar",
+     "m": "Mermer bloklar makaralı ahşap vinçle kalkar. Bazı vinçleri, içinde insanların yürüdüğü çarklar çevirir. Demir kenet yuvaya girer, üstüne erimiş kurşun akar.",
+     "z": "110’lar",
+     "k": "Roma yapı tekniği; ÖAI",
+     "g": "İki işçi ayak çarkında yürür, sütun başlığı yükselir; usta kenede erimiş kurşun döker."
+    },
+    {
+     "b": "Kitap nemden nasıl korunur?",
+     "m": "Salon yaklaşık 17’ye 11 metredir. Papirüs ruloları duvardaki dolaplarda durur, on iki bin kadar olduğu sanılır. Duvarın arkasındaki boşluk nemi azaltmış olabilir.",
+     "z": "120’ler",
+     "k": "ÖAI; bina incelemeleri",
+     "g": "Kesitte çift duvar arasında hava dolaşır; görevli merdivenle çıkıp ruloyu nişe yerleştirir."
+    },
+    {
+     "b": "En zor an: yangın",
+     "m": "262 dolayında deprem ya da Got saldırısı sırasında salon yanar. Rulolar kaybolur ama mermer cephe durur. Önüne daha sonra bir havuz yapılır. Ortaçağ depreminde cephe de yıkılır.",
+     "z": "262–11. yüzyıl",
+     "k": "ÖAI",
+     "g": "Pencerelerden alev çıkar, rulolar küle döner; sonra sarsıntıda sütunlar öne devrilir."
+    },
+    {
+     "b": "Dev bir yapboz",
+     "m": "Avusturyalı arkeologlar parçaları 1903’te bulmaya başlar. 1970–1978’de cephe yeniden kurulur. Her blok ölçülür, kırık yüzü eşine uydurulur, eksikler yeni malzemeyle tamamlanır.",
+     "z": "1903–1978",
+     "k": "ÖAI",
+     "g": "Çimenlikte numaralı mermerler dizilir; vinç parçayı kaldırır, kırık yüz eşine tam oturur."
+    },
+    {
+     "b": "Bugün: Efes’in yüzü",
+     "m": "Efes 2015’te (iii), (iv) ve (vi) ölçütleriyle listeye girer. Kitaplığın yanında Artemis Tapınağı’nın yeri ve Ayasuluk Tepesi de bu mirasın parçasıdır.",
+     "z": "2015’ten bugüne",
+     "k": "UNESCO 1018",
+     "g": "Ziyaretçiler Kuretler Caddesi’nden iner, karşılarında cephe açılır; mermerde akşam ışığı."
+    }
+   ],
+   "not": "Artemis Tapınağı için Plinius, dev taşların kum torbalı rampayla yukarı çıkarıldığını aktarır. Kitaplıkta bu yöntemin kullanıldığı bilinmez."
+  },
+  {
+   "ad": "Ani Katedrali nasıl yapıldı?",
+   "yil": 1001,
+   "yer": "Ani, Kars",
+   "lat": 40.5075,
+   "lon": 43.5728,
+   "unesco": 2016,
+   "var": "Ani'nin fethi",
+   "neden": "Bagratlı kralları, ticaretle zenginleşen başkentlerine yakışan büyük bir katedral ister.",
+   "sonuc": "İnce demet ayakları ve sivri kemerleriyle çağının en zarif yapılarından biri yükselir.",
+   "bolum": [
+    {
+     "b": "Yol üstünde başkent",
+     "m": "Ani, İpek Yolu’na bağlanan bir ticaret kentidir. Arpaçay’ın derin vadisi onu korur. Bagratlı kralı II. Smbat 989’da mimar Tridat’a büyük bir katedral ısmarlar.",
+     "z": "989",
+     "k": "UNESCO 1518; yapı araştırmaları",
+     "g": "Kervan surlu kapıdan girer; kral, mimarın ahşap maketine eğilip bakar."
+    },
+    {
+     "b": "Renkli yanardağ taşı",
+     "m": "Taş ocağı uzak değildir, yer volkanik tüftür. Sarı, kızıl ve siyah bloklar çıkar. Taze tüf kolay kesilir. Ustalar yüzlerini birbirine saç kalınlığında oturtur.",
+     "z": "989 sonrası",
+     "k": "UNESCO 1518",
+     "g": "Ocakta ustalar yumuşak tüfü testere ve keskiyle keser; üç renkli bloklar yan yana dizilir."
+    },
+    {
+     "b": "Görünen taş, gizli çekirdek",
+     "m": "Duvarın iki yüzü ince kesme taştır. Asıl gücü içteki kırık taş ve kireç harcı verir. Harç sertleşince kaplama, dolgu ve kemer tek bir kütle gibi davranır.",
+     "z": "989 sonrası",
+     "k": "Ermeni mimarisi araştırmaları",
+     "g": "Kesitte iki taş kabuk arasına harç ve moloz dökülür; üç malzeme birbirine kenetlenir."
+    },
+    {
+     "b": "Yukarı akan çizgiler",
+     "m": "Yapı 34’e 22 metredir. Ayaklar ince sütun demetleri gibi yontulur, çizgiler sivri kemerlere uzanır. Gotik’i andırır ama aralarındaki bağ kanıtlanmış değildir.",
+     "z": "989–1001",
+     "k": "Yapı araştırmaları",
+     "g": "Kamera demet ayağı tabandan izler, çizgiler kemere akar; usta kemerin son taşını kilitler."
+    },
+    {
+     "b": "En zor an: mimar gidiyor",
+     "m": "Ayasofya’nın kubbesi depremde zarar görünce Tridat İstanbul’a çağrılır. Döndüğünde katedrali sürdürür. Yapıyı Kraliçe Katranide’nin desteğiyle bitirir.",
+     "z": "989–1001",
+     "k": "TDV Ayasofya; yapı araştırmaları",
+     "g": "Bölünmüş ekran: solda Tridat Ayasofya iskelesinde, sağda Ani’de duvarlar yarım bekler."
+    },
+    {
+     "b": "Fethiye Camii ve deprem",
+     "m": "Alp Arslan 1064’te Ani’yi alır, katedral bir süre Fethiye Camii olur. Sonraki yüzyıllarda el değiştirir. 1319 depreminde kubbesi çöker, kent yavaş yavaş boşalır.",
+     "z": "1064–18. yüzyıl",
+     "k": "UNESCO 1518",
+     "g": "Selçuklu askerleri avluda saf tutar; yıllar akar, sarsıntıda kubbe iner, sokakları ot kaplar."
+    },
+    {
+     "b": "Bugün: sınırdaki kent",
+     "m": "Ani 2016’da (ii), (iii) ve (iv) ölçütleriyle listeye girer. Katedralin duvarları ölçülür, çatlakları izlenir. Uzmanlar yeni taşın eskisinden ayırt edilmesine çalışır.",
+     "z": "2016’dan bugüne",
+     "k": "UNESCO 1518",
+     "g": "Çelik destekler çatlak duvarı tutar; uzman tarama cihazıyla ölçer, vadiden rüzgâr eser."
+    }
+   ],
+   "not": "Mimar Tridat aynı zamanda Ayasofya’nın kubbesini onarır. Katedralin bitişi kaynaklarda 1001 ya da 1010 olarak geçer."
+  },
+  {
+   "ad": "Aphrodisias mermerden nasıl doğdu?",
+   "yil": 60,
+   "yer": "Karacasu, Aydın",
+   "lat": 37.7092,
+   "lon": 28.7236,
+   "unesco": 2017,
+   "var": null,
+   "neden": "Roma’yla yakın bağ kuran kent, tanrıçasını ve imparatorları mermerle onurlandırmak ister.",
+   "sonuc": "Ocağı kapısında olan kent, heykelcileri bütün imparatorlukta aranan bir okul olur.",
+   "bolum": [
+    {
+     "b": "Kapının önündeki ocak",
+     "m": "Mermer ocakları kentin hemen kuzeydoğusundadır. Ak ve mavi gri damarlı taş çıkar. Uzak yol gerekmediği için ustalar bol bol dener, kırar, yeniden yontar.",
+     "z": "MÖ 1–MS 4. yüzyıl",
+     "k": "UNESCO 1519",
+     "g": "Ocakta metal kamalar sırayla çakılır, blok çatlar; öküzler kızağı görünen kente indirir."
+    },
+    {
+     "b": "Kaba blok, ince kıvrım",
+     "m": "Yontucu önce sivri uçla fazlalığı atar. Sonra dişli keskiyle biçim verir, matkapla saç ve kumaş kıvrımını derinleştirir. En son törpü ve aşındırıcı taşla parlatır.",
+     "z": "MS 1–4. yüzyıl",
+     "k": "Aphrodisias heykel atölyesi kazıları",
+     "g": "Aynı baş dört aşamada yan yana durur; usta yaylı matkapla saç buklesini deler."
+    },
+    {
+     "b": "Üç katlı resimli yol",
+     "m": "İki zengin aile Sebasteion’u yaptırır. Dar yolun iki yanında üç katlı cepheler yükselir. Tanrılar, imparatorlar ve halklar iki yüze yakın mermer kabartmada görünür.",
+     "z": "MS 20–60 dolayı",
+     "k": "New York Üniversitesi kazıları",
+     "g": "Vinç kabartma levhayı üçüncü kata kaldırır; işçi levhayı sütunların arasına kaydırır."
+    },
+    {
+     "b": "Otuz bin kişilik oval",
+     "m": "Stadyum yaklaşık 270’e 60 metredir, iki ucu yuvarlaktır. Otuz sıra oturma yeri dolgu toprağa yaslanır. Yanların hafif kavisi, seyircinin öndekine takılmadan görmesini sağlar.",
+     "z": "MS 1. yüzyıl",
+     "k": "UNESCO 1519; NYU kazıları",
+     "g": "Toprak set sıkıştırılır, üstüne mermer sıralar dizilir; kamera pistten iki yuvarlak uca bakar."
+    },
+    {
+     "b": "En zor iş: tapınağı çevirmek",
+     "m": "500 dolayında Afrodit Tapınağı kiliseye dönüşür. Ustalar iki uçtaki sütunları söküp yan sıralara ekler. Dışarıda duran sütunlar içeri girer, yapı tersyüz olur.",
+     "z": "MS 500 dolayı",
+     "k": "UNESCO 1519; NYU kazıları",
+     "g": "Üstten bakışta uçtaki sütunlar sökülür, yan sıralara kayar; dışlarına yeni duvar örülür."
+    },
+    {
+     "b": "Köyün altındaki kent",
+     "m": "Depremler kenti yıkar, üstüne Geyre köyü kurulur. Ara Güler 1958’de yolunu kaybedip gelir, sütun başlarını masa yapan köyü fotoğraflar. Ardından düzenli kazılar başlar.",
+     "z": "7. yüzyıl–1961",
+     "k": "NYU kazıları; A. Güler anlatımı",
+     "g": "Köy kahvesinde çay tepsisi sütun başlığına konur; fotoğrafçı makinesini kaldırır."
+    },
+    {
+     "b": "Bugün: ocağıyla birlikte",
+     "m": "2017’de (ii), (iii), (iv) ve (vi) ölçütleriyle listeye girer. Yalnız kent değil, mermer ocakları da korunur. Anıtsal kapı Tetrapylon 1990’da kendi taşlarıyla ayağa kalkar.",
+     "z": "1990’dan bugüne",
+     "k": "UNESCO 1519",
+     "g": "Vinç Tetrapylon’un alınlığını yerine koyar; öğrenciler ocaktaki yarım kalmış bloğa dokunmadan bakar."
+    }
+   ],
+   "not": "Yıl, Sebasteion’un yapıldığı 1. yüzyıl için yaklaşık verilmiştir. Kabartmaların çoğu bugün alandaki müzededir."
+  },
+  {
+   "ad": "Arslantepe Sarayı nasıl yapıldı?",
+   "yil": -3300,
+   "yer": "Battalgazi, Malatya",
+   "lat": 38.3819,
+   "lon": 38.3611,
+   "unesco": 2021,
+   "var": null,
+   "neden": "Yiyeceği ve emeği elinde toplayan yöneticiler, depolarını ve törenlerini tek yapıda birleştirmek ister.",
+   "sonuc": "Kralların yazılı tarihinden önce, devletin nasıl işlediğini gösteren bir saray doğar.",
+   "bolum": [
+    {
+     "b": "Yazıdan önce bir saray",
+     "m": "Fırat’a yakın bu tepede yöneticiler tahılı toplar, çalışana yemek dağıtır. Bu iş için depo, avlu, tapınak ve tören odası gerekir. Hepsi zamanla tek bir yapıda birleşir.",
+     "z": "MÖ 3400–3100",
+     "k": "UNESCO 1622",
+     "g": "Köylüler çuvallarla avluya gelir; odalar birbirine koridorla bağlanır, ortada yönetici oturur."
+    },
+    {
+     "b": "Toprak, saman, güneş",
+     "m": "Yapı kerpiçtendir. Toprak, saman ve suyla karılır, kalıpta biçimlenir, güneşte kurur. Yağmurlu mevsimde bu iş durur. Binlerce kerpiç için plan ve ortak emek gerekir.",
+     "z": "MÖ 3400–3100",
+     "k": "UNESCO 1622",
+     "g": "Uzun sıralar hâlinde kerpiç döküm alanı; çocuklar saman taşır, ustalar kalıbı kaldırır."
+    },
+    {
+     "b": "Kalın duvar, ahşap dam",
+     "m": "Kerpiç duvarlar kalın örülür, çamurla sıvanır. Üstüne ağaç kirişler, saz ve sıkıştırılmış toprak gelir. Kalın duvar yazın sıcağı, kışın ayazı geciktirir.",
+     "z": "MÖ 3400–3100",
+     "k": "UNESCO 1622",
+     "g": "Ustalar kirişleri duvara oturtur, saz yayar, silindir taşla damın toprağını bastırır."
+    },
+    {
+     "b": "Duvarda kırmızı ve kara",
+     "m": "Koridor beyaz sıvanır, üstüne kırmızı ve siyahla insan ve hayvan biçimleri çizilir. Ziyaretçi salona bu resimlerin arasından yürür. Yapı gücü gözle de anlatır.",
+     "z": "MÖ 3400–3100",
+     "k": "UNESCO 1622",
+     "g": "Ressam fırçayla kırmızı figürü çizer; elçi meşale ışığında dar koridordan geçer."
+    },
+    {
+     "b": "En zor iş: yazısız hesap",
+     "m": "Depo açılınca kapı ipine kil konur, üstüne mühür basılır. Kırılan mühürler atılmaz, sayılır. Binlerce kil mühür parçası, yazısız bir muhasebenin kanıtıdır.",
+     "z": "MÖ 3400–3100",
+     "k": "Roma Sapienza Üniversitesi kazıları",
+     "g": "Görevli kil topağına mühür basar; kırık mühürler sepete gider, başka biri çentikle sayar."
+    },
+    {
+     "b": "Yangının sakladığı saray",
+     "m": "MÖ 3100’e doğru saray birden yanar ve çöker. Yıkıntı odaların üstünü örter. Felaket yapıyı bitirir ama duvarı, resmi ve mührü binlerce yıl korur.",
+     "z": "MÖ 3100 dolayı",
+     "k": "UNESCO 1622",
+     "g": "Alevler kirişleri sarar, dam çöker; toz durulunca kırık küplerin üstünü toprak kapatır."
+    },
+    {
+     "b": "Bugün: ayağı duvara basmayan çatı",
+     "m": "2021’de (iii) ölçütüyle listeye girer. Koruma çatısının ayakları duvara değil zemine basar. Onarımda yine çamur ve saman kullanılır, 5.300 yıllık duvar yerinde gezilir.",
+     "z": "2021’den bugüne",
+     "k": "UNESCO 1622",
+     "g": "Ziyaretçi sarayın koridorunda yürür; uzman saman katkılı çamurla bir çatlağı kapatır."
+    }
+   ],
+   "not": "Arslantepe’deki dokuz arsenikli bakır kılıç, bilinen en eski kılıçlar arasındadır. Malatya Müzesi’nde görülebilir."
+  },
+  {
+   "ad": "Gordion tümülüsü nasıl yapıldı?",
+   "yil": -740,
+   "yer": "Yassıhöyük, Polatlı, Ankara",
+   "lat": 39.65,
+   "lon": 31.995,
+   "unesco": 2023,
+   "var": "Frigler ve Midas",
+   "neden": "Frig sarayı, ölen kralı ovanın her yerinden görünecek bir mezarla onurlandırmak ister.",
+   "sonuc": "Elli üç metrelik tepe, içindeki ahşap odayı iki bin yedi yüz yıldan uzun süre korur.",
+   "bolum": [
+    {
+     "b": "Babaya yakışan tepe",
+     "m": "MÖ 740 dolayında bir Frig kralı ölür, tahta belki de Midas geçer. Mezar için ovada yüz kadar tümülüsün en büyüğü planlanır. Önce tepe değil, içindeki oda yapılır.",
+     "z": "MÖ 740 dolayı",
+     "k": "Penn Museum",
+     "g": "Ovada küçük tümülüsler; cenaze alayı ahşap tabutla ilerler, ortada geniş bir çukur kazılır."
+    },
+    {
+     "b": "Üç ağaç, bir oda",
+     "m": "Oda için sedir, çam ve ardıç kullanılır. Duvarlar köşeli yontulmuş çamdır, dışlarına ardıç tomruklar dizilir. Kirişler çivisiz geçer. Usta, balta ve keserle çalışır.",
+     "z": "MÖ 740 dolayı",
+     "k": "Penn Museum",
+     "g": "Üç farklı renkte tomruk gelir; marangozlar keserle yüzeyi düzler, geçmeyi tokmakla oturtur."
+    },
+    {
+     "b": "Kralın son sofrası",
+     "m": "Kral sedir tabuta yatırılır. Yüze yakın kişi için bronz kâseler, üç kazan ve işlemeli masalar konur. Kalıntılar mercimekli et yemeği ile mayalı bir içkiye işaret eder.",
+     "z": "MÖ 740 dolayı",
+     "k": "Penn Museum",
+     "g": "Konuklar yemek yer, sonra kâseleri içeri taşır; masa ve kazanlar tabutun yanına dizilir."
+    },
+    {
+     "b": "En zor an: odayı ezdirmemek",
+     "m": "Tonlarca toprağı ahşap tek başına taşıyamaz. Çevresine iri taş duvar örülür, araya ve üste moloz dolar. Çift çatı kirişi yükü dağıtır. Oda kapanınca giriş kalmaz.",
+     "z": "MÖ 740 dolayı",
+     "k": "Penn Museum",
+     "g": "Kesitte oda, taş kabuk ve çift çatı görünür; son kiriş iner, içerideki ışık söner."
+    },
+    {
+     "b": "Bir milyon metreküp",
+     "m": "Taşın üstüne kil, kilin üstüne toprak yığılır. Tepe 300 metre çapa ulaşır. Hesaba göre bin kişinin bir buçuk yıldan uzun çalışması gerekir. Kil suyu ve havayı keser.",
+     "z": "MÖ 740 dolayı",
+     "k": "Penn Museum",
+     "g": "Sonsuz bir sepet kuyruğu spiral yolda yükselir; kesitte sırayla taş, kil ve toprak katları dolar."
+    },
+    {
+     "b": "Sondajla bulunan mezar",
+     "m": "1957’de Rodney Young ekibi önce sondajla odanın yerini arar, sonra tünel açar. Ahşap duvar ayaktadır. İçeride altın çıkmaz ama ahşap ve bronz bir dünya çıkar.",
+     "z": "1957",
+     "k": "Penn Museum",
+     "g": "Tepenin üstünde sondaj makinesi; tünelde madenciler taş kabuğu aşar, lamba ahşap duvarı aydınlatır."
+    },
+    {
+     "b": "Bugün: ayaktaki en eski ahşap",
+     "m": "UNESCO, odayı dünyada ayakta duran bilinen en eski ahşap yapı diye tanıtır. Gordion 2023’te (iii) ölçütüyle listeye girer. Odanın nemi sürekli ölçülür.",
+     "z": "2023’ten bugüne",
+     "k": "UNESCO 1669",
+     "g": "Ziyaretçi tünelin ucundaki parmaklıktan odaya bakar; duvarda küçük bir nem ölçer yanıp söner."
+    }
+   ],
+   "not": "Mezarın Midas’a değil, büyük olasılıkla babasına ait olduğu düşünülür. Ahşap mobilyalar Ankara’da Anadolu Medeniyetleri Müzesi’ndedir."
+  },
+  {
+   "ad": "Ahşap direkli camiler nasıl yapıldı?",
+   "yil": 1299,
+   "yer": "Beyşehir, Konya",
+   "lat": 37.6836,
+   "lon": 31.7192,
+   "unesco": 2023,
+   "var": null,
+   "neden": "Beylikler, kalabalığı soğuktan koruyacak ve yerel ağaçla yapılacak bir ulu cami ister.",
+   "sonuc": "Direk, kiriş ve boyalı tavandan oluşan, orman gibi sıcak bir iç mekân doğar.",
+   "bolum": [
+    {
+     "b": "Yola düşen ustalar",
+     "m": "1240’larda Moğol akınları ustaları Anadolu’ya sürer. Orta Asya’nın ahşap geleneği buradaki taş ustalığıyla buluşur. Beşi Dünya Mirası olan camiler bu dönemin ürünüdür.",
+     "z": "1240–1367",
+     "k": "UNESCO 1694",
+     "g": "Göç kafilesinde sırtında keser ve rende taşıyan marangozlar; Anadolu’da taşçılarla el sıkışırlar."
+    },
+    {
+     "b": "Dışı taş, içi orman",
+     "m": "Beyşehir’de Seyfeddin Süleyman Bey camiyi 1296’da başlatır. Ön yüz kesme taş, öbür duvarlar moloz taştır. Kapıdan girince kırk sekiz ahşap direk karşılar.",
+     "z": "1296–1299",
+     "k": "TDV Eşrefoğlu Camii maddesi",
+     "g": "Dışarıda duvarcılar taş örer; kapı açılınca kamera yüksek direklerin arasına süzülür."
+    },
+    {
+     "b": "Yedi buçuk metreye çıkan direk",
+     "m": "Uzun gövdeler Toros ormanlarından seçilir. Kabuk soyulur, ağaç kurumaya bırakılır. Direk taş kaideye oturur, böylece nem ahşaba geçmez. Başlığı 7,5 metre yüksektedir.",
+     "z": "1296–1299",
+     "k": "TDV; UNESCO 1694",
+     "g": "Öküzler gövdeyi sürükler; ekip halat ve çatal sırıkla direği taş kaideye diker."
+    },
+    {
+     "b": "Kiriş üstüne kiriş",
+     "m": "Başlıkların üstünden ana kirişler uzanır, aralarına küçük kirişler dizilir. En üste toprak dam gelir. Alttan bakınca tavan boyalı geometrik bir halı gibi görünür.",
+     "z": "1296–1299",
+     "k": "TDV; UNESCO 1694",
+     "g": "Kesitte kirişler kat kat biner; iskeledeki nakkaş kirişin altını kırmızı ve laciverte boyar."
+    },
+    {
+     "b": "En zor iş: çivisiz minber",
+     "m": "Kündekâri minberde küçük ceviz parçalar yivlerle birbirine geçer. Tutkal ve çivi aranmaz. Ağaç nemle şişer, kuruyunca çeker, parçalar oynar ama yüzey çatlamaz.",
+     "z": "1290’lar",
+     "k": "TDV; UNESCO 1694",
+     "g": "Usta yıldız parçayı yivine kaydırır; yakın çekimde parçalar hafifçe açılıp kapanır, bütün bozulmaz."
+    },
+    {
+     "b": "Toprak dam, yeni çatı",
+     "m": "Toprak dam her kar ve yağmurda bakım ister. Eşrefoğlu’nun örtüsü 1941’de eğimli çatıya dönüşür, 1956’da bakırla kaplanır. Ahşap içeride yedi yüzyıldır ayaktadır.",
+     "z": "1941–1956",
+     "k": "TDV Eşrefoğlu Camii maddesi",
+     "g": "Damda kar küreyen adamlar; zaman değişir, marangozlar eğimli çatıyı çatar, bakır levha serilir."
+    },
+    {
+     "b": "Bugün: beş cami, tek miras",
+     "m": "Afyon, Sivrihisar, Ankara, Beyşehir ve Kastamonu’daki beş cami 2023’te (ii) ve (iv) ölçütleriyle listeye girer. Hepsi hâlâ ibadet yeridir. En büyük düşman ateş ve nemdir.",
+     "z": "2023’ten bugüne",
+     "k": "UNESCO 1694",
+     "g": "Haritada beş nokta yanar; içeride uzman direğin çatlağına ölçüm pimi takar."
+    }
+   ],
+   "not": "Listede beş cami vardır: Afyon Ulu, Sivrihisar Ulu, Ankara Arslanhane, Beyşehir Eşrefoğlu ve Kastamonu Kasaba Köyü Mahmut Bey."
+  },
+  {
+   "ad": "Bintepeler tümülüsü nasıl yapıldı?",
+   "yil": -560,
+   "yer": "Salihli ve Gölmarmara, Manisa",
+   "lat": 38.56,
+   "lon": 28.0,
+   "unesco": 2025,
+   "var": "Lidyalılar parayı kullanır",
+   "neden": "Lidyalılar, kralları Alyattes’i başkent Sardes’ten bile görülecek bir mezarla anmak ister.",
+   "sonuc": "Dünyanın en büyük tümülüsleri arasına giren yapay tepeler ufku değiştirir.",
+   "bolum": [
+    {
+     "b": "Parayı basan krallık",
+     "m": "Lidya, paranın ilk basıldığı yerlerden biridir. Kral Alyattes MÖ 560 dolayında ölür, ardından Kroisos gelir. Sardes’in kuzeyindeki sırtta ona dev bir mezar yapılır.",
+     "z": "MÖ 560 dolayı",
+     "k": "Sardes Kazı Heyeti",
+     "g": "Saray avlusunda sikke basılır; pencereden Gediz Ovası ve ufukta yeni yığılan tepe görünür."
+    },
+    {
+     "b": "Mermer oda ortada değil",
+     "m": "Önce mezar odası kurulur. Bloklar ince yontulur, tavan kirişlerinden bazıları on altı tonu aşar. Oda tepenin tam ortasında değildir. Bunun hırsızları şaşırtmak için olduğu düşünülür.",
+     "z": "MÖ 560 dolayı",
+     "k": "Sardes Kazı Heyeti",
+     "g": "Taşçılar blok yüzünü parlatır; dev tavan taşı rampadan kaydırılır, üstte tepenin merkezi başka yerde işaretlenir."
+    },
+    {
+     "b": "Etekteki taş halka",
+     "m": "Karnıyarık Tepe’nin içinde bitmemiş bir taş çember bulunur. İki sıra kireçtaşının üstüne yuvarlak bir sıra gelir. Taşçı işaretlerine göre en az yedi ekip çalışır.",
+     "z": "MÖ 6. yüzyıl",
+     "k": "Sardes Kazı Heyeti",
+     "g": "Yedi ekip halkayı farklı yerlerden örer, her taşa kendi işaretini kazır; tepe büyür, halka gömülür."
+    },
+    {
+     "b": "En zor iş: dağ yığmak",
+     "m": "Alyattes’in tepesi 355 metre çapında, 63 metre yüksekliktedir. Bir hesaba göre 2.400 kişi ve 600 hayvan yaklaşık iki buçuk yıl toprak taşır.",
+     "z": "MÖ 560 dolayı",
+     "k": "Sardes Kazı Heyeti",
+     "g": "Kağnılar ve sepetli işçiler halka hâlinde döner; tepe kat kat yükselir, köşede sayaç ilerler."
+    },
+    {
+     "b": "Kim yaptı?",
+     "m": "Herodotos mezarı esnafın, zanaatçıların ve çalışan kadınların yaptığını yazar. Ona göre en büyük pay kadınlarındır. Bu bilgi bir antik yazarın anlatımıdır.",
+     "z": "MÖ 5. yüzyıl anlatısı",
+     "k": "Herodotos I.93; Sardes Kazı Heyeti",
+     "g": "Herodotos tepedeki beş işaret taşına bakar, yerliler anlatır; arkasında çalışan üç grup belirir."
+    },
+    {
+     "b": "Hırsızların tünelleri",
+     "m": "Soyguncular daha Antik Çağ’da içeri girer. Karnıyarık Tepe’de 130 metreden uzun eski tünel izlenir. Arkeologlar yarım kilometreden fazla kazar, oda yine bulunamaz.",
+     "z": "Antik Çağ–21. yüzyıl",
+     "k": "Sardes Kazı Heyeti",
+     "g": "Kandilli soyguncu dar tünelde ilerler; aynı tünelde bugünün arkeoloğu kasklı ve lambalıdır."
+    },
+    {
+     "b": "Bugün: en yeni miras",
+     "m": "Sardes ve Bintepeler 2025’te (iii) ölçütüyle listeye girer, Türkiye’nin 22. alanı olur. 119’dan fazla tümülüs sayılır. Kaçak kazı ve tarım hâlâ en büyük tehlikedir.",
+     "z": "2025’ten bugüne",
+     "k": "UNESCO 1731",
+     "g": "Havadan tarlalar arasında onlarca tepe; kameralar ve görevliler dev tümülüsü gözetler."
+    }
+   ],
+   "not": "Sardes kentinin yirmi metre kalınlığındaki surları ile terasları da aynı Dünya Mirası alanındadır."
+  },
+  {
+   "ad": "Aspendos tiyatrosu nasıl yapıldı?",
+   "yil": 160,
+   "yer": "Serik, Antalya",
+   "lat": 36.939,
+   "lon": 31.1722,
+   "unesco": null,
+   "var": null,
+   "neden": "Zengin Aspendos, oyun ve törenler için bütün kenti toplayacak bir yapı ister.",
+   "sonuc": "Roma dünyasının en iyi korunan tiyatrolarından biri bugüne ulaşır.",
+   "bolum": [
+    {
+     "b": "Yarışan kent",
+     "m": "Aspendos tahıl, tuz ve at ticaretiyle zenginleşir. İki kardeş yapının parasını verir. Mimarı Aspendoslu Zenon’dur. Adı, sahne binasındaki yazıttan bilinir.",
+     "z": "MS 160 dolayı",
+     "k": "Yapı yazıtı; Kültür Bakanlığı",
+     "g": "Zenon kum üstüne yarım daire çizer; iki varlıklı kardeş para kesesini şantiye kâtibine uzatır."
+    },
+    {
+     "b": "Yarısı tepe, yarısı kemer",
+     "m": "Ortadaki basamaklar yamaca oturur, toprağı bedava destek olur. İki kanat ise boşluktadır. Orada kalın tonozlar yükselir. Böylece dolgu ve taş masrafı azalır.",
+     "z": "MS 160 dolayı",
+     "k": "Yapı araştırmaları",
+     "g": "Kesitte yamaç kazılıp basamaklanır; yan kanatta ahşap kalıp üstüne tonoz taşları dizilir."
+    },
+    {
+     "b": "Taşı kaldıran çark",
+     "m": "Bloklar çevredeki puding taşı ve kireçtaşından kesilir. Makaralı vinç halatla kaldırır. Halatı, içinde insanların yürüdüğü büyük bir çark sarar. Az kişi ağır taşı oynatır.",
+     "z": "MS 160 dolayı",
+     "k": "Vitruvius; Roma yapı tekniği",
+     "g": "İki işçi ahşap çarkta yürür, taş ağır ağır yükselir; duvardaki usta eliyle yön verir."
+    },
+    {
+     "b": "Sesi tutan duvar",
+     "m": "Sahne binası basamaklar kadar yükselir, seyirciyi kapatan bir kabuk olur. Ses dağılmaz. Duvarın önünde iki katlı sütunlar ve heykeller, üstünde eğik ahşap örtü vardır.",
+     "z": "MS 160 dolayı",
+     "k": "Yapı araştırmaları",
+     "g": "Oyuncu sahnede konuşur, ses dalgası duvardan basamağa yayılır; en üst sıradaki çocuk güler."
+    },
+    {
+     "b": "En zor iş: suyu vadiden geçirmek",
+     "m": "Kentin suyu 19 kilometre uzaktan gelir. Son vadide delinmiş taş borular basınçla çalışır. İki yüksek kule hattın dönüşlerinde basıncı düzenler. Ekler kireç ve yağla kapanır.",
+     "z": "MS 2–3. yüzyıl",
+     "k": "Aspendos su yolu araştırmaları",
+     "g": "Ustalar delikli taş boruları uç uca iter, eke macun basar; su kuleye tırmanıp öbür yana iner."
+    },
+    {
+     "b": "Selçuklu konukları",
+     "m": "13. yüzyılda Selçuklular sahne binasını saray gibi kullanır, zikzaklı sıva ve çiniyle süsler. Kullanılan yapı onarılır. Tiyatro biraz da bu yüzden ayakta kalır.",
+     "z": "13. yüzyıl",
+     "k": "Kültür Bakanlığı",
+     "g": "Selçuklu ustaları sahne duvarına kırmızı zikzak boyar; pencereye firuze çini yerleştirirler."
+    },
+    {
+     "b": "Bugün: aynı basamaklar",
+     "m": "Atatürk 1930’da burayı görür, onarılıp kullanılmasını ister. Bugün opera ve bale sahnelenir. Ses ve sahne araçları sınırlanır, çünkü titreşim eski taşı yorar.",
+     "z": "1930’dan bugüne",
+     "k": "Kültür Bakanlığı",
+     "g": "Akşam seyirciler mermer basamaklara oturur; orkestra akort yapar, ışık sahne duvarını tarar."
+    }
+   ],
+   "not": "Kentin su yolunda vadiyi aşan basınçlı bir hat da vardır. Aspendos, 2015’ten beri Türkiye’nin Dünya Mirası Geçici Listesi’ndedir."
+  },
+  {
+   "ad": "Malabadi Köprüsü nasıl yapıldı?",
+   "yil": 1147,
+   "yer": "Silvan, Diyarbakır",
+   "lat": 38.1514,
+   "lon": 41.2036,
+   "unesco": null,
+   "var": null,
+   "neden": "Artuklular, Diyarbakır ile Bitlis arasındaki yolu Batman Çayı’nda kesintisiz kılmak ister.",
+   "sonuc": "Çağının en geniş taş kemerlerinden biri, kervanlara hem yol hem barınak olur.",
+   "bolum": [
+    {
+     "b": "Kervanı durduran çay",
+     "m": "Batman Çayı baharda kar suyuyla kabarır. Geçit kapanır, tüccar günlerce bekler. Artuklu beyi Timurtaş kalıcı bir taş köprü ister. İnşaat 1147 dolayında başlar.",
+     "z": "1147 dolayı",
+     "k": "Köprü yazıtı; yapı araştırmaları",
+     "g": "Taşkın suyun başında kervan bekler; Timurtaş karşı kıyıyı gösterir, usta kayalıkları inceler."
+    },
+    {
+     "b": "Kayaya basan ayak",
+     "m": "Ustalar kemerin ayağı için sağlam kaya arar. Suyun azaldığı yaz ayları temel zamanıdır. Köprü bu yüzden düz gitmez, 150 metrelik yolunda kırılarak döner.",
+     "z": "1147 sonrası",
+     "k": "Karayolları; yapı araştırmaları",
+     "g": "Yazın çekilen suda işçiler kaya üstünü temizler; üstten bakışta yol iki yerde kırılır."
+    },
+    {
+     "b": "Ahşaptan geçici köprü",
+     "m": "Taş kemer bitene kadar kendini taşıyamaz. Önce kıyıdan kıyıya dev ahşap kalıp kurulur. Taşlar iki uçtan başlayıp tepeye doğru eşit dizilir. Yük bir yana kayarsa kalıp bozulur.",
+     "z": "12. yüzyıl",
+     "k": "Kemer yapım tekniği",
+     "g": "Çayın üstünde ahşap kafes yükselir; iki ekip karşılıklı taş dizer, aynı hızda tepeye yaklaşır."
+    },
+    {
+     "b": "En zor an: kalıbı sökmek",
+     "m": "Sivri kemerin açıklığı 38,6 metredir. Kilit taşı girince kamalar yavaşça gevşer, kalıp iner. Taşlar birbirini sıkıştırır. Yapan herkes o anda köprünün sesini dinler.",
+     "z": "12. yüzyıl",
+     "k": "Yapı araştırmaları",
+     "g": "Ustabaşı kamaya hafifçe vurur, kalıp bir parmak iner; herkes susar, kemer yerinde kalır."
+    },
+    {
+     "b": "Köprünün içindeki odalar",
+     "m": "Kemerin iki yanındaki dolgu boş bırakılır, içine küçük odalar yapılır. Yolcu ve nöbetçi fırtınada burada barınır. Boşluklar kemerin üstündeki yükü de azaltır.",
+     "z": "12. yüzyıl",
+     "k": "Karayolları; yapı araştırmaları",
+     "g": "Kesitte yolun altındaki odada yolcular ateş yakar; üstlerinden develer geçer."
+    },
+    {
+     "b": "Bey ölür, iş sürer",
+     "m": "Timurtaş 1154’te ölür, köprü onun ardılı Necmeddin Alpı döneminde tamamlanır. Yüzeydeki insan ve hayvan kabartmaları, taş ustalarının sessiz imzası gibi durur.",
+     "z": "1154 dolayı",
+     "k": "Yapı araştırmaları",
+     "g": "Yas tutan ustalar yeniden işe başlar; yontucu kabartmadaki ayakta duran figürü bitirir."
+    },
+    {
+     "b": "Bugün: araçsız köprü",
+     "m": "Yakındaki yeni köprü araç yükünü üstlenir. Malabadi kapsamlı onarımlar görür, bugün yalnız yürüyenleri taşır. Taşkın ve toprak kayması hâlâ yakından izlenir.",
+     "z": "20. yüzyıldan bugüne",
+     "k": "Karayolları",
+     "g": "Yeni köprüden kamyonlar geçer; eski kemerde çocuklar yürür, uzman derzleri elle yoklar."
+    }
+   ],
+   "not": "Evliya Çelebi köprüyü överek anlatır. Yapı 2016’dan beri Türkiye’nin Dünya Mirası Geçici Listesi’ndedir."
+  },
+  {
+   "ad": "Sultanhanı nasıl yapıldı?",
+   "yil": 1229,
+   "yer": "Sultanhanı, Aksaray",
+   "lat": 38.2483,
+   "lon": 33.5464,
+   "unesco": null,
+   "var": "Alaeddin Keykubad ve kervansaraylar",
+   "neden": "Selçuklu sultanı, bozkırda kervanın malını ve canını koruyacak büyük bir durak ister.",
+   "sonuc": "Anadolu’daki en büyük Selçuklu kervansaraylarından biri yükselir.",
+   "bolum": [
+    {
+     "b": "Bir günlük yolun sonu",
+     "m": "Konya ile Aksaray arasındaki bozkırda soygun ve tipi tehlikesi vardır. I. Alaeddin Keykubad yolun üstüne bir han ister. 1229 tarihli yazıt onun adını taşır.",
+     "z": "1229",
+     "k": "Yapı yazıtı; Kültür Bakanlığı",
+     "g": "Kar altında kervan ilerler; uzakta boş düzlükte memurlar ip gerip hanın köşelerini çizer."
+    },
+    {
+     "b": "Mimar Şam’dan",
+     "m": "Yazıtta Muhammed bin Havlan adı geçer. “Dımışkî” sözü onu Şam’a bağlar. Mimar yazlık ve kışlık iki bölüm tasarlar: önde açık avlu, arkada kapalı büyük salon.",
+     "z": "1229",
+     "k": "Yapı yazıtı",
+     "g": "Mimar yere açık ve kapalı iki dikdörtgen çizer; kesitte yaz avlusu, kış salonu birbirine eklenir."
+    },
+    {
+     "b": "Kale gibi duvar",
+     "m": "Kalın moloz duvarlar düzgün kesme taşla kaplanır. Köşelere ve kenarlara payanda kuleler konur. Dışarıdan pencere görünmez. Kapı kapanınca yapı kaleye döner.",
+     "z": "1229 dolayı",
+     "k": "Kültür Bakanlığı; UNESCO Geçici Liste",
+     "g": "İşçiler iki taş yüz arasına harçlı moloz doldurur; gece dev kapı kapanır, surda nöbetçi kalır."
+    },
+    {
+     "b": "Mermere açılan kapı",
+     "m": "Taç kapı mermerdir. Usta pergelle yıldız ağını çizer, sonra keskiyle derinleştirir. Üstteki mukarnas parçaları yerde denenir, sonra sırayla yerine çıkar.",
+     "z": "1229 dolayı",
+     "k": "Kültür Bakanlığı",
+     "g": "Mukarnas parçaları yerde dizilir; iskeledekiler parçayı yukarı çeker, petek gibi birleşir."
+    },
+    {
+     "b": "En zor iş: kış salonu",
+     "m": "Arkadaki salonu kalın taş ayaklar dokuz sahna böler. Üstüne taş tonoz örülür. Ortadaki kubbenin açıklığından ışık girer. Develer, yük ve insanlar aynı çatıda ısınır.",
+     "z": "1229 dolayı",
+     "k": "Kültür Bakanlığı",
+     "g": "Ahşap kalıp raydaymış gibi ileri kayar, tonoz bölüm bölüm örülür; kubbenin deliğinden ışık düşer."
+    },
+    {
+     "b": "Havada duran mescit",
+     "m": "Avlunun ortasında dört kemere oturan küçük bir mescit vardır. Altından geçilir, namaz üst katta kılınır. Böylece hayvanların dolaştığı yerden ayrılır, temiz kalır.",
+     "z": "1229 dolayı",
+     "k": "Kültür Bakanlığı",
+     "g": "Dört kemer birleşir, üstüne küçük oda oturur; altından katır geçerken yolcu merdiveni çıkar."
+    },
+    {
+     "b": "Yangın, onarım, bugün",
+     "m": "Han bir yangından sonra 1278’de onarılır ve büyütülür. Ticaret yolu değişince ıssızlaşır. Bugün müze gibi gezilir, Selçuklu hanlarıyla birlikte Geçici Liste’dedir.",
+     "z": "1278’den bugüne",
+     "k": "Onarım yazıtı; UNESCO Geçici Liste",
+     "g": "Kararmış taşlar sökülüp yenilenir; bugün öğrenciler kış salonunda yankıyı dener."
+    }
+   ],
+   "not": "Ana film kervansaray düzenini anlatır. Bu film tek bir hanın nasıl kurulduğunu gösterir."
+  },
+  {
+   "ad": "İshak Paşa Sarayı nasıl yapıldı?",
+   "yil": 1785,
+   "yer": "Doğubayazıt, Ağrı",
+   "lat": 39.5206,
+   "lon": 44.1292,
+   "unesco": null,
+   "var": null,
+   "neden": "Çıldır ailesinden gelen beyler, İran yolunu gören tepede gücünü gösterecek bir konut ister.",
+   "sonuc": "Osmanlı, Selçuklu, İran ve Kafkas izlerini birleştiren bir sınır sarayı doğar.",
+   "bolum": [
+    {
+     "b": "Yola bakan kaya",
+     "m": "Doğubayazıt, İran’a giden yolun üstündedir. Beyler kayalık bir çıkıntıyı seçer. Buradan ova, kervan ve gelen ordu görülür. Saray hem ev hem yönetim yeridir.",
+     "z": "17–18. yüzyıl",
+     "k": "TDV İshak Paşa Sarayı maddesi",
+     "g": "Kartal bakışıyla kaya ve ova; atlı bey tepede durur, aşağıdan kervan geçer."
+    },
+    {
+     "b": "Önce düz bir zemin",
+     "m": "Kaya eğimlidir, düzlük yoktur. Ustalar boşluğa kalın istinat duvarı ve tonozlu bodrumlar örer. Üstünde 115’e 50 metrelik bir saray yeri çıkar. Bodrum depo olur.",
+     "z": "17–18. yüzyıl",
+     "k": "TDV İshak Paşa Sarayı maddesi",
+     "g": "Yamaç kesitinde tonozlar boşluğu doldurur; üstlerine avluların taş döşemesi serilir."
+    },
+    {
+     "b": "İç içe üç dünya",
+     "m": "Birinci avluda konuk ve asker, ikincide yönetim bulunur. En içeride harem yer alır. Her kapı daha özel bir alana açılır. Plan Topkapı Sarayı’ndaki düzeni hatırlatır.",
+     "z": "18. yüzyıl",
+     "k": "TDV İshak Paşa Sarayı maddesi",
+     "g": "Kamera üç kapıdan sırayla geçer: atlar, divan kurulu, sonra haremin sessiz koridoru."
+    },
+    {
+     "b": "Kışı yenen duvar",
+     "m": "Kışları sert geçer. Kalın taş duvarlar ocaklarla ısınır. Duvar içindeki kanalların sıcak hava taşıdığı düşünülür, bu yüzden saraydan erken bir merkezî ısıtma örneği diye söz edilir.",
+     "z": "18. yüzyıl",
+     "k": "Kültür Bakanlığı",
+     "g": "Kesitte ocaktan çıkan sıcak hava turuncu çizgilerle duvar kanallarından odalara yayılır."
+    },
+    {
+     "b": "En zor iş: taşta dantel",
+     "m": "Taç kapılara ağaç, yaprak, aslan ve geçme işlenir. Ustalar farklı ülkelerin desenini bilir. Sert taşta tek yanlış vuruş bütün yaprağı koparır, parça baştan yontulur.",
+     "z": "18. yüzyıl",
+     "k": "TDV; Kültür Bakanlığı",
+     "g": "Yakın çekimde keski yaprağın damarını açar; kırılan bir parça atılır, usta yeniden çizer."
+    },
+    {
+     "b": "Bir kuşaktan uzun sürer",
+     "m": "Yapım birkaç bey boyunca sürer. 1785 yazıtı İshak Paşa’yı anar. Sonra salgın ve savaşlar gelir, Rus ordusu bölgeyi alır, saray boşalır ve çatıları çöker.",
+     "z": "1785–1918",
+     "k": "TDV İshak Paşa Sarayı maddesi",
+     "g": "Aynı şantiyede çırak yaşlanıp usta olur; sonra boş salona kar yağar."
+    },
+    {
+     "b": "Bugün: cam çatının altında",
+     "m": "Onarımlar 20. yüzyılda başlar. Açık kalan bazı bölümler camlı hafif çatıyla örtülür. Saray Türkiye’nin Geçici Listesi’ndedir, karla kaplı ovaya bakmayı sürdürür.",
+     "z": "1960’lardan bugüne",
+     "k": "UNESCO Geçici Liste",
+     "g": "Vinç cam paneli taş duvarın üstüne indirir; ziyaretçi pencereden karlı ovaya bakar."
+    }
+   ],
+   "not": "Yapımın 1685 dolayında başladığı yaygın olarak aktarılır. Harem kapısındaki yazıt 1785 yılını verir."
+  },
+  {
+   "ad": "Dolmabahçe Sarayı nasıl yapıldı?",
+   "yil": 1856,
+   "yer": "İstanbul",
+   "lat": 41.0392,
+   "lon": 29.0003,
+   "unesco": null,
+   "var": "Islahat Fermanı, Dolmabahçe Sarayı",
+   "neden": "Abdülmecid, devletini Avrupa saraylarıyla boy ölçüşen yeni bir yapıda temsil etmek ister.",
+   "sonuc": "Görkemli bir kıyı sarayı doğar, borçlu hazinenin yükü de artar.",
+   "bolum": [
+    {
+     "b": "Denizin yerine bahçe",
+     "m": "Burası eskiden gemilerin yanaştığı bir koydur. 17. yüzyılda doldurulur, adı “dolma bahçe” olur. Ahşap köşkler yıkılınca geriye gevşek zeminli bir kıyı kalır.",
+     "z": "17. yüzyıl–1842",
+     "k": "TDV Dolmabahçe Sarayı maddesi",
+     "g": "Kayıklar koya taş ve toprak boşaltır; su çekilir, üstünde bahçe ve ahşap köşk belirir."
+    },
+    {
+     "b": "Baba oğul Balyanlar",
+     "m": "Abdülmecid 1842’de taş bir saray ister. Mimarlar Garabet Balyan ile oğlu Nikogos’tur. Dışı Avrupa gibidir, içeride ise selamlık ve harem düzeni sürer.",
+     "z": "1842",
+     "k": "TDV Dolmabahçe Sarayı maddesi",
+     "g": "Garabet ve Nikogos masada plan açar; cephe Avrupa üslubunda, plan içi Osmanlı düzeninde renklenir."
+    },
+    {
+     "b": "Çamura çakılan orman",
+     "m": "Gevşek kıyıda duvar batar. İşçiler zemine sık sık ağaç kazık çakar, üstüne taş ve harçtan kalın bir tabla kurar. Kazık suyun altında kaldıkça çürümez.",
+     "z": "1840’lar",
+     "k": "Kıyı yapı tekniği; Millî Saraylar",
+     "g": "Şahmerdan ağırlığı halatla kalkıp kazığa iner; kesitte yüzlerce kazık üstünde taş tabla belirir."
+    },
+    {
+     "b": "En zor an: gizli kubbe",
+     "m": "Tören Salonu’nun kubbesi içten 36 metre yüksektir. Dışarıdan kubbe gibi görünmez, çatıyla saklanır. Elli altı sütunlu salonun altı ise sıcak havayla ısıtılır.",
+     "z": "1850’ler",
+     "k": "Millî Saraylar",
+     "g": "Kesitte büyük kubbe çatının altında belirir; salonun altından yükselen sıcak hava zeminden çıkar."
+    },
+    {
+     "b": "Altın, kristal, somaki",
+     "m": "Hamamda Mısır’dan gelen su mermeri kullanılır. Bezemede kilolarca altın varak harcanır. Merdivenin kristal korkulukları ve 4,5 tonluk avize ışığı çoğaltır.",
+     "z": "1850’ler",
+     "k": "TDV; Millî Saraylar",
+     "g": "Varakçı ince altın yaprağı fırçayla kabartmaya yapıştırır; avize parça parça yukarı çekilir."
+    },
+    {
+     "b": "Ağır bir fatura",
+     "m": "Saray 7 Haziran 1856’da açılır. O yıllarda Kırım Savaşı biter, devlet ilk dış borçlarını almıştır. Parlak salonlar ile boşalan hazine aynı resmin iki yüzüdür.",
+     "z": "7 Haziran 1856",
+     "k": "TDV Dolmabahçe Sarayı maddesi",
+     "g": "Padişah kapıdan girer, orkestra çalar; kâtip yandaki odada borç defterinin sayfasını çevirir."
+    },
+    {
+     "b": "Bugün: dokuzu beş geçe",
+     "m": "Atatürk 10 Kasım 1938’de burada hayatını yitirir. Saray bugün müzedir. UNESCO listesindeki ayrı bir varlık değildir, koruma işini Millî Saraylar yürütür.",
+     "z": "1938’den bugüne",
+     "k": "Millî Saraylar",
+     "g": "Dokuzu beş geçeyi gösteren saat; onarımcı eldivenle kristal parçayı siler."
+    }
+   ],
+   "not": "Atlasta saraya taşınma yalnız bir bölümde geçer. Saray 1856’dan sonra yönetim merkezi, Cumhuriyet’te ise çalışma ve kabul yeri olur."
+  },
+  {
+   "ad": "Kolezyum nasıl yapıldı?",
+   "yil": 80,
+   "yer": "Roma",
+   "lat": 41.8902,
+   "lon": 12.4922,
+   "unesco": 1980,
+   "var": null,
+   "neden": "Vespasianus, iç savaştan çıkan Roma’da halkın sevgisini kazanmak ister.",
+   "sonuc": "Elli bine yakın seyirciyi dakikalar içinde alabilen dev bir amfitiyatro yükselir.",
+   "bolum": [
+    {
+     "b": "Nero’nun gölü kurur",
+     "m": "Roma’nın ortasında Nero’nun yapay gölü vardır. Vespasianus suyu boşaltır, alanı halka açar. Kudüs seferinin ganimeti yapının parasına dönüşür. İş 70’lerin başında başlar.",
+     "z": "70–72",
+     "k": "Yapı yazıtı; Roma kaynakları",
+     "g": "Kanal açılır, göl boşalır; mühendisler kuruyan tabana kazıklarla oval çizer."
+    },
+    {
+     "b": "Görünmeyen halka",
+     "m": "Yumuşak zemine yaklaşık on iki metre derinlikte beton halka dökülür. Roma betonu kireç, su ve volkan külünden oluşur. Kırık taş katılır, karışım sertleşip kaya olur.",
+     "z": "72 dolayı",
+     "k": "Kolezyum Arkeoloji Parkı",
+     "g": "İşçiler oval çukura sırayla taş ve kül harcı döker; kesitte kalın beton halka sertleşir."
+    },
+    {
+     "b": "Harçsız taş, demir kenet",
+     "m": "Dış duvara yüz bin metreküp traverten gider. Taş Tivoli’den gelir. Bloklar harçsız oturur, 300 ton kadar demir kenet onları tutar. Bugünkü delikler sökülen kenetlerin izidir.",
+     "z": "72–80",
+     "k": "Yapı araştırmaları",
+     "g": "Araba konvoyu ocaktan gelir; usta iki blok arasına demir kenet koyar, üstüne kurşun akıtır."
+    },
+    {
+     "b": "Kemer üstüne kemer",
+     "m": "Dolu duvar yerine kemer kullanılır, yük ayaklara akar. Aynı kalıp yeniden yeniden kurulur. Altta ağır taş, üstte daha hafif tuğla ve beton seçilir. İş hızlanır.",
+     "z": "72–80",
+     "k": "Yapı araştırmaları",
+     "g": "Ahşap kemer kalıbı bir gözden sökülüp yandakine taşınır; katlar sırayla renklenir."
+    },
+    {
+     "b": "En zor iş: 48 metrede çatı",
+     "m": "En üstte 240 direk vardır. Donanma denizcileri halatları çekip dev gölgeliği açar. Rüzgâr kumaşı yelken gibi doldurur, yanlış bir çekiş bütün ağı savurabilir.",
+     "z": "80 sonrası",
+     "k": "Yapı araştırmaları",
+     "g": "Denizciler yukarıda aynı tempoda halat çeker; gölge ağır ağır basamakların üstüne yayılır."
+    },
+    {
+     "b": "Arenanın altı",
+     "m": "Titus 80’de yapıyı yüz gün süren oyunlarla açar. Domitianus arenanın altına tünel, kafes ve asansör ekler. Savaşan insanlar ile hayvanlar bu parlak düzenin bedelini öder.",
+     "z": "80–96",
+     "k": "Suetonius; yapı araştırmaları",
+     "g": "Yer altında işçiler bocurgatı çevirir, kafes yukarı çıkar; kapak açılır, ışık içeri dolar."
+    },
+    {
+     "b": "Taş ocağından simgeye",
+     "m": "1349 depremi güney dış duvarı yıkar. Dökülen taşlar Roma’daki başka yapılara gider. Kolezyum bugün Roma’nın tarihî merkeziyle birlikte 1980’den beri listededir.",
+     "z": "1349’dan bugüne",
+     "k": "UNESCO 91",
+     "g": "Çöken taşlar arabaya yüklenir, yeni bir sarayın duvarına girer; bugün çelik destekli dış duvar."
+    }
+   ],
+   "not": "Kolezyum, Roma’nın tarihî merkeziyle birlikte Dünya Mirası’dır. Seyirci sayısı için 50 bin ile 80 bin arasında tahminler vardır."
+  },
+  {
+   "ad": "Çin Seddi nasıl yapıldı?",
+   "yil": 1570,
+   "yer": "Pekin yakını, Çin",
+   "lat": 40.4319,
+   "lon": 116.5704,
+   "unesco": 1987,
+   "var": null,
+   "neden": "Çin hanedanları, kuzey bozkırından gelen akınları yavaşlatmak ve haber almak ister.",
+   "sonuc": "Duvar, kule, geçit ve garnizonlardan oluşan binlerce kilometrelik bir savunma düzeni doğar.",
+   "bolum": [
+    {
+     "b": "Tek değil, birçok duvar",
+     "m": "Çin Seddi bir kerede yapılmaz. MÖ 8. yüzyıldan sonra beylikler ayrı duvarlar kurar. Qin Shi Huang MÖ 220 dolayında bazılarını birleştirir. Taş duvarların çoğu Ming dönemindendir.",
+     "z": "MÖ 220 – MS 1644",
+     "k": "UNESCO 438",
+     "g": "Haritada farklı renkte duvar parçaları sırayla belirir; bazıları birleşir, sonuncusu taş görünür."
+    },
+    {
+     "b": "Dövülen toprak",
+     "m": "Taşın az olduğu yerde iki tahta arasına toprak dökülür. İşçiler tokmakla döver, tahtayı yukarı alır, yeniden doldurur. İnce kat kat duvar, çölde iki bin yıl kalabilir.",
+     "z": "MÖ 2. yüzyıl",
+     "k": "UNESCO 438",
+     "g": "İki ahşap kalıp arasında sıra hâlinde tokmaklar iner; duvar her katta bir karış yükselir."
+    },
+    {
+     "b": "Dağda kurulan fırın",
+     "m": "Ming ustaları dağda taş temel üstüne tuğla örer. Tuğla yakın fırınlarda pişer. Yük insan sırtında, sepette, eşekle çıkar. Dik yamaçta araba işe yaramaz.",
+     "z": "14–17. yüzyıl",
+     "k": "UNESCO 438; Ming duvarı araştırmaları",
+     "g": "Dumanı tüten fırından tuğla çıkar; taşıyıcılar sırtlarında küfeyle dağın sırtına tırmanır."
+    },
+    {
+     "b": "Pirinçli harç",
+     "m": "Bazı Ming duvarlarında kirece yapışkan pirinç lapası karışır. Araştırmalar pirincin harcı sıkı ve dayanıklı yaptığını gösterir. Mutfaktaki nişasta duvarı ayakta tutar.",
+     "z": "14–17. yüzyıl",
+     "k": "Yang, Zhang, Ma 2010",
+     "g": "Kazanda pirinç kaynar, kirece katılır; usta yapışkan ak harcı tuğlaya sürer."
+    },
+    {
+     "b": "En zor olan: insan",
+     "m": "Asker, köylü ve hükümlü ailesinden uzakta çalışır. Soğuk, açlık ve düşme can alır. Ölenlerin duvara gömüldüğü anlatılır, kazılar bu söylenceyi doğrulamaz.",
+     "z": "MÖ 3.–MS 17. yüzyıl",
+     "k": "UNESCO 438; tarih araştırmaları",
+     "g": "Karlı sırtta yorgun işçiler taş çeker; biri cebindeki aile mektubunu okuyup yeniden kalkar."
+    },
+    {
+     "b": "Dumanla konuşan kuleler",
+     "m": "Duvar tek başına yetmez. Kuleler gündüz dumanla, gece ateşle haber verir. 1570 dolayında komutan Qi Jiguang Pekin çevresine içinde asker kalan tuğla kuleler ekler.",
+     "z": "1570 dolayı",
+     "k": "Ming duvarı araştırmaları",
+     "g": "Bir kuleden duman yükselir, sıradaki yanıt verir; haritada haber dağdan dağa sıçrar."
+    },
+    {
+     "b": "Bugün: duvarın tamamı yok",
+     "m": "Seddin bütün dönemlerde 20 bin kilometreyi aştığı hesaplanır. 1987’de listeye girer. Birçok parça erozyon ve tuğla sökümüyle yok olur, kalanlar onarım bekler.",
+     "z": "1987’den bugüne",
+     "k": "UNESCO 438",
+     "g": "İplerle bağlı onarımcılar yıkık kuleye eski tuğlayı dizer; sislerin içinde duvar kıvrılır."
+    }
+   ],
+   "not": "Film en iyi korunan Ming duvarına odaklanır. Çin Seddi’nin Ay’dan çıplak gözle görüldüğü sözü doğru değildir."
+  },
+  {
+   "ad": "Petra kayaya nasıl oyuldu?",
+   "yil": -10,
+   "yer": "Wadi Musa, Ürdün",
+   "lat": 30.3222,
+   "lon": 35.4517,
+   "unesco": 1985,
+   "var": null,
+   "neden": "Nebatiler, baharat yollarının kesiştiği kurak vadide su ve görkem ister.",
+   "sonuc": "Yarısı oyulmuş, yarısı örülmüş bir çöl kenti ortaya çıkar.",
+   "bolum": [
+    {
+     "b": "Çölün tüccarları",
+     "m": "Nebatiler buhur ve baharat taşıyan develeri bu vadide karşılar. Sarp kayalar kenti saklar. Ticaretten gelen parayla mezarlar, tapınaklar ve geniş bir cadde yapılır.",
+     "z": "MÖ 4.–MS 1. yüzyıl",
+     "k": "UNESCO 326",
+     "g": "Deve kervanı dar Siq geçidine girer; karanlık kayanın ucunda pembe ışık görünür."
+    },
+    {
+     "b": "Önce su",
+     "m": "Yılda az yağmur düşer, ama sel bir anda gelir. Ustalar kayaya kanal açar, seti ve tünelle seli saptırır, suyu sarnıçta toplar. Kent, suyu yönettiği için büyür.",
+     "z": "MÖ 1.–MS 1. yüzyıl",
+     "k": "UNESCO 326",
+     "g": "Sel dar geçide koşar, taş sete çarpıp tünele döner; berrak su kaya kanalından sarnıca akar."
+    },
+    {
+     "b": "Yukarıdan başlamak",
+     "m": "Usta önce kayanın yüzünü düzler. Sonra tepeye basamaklarla çıkar, cepheyi yukarıdan aşağı oyar. Bitmemiş mezarlarda üst bölüm tamam, alt kaya hâlâ kabadır.",
+     "z": "MÖ 1.–MS 1. yüzyıl",
+     "k": "Petra bitmemiş mezar incelemeleri",
+     "g": "Usta kaya sahanlığında tepe süsünü yontar; zemin adım adım alçalır, cephe iner."
+    },
+    {
+     "b": "Kırk metrelik Hazne",
+     "m": "Hazne yaklaşık 40 metre yükselir. Üst katta yuvarlak bir küçük tapınak, altta sütunlar belirir. Yunan biçimleri Nebati ustalığıyla birleşir. Sütunların çoğu kayadan hiç ayrılmaz.",
+     "z": "MÖ 1. yüzyıl sonu",
+     "k": "UNESCO 326",
+     "g": "Cephenin çizgileri kayada yukarıdan aşağı açılır; alttaki insanlar ölçeği gösterir."
+    },
+    {
+     "b": "En zor an: geri dönüş yok",
+     "m": "Kumtaşı yumuşaktır ama damarlıdır. Usta kırılan parçayı aynı kayadan yeniden çıkaramaz. Damar bozuk gelirse oyuk açar, başka taştan yama koyar ve sıvayla kapatır.",
+     "z": "MÖ 1.–MS 1. yüzyıl",
+     "k": "Petra yapı araştırmaları",
+     "g": "Keski bir damara denk gelir, köşe kopar; usta boşluğu kare yapıp yeni taş oturtur."
+    },
+    {
+     "b": "Kervan denize kayar",
+     "m": "106’da Roma krallığı alır. Ticaret deniz yoluna kayar, 363 depremi kenti yıkar. Halk azalır. 1812’de gezgin Burckhardt, Petra’yı Avrupa’ya yeniden tanıtır.",
+     "z": "106–1812",
+     "k": "Tarih araştırmaları; UNESCO",
+     "g": "Gemiler Kızıldeniz’de, boş pazar yeri vadide; 1812 giysili gezgin gizlice not alır."
+    },
+    {
+     "b": "Bugün: yelin yonttuğu kent",
+     "m": "Petra 1985’te (i), (iii) ve (iv) ölçütleriyle listeye girer. Rüzgâr, tuz ve sel cepheleri inceltir. Eski Nebati kanallarını onarmak bugün de kenti selden korur.",
+     "z": "1985’ten bugüne",
+     "k": "UNESCO 326",
+     "g": "Uzman tuzlanan taşı ölçer; işçiler iki bin yıllık su kanalındaki kumu temizler."
+    }
+   ],
+   "not": "Hazne’nin bir kral mezarı olduğu düşünülür. Adı, tepedeki taş kapta hazine saklandığı söylencesinden gelir."
+  },
+  {
+   "ad": "Notre Dame nasıl yapıldı?",
+   "yil": 1163,
+   "yer": "Paris",
+   "lat": 48.853,
+   "lon": 2.3499,
+   "unesco": 1991,
+   "var": null,
+   "neden": "Paris piskoposu, büyüyen kentin ortasında göğe yükselen ışıklı bir katedral ister.",
+   "sonuc": "Sivri kemer, kaburgalı tonoz ve uçan payanda Gotik mimarinin gücünü gösterir.",
+   "bolum": [
+    {
+     "b": "Adada bir şantiye",
+     "m": "Piskopos Maurice de Sully 1163’te Seine üstündeki adada işi başlatır. Eski kiliseler yıkılır, kalın temeller kazılır. Taş Paris’in altındaki ve çevresindeki ocaklardan gelir.",
+     "z": "1163",
+     "k": "Notre Dame yapı araştırmaları",
+     "g": "Yelkenli kayık kireçtaşı getirir; adada eski duvar sökülürken yeni temel çukuru açılır."
+    },
+    {
+     "b": "Duvarı hafifleten kemer",
+     "m": "Romanesk duvar kalın ve karanlıktır. Gotik usta sivri kemer ve kaburga kurar. Yük belli noktalara akar. Duvar artık yalnız taşıyıcı değildir, içine büyük pencere açılır.",
+     "z": "12. yüzyıl",
+     "k": "Notre Dame yapı araştırmaları",
+     "g": "Kalın duvar saydamlaşır; kaburgalar yükü ayaklara indirir, boşalan yerde vitray parlar."
+    },
+    {
+     "b": "Binaya uzanan taş kollar",
+     "m": "Yüksek tonoz duvarı dışarı iter. Dıştan gelen kemerli payandalar bu itmeyi karşılar. Adları uçan payandadır. Ustalar bunları da ahşap kalıp üstünde tek tek örer.",
+     "z": "12–14. yüzyıl",
+     "k": "A. Tallon lazer taramaları",
+     "g": "Kesitte tonoz dışa iter, taş kol yerine oturup oku durdurur; kalıp ardından sökülür."
+    },
+    {
+     "b": "Demirle dikilen taş",
+     "m": "2019’dan sonra uzmanlar yapıda binlerce demir zımba bulur. En eskileri 1160’lardandır. Notre Dame’ın, demiri bu ölçüde kullanan bilinen ilk Gotik katedral olduğu anlaşılır.",
+     "z": "1160’lar; 2023",
+     "k": "L’Héritier ve ekibi 2023",
+     "g": "Demirci kor hâlindeki zımbayı büker; usta iki taşı onunla bağlar, üstüne kurşun akıtır."
+    },
+    {
+     "b": "Çatıdaki orman",
+     "m": "Çatıyı yüzlerce meşeden kesilen kirişler taşır, bu yüzden adı “orman”dır. Ustalar ağacı yaşken baltayla yontar, geçmeleri yerde dener, söker ve yukarıda yeniden kurar.",
+     "z": "13. yüzyıl",
+     "k": "Notre Dame çatı araştırmaları",
+     "g": "Marangozlar üçgen makası yerde kurar, parçalara işaret koyar; vinç onu tonozun üstüne çeker."
+    },
+    {
+     "b": "En zor an: 15 Nisan 2019",
+     "m": "Akşam çatıda yangın çıkar. Meşe orman yanar, 19. yüzyılın sivri kulesi devrilir. İtfaiyeciler kuzey kulesine çıkar, çan iskeletini ve taş gövdeyi kurtarır.",
+     "z": "15 Nisan 2019",
+     "k": "Notre Dame onarım kurumu",
+     "g": "Duman içinde itfaiyeciler dar merdivenden hortum çeker; uzaktaki kalabalık susup kuleye bakar."
+    },
+    {
+     "b": "Bugün: baltanın dönüşü",
+     "m": "Onarımda yüzlerce meşe seçilir, kirişlerin bir bölümü eski gibi elle yontulur. Katedral 7 Aralık 2024’te açılır. Genç ustalar Ortaçağ bilgisini geleceğe taşır.",
+     "z": "2021–2024",
+     "k": "Notre Dame onarım kurumu",
+     "g": "Genç marangoz baltayla meşeyi yontar; vinç yeni kuleyi kaldırır, çanlar çalar."
+    }
+   ],
+   "not": "Notre Dame, 1991’de “Paris, Seine Kıyıları” adıyla listeye giren alanın parçasıdır."
+  },
+  {
+   "ad": "Machu Picchu nasıl yapıldı?",
+   "yil": 1450,
+   "yer": "Cusco, Peru",
+   "lat": -13.1631,
+   "lon": -72.545,
+   "unesco": 1983,
+   "var": "İnka İmparatorluğu",
+   "neden": "İnka hükümdarı Pachacuti, kutsal dağların arasında bir saray ve tören yeri ister.",
+   "sonuc": "Sarp bir sırtta, suyu ve depremi hesaba katan iki yüz kadar yapı yükselir.",
+   "bolum": [
+    {
+     "b": "Bulutların sırtında",
+     "m": "Yer 2.430 metre yükseklikte, iki doruk arasındaki dar sırttadır. Hükümdar Pachacuti’nin 15. yüzyılda burayı mülkü olarak kurdurduğu düşünülür. Aşağıda Urubamba Irmağı kıvrılır.",
+     "z": "15. yüzyıl",
+     "k": "UNESCO 274",
+     "g": "Bulut açılır, çıplak sırt görünür; İnka görevlileri dorukları işaret edip iplerle alanı ayırır."
+    },
+    {
+     "b": "Taş ocağı yerindedir",
+     "m": "Granit uzaktan gelmez, sırtın kendi kayalarından çıkar. Ustalar doğal çatlakları kullanır. Sert çekiç taşlarıyla vurur, bronz kaldıraçla ayırır. Demir ve tekerlek yoktur.",
+     "z": "15. yüzyıl",
+     "k": "UNESCO 274; jeoloji araştırmaları",
+     "g": "Ustalar çatlağa kama iter, kaldıraca yüklenir; blok kısa bir rampadan halatla çekilir."
+    },
+    {
+     "b": "Kâğıt girmeyen derz",
+     "m": "Önemli duvarlarda harç yoktur. Usta taşı komşusuna dener, değen yeri döver, yeniden dener. Bıçak girmeyecek kadar sıkı derz böyle çıkar. Sıradan evlerde ise çamur harcı görülür.",
+     "z": "15. yüzyıl",
+     "k": "İnka taş işçiliği deneyleri",
+     "g": "İki kişi taşı kaldırıp indirir; usta toz kalan yüksek noktayı çekiç taşla ezer, derz kapanır."
+    },
+    {
+     "b": "En zor iş: görünmeyen temel",
+     "m": "Yılda yaklaşık iki metre yağmur düşer. Emeğin büyük bölümü toprağın altındadır. Kaya, çakıl, kum ve toprak katları suyu süzer. Kent bu yüzden yamaçtan kaymaz.",
+     "z": "15. yüzyıl",
+     "k": "Wright ve Valencia araştırmaları",
+     "g": "Kesitte teras kat kat dolar: iri taş, çakıl, kum, toprak; yağmur süzülüp aşağı akar."
+    },
+    {
+     "b": "Depremle dans",
+     "m": "Kapı ve pencereler yukarı doğru daralır, duvarlar içe yatar. Köşeler birbirine geçer. Sarsıntıda taşlar biraz oynar, sonra yerine oturur. İnka mimarisi kırılmak yerine esner.",
+     "z": "15. yüzyıl",
+     "k": "İnka mimarisi araştırmaları",
+     "g": "Sarsıntıda duvar taşları milimetrik oynar; yamuk kapının üst taşı yerinde kalır."
+    },
+    {
+     "b": "On altı çeşme, sonra sessizlik",
+     "m": "Kaynak suyu taş kanalla gelir, art arda on altı çeşmeden iner. 16. yüzyılda İspanyol işgali İnka düzenini yıkar. Kent boşalır, duvarları orman örter.",
+     "z": "15–16. yüzyıl",
+     "k": "Wright ve Valencia; UNESCO",
+     "g": "Su basamaklı çeşmelerden iner; son sakinler yola çıkar, sarmaşık hızla duvarı kaplar."
+    },
+    {
+     "b": "Bugün: ayak izinin ağırlığı",
+     "m": "Yöre halkı burayı bilir, Hiram Bingham 1911’de dünyaya duyurur. 1983’te (i), (iii), (vii) ve (ix) ölçütleriyle listeye girer. Ziyaretçi sayısı sınırlanır.",
+     "z": "1911’den bugüne",
+     "k": "UNESCO 274",
+     "g": "1911’de köylü çocuk Bingham’a yol gösterir; bugün görevliler ziyaretçileri küçük gruplara ayırır."
+    }
+   ],
+   "not": "Yapanlar yazı kullanmadığı için kimi bilgiler kazıdan ve sonraki İspanyol kayıtlarından çıkarılır. Atlastaki İnka filmi yapım tekniğini anlatmaz."
+  },
+  {
+   "ad": "Tac Mahal nasıl yapıldı?",
+   "yil": 1632,
+   "yer": "Agra, Hindistan",
+   "lat": 27.1751,
+   "lon": 78.0421,
+   "unesco": 1983,
+   "var": null,
+   "neden": "Babür hükümdarı Şah Cihan, ölen eşi Mümtaz Mahal için eşsiz bir türbe ister.",
+   "sonuc": "Kubbe, bahçe ve mermer işçiliğini birleştiren bir anıt yirmi yılı aşkın sürede biter.",
+   "bolum": [
+    {
+     "b": "Yasla başlayan iş",
+     "m": "Mümtaz Mahal 1631’de doğum sırasında ölür. Şah Cihan 1632’de Yamuna Irmağı kıyısında türbeyi başlatır. Bahçe, cami ve konuk evi de aynı planın içindedir.",
+     "z": "1632",
+     "k": "TDV Tac Mahal maddesi",
+     "g": "Şah Cihan ırmak kıyısında sessizce durur; arkasında mimarlar büyük planı kumaşa çizer."
+    },
+    {
+     "b": "Irmağı tutan kuyular",
+     "m": "Kıyı kumu dev yükü taşımaz. İşçiler derin kuyular kazar, içlerini taş ve harçla doldurur. Yapı bu ayakların üstündeki geniş tablaya oturur. Nem, temelin parçasıdır.",
+     "z": "1632 sonrası",
+     "k": "Tac Mahal yapı araştırmaları",
+     "g": "Kesitte yan yana kuyular kuma iner, taşla dolar; üstlerini tuğla ve harç tabla örter."
+    },
+    {
+     "b": "Yirmi bin el",
+     "m": "Kaynaklar yirmi bin kişinin çalıştığını yazar. Ekipte Hint, İran ve Osmanlı ustaları anılır. Baş mimar için kaynaklar Üstad Ahmed ile Üstad İsa adlarını verir.",
+     "z": "1632–1654",
+     "k": "TDV Tac Mahal maddesi",
+     "g": "Geniş şantiyede taşçı, hattat, duvarcı ve marangoz; üç farklı dilde ölçü bağırılır."
+    },
+    {
+     "b": "Mermer yolda",
+     "m": "Ak mermer Makrana’dan, yüzlerce kilometre öteden gelir. Öküz arabaları ağır blokları çeker. Gövde tuğladır, mermer onu kaplar. Kızıl kumtaşı öbür yapılarda kullanılır.",
+     "z": "1632–1640’lar",
+     "k": "TDV; yapı araştırmaları",
+     "g": "Uzun öküz dizisi tozlu yolda mermeri çeker; kesitte tuğla gövdeye ak levha takılır."
+    },
+    {
+     "b": "En zor an: çift kubbe",
+     "m": "İçte alçak, dışta yüksek bir kubbe vardır. Aradaki boşluk, salonu küçük tutar ama dışarıdan görkem verir. Yapı tepedeki alemle birlikte 70 metreyi aşar.",
+     "z": "1640’lar",
+     "k": "TDV Tac Mahal maddesi",
+     "g": "Kesitte küçük kubbe kapanır, üstünde soğan biçimli ikinci kubbe halka halka yükselir."
+    },
+    {
+     "b": "Taştan çiçekler",
+     "m": "Usta mermeri ince oyar, yuvaya akik, yeşim ve lacivert taşı yerleştirir. Parçalar tam uyana kadar zımparalanır. Yazı yukarı çıktıkça büyür, göz bütün harfleri eş görür.",
+     "z": "1632–1654",
+     "k": "TDV Tac Mahal maddesi",
+     "g": "Usta yay biçimli aletle taş yaprağı keser, mermer yuvaya oturtur; hattın boyu yukarıda büyür."
+    },
+    {
+     "b": "Bugün: sararan mermer",
+     "m": "Anıt 1983’te (i) ölçütüyle listeye girer. Hava kirliliği mermeri sarartır. Onarımcılar killi bir çamur sürer, kuruyunca kiri alıp yıkar. Yamuna’nın suyu da izlenir.",
+     "z": "1983’ten bugüne",
+     "k": "UNESCO 252",
+     "g": "İskeledeki onarımcı duvara çamur sürer, kuruyan kat yıkanınca altından ak mermer çıkar."
+    }
+   ],
+   "not": "Şah Cihan’ın ustaların ellerini kestirdiği ya da karşıya siyah bir Tac planladığı anlatılır. İkisinin de güvenilir kanıtı yoktur."
+  },
+  {
+   "ad": "Eyfel Kulesi nasıl yapıldı?",
+   "yil": 1889,
+   "yer": "Paris",
+   "lat": 48.8584,
+   "lon": 2.2945,
+   "unesco": 1991,
+   "var": null,
+   "neden": "Fransa, İhtilal’in yüzüncü yılındaki dünya sergisinde demirin gücünü göstermek ister.",
+   "sonuc": "300 metrelik kule iki yıldan biraz uzun sürede biter ve kırk yıl dünyanın en yükseği kalır.",
+   "bolum": [
+    {
+     "b": "107 tasarı, bir kule",
+     "m": "1889 sergisi için 300 metrelik kule istenir. 107 tasarı yarışır. İlk çizimi Eiffel’in mühendisleri Koechlin ve Nouguier yapar, mimar Sauvestre kemerleri güzelleştirir.",
+     "z": "1884–1886",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Masada yüzlerce çizim; mühendis dört ayaklı direği çizer, mimar altına büyük kemeri ekler."
+    },
+    {
+     "b": "Irmağın yanında temel",
+     "m": "Kazı 26 Ocak 1887’de başlar. Seine yakınında çukura su dolar. İşçiler basınçlı hava verilen metal sandıkların içinde kazar. Hava suyu dışarıda tutar, sonra beton dökülür.",
+     "z": "1887",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Kesitte metal sandık içinde lambalı işçiler kazar, hava suyu iter; sonra beton dolar."
+    },
+    {
+     "b": "On sekiz bin parça",
+     "m": "Kule 18.038 parçadan oluşur. Her biri fabrikada milimetreye yakın ölçüyle çizilir ve delinir. Uymayan parça yerinde zorlanmaz, fabrikaya geri gider.",
+     "z": "1887–1889",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Levallois atölyesinde mühendis delikleri ölçer; numaralı kirişler at arabasına yüklenir."
+    },
+    {
+     "b": "Dört kişi, bir perçin",
+     "m": "Parçaları 2,5 milyon perçin tutar. Biri perçini kızdırır, biri yerine koyar, biri başını biçimler, biri çekiçler. Demir soğurken çekilir, levhaları sıkıştırır.",
+     "z": "1887–1889",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Kızıl perçin maşayla uzanır, dört kişi sırayla iş yapar; soğuyan demir levhaları sıkar."
+    },
+    {
+     "b": "En zor an: dört eğik ayak",
+     "m": "Ayaklar eğik yükselir, birinci katta buluşmalıdır. Ahşap iskele, kum kutuları ve hidrolik krikolar onları milim milim ayarlar. Birinci kat 1 Nisan 1888’de tamamlanır.",
+     "z": "1 Nisan 1888",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Kum kutusundan kum akar, dev ayak birkaç milim iner; delikler hizalanır, perçin girer."
+    },
+    {
+     "b": "Sevmeyenler ve radyo",
+     "m": "Ünlü sanatçılar 1887’de kuleyi “yararsız” bulup bildiri yayımlar. Kule 31 Mart 1889’da biter. İzni yirmi yıllıktır. Radyo anteni işe yarayınca sökülmekten kurtulur.",
+     "z": "1887–1910",
+     "k": "Eyfel Kulesi resmî sitesi",
+     "g": "Gazetede imzalı bildiri; yıllar geçer, tepeye anten takılır, asker kulaklığıyla mesaj dinler."
+    },
+    {
+     "b": "Bugün: fırçayla yaşayan demir",
+     "m": "7.300 tonluk demir, boyanmazsa paslanır. Ekipler yıllarca süren turlarla fırçayla boyar. Sıcakta tepesi birkaç santim uzar. 1991’den beri Dünya Mirası alanındadır.",
+     "z": "1889’dan bugüne",
+     "k": "Eyfel Kulesi resmî sitesi; UNESCO",
+     "g": "Halata bağlı boyacı kirişi fırçalar; aşağıda Seine ve kent küçücük görünür."
+    }
+   ],
+   "not": "Kule, “Paris, Seine Kıyıları” Dünya Mirası alanının içindedir. Bu alan 1991’de listeye girmiştir."
+  }
+ ],
+ "atlanan": [
+  [
+   "Mısır piramitleri",
+   "Atlastaki film taş ocağı, kızak, ıslak kum, rampa, işçi ve mezar odasını zaten ayrıntılı anlatıyor."
+  ],
+  [
+   "Mostar Köprüsü",
+   "Atlastaki film Mimar Hayreddin’i, tek kemeri, kalıp sökme anını, 1993 yıkımını ve 2004 onarımını anlatıyor."
+  ],
+  [
+   "Hasankeyf köprüsü",
+   "Kemer ve ahşap orta bölüm atlasta var; kemer kalıbı tekniği Malabadi filminde gösteriliyor."
+  ],
+  [
+   "Yerebatan Sarnıcı",
+   "Atlastaki film sütun düzenini, devşirme parçaları ve su yolunu anlatıyor."
+  ],
+  [
+   "Sümela Manastırı",
+   "Atlastaki film kuruluşu, kayaya yerleşimi, freskleri ve onarımı anlatıyor; oyma ve istinat tekniği Kapadokya ile İshak Paşa filmlerinde var."
+  ],
+  [
+   "Topkapı Sarayı",
+   "Tek seferde yapılmış bir yapı değil; avlu avlu büyümesi ve işleyişi atlastaki filmde var."
+  ],
+  [
+   "Artemis Tapınağı",
+   "Yangın ve yeniden yapım atlasta var; alanı Efes filminin bugün bölümünde anılıyor."
+  ],
+  [
+   "Derinkuyu Yeraltı Şehri",
+   "Atlasta ayrı filmi var; Kapadokya filmi bunun yerine kaya kiliselerini işliyor."
+  ]
+ ]
+}

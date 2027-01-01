@@ -1,5 +1,5 @@
 import json,glob,os
-S='adem idris nuh hud salih ibrahim lut ismail ishak yakub yusuf eyyub suayb musa harun davud suleyman ilyas elyesa yunus zulkifl zekeriya isa1 yahya isa2'.split()
+S='adem idris nuh hud salih ibrahim lut ismail ishak yakub yusuf eyyub suayb musa harun davud suleyman ilyas elyesa yunus zulkifl zekeriya isa1 yahya isa2 lokman'.split()
 o={}
 for a in S:
     d=json.load(open(f'senaryo/{a}.json'));o[a]={'ad':d['ad'],'soz':d['soz'],'p':[[[b['b'],b['m'],b['k'].replace('Kaynak: ',''),b['z']] for b in p['bolum']] for p in d['perdeler']]}

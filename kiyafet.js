@@ -374,7 +374,7 @@ const kum=(t,n)=>{const m=kume0(t,n),f=FARK2[t.split(':')[0]]||(/^atli/.test(t)?
 Maket.kume=(t,n)=>etkin&&ESKI.test(t)?kum(giysi(t,etkin,{ad:'sur',n}).split('+')[0],n):M2.has(t.split(':')[0])?kum(t,n):kume0(t,n);
 const S0=Maket.Sahne;
 Maket.Sahne=class extends S0{
- kur(){const o=etkin;etkin=OLAY.get(this.d)||(this.d.yil!=null&&this.d.olay?{y:this.d.yil,ad:this.d.olay,k:'S',yer:'',lat:this.d.lat,lon:this.d.lon}:null);this.olayi=etkin;try{super.kur()}finally{etkin=o}}
+ kur(){const o=etkin;etkin=OLAY.get(this.d)||(this.d.yil!=null&&this.d.olay?{y:this.d.yil,ad:this.d.olay,k:'S',yer:'',lat:this.d.lat,lon:this.d.lon}:null);this.olayi=etkin;const yo=window.YIL;window.YIL=etkin?+etkin.y:null;try{super.kur()}finally{etkin=o;window.YIL=yo}}
  birlik(b){const e=this.olayi;let P=null;if(e&&ESKI.test(b.tip0||b.tip)){b.tip0??=b.tip;P=giysi(b.tip0,e,{ad:b.ad,n:b.n,etiket:b.etiket}).split('+');b.tip=P[0];if(/^atliAraba/.test(b.tip)&&b.n>1)b.olcek=.8}super.birlik(b);if(P&&b.at&&!/^(atli|sipahi|anadolu|akinci|kral:|kral$|savasar)/.test(P[0]))b.at=0;
   if(P){if(b.m.instanceColor&&M2.has(P[0].split(':')[0])){const m=kum(P[0],b.n);this.ic.remove(b.m);b.m=m;this.ic.add(m)}
    // karışık birlik: konumu asıl birlik hesaplar, her kişi yalnız bir kılıkla çizilir

@@ -1,11 +1,15 @@
 // İlk Çağ filmleri: her olay kendi modelleriyle, bölüm bölüm çekilir. Ortak kurucu: FILMKUR
-const FILMKUR=(ad,o)=>{const{sm,lerp,rnd}=Maket,d=CENK.cenk(ad,{sakin:1,muzik:'huzun',R:17,yavas:[-9,-8],...o,efekt(s,S,a){
+const FILMKUR=(ad,o)=>{const{sm,lerp,rnd}=Maket;let par=null;
+// par: sahnenin parşömeni varsa verilen saniyeye taşınır
+if(o.par!=null){const q=[...SAHNE_,...SAHNE].find(s=>s.par&&s.olay.replace(/’/g,"'").startsWith(ad.replace(/’/g,"'")));if(q){const p=q.par,k=o.par-p.t0;par={...p,t0:p.t0+k,bas:p.bas+k,ma:p.ma.map(m=>[m[0]+k,m[1]]),mh:p.mh+k,kap:p.kap+k}}else console.warn('parşömen yok',ad)}
+const d=CENK.cenk(ad,{sakin:1,muzik:'huzun',R:17,yavas:[-9,-8],...o,efekt(s,S,a){
  const ekle=(tip,L,olcek,don)=>{const m=Maket.kume(tip,L.length);s.ic.add(m);const g={n:L.length,sabit:L,tip,m,olcek,u:L.map(p=>({sb:p,o:1e9,s:1,p:0,f:1})),don};s.birim.push(g);return g};
  // esya: [tip, yerler, boy, geliş, gidiş, biçim, aralık] biçim: b büyür, d gökten iner, y yerden çıkar
  for(const[tip,L,k0=1,t0=-9,t1=999,bic='b',ar=.12]of o.esya||[])ekle(tip,L,k0,(i,T,y,k)=>{const q=t0<0?1:sm(t0+i*ar,t0+i*ar+.9,T),c=1-sm(t1-.7,t1,T);return bic=='d'?[y+(1-q)*(1-q)*6+(L[i][3]||0),0,q>0?k*c:0]:bic=='y'?[y-(1-q)*3+(L[i][3]||0),0,q>0?k*c:0]:[y+(L[i][3]||0),0,k*q*c]});
  const tz=(x,z,a,b,n,r=1)=>{for(let T=a;T<b;T+=n)s.ekle('duman',{t:T,o:1.4,x:x+(rnd()-.5)*r*2,y:.25,z:z+(rnd()-.5)*r*2,vy:.55,r:.3,toz:1})};
  const ales=(x,z,a,b,r=.16,y=.5)=>{for(let T=a;T<b;T+=.1)s.ekle('alev',{t:T,o:.4,x:x+(rnd()-.5)*r*2,y,z:z+(rnd()-.5)*r*2,vy:.8,r})};
- o.ek&&o.ek(s,S,{...a,ekle,tz,ales,bul:n=>s.birim.find(b=>b.ad==n)})}});if(d&&o.zt)d.zt=o.zt;return d};
+ if(par){s.duy(par.t0,'parsomen',1);for(const[a1,m]of[[par.bas,par.baslik],...par.ma])for(let q=0;q<m.length*.03;q+=.13)s.duy(a1+q,'kalem',1);s.duy(par.mh+.35,'muhur',1);s.duy(par.mh+1.05,'muhur',1);s.duy(par.kap,'parsomen',.9)}
+ o.ek&&o.ek(s,S,{...a,ekle,tz,ales,bul:n=>s.birim.find(b=>b.ad==n)})}});if(d&&o.zt)d.zt=o.zt;if(d&&par)d.par=par;return d};
 {const{birles,B,Y,K,KON,insan}=Maket.ic,M=Maket.model,{sm,lerp,rnd,cl}=Maket,T3=THREE,KP='#c9a777',KK='#a8845a',
 halka=(n,r,x=0,z=0,o=0)=>Array.from({length:n},(_,i)=>{const a=(i+o)/n*6.2832;return[x+Math.sin(a)*r,z+Math.cos(a)*r,a*57.296+180]}),
 izg=(a,b,nx,nz,dx,dz,y=0)=>Array.from({length:nx*nz},(_,i)=>[a+(i%nx)*dx,b+Math.floor(i/nx)*dz,y]),

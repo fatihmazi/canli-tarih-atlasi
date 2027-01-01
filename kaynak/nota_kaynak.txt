@@ -97,6 +97,14 @@ GagakuXML: CC BY 4.0. Como Poden sayfası: CC BY-SA 3.0. hildegard-symphonia ve 
 - Greensleeves | Anonim İngiliz ezgisi | 16. yüzyıl | Mutopia, Ralf Axel Gehlert | https://github.com/MutopiaProject/MutopiaProject
 - Si Minör Etüt, Fernando Sor | Fernando Sor | 1828 | Mutopia, Glen Larsen | https://github.com/MutopiaProject/MutopiaProject
 
+== GERÇEK ÇALGI KAYITLARI (ornek/) ==
+- VSCO 2 Community Edition, Versilian Studios, CC0 1.0, github.com/sgossner/VSCO-2-CE: keman, klarnet, flüt, obua, fagot, trompet, korno, tuba, viyolonsel (grup), yaylılar, kontrbas.
+- Versilian Community Sample Library, CC0 1.0, github.com/sgossner/VCSL: arp, piyano (Steinway B), psalteryum, barok soprano blok flüt, parmak zili, çerçeve davul, bas davul, halatlı trampet, zil, üçgen.
+- FreePats World Percussion, CC0 1.0, github.com/freepats/world-percussion: darbuka (düm, tek, pa). Çalan: Xavimart ve ekibi.
+- Kayıtlar kısaltıldı, tek kanala indirildi, perdesi ölçüldü, uzayan seslere döngü noktası kondu (nota_kod/ornek_sec.py, ornek_kes.py).
+- Gerçek kaydı bulunamayıp sentez kalanlar: tanbur, ud, lavta, kanun, santur, ney, kaval, kemençe, Karadeniz kemençesi, kabak kemane, rebap, bağlama, zurna, boru, kudüm, def, bendir, davul, nakkare, kös, çeng; ayrıca gitar, pipa, koto, şo, hiçiriki, ryuteki, xiao, viyel, insan sesleri.
+- Alınmayan kaynaklar: github.com/AhmadrezaBaghaie/middle-eastern-instruments-samples (bağlama, cura, kanun, kemençe, ud, santur, tar; lisans yazmıyor), OUD LAB (yeniden dağıtmak yasak), Karoryfer Kemençe of the Black Sea ve Turkish Rebab (ücretli), Freesound kanun kayıtları (Ruhi Ayangil, CC BY 4.0; ezgi kaydı, indirmek için üyelik gerekiyor).
+
 == BULUNAMAYAN YA DA ALINMAYANLAR ==
 - Abdülaziz: La Gondole, La Harpe, Polka, Melancholy: Okçu ve Yanar (2024) notalarının günümüze ulaşmadığını yazıyor.
 - Abdülaziz, Hicaz Sirto ve Ey Nevbahar-ı Hüsn-ü Ân: el yazısı görüntüsü bulundu (Kurtçu 2022, s. 1001-1002), çözünürlük perdeleri kesin okumaya yetmedi.

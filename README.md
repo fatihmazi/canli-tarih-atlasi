@@ -4,13 +4,16 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 
 **Siteyi aç:** https://fatihmazi.github.io/canli-tarih-atlasi/
 
-- 925 olay ve 34 kişinin doğumdan ölüme hayat filmi: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
+- 1023 olay: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
+- Edebiyatçıların, mimarların ve ressamların doğumdan ölüme hayat filmleri
+- 36 dünya mirası yapısının yapılış filmi: Göbeklitepe, Ayasofya, Süleymaniye, Tac Mahal, Eyfel…
 - Zamanla değişen sınırlar, antlaşma parşömenleri, kendi arazisi ve dizilişiyle canlanan savaşlar
 - Kişi, şehir, savaş ve antlaşma araması
 - Ders notları, 375 yazılı soru, haritalı ve sıralamalı sorular, günlük tekrar
 - Her olayın paylaşılabilir bağlantısı
-- Dönemine göre giydirilmiş 128 figür ve 130 yapı modeli
-- Dönemin ezgileri ve 61 özgün/serbest ses kaydı
+- Dönemine göre giydirilmiş figürler, aslına yakın anıt, gemi, araç, silah ve hayvan modelleri
+- Dönemin ezgileri, notadan canlandırılan eski eserler, sözsüz müzik listeleri ve serbest lisanslı ses kayıtları
+- Televizyona yansıtmak için tam ekran düğmesi
 - Telefon, tablet ve bilgisayar için ayrı ekran düzenleri
 
 Hz. Muhammed ve dört halife figürle gösterilmez. Öteki peygamberler maket figürlerle temsilî olarak canlandırılır. Siyer tarihleri TDV İslâm Ansiklopedisi'ne göredir.

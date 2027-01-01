@@ -91,7 +91,7 @@ Dört Mevsim, Kış, 2. bölüm|1725|11 - Vivaldi Winter mvt 2 Largo - John Harr
 İki Keman Konçertosu, La minör|1711|Vivaldi - Concerto for Two Violins in A minor, Op. 3, No. 8 - 3. Allegro.ogg
 Mandolin Konçertosu, Do majör|1725 dolayı|Antonio Vivaldi, Mandolin Concerto in C major, RV 425.ogg
 #Johann Sebastian Bach|1685–1750|Alman org ustası. Barok müziğin doruğu|Bach
-Re Minör Tokata ve Füg|1704–1707 dolayı|Toccata and Fugue in D Minor (ISRC USUAN1100350).mp3
+Re Minör Tokata ve Füg|1704–1707 dolayı|~Toccata and Fugue in D Minor (ISRC USUAN1100350).mp3
 Sol Teli Üzerine Arya|1730 dolayı|Air (Bach).ogg
 Çello Süiti No. 1, Prelüd|1720 dolayı|Bach - Cello Suite no. 1 in G major, BWV 1007 - I. Prélude.ogg
 Do Majör Prelüd|1722|Kimiko Ishizaka - Bach - Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.ogg
@@ -101,7 +101,7 @@ Brandenburg Konçertosu No. 5, 1. bölüm|1721|Bach - Brandenburg Concerto 5 - 1
 Chaconne|1720|Johann Sebastian Bach - Chaconne for violin alone.ogg
 Goldberg Çeşitlemeleri, Arya|1741|Bach, Goldberg Variations, Aria (Musopen version).ogg
 Badinerie|1739 dolayı|Bach, Johann Sebastian - Suite No.2 in B Minor - X. Badinerie.ogg
-İnsanların Sevinci İsa|1723|Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3
+İnsanların Sevinci İsa|1723|~Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3
 #Georg Friedrich Händel|1685–1759|Almanya’da doğdu, Londra’da ün kazandı|Händel
 Mesih, Halleluya|1742|Messiah Hallelujah Chorus 1916.ogg
 Su Müziği, Hornpipe|1717|Handel's Water Music - 12. Alla hornpipe - Chamber Orchestra - United States Marine Band.opus
@@ -130,32 +130,32 @@ Sihirli Flüt, Gece Kraliçesi|1791|W. A. Mozart - Die Zauberflöte - 18. Der H�
 Klarnet Konçertosu, 2. bölüm|1791|Wolfgang Amadeus Mozart - Clarinet Concerto - 2. Adagio.ogg
 Ave Verum Corpus|1791|Ave verum Mozart Senftenberg2008.ogg
 Jüpiter Senfonisi, 1. bölüm|1788|Wolfgang Amadeus Mozart - Symphony No. 41 1st Movement (Jupiter), K.551.ogg
-Re Minör Fantezi|1782 dolayı|W. A. Mozart - Fantasia in d minor K 397.ogg
+Re Minör Fantezi|1782 dolayı|~W. A. Mozart - Fantasia in d minor K 397.ogg
 #Ludwig van Beethoven|1770–1827|İşitmesini yitirirken en büyük eserlerini yazdı|Beethoven
 5. Senfoni, 1. bölüm|1808|Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg
-Ay Işığı Sonatı, 3. bölüm|1801|Beethoven Moonlight 3rd movement.ogg
-Ay Işığı Sonatı, 2. bölüm|1801|Beethoven Moonlight 2nd movement.ogg
+Ay Işığı Sonatı, 3. bölüm|1801|~Beethoven Moonlight 3rd movement.ogg
+Ay Işığı Sonatı, 2. bölüm|1801|~Beethoven Moonlight 2nd movement.ogg
 Elise’ye (Für Elise)|1810|For Elise (Für Elise) Beethoven JMC Han.ogg
 Neşeye Övgü (Avrupa Marşı)|1824|Ode to Joy on the Netherlands Carillon.ogg
 7. Senfoni, Allegretto (çello ile)|1812|JOHN MICHEL CELLO-BEETHOVEN SYMPHONY 7 Allegretto.ogg
 Pastoral Senfoni, 1. bölüm|1808|Ludwig van Beethoven - symphony no. 6 in f major 'pastoral', op. 68 - i. allegro non troppo.ogg
 Kahramanlık Senfonisi, 1. bölüm|1804|Beethoven - Symphony No. 3 in E flat major, Op. 55 'Eroica' - I. Allegro con brio (Musopen Symphony).flac
 Patetik Sonat, 2. bölüm|1799|Beethoven, Sonata No. 8 in C Minor Pathetique, Op. 13 - II. Adagio cantabile.ogg
-İmparator Konçertosu, 2. bölüm|1809|Beethoven Piano Concerto No 5 Movement 2.ogg
+İmparator Konçertosu, 2. bölüm|1809|~Beethoven Piano Concerto No 5 Movement 2.ogg
 Egmont Uvertürü|1810|Beethoven EgmontOvertureOp.84 LudwigVanBeethoven-EgmontOvertureOp.84.ogg
-Türk Marşı|1811|Ludwig van Beethoven - Turkish March.ogg
+Türk Marşı|1811|~Ludwig van Beethoven - Turkish March.ogg
 #Gioachino Rossini|1792–1868|İtalyan opera ustası|Rossini
 Guillaume Tell Uvertürü|1829|Gioachino Rossini, William Tell Overture (military band version, 2000).ogg
 Guillaume Tell, Edison plağı|1829|William Tell Overture - Edison.ogg
 Tarantella (La Danza), Caruso|1835|Caruso-Rossini-LaDanza.ogg
 Sevil Berberi, İftira Aryası|1816|Rossini La calunnia.ogg
 Çarmıh (Crucifixus)|1864|Alessandro Moreschi - Crucifixus (Rossini), 1902.ogg
-Küçük Kapris|1857–1868|G. Rossini - Petit caprice (style Offenbach).ogg
+Küçük Kapris|1857–1868|~G. Rossini - Petit caprice (style Offenbach).ogg
 #Franz Schubert|1797–1828|Altı yüzden fazla şarkı yazdı, otuz bir yaşında öldü|Schubert
 Ave Maria|1825|Free Tim - Schuberts Ave Maria.ogg
 Serenat|1828|Ständchen (Schubert)-Serenade D957 No.4, Player Jason, Han.ogg
 Erlkönig|1815|Schubert - Schumann-Heink - Erlkönig.ogg
-Askerî Marş|1818|Schubert Marche Militaire.ogg
+Askerî Marş|1818|~Schubert Marche Militaire.ogg
 Sol Bemol Impromptu|1827|Schubert Gb Impromptu Andriy Bondarenko (Live).ogg
 Do Minör Impromptu|1827|Schubert Impromptu 1 Cmin.ogg
 #Felix Mendelssohn|1809–1847|On yedi yaşında başyapıtını yazdı|Mendelssohn
@@ -164,7 +164,7 @@ Hebridler Uvertürü|1830|Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symph
 Keman Konçertosu, 1. bölüm|1844|Hankyung Arte Philharmonic - Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14 - I. Allegro molto appassionato.ogg
 Keman Konçertosu, 2. bölüm|1844|Hankyung Arte Philharmonic - Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14 - II. Andante.ogg
 Sözsüz Şarkı, İplikçi Kız|1845|Mendelssohn Songs without Words - Spinner's Song.ogg
-Sözsüz Şarkı, Cenaze Marşı|1843|Mendelssohn Songs without Words Funeral March.ogg
+Sözsüz Şarkı, Cenaze Marşı|1843|~Mendelssohn Songs without Words Funeral March.ogg
 #Frédéric Chopin|1810–1849|Piyanonun şairi, Polonyalı|Chopin
 Nocturne, Op. 9 No. 2|1832|Nocturne in E flat major, Op. 9 no. 2.mp3
 Cenaze Marşı|1839|Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg
@@ -181,7 +181,7 @@ Yağmur Damlası Prelüdü|1838|Chopin - Prelude in D-flat Op-28 No-15 (Raindrop
 Macar Rapsodisi No. 2|1847|Hungarian Rhapsody No 2.ogg
 Aşk Düşü No. 3|1850|Franz Liszt - Liebestraum, Ab Major.ogg
 La Campanella|1851|Liszt-La Campanella-Greiss.ogg
-Teselli No. 3|1850|Franz Liszt - Consolation 3.ogg
+Teselli No. 3|1850|~Franz Liszt - Consolation 3.ogg
 Mephisto Valsi|1862 dolayı|Liszt- Mephisto Waltz.ogg
 İç Çekiş (Un Sospiro)|1849|Franz Liszt - Un Sospiro Etude, Db Major.ogg
 Ölüm Dansı|1849|Liszt Totentanz.ogg
@@ -196,7 +196,7 @@ Kaderin Gücü Uvertürü|1862|Verdi - La forza del destino - Overture (Toscanin
 La Traviata, 1. Perde Prelüdü|1853|PDP-CH - New York Philharmonic - Arturo Toscanini - La traviata - Prelude - Act 1 - Electrola-ej423-6-0755.flac
 #Richard Wagner|1813–1883|Dev müzikli dramların Alman bestecisi|Wagner
 Valkürlerin Uçuşu|1856|Richard Wagner - Ride of the Valkyries.ogg
-Gelin Korosu (Lohengrin)|1850|Wagner Bridal Chorus (ISRC USUAN1100021).mp3
+Gelin Korosu (Lohengrin)|1850|~Wagner Bridal Chorus (ISRC USUAN1100021).mp3
 Tannhäuser Uvertürü|1845|Overture to Tannhauser - U.S. Marine Band.ogg
 Siegfried’in Cenaze Marşı|1876|Siegfrieds funeral march and finale.ogg
 Tristan ve Isolde, Prelüd|1859|Richard Wagner - Tristan und Isolde - Vorspiel.ogg
@@ -219,15 +219,15 @@ La Majör Intermezzo|1893|Brahms - Intermezzo in A Op-118 No-2 (Piano Performanc
 La Bemol Vals|1865|Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav
 #Pyotr İlyiç Çaykovski|1840–1893|Balelerin büyük Rus bestecisi|Çaykovski
 Kuğu Gölü, Sahne|1876|Tchaikovsky Swan Lake Op.20 No.10. Scène.ogg
-Fındıkkıran, Şeker Perisinin Dansı|1892|Kevin MacLeod - P I Tchaikovsky Dance of the Sugar Plum Fairy.ogg
+Fındıkkıran, Şeker Perisinin Dansı|1892|~Kevin MacLeod - P I Tchaikovsky Dance of the Sugar Plum Fairy.ogg
 Fındıkkıran, Çiçeklerin Valsi|1892|P.I. Tchaikovsky's Waltz of the Flowers Performed by The U.S. Army Band, c. 2019.mp3
 1812 Uvertürü|1880|1812 Overture - United States Marine Band.opus
 Romeo ve Juliet Uvertürü|1870|Pyotr Ilyich Tchaikovsky - romeo and juliet- overture-fantasy.ogg
 1. Piyano Konçertosu, 1. bölüm|1875|Tchaikovsky, Concerto No.1 in B-flat minor Op.23, I. Allegro.ogg
 Keman Konçertosu, 3. bölüm|1878|Violinist CARRIE REHKOPF-TCHAIKOVSKY VIOLIN CONCERTO 3rd mvt.ogg
 Patetik Senfoni, 3. bölüm|1893|Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Pathétique' - III. Allegro molto vivace (Musopen Symphony).flac
-Slav Marşı|1876|Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg
-Yaylılar Serenadı|1880|Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg
+Slav Marşı|1876|~Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg
+Yaylılar Serenadı|1880|~Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg
 Uyuyan Güzel Valsi|1889|PDP-CH - Marek Weber, piano - The Sleeping Beauty Waltz - Tchaikovsky - Hmv-fkx110-2b4657.flac
 #Edvard Grieg|1843–1907|Norveç’in sesi|Grieg
 Dağ Kralının Salonunda|1875|Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac
@@ -243,18 +243,18 @@ Ay Işığı (Clair de Lune)|1905|Moonlight - Clair de Lune (As the rememberance
 Keten Saçlı Kız|1910|The Girl with the Flaxen Hair.ogg
 Batık Katedral|1910|La Cathédrale engloutie - Claude Debussy - performed by Ivan Ilic.ogg
 Düş (Rêverie)|1890|Reverie.ogg
-Çocuk Köşesi|1908|Claude Debussy - Children's Corner.ogg
+Çocuk Köşesi|1908|~Claude Debussy - Children's Corner.ogg
 Deniz, 1. bölüm|1905|La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3
 #Erik Satie|1866–1925|Yalın ve sıra dışı Fransız besteci|Satie
 Gymnopédie No. 1|1888|Erik Satie - gymnopedies - la 1 ere. lent et douloureux.ogg
-Gymnopédie No. 2|1888|Kevin MacLeod - Erik Satie Gymnopedie No 2.ogg
-Gymnopédie No. 3|1888|Kevin MacLeod - Erik Satie Gymnopedie No 3.ogg
+Gymnopédie No. 2|1888|~Kevin MacLeod - Erik Satie Gymnopedie No 2.ogg
+Gymnopédie No. 3|1888|~Kevin MacLeod - Erik Satie Gymnopedie No 3.ogg
 Gnossienne No. 1|1890 dolayı|Satie - Gnossienne 1.ogg
 Gnossienne No. 3|1890 dolayı|Gnossienne 3 (Satie).ogg
 Gnossienne No. 4|1891|Gnossienne 4 (Satie).ogg
 #Scott Joplin|1868–1917|Ragtime’ın kralı, Amerikalı|Joplin
 The Entertainer|1902|Scott Joplin - The Entertainer (1902).ogg
-Maple Leaf Rag, Joplin kendisi|1899|Maple Leaf Rag - played by Scott Joplin 1916 sample.ogg
+Maple Leaf Rag, Joplin kendisi|1899|~Maple Leaf Rag - played by Scott Joplin 1916 sample.ogg
 Solace|1909|Scott Joplin - Solace (1909).ogg
 Bethena|1905|Scott Joplin - Bethena (1905).ogg
 The Cascades|1904|Scott Joplin - The Cascades (1904).ogg

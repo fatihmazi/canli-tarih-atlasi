@@ -19,28 +19,64 @@ Rorate Caeli|geleneksel|Rorate Caeli ~ Gregorian Chant.ogg
 O Frondens Virga, Hildegard von Bingen|12. yüzyıl|O frondens 2.ogg
 Dies Irae|13. yüzyıl|Dies.irae.ogg
 Pange Lingua|13. yüzyıl|Pange Lingua Latin in Latin.ogg
+Crux Fidelis, Kutsal Cuma ilahisi|sözleri 6. yüzyıl|Crux fidelis (Graduale 1974).ogg
+Puer Natus Est, Noel ezgisi|8. yüzyıl|Puer.natus.est.ogg
+Resurrexi, Paskalya ezgisi|8. yüzyıl|The Tudor Consort - 02 - Introit - Resurrexi et Adhuc Tecum Sum.ogg
+Improperia, Kutsal Cuma yakarışı|9. yüzyıl dolayı|Improperia.ogg
+Ecce Lignum Crucis|9. yüzyıl dolayı|Ecce.lignum.Crucis.ogg
+De Profundis, ölüler için ezgi|10. yüzyıl dolayı|De profundis.ogg
+Loquetur Dominus|8. – 10. yüzyıl|Loquetur Dominus.ogg
+Ave Maria, akşam duası|10. yüzyıl dolayı|Schola Gregoriana-Ave Maria.ogg
+Alma Redemptoris Mater|11. yüzyıl|Alma Redemptoris Mater.ogg
+Kyrie 55, Cambrai elyazması|11. – 12. yüzyıl|Kyrie 55, Vatican ad lib. VI, Cambrai.ogg
+Veni Sancte Spiritus|1200 dolayı|Veni.sancte.spiritus.ogg
+Gaudeamus Omnes, Finlandiya elyazması|14. – 15. yüzyıl|Gaudeamus omnes - Graduale Aboense.ogg
 #Orta Çağ Avrupası|12. – 14. yüzyıl|Şövalye ozanlar, saraylar ve ilk çok sesli müzik|^$
 A Chantar, kadın ozan Beatriz de Dia|12. yüzyıl sonu|A Chantar2.ogg
 Esir Bir Kralın Şarkısı, Aslan Yürekli Richard|1193|%80
-Sederunt Principes, Perotinus|1200 dolayı|Perotinus - section of Sederunt principes.ogg
+Sederunt Principes, Perotinus|1200 dolayı|~Perotinus - section of Sederunt principes.ogg
 Santa Maria, Strela do Dia|13. yüzyıl|Santa Maria.ogg
 Sumer Is Icumen In, en eski altı sesli şarkı|1260 dolayı|Sumer Is Icumen In (13th century English round).ogg
-Douce Dame Jolie, Machaut|14. yüzyıl|Machaut Douce Dame Jolie.ogg
-Notre Dame Ayini, Kyrie, Machaut|1365 dolayı|Machaut - Missa Notre Dame - Kyrie.ogg
+Douce Dame Jolie, Machaut|14. yüzyıl|~Machaut Douce Dame Jolie.ogg
+Notre Dame Ayini, Kyrie, Machaut|1365 dolayı|~Machaut - Missa Notre Dame - Kyrie.ogg
 Robertsbridge Estampie, en eski klavye müziği|1360 dolayı|Estampie Retrove Robertsbridge.ogg
 Chominciamento di Gioia, dans|14. yüzyıl|Chominciamento de Gioia1.ogg
 Bogurodzica, Polonya’nın en eski ilahisi|13. – 15. yüzyıl|Bogurodzica - Collegium Vocale.ogg
+Breves Dies Hominis, Léonin ya da Pérotin|1200 dolayı|Breves dies hominis.ogg
+Quid Tu Vides, Pérotin|1200 dolayı|~Perotinus - organum Quid tu vides.ogg
+Ypocrite, Velut Stelle, üç metinli motet|13. – 14. yüzyıl|~Ypocrite-Velut stelle-Et gaudebit.ogg
+Vos Qui Admiramini, Vitry|1330 dolayı|~Vitry - Vos qui admiramini.ogg
+Gratissima Virginis, Vitry|1330 dolayı|~Vitry - Gratissima Virginis.ogg
+Cum Altre Ucele, İtalyan madrigali|14. yüzyıl|~Anonymous Cum altre ucele.ogg
+Riches d’Amour, Machaut|14. yüzyıl|~Guillaume de Machaut - Riches d'amour et mandians d'amie.ogg
+Doulz Viaire, Machaut|14. yüzyıl|~Machaut Doulz Viaire.ogg
+Ecco la Primavera, kör besteci Landini|14. yüzyıl|~Landini - Ecco la primavera.ogg
+Si Dolce Non Sono, Landini|14. yüzyıl|~Landini - Si dolce non sono.ogg
+Fuions de Ci, Senleches|1382|~Jacob de Senleches - Fuions de ci.ogg
+Fumeux Fume, Solage|14. yüzyıl sonu|~Solage - Fumeux fume par fumée.ogg
+In Dulci Jubilo, Noel şarkısı|14. yüzyıl|~Anonimo - In dulci jubilo.ogg
+O Padua, Ciconia|1400 dolayı|~Johannes Ciconia - O Padua, sidus praeclarum.ogg
 #Rönesans|15. – 16. yüzyıl|Dans salonları, lavtalar ve büyük korolar|^$
-Dueil Angoisseux, Binchois|15. yüzyıl|Dueil angoisseux.ogg
+Dueil Angoisseux, Binchois|15. yüzyıl|~Dueil angoisseux.ogg
 Se La Face Ay Pale, Dufay|1430’lar|Guillaume Dufay - Se La Face Ay Pale.ogg
 Mille Regretz, Josquin|1520 dolayı|Josquin Desprez -- Mille regretz.opus
 Hoşça Vakit, Kral VIII. Henry|1510 dolayı|Henry VIII pastime with good company performed by the dwsChorale.ogg
 Tourdion|1530|Tourdion (Quand je bois du vin clairet).ogg
 Gaudete|1582|Collegium Vocale - Gaudete, Christus est natus.ogg
 If Ye Love Me, Tallis|1549 dolayı|Tallis - If ye love me.ogg
-Agnus Dei, Palestrina|16. yüzyıl|Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg
+Agnus Dei, Palestrina|16. yüzyıl|~Palestrina Agnus Dei from Missa in Festis Apostolorum.ogg
 Greensleeves|1580|Greensleeves for solo piano.wav
 Gözyaşlarım Aksın, John Dowland|1600|Flow, my tears.ogg
+Ave Regina, Leonel Power|15. yüzyıl|~Ave Regina - Leonel Power.ogg
+O Rosa Bella, Dunstable|15. yüzyıl|~O rosa bella - John Dunstable.ogg
+Triste Plaisir, Binchois|15. yüzyıl|~Triste plaisir.ogg
+Virgo Rosa, Binchois|15. yüzyıl|~Virgo Rosa.ogg
+Nous Vous Verens Bien, Binchois|15. yüzyıl|~Nous vous verens bien, Malebouche.ogg
+Ave Regina, Dufay|1450 dolayı|~Dufay Ave Regina.ogg
+Quant Ce Vendra, Busnois|15. yüzyıl|6 quant ce vendra.ogg
+Tu Pauperum Refugium, Josquin|15. yüzyıl sonu|Josquin Des Prez-Tu Pauperum Refugium.ogg
+Cırcır Böceği, Josquin|1500 dolayı|Josquin El grillo sung by the dwsChorale.ogg
+Fata la Parte, Juan del Encina|1496 dolayı|Juan del Encina -- Fata la parte.ogg
 #Kelt ve Kuzey ülkeleri|geleneksel|İrlanda, Bretanya, İskandinavya ve İzlanda|^$
 Brian Boru’nun Yürüyüşü, İrlanda|geleneksel|Brian Boru's March (U.S. Marine Band).ogg
 Scarborough Fair, İngiliz baladı|17. yüzyıl kökenli|Scarborough Fair.ogg
@@ -54,6 +90,8 @@ Tsaryu Nebesnıy, Znamenny ezgisi|11. yüzyıldan beri|02 Carju Nebesnyj znamenn
 Dul Kadının Duması, kör ozan Kravçenko|geleneksel|Mykhailo Kravchenko - Pro udovu 2.flac
 Kazak Bandurist’in Ölümü, İvan Kuçerenko|geleneksel|Ivan Kucherenko - Pro smert kozaka-bandurysta.flac
 Volga Kayıkçıları, Şalyapin|19. yüzyılda derlendi|Feodor Chaliapin - Song of the Volga Boatmen - Victor 14901A.ogg
+Paskalya İlahisi, Demestvenny ezgisi|15. yüzyıldan beri|Demestvenny chant of Easter.ogg
+Pentekost İlahisi, iki sesli Stroçnoy ezgisi|15. yüzyıldan beri|Strochnoy chant of Pentacost.ogg
 #Kafkasya|geleneksel|Ermeni duduğu ve Gürcü çok sesliliği|^$
 Çakrulo, Gürcü çok sesli şarkısı|geleneksel, kayıt 1957|Chakrulo (1957).ogg
 Mokats Mirza, Ermeni destanı, Komitas|geleneksel|Mokats Mirza.ogg
@@ -84,6 +122,9 @@ Sitar ve Tabla|geleneksel|Sitar and tabla rendition - Freedom Jam, 2015.oga
 Yaman Ragası, sitar|geleneksel|Sitar sample yaman.ogg
 Evvare Ramayya, Tyagaraca|1800 dolayı|Evvare Ramayya Nee Sari-Gangeyabhushani-Adi-Tyagaraja~Ramakrishnan Murthy-R K Shriramkumar-K Arun Prakash.wav
 Sohini Kavvali|geleneksel|Sohini Qawwali.ogg
+Vamadevya, Sama Veda|Veda geleneği|वामदेव्यं साम Vamadevyam sama.ogg
+Rathantara, Sama Veda|Veda geleneği|रथन्तरम् Rathantaram.ogg
+Brihat, Sama Veda|Veda geleneği|बृहत् साम Brihat sama.ogg
 #Çin|3. yüzyıldan beri|Yedi telli guqin ve iki telli erhu|^$
 Akan Su (Liu Şui)|antik gelenek, bu nota 1876|Liu Shui.ogg
 Yangguan’da Üç Nakarat|Tang şiiri, 8. yüzyıl|Guqin-Yangguan Sandie.ogg
@@ -91,6 +132,9 @@ Sarhoş Balıkçının Akşam Şarkısı|Tang geleneği|Guqin-Zuiyu Changwan.ogg
 İkinci Pınarda Ay, kör ozan Abing|1930’lar|二泉映月.ogg
 Irmağın Suyu, erhu|geleneksel|江河水.ogg
 Muz Yapraklarında Yağmur|geleneksel|雨打芭蕉.ogg
+Orkideye Hayranlık (Pei Lan)|13. yüzyıla bağlanır|Pei Lan.ogg
+Konfüçyüs Okurken (Kongzi Duyi)|antik gelenek|Kongzi Duyi.ogg
+Tanrılar ve İnsanlar (Shenren Chang)|antik gelenek|Shenren Chang.ogg
 #Japonya ve Kore|12. yüzyıldan beri|Zen flütü, saray müziği ve pansori|^$
 Geyiklerin Uzak Sesi, şakuhaçi|18. yüzyıl|Shikanotoone.ogg
 Koto|geleneksel|Koto performance.ogg
@@ -116,3 +160,11 @@ Keçuva Dilinde Coplalar, Bolivya|sözlü gelenek|Coplas en quechua de Chaco Vin
 Kondor Uçar, And ezgileriyle|1913|Daniel Alomía Robles - El Cóndor Pasa.ogg
 Maori Şarkıları, Yeni Zelanda|sözlü gelenek|Māori waiata from Waiheke Island.ogg
 Diceridu, Avustralya|sözlü gelenek|Didgeridoo sound.ogg
+#Doğu’nun ilk bestecileri|10. – 15. yüzyıl|Farabi’den Meragi’ye. Notaları yüzyıllar sonra yazıldı, bestecilere gelenekle bağlanır|^$
+Rast Peşrev “Dü Şems”, Farabi’ye bağlanır|10. yüzyıl (gelenek)|@rast--pesrev--cifteduyek--du-sems--farabi
+Şem’i Rûhuna, Sultan Veled’e bağlanır|13. yüzyıl sonu (gelenek)|@segah_maye--ilahi--devrirevan--sem-i_ruhuna--sultan_veled
+Âmed Nesîm-i, Rast Nakış, Abdülkadir Meragi’ye bağlanır|1400 dolayı (gelenek)|@rast--nakis--duyek--amed_nesim-i--abdulkadir_meragi
+Segâh Kâr “Şeş-âgâz”, Abdülkadir Meragi’ye bağlanır|1400 dolayı (gelenek)|@segah--kar--hafif--ses-agaz_kar--abdulkadir_meragi
+Mahur Kâr, Gül Bî-ruh-i, Abdülkadir Meragi’ye bağlanır|1400 dolayı (gelenek)|@mahur--kar--hafif--gul_bi-ruh-i--abdulkadir_meragi
+Bizans Kilise İlahileri, birinci bölüm|Bizans geleneği|Byzantine Ecclesiastical Hymn part1.ogg
+Bizans Kilise İlahileri, ikinci bölüm|Bizans geleneği|Byzantine Ecclesiastical Hymns Part2.ogg

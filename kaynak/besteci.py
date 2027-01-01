@@ -24,7 +24,8 @@ for l in [*open('besteciler.txt'),'@@',*open('dunya.txt')]:
             elif n and n[-1][0]==k and ms<70:n[-1][1]+=ms
             else:n.append([k,ms])
         N[a[0][:-4]]=[v for x in n for v in((x[0]-305 if x[0] else 99),round(x[1]/10))];G[-1][4].append([ad,y,'',a[0][:-4],round(sum(x[1] for x in n)/1000)])
-    else:G[-1][4].append([ad,y,url(f),f.replace(' ','_'),SR.get(f,0)])
+    else:
+        bl=f[0]=='~';f=f.lstrip('~');G[-1][4].append([ad,y,url(f),f.replace(' ','_'),SR.get(f,0),*([1] if bl else [])])
 open('site/besteci.js','w').write('window.BESTE='+json.dumps(G[:DG],ensure_ascii=False,separators=(',',':'))+';window.DUNYA='+json.dumps(G[DG:],ensure_ascii=False,separators=(',',':'))+';')
 json.dump(N,open('site/besteci_nota.json','w'),separators=(',',':'))
 print(len(G)-DG,'bölge',sum(len(g[4]) for g in G[DG:]),'ezgi;',len(G),'besteci',sum(len(g[4]) for g in G),'eser',[(g[0],len(g[4])) for g in G if len(g[4])<6])

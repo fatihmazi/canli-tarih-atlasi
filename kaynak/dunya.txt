@@ -1,6 +1,5 @@
 #Antik Çağ|MÖ 1400 – MS 300|Notası günümüze ulaşan en eski ezgiler|^$
-Hurri İlahisi (h.6), Ugarit|MÖ 1400 dolayı|Hurrian Song H6.ogg
-Hurri İlahisi, başka bir yorum|MÖ 1400 dolayı|%72
+Hurri İlahisi (h.6), Ugarit. Yorumu tartışmalı|MÖ 1400 dolayı|%72
 Orestes Korosu, Euripides|MÖ 408|%75
 Zenon Papirüsü, Mısır|MÖ 3. yüzyıl|%76
 Birinci Delfi İlahisi|MÖ 128|%73
@@ -11,7 +10,7 @@ Güneş’e İlahi, Mesomedes|2. yüzyıl|%78
 Oksirinkos İlahisi|3. yüzyıl sonu|%79
 Karnyks, Kelt savaş borusunun sesi|MÖ 300 – MS 200|Carnyx.ogg
 #Kilise ilahileri|6. – 13. yüzyıl|Gregoryen ezgiler. Tek sesli, çalgısız söylenir|^$
-Ut Queant Laxis, do-re-mi’nin doğduğu ilahi|8. yüzyıl|Ut Queant Laxis.ogg
+Ut Queant Laxis, do-re-mi’nin doğduğu ilahi|8. yüzyıl|~Ut Queant Laxis.ogg
 Veni Creator Spiritus|9. yüzyıl|Veni.creator.spiritus.ogg
 Victimae Paschali Laudes|11. yüzyıl|The Tudor Consort - 09 - Sequence - Victimae Paschali Laudes.ogg
 Salve Regina|11. yüzyıl|Petits Chanteurs de Passy - Salve Regina de Hermann Contract.ogg
@@ -86,7 +85,7 @@ Yaman Ragası, sitar|geleneksel|Sitar sample yaman.ogg
 Evvare Ramayya, Tyagaraca|1800 dolayı|Evvare Ramayya Nee Sari-Gangeyabhushani-Adi-Tyagaraja~Ramakrishnan Murthy-R K Shriramkumar-K Arun Prakash.wav
 Sohini Kavvali|geleneksel|Sohini Qawwali.ogg
 #Çin|3. yüzyıldan beri|Yedi telli guqin ve iki telli erhu|^$
-Akan Su (Liu Şui)|Notası 1425|Liu Shui.ogg
+Akan Su (Liu Şui)|antik gelenek, bu nota 1876|Liu Shui.ogg
 Yangguan’da Üç Nakarat|Tang şiiri, 8. yüzyıl|Guqin-Yangguan Sandie.ogg
 Sarhoş Balıkçının Akşam Şarkısı|Tang geleneği|Guqin-Zuiyu Changwan.ogg
 İkinci Pınarda Ay, kör ozan Abing|1930’lar|二泉映月.ogg

@@ -4,7 +4,7 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 
 **Siteyi aç:** https://fatihmazi.github.io/canli-tarih-atlasi/
 
-- 779 olay ve 33 kişinin doğumdan ölüme hayat filmi: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
+- 785 olay ve 33 kişinin doğumdan ölüme hayat filmi: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
 - Zamanla değişen sınırlar, antlaşma parşömenleri, kendi arazisi ve dizilişiyle canlanan savaşlar
 - Kişi, şehir, savaş ve antlaşma araması
 - Ders notları, 375 yazılı soru, haritalı ve sıralamalı sorular, günlük tekrar
@@ -25,6 +25,7 @@ Site kök klasördedir, derleme gerektirmez. `kaynak/` klasöründe metinler ve 
 
 ## Kaynaklar ve kullanım
 
+- Müzik listesi: “Müzikler” düğmesinden açılır. Büyük besteciler (`kaynak/besteciler.txt`), dünyanın eski ezgileri (`kaynak/dunya.txt`), gerçek kayıtlar, filmlerdeki eski ezgiler ve atlas için üretilenler ayrı ayrı durur. Türk eserlerinin notası [SymbTr](https://github.com/MTG/SymbTr) derlemesindendir, bilgisayar çalar.
 - Ses kayıtları: Wikimedia Commons'tan çalınır. Her kaydın adı, yorumcusu, lisansı ve bağlantısı olay panelindeki “Çalan müzik” bölümünde yazar; liste `kaynak/kayit.txt`. Kayıt açılamazsa ezginin bilgisayarla çalınan hâli çalar.
 - Antik ezgiler: Avusturya Bilimler Akademisi (Stefan Hagel) antik Yunan ve Mezopotamya müziği sayfalarındaki yorumlardan; icra bilgisayarladır.
 - Türk ezgileri: [SymbTr](https://github.com/MTG/SymbTr), CC BY-NC-SA 4.0. Bu ezgilerden türetilen `ezgi.json` aynı lisansa bağlıdır: kaynak belirtilmeli, **ticari kullanılmamalı**.

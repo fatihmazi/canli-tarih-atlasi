@@ -34,7 +34,7 @@ F('Âşık Veysel',{z:'kuru',orman:AG,tepe:TP,b:[k(0,'Veysel',COC,'0 2.6 0','1',
   ['Üç ay yürümek','Arkadaşı İbrahim’le yalınayak Ankara’ya yürür. Destanını Atatürk’e okuyamaz ama gazetede yayımlanır, adı duyulur.','o',[.6,1.6]],
   ['Köy Enstitülerinde','Öğrencilere saz öğretir. Görmeyen elleriyle köyünde meyve bahçesi kurar.','g',[0,1.8]],
   ['Halk şiirinin yeni ustaları','Bozkırın tezenesi Neşet Ertaş, Mihriban’ın şairi Abdurrahim Karakoç, Kars’ın âşıkları Taşlıova ve Çobanoğlu geleneği sürdürür.','o',[0,1.4]],
-  ['Kara Toprak','“Benim sadık yârim kara topraktır” der. Uzun İnce Bir Yoldayım bütün dünyada söylenir. 2023, UNESCO’nun Âşık Veysel yılıydı.','g',[0,1.4]]]});
+  ['Kara Toprak','Bu türküsünde toprağı insanın en sadık dostu sayar. Uzun İnce Bir Yoldayım bütün dünyada söylenir. 2023, UNESCO’nun Âşık Veysel yılıydı.','g',[0,1.4]]]});
 
 F('Sait Faik',{z:'kuru',deniz:(x,z)=>-z-3+Math.sin(x*.4)*.5,orman:AG,b:[k(0,'Sait Faik Abasıyanık',E,'-2 3 150'),g(0,KY,'2.6 3 200','4,4'),k(0,'','sandal','-6 -5.4 90>4 -5.4 90','2,2','ara=5 1;sabityon;olcek=.9'),k(1,'Ali','isci','-1.4 2.2 40'),k(1,'Annesi',KC,'1.6 2.2 320'),k(2,'',E,'0 3 180'),k(3,'',E,'0 2.4 0'),g(3,COC,'0 5 180','8,8','ara=1.3 1;olcek=1'),...ZY(4,5)],
  e:[[0,4,'evCumba',[[-8,0,25],[7.6,0,-25]],1.4],[1,1,'kazanu',[[.1,2,0]],.8],[2,2,'kus',[[-4,-2,0],[-1,-3,20],[2,-2.6,40],[4.4,-3.4,0]],.9],[2,2,'agac',[[-4,0,0],[4,0,0]],1.3],KT(4,2,2.2,.8)],zt:{0:'1930’lar – 1954',1:'1936',2:'1952',3:'1954’ten beri',4:'Bugün'},
@@ -46,7 +46,7 @@ F('Sait Faik',{z:'kuru',deniz:(x,z)=>-z-3+Math.sin(x*.4)*.5,orman:AG,b:[k(0,'Sai
 F('Garip ve',{z:'avlu',orman:AG,b:[k(0,'Orhan Veli Kanık',E,'0 2.2 0'),k(0,'Oktay Rifat',E,'-2 2.6 30'),k(0,'Melih Cevdet',E,'2 2.6 330'),k(1,'Süleyman Efendi',E,'0 2 20','1','olcek=1.45'),g(1,E,'0 5.2 180','10,10'),k(2,'',E,'-1.6 2.6 150'),g(2,E,'4 4 240','4,4'),k(3,'',E,'0 2.4 20'),...ZY(4)],
  e:[[0,0,'kitap',[[0,4,0]],.8],[1,1,'gazeted',[[-3,3,15],[3,3,-15]],1.1],[2,2,'golet',[[-2,-1,0],[2,-1.4,0]],2.8],[2,2,'kulesi',[],1],[2,2,'duraks',[[-5,2,0]],1],[2,2,'kus',[[1,-1,0],[3,-2,30]],.9],[3,3,'duraks',[[1.4,2,0]],1],KT(4,2,2.2,.8)].filter(q=>q[3].length),gece:[3,3],zt:{0:'Mayıs 1941',1:'1938–1941',2:'1947',3:'Kasım 1950',4:'Bugün'},
  y:[['Lise arkadaşları','Üç arkadaş ortak kitap çıkarır. Şairanelikten, ölçüden, benzetmeden vazgeçerler: Şiir herkesin olmalıdır.','o',[0,1.8]],
-  ['Yazık oldu','Kitabe-i Seng-i Mezar’da nasırından başka derdi olmayan Süleyman Efendi’yi anlatır. “Bu da şiir mi?” diye günlerce tartışılır.','g',[0,1.6]],
+  ['Nasırlı Süleyman Efendi','Kitabe-i Seng-i Mezar’da nasırından başka derdi olmayan Süleyman Efendi’yi anlatır. “Bu da şiir mi?” diye günlerce tartışılır.','g',[0,1.6]],
   ['İstanbul’u dinlemek','Gözleri kapalı, kenti sesleriyle anlatan şiiri Türkçenin en sevilen şiirlerindendir.','g',[0,.8]],
   ['Kısa bir ömür','Yaprak dergisini parasız pulsuz çıkarır, paltosunu satar. Otuz altı yaşında ölür.','k',[.6,1.6]],
   ['Herkesin şairi','Anlatamıyorum, Vesikalı Yârim, Bedava. Dizeleri bugün duvarlarda, şarkılarda yaşar.','o',[0,1.4]]]});

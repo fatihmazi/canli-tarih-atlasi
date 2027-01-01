@@ -1,0 +1,126 @@
+// Filmler: Âşık Paşa'dan Ömer Seyfettin'e edebiyatımız
+{const{birles,B,Y,K,KON}=Maket.ic,M=Maket.model,T3=THREE,KR=(r,k=1,n=9)=>new T3.SphereGeometry(r,n,7).scale(1,k,1);
+const AG=[[-12.6,5,3,6,'agac',1.05],[12.6,5,3,6,'agac',1.05]],SD=[[-12.4,4,3,8,'sedir',1.1],[12.4,4,3,8,'sedir',1.1]],HR=[[-12,5,3,5,'hurmaa',1],[12,5,3,5,'hurmaa',1]],TP=[[-11,-9,5,4.4],[0,-12,6,5],[11,-9,5,4.4]],OS=[['duvarOsm',[[-7,-6,20],[0,-7.4,0],[7,-6,-20]],1.2]],HK='hakan:#3a4a7a',VZ='vezir:#2f7a5b',SF='alim:',TS='turksivil',FS='feslisivil';
+let n=0;const k=(c,ad,tip,yer,say='1',o='olcek=1.5')=>[c,c,'q'+(n++)+':'+ad+'|'+tip+'|'+say,yer,o],g=(c,tip,yer='0 5 180',say='10,10',o='ara=1.3 1')=>k(c,'',tip,yer,say,o),
+ ZY=(c,z=5.4)=>[g(c,'cumerkek',`-4 ${z} 180`,'8,8','ara=1.2 1'),g(c,'cagdaskadin',`5 ${z} 180`,'8,8','ara=1.2 1')],KT=(c,N=3,z=1.6,b=.95)=>[c,c,'kitap',Array.from({length:N},(_,i)=>[(i-(N-1)/2)*2.3,z-Math.abs(i-(N-1)/2)*-.3,-(i-(N-1)/2)*7]),b,'b',.3,.25];
+Object.assign(M,{
+ mumkayik:()=>birles([[B(2.6,.5,1),'#f6edd2',0,.5,0],[KON(.5,1,4),'#f6edd2',1.7,.5,0,0,0,-1.571],[Y(.09,.1,1.9,7),'#fff8e6',0,1.6,0],[B(1.1,1,.05),'#fdf3da',.1,1.9,0],[KON(.14,.4,7),'#ffb42e',0,2.75,0]]),
+ sazb:()=>birles([[KR(.62,1.25,11).scale(1,1,.6),'#a8642e',0,.9,0],[B(.16,2.6,.1),'#6b3a1e',0,2.8,0],[B(.26,.5,.12),'#4a2814',0,4.1,0],[Y(.17,.17,.05,12).rotateX(1.571),'#3a2010',0,.95,.38],...[-.05,0,.05].map(x=>[B(.012,3.1,.012),'#f4f1ea',x,2.4,.4])]),
+ gulb:()=>birles([[Y(.07,.09,2,6),'#3f7a3a',0,1,0],[KR(.5,.9),'#c0304a',0,2.3,0],[KR(.34,1),'#e0566e',0,2.5,.1],[B(.7,.06,.3),'#4f9a4a',.4,1.2,0,0,.4],[B(.7,.06,.3),'#4f9a4a',-.4,.9,0,0,-.4]]),
+ dergis:()=>birles([...[[-1.1,.12,0],[0,.18,-.1],[1.1,.12,.1]].map(([x,y,r],i)=>[B(1,.14,1.4),['#b92f26','#3d6ea8','#e0a030'][i],x,y+.9,0,0,r]),...[[-1.1,0],[0,-.1],[1.1,.1]].map(([x,r])=>[B(.7,.03,.2),'#fbf7ea',x,1.1,-.4,0,r]),[B(3.8,.16,1.8),'#7a5632',0,.74,0],...[[-1.7,-.7],[1.7,-.7],[-1.7,.7],[1.7,.7]].map(([x,z])=>[B(.14,.7,.14),'#5e4226',x,.35,z])]),
+ fistikk:()=>birles([[Y(.9,1.2,.4,10),'#8a7a5a',0,.2,0]])});
+const F=(ad,o)=>FM(ad,o);
+F('Âşık Paşa',{z:'kuru',orman:AG,tepe:TP,muzik:'huzun',b:[k(0,'Âşık Paşa',SF+'#7a4f96','0 2.2 0'),g(0,TS),k(1,'Gülşehrî',SF+'#2f7a5b','-2.6 2.8 40'),g(1,TS,'3 4.6 200','8,8'),k(2,'Ahmedî',SF+'#b07c1e','-2.4 2.8 40'),k(2,'Şeyhî',SF+'#3d6ea8','2.4 2.6 320'),g(3,TS,'0 5.2 180','12,12'),k(3,'Süleyman Çelebi',SF+'#2f7a5b','0 2 0'),...ZY(4)],
+ e:[[0,0,'kumbet',[[-5,-2,20]],1.1],[0,0,'rahleli',[[1.6,2.4,-20]],1.3],[1,1,'kartal',[[0,1,20]],1.4],[1,1,'kus',[[2,1,0],[4,0,40]],1.8],[2,2,'esek',[[5,1.4,-60]],1.4],[2,2,'okuz',[[7.4,.4,-60],[8.6,2,-50]],1.4],[2,2,'filiz',[[6.4,2.6,0]],1.2],[3,3,'ulucami',[[0,-4,0]],1],KT(4)],zt:{0:'1330',1:'1317',2:'1390 – 1431',3:'1409',4:'Bugün'},
+ y:[['“Türk diline kimsene bakmaz idi”','Âşık Paşa, Türkçeye kimsenin önem vermediğinden yakınır. Halk öğrensin diye Garibnâme’yi Türkçe yazar.','o',[0,1.6]],
+  ['Kuşların yolculuğu','Gülşehrî, Mantıku’t-Tayr’da otuz kuşun padişahlarını arayışını anlatır. Aradıkları padişahın kendileri olduğunu görürler.','g',[1,1.4]],
+  ['Bir eşeğin derdi','Ahmedî, İskendernâme’de Osmanlı tarihini ilk kez şiirle yazar. Şeyhî, Harnâme’de arpa umarken kuyruğundan olan eşekle haksızlığı yerer.','g',[3.4,1.8]],
+  ['Bursa’da bir mevlit','Ulu Cami imamı Süleyman Çelebi Vesîletü’n-necât’ı, yani Mevlid’i yazar. Altı yüz yıldır evlerde ve camilerde okunur.','o',[0,1]],
+  ['Türkçe kazanır','Bu şairler sayesinde Türkçe, Anadolu’da bilim ve sanat dili olur.','o',[0,1.6]]]});
+F('Kaygusuz',{z:'cayir',orman:SD,tepe:TP,b:[k(0,'Gaybi',TS,'-4 3.4 90>1 3 90','1','olcek=1.45'),k(1,'Abdal Musa','turksivil:#6f8f5a','0 1.8 0'),k(1,'',TS,'0 4 180'),g(1,TS,'-5 3.6 120','4,4'),k(2,'Kaygusuz Abdal',TS,'-1.6 2.6 30'),g(2,TS,'2 5 190','10,10'),k(3,'','turksivil','-3 3 90>2 3 90','1','olcek=1.5;yavas'),...ZY(4)],
+ e:[[0,0,'geyik',[[4,1.8,90]],1.5],[1,1,'konak',[[0,-3,0]],1.2],[2,2,'ates',[[1.8,2,0]],.6],[2,2,'kazanu',[[1.8,2,0]],1.1],[3,3,'piramit',[[-5,-3,0],[3,-5,0]],1.2],[3,3,'hurmaa',[[6,0,0],[-7,1,0]],1.3],KT(4)],zt:{0:'14. yüzyıl sonu',1:'14. yüzyıl sonu',2:'1400 dolayı',3:'15. yüzyıl başı',4:'Bugün'},
+ y:[['Oklanan geyik','Söylenceye göre Alanya beyinin oğlu Gaybi, avda bir geyiği vurur. Geyik yaralı kaçar, bir tekkeye girer.','g',[1,1.8]],
+  ['Koltuğundaki ok','Abdal Musa kolunu kaldırır, ok onun koltuğundadır. Gaybi beyliği bırakıp kırk yıl hizmet eder, Kaygusuz adını alır.','g',[0,1.6]],
+  ['Pişmeyen kaz','Kırk gün kaynayan ama pişmeyen kazı anlatan şiiri herkesi güldürür. Aslında anlattığı, bir türlü olgunlaşmayan insandır.','g',[.6,2]],
+  ['Nil kıyısında','Mısır’a gidip bir tekke açtığı anlatılır. Budalanâme ve Dilgüşâ gibi düzyazı eserleri de vardır.','o',[0,1]],
+  ['Mizahın gücü','Alaycı şiirin Türkçedeki ilk büyük ustasıdır.','g',[0,1.6]]]});
+F('Ali Şîr',{z:'avlu',orman:AG,sabit:[['medrese',[[0,-5.4,0]],1.2]],b:[k(0,'Hüseyin Baykara','hakan','-1.5 2.4 40','1','olcek=1.6'),k(0,'Ali Şîr Nevâyî',SF+'#2f7a5b','1.5 2.6 320'),g(0,SF+'#3d6ea8','0 5.4 180','8,8'),k(1,'',SF+'#2f7a5b','-3.6 3 60'),g(1,TS,'-4 5 90','6,6','ara=1.4 1;vurus'),k(2,'',SF+'#2f7a5b','0 1.8 0'),g(2,SF+'#7a4f96'),k(3,'',SF+'#2f7a5b','-2.6 2.6 40'),...ZY(4)],
+ e:[[1,1,'koprut',[[2,0,0]],.9],[2,2,'kitap',[[-2.6,1.6,15],[2.6,1.6,-15]],1],[3,3,'kitap',[[-.6,1,0],[1.2,.8,0],[3,1,0],[4.8,1.4,-10],[6.4,2,-20]],.9],KT(4)],zt:{0:'1469’dan sonra',1:'1470–1490',2:'1499',3:'1483–1485',4:'Bugün'},
+ y:[['İki arkadaş','Sultan Hüseyin Baykara ile aynı okulda okur. Biri sultan, öbürü onun mühürdarı ve danışmanı olur.','o',[0,1.6]],
+  ['Yaptıran şair','Servetiyle medrese, hastane, kervansaray ve köprüler yaptırır. Ressam Bihzad’ı ve tarihçileri korur.','g',[0,1.4]],
+  ['Türkçe mi Farsça mı?','Muhâkemetü’l-Lugateyn’de iki dili karşılaştırır. Ağlamanın bile Türkçede kaç ayrı sözcüğü olduğunu tek tek sayar.','o',[0,1.6]],
+  ['Beş mesnevi','Ferhat ile Şirin, Leylâ ile Mecnûn, Seb’a-i Seyyâre, Sedd-i İskenderî ve Hayretü’l-Ebrâr. Türkçe ilk “hamse”, yani beşleme onundur.','g',[1,1]],
+  ['Ortak şairimiz','Özbekler, Uygurlar, Türkmenler ve Türkiye onu kendi şairi sayar.','o',[0,1.6]]]});
+F('Fuzûlî',{z:'col',orman:HR,muzik:'huzun',gece:[1,1],b:[k(0,'Fuzûlî',SF+'#7a4f96','0 2.4 0'),g(0,'arapsivil','0 5 180','8,8'),k(1,'Mecnûn','arapsivil','-1.4 2.4 40'),k(1,'Leylâ','hatun','7 .6 280'),k(2,'',SF+'#7a4f96','-3 3.4 60'),g(2,VZ,'3 2.4 290','5,5'),k(3,'',SF+'#7a4f96','-2.4 2.4 40'),g(3,TS,'3 4.6 210','6,6'),...ZY(4)],
+ e:[[0,0,'evArap',[[-6,-2,20],[6,-2.4,-20],[0,-4,0]],1.3],[1,1,'ceylan',[[.8,2,-60],[2,3.2,-80],[-3.4,2,60]],1.3],[1,1,'kus',[[-1.4,2.2,0]],.9],[1,1,'cadirDeri',[[8,-1.6,-40]],1.3],[2,2,'duvarOsm',[[4,-2,-10]],1.2],[2,2,'mektup',[[-1.4,3.6,0]],1.1],[3,3,'cesme3',[[1,-1,0]],1.2],[3,3,'gulb',[[-1,1,0],[3.2,1.4,0],[4.4,.6,0]],1.1],KT(4)],zt:{0:'1534',1:'1535',2:'1540 dolayı',3:'Su Kasidesi',4:'Bugün'},
+ y:[['Bağdat’ın şairi','Türkçe, Arapça ve Farsça üç divan yazar. “İlimsiz şiir, temelsiz duvar gibidir” der.','o',[0,1.6]],
+  ['Leylâ ile Mecnûn','Kays, Leylâ’ya kavuşamaz, çöle düşer. Ceylanlarla dost olur, başına kuşlar yuva yapar. Aşk acısı onu olgunlaştırır.','k',[1,2]],
+  ['“Selâm verdim, rüşvet değildir deyü almadılar”','Kanuni’nin bağladığı küçük aylığı memurlar ödemez. Fuzûlî, Şikâyetnâme’de memurları ince bir alayla yerer.','o',[0,2]],
+  ['Su Kasidesi','Hz. Muhammed’e duyduğu sevgiyi, bahçeler arasından ona doğru akan suyla anlatır. Türkçenin en ünlü övgü şiirlerindendir.','g',[1,1]],
+  ['Üç ülkenin şairi','Azerbaycan, Irak Türkmenleri ve Türkiye onu kendi şairi sayar. 10. sınıf kitaplarında başköşededir.','o',[0,1.6]]]});
+F('Pir Sultan',{z:'kuru',orman:AG,tepe:TP,muzik:'huzun',gece:[2,2],b:[k(0,'Pir Sultan Abdal','turksivil:#7a3a2a','0 2.2 0'),g(0,TS,'0 4.8 180','10,10'),k(1,'','turksivil:#7a3a2a','-1.6 2.4 40'),k(1,'Hızır',TS,'1.4 2.6 320','1','olcek=1.35'),k(2,'Hızır Paşa',VZ,'2 2 300'),k(2,'','turksivil:#7a3a2a','-2 2.8 60'),g(2,'yeniceri','4.6 4 270','4,2'),g(3,TS,'-3 4.6 170','8,8','ara=1.3 1;yavas'),g(3,'koylukadin','4 4.6 190','6,6'),...ZY(4)],
+ e:[[0,1,'evAnadolu',[[-6,-2,20],[6,-2.4,-20]],1.3],[0,0,'sazb',[[1.8,2,-15]],.75],[2,2,'hisarOsm',[[0,-3.4,0]],.8],[3,3,'sazb',[[0,1.6,0]],1.2],[3,3,'gulb',[[-1.6,1.6,0],[1.6,1.6,0]],1],[4,4,'sazb',[[0,1.4,0]],1.1],KT(4,2,2.2,.7)],zt:{0:'16. yüzyıl',1:'Söylence',2:'Söylence',3:'Söylence',4:'Bugün'},
+ y:[['Banaz’ın ozanı','Sazıyla Hakk, Muhammed, Ali sevgisini, köylünün derdini söyler. Alevi-Bektaşi cemlerinde nefesleri okunur.','o',[0,1.6]],
+  ['Büyük adam olursan','Söylenceye göre müridi Hızır İstanbul’a gidip yükselmek ister. Pir Sultan ona “Paşa olursun, döner beni asarsın” der.','o',[0,1.8]],
+  ['“Dönen dönsün, ben dönmezem yolumdan”','Hızır, paşa olup Sivas’a gelir. Ondan içinde Şah sözü geçmeyen üç şiir ister. Üçünde de Şah vardır.','k',[0,1.8]],
+  ['Atılan gül','Asılırken halka taş atması buyrulur. Dostu Ali Baba taş yerine gül atar, Pir Sultan’ı asıl bu gül yaralar.','k',[0,1.6]],
+  ['Belge ve söylence','İdamını gösteren resmî bir belge bulunmamıştır. Adıyla söylenen şiirlerin bir bölümü başka ozanlarındır.','o',[0,1.6]]]});
+F('Bâkî',{z:'avlu',orman:AG,sabit:OS,b:[k(0,'Bâkî','turksivil','-1.4 2.6 30','1','olcek=1.35'),g(0,'esnaf','2 4.6 200','6,6'),k(1,'Kanuni',HK,'-1.6 2.4 40','1','olcek=1.6'),k(1,'Bâkî',SF+'#b07c1e','1.5 2.6 320'),k(1,'Hayâlî',SF+'#3d6ea8','3.8 3 300','1','olcek=1.4'),k(2,'Taşlıcalı Yahyâ','sipahi','-1.6 2.6 40'),k(2,'Rüstem Paşa',VZ,'2 2.4 310'),k(3,'',SF+'#b07c1e','0 2 0'),g(3,'yeniceri','-5 5 120','6,6'),g(3,SF+'#3d6ea8','3 5.2 200','8,8'),...ZY(4)],
+ e:[[0,0,'pazar',[[-3.6,0,20]],1.3],[2,2,'kitap',[[0,1.6,0]],1],[3,3,'suleymaniye',[[0,-4,0]],1],KT(4)],zt:{0:'1540’lar',1:'1550’ler',2:'1553',3:'Kasım 1566',4:'Bugün'},
+ y:[['Eyer yapan çırak','Fatih müezzininin oğlu, saraç yanında çalışır. Gizlice medrese derslerine kaçar.','o',[0,1.6]],
+  ['Sultanın sofrasında','Kanuni, gazellerini onunla paylaşır. Dönemin öteki büyük şairi Hayâlî de Vardar Yenicesi’nden gelip padişahın gözdesi olmuştur.','o',[0,1.8]],
+  ['Korkmadan yazılan ağıt','Şehzade Mustafa öldürülünce asker şair Taşlıcalı Yahyâ açıkça ağıt yazar. Sadrazam Rüstem Paşa onu görevden alır.','k',[0,1.8]],
+  ['Kanuni Mersiyesi','Padişahın ölümüne yazdığı ağıtta at nalları, kılıç sesleri duyulur. Türkçenin en görkemli mersiyesi sayılır.','k',[0,1]],
+  ['Hoş bir ses','Kazaskerliğe yükselir, şeyhülislam olamaz. Ama “şairler sultanı” adı dört yüz elli yıldır onundur.','o',[0,1.6]]]});
+F('Karacaoğlan',{z:'cayir',orman:SD,tepe:TP,nehir:{yol:(x)=>-3+Math.sin(x*.4)*.6,en:1},b:[k(0,'Karacaoğlan',TS,'-6 3 90>0 2.6 90','1','olcek=1.5;yavas'),k(1,'',TS,'-1.6 2.6 50'),g(1,'koylukadin','2.4 1.6 250','3,3'),k(2,'',TS,'-1.4 2 20'),g(2,TS,'1.4 5 190','10,10'),k(3,'',TS,'0 2.4 0'),g(3,SF+'#3d6ea8','-5 3.6 120','4,4'),g(3,TS,'5 4 240','8,4'),...ZY(4)],
+ e:[[0,2,'cadirKara',[[-6,-.6,20],[6,-.4,-20],[8.4,1.6,-40]],1.2],[0,0,'deve',[[3,2,90],[5,2.4,90]],1.2],[1,1,'kuyu',[[1,1,0]],1.2],[2,2,'ates',[[1.4,2.4,0]],.6],[2,4,'sazb',[[.4,1.8,-15]],.75],[3,3,'kitap',[[-3,2.2,20]],.9],KT(4,2,2.2,.7)],zt:{0:'17. yüzyıl',1:'17. yüzyıl',2:'17. yüzyıl',3:'17. yüzyıl',4:'Bugün'},
+ y:[['Yaylaya çıkan göç','Türkmen obaları yazın Toroslara, kışın Çukurova’ya iner. Karacaoğlan onlarla gezer.','g',[0,1.8]],
+  ['Pınar başında','Elif’i, Ayşe’yi, allı turnayı, karlı dağı söyler. Sevgisi bu dünyadandır, adı belli insanlaradır.','g',[0,1.6]],
+  ['Obada bir gece','Türküleri ateş başında ezberlenir, ağızdan ağıza yayılır. Yazıya çok sonra geçer.','g',[0,2]],
+  ['Herkesin anladığı dil','Saray şairleri Arapça Farsça sözcüklerle yazarken o halkın Türkçesiyle söyler: “Üryan geldim gene üryan giderim.”','o',[0,1.8]],
+  ['Yüzlerce türkü','Adına beş yüzden fazla şiir derlenmiştir. Mut’ta mezarı bulunduğuna inanılan bir tepe vardır.','g',[0,1.6]]]});
+F('Nâbî ve',{z:'avlu',orman:AG,b:[k(0,'Yusuf Nâbî',TS,'-5 3 90>0 2.6 90','1','olcek=1.45;yavas'),k(1,'Nâbî',SF+'#b07c1e','-1.5 2.4 40'),k(1,'Musahib Mustafa Paşa',VZ,'1.6 2.4 320'),k(2,'Nâbî',SF+'#b07c1e','-1.4 2.2 40'),k(2,'Oğlu Ebulhayr','kisi:cocuk','1 2.8 320','1','kisi;olcek=1.6'),k(3,'',SF+'#b07c1e','0 2 0'),g(3,SF+'#3d6ea8','0 5 180','10,10'),...ZY(4)],
+ e:[[0,0,'golet',[[4,0,0]],1.8],[1,1,'duvarOsm',[[0,-4,0]],1.3],[2,2,'evArap',[[-5,-2,20],[5,-2.4,-20]],1.3],[2,2,'kitap',[[3,1.4,-20]],.9],[3,3,'kitap',[[-2.6,1.2,15],[2.6,1.2,-15]],1],KT(4)],zt:{0:'1665',1:'1670’ler',2:'1701',3:'1685–1712',4:'Bugün'},
+ y:[['Balıklıgöl’den İstanbul’a','Urfalı yoksul genç, yirmi dört yaşında başkente gelir.','o',[1.6,1]],
+  ['Sarayın kâtibi','Padişahın arkadaşı Mustafa Paşa onu korur. Paşa ölünce Halep’e yerleşir, yirmi beş yıl orada yaşar.','o',[0,1.6]],
+  ['Oğluna mektup gibi bir kitap','Hayriyye’de yedi yaşındaki oğluna seslenir: Oku, çalış, rüşvetten uzak dur, kimseyi incitme.','g',[0,1.8]],
+  ['Düşünen şiir','Dünyanın hem güzünü hem baharını gördüğünü söyler. Dizeleri atasözü gibi dilden dile dolaşır.','o',[0,1.6]],
+  ['Bir okul kurdu','Hikmetli, yani öğüt veren şiir onun adıyla anılır.','o',[0,1.6]]]});
+F('Nedîm',{z:'cayir',orman:AG,gece:[2,2],nehir:{yol:(x)=>-2.4+Math.sin(x*.3)*.5,en:1.9},b:[k(0,'Nedîm',SF+'#c0304a','-1.5 2.6 40'),k(0,'Damat İbrahim Paşa',VZ,'1.6 2.6 320'),k(1,'',SF+'#c0304a','-2 2.4 40'),g(1,'hatun','3 2.8 240','3,3'),k(1,'','sandal','-7 -1.6 90>7 -1.6 90','3,3','ara=4 1;sabityon;olcek=.8'),k(2,'',SF+'#c0304a','0 2.2 0'),g(2,TS,'0 5 180','12,12'),g(3,'yeniceri','-8 4 90>-1 4 90','16,4','ara=1.3 1.2'),...ZY(4)],
+ e:[[0,2,'sadabad',[[0,-6,0]],1],[0,2,'lale',[[-5,2,0],[-4.2,2.8,0],[5,2,0],[4.2,2.8,0],[6,3,0],[-6,3,0]],1.4],[2,2,'kandil',[[-3,1.6,0],[3,1.6,0]],1.4],[1,1,'golet',[[-5,-1.6,0],[0,-1.6,0],[5,-1.6,0]],2.6],[3,3,'yikikev',[[4,-5,0]],1.2],KT(4)],zt:{0:'1718–1730',1:'1722',2:'1720’ler',3:'Eylül 1730',4:'Bugün'},
+ y:[['Paşanın kütüphanecisi','Sadrazam Damat İbrahim Paşa onu korur, kütüphanesinin başına getirir.','o',[0,1.4]],
+  ['Kayıkla Sâdâbâd’a','“Gülelim oynayalım kâm alalım dünyadan” der. Şiirine gerçek semtler, çeşmeler, bayram yerleri girer.','g',[0,0]],
+  ['Helva geceleri','Kış geceleri sohbetlerde şarkıları okunur. Konuşulan İstanbul Türkçesiyle yazar.','g',[0,1.8]],
+  ['Patrona Halil','Ayaklanmada Lale Devri kapanır, köşkler yıkılır. Nedîm de o karışıklıkta ölür. Evinin damından düştüğü anlatılır.','k',[0,1]],
+  ['İstanbul’un şairi','Bestelenen şarkıları bugün de Türk müziği konserlerinde söylenir.','g',[0,1.6]]]});
+F('Mahtumkulu',{z:'bozkir',tepe:TP,orman:[],b:[k(0,'Mahtumkulu','turksivil:#8f231c','-1.5 2.6 40'),k(0,'Babası Azadi',SF+'#7a4f96','1.5 2.4 320'),k(1,'','turksivil:#8f231c','0 2.2 0'),g(1,TS,'0 5 180','12,12'),g(2,TS,'-4 3 90','6,6'),g(2,TS,'4 3 270','6,6'),k(2,'','turksivil:#8f231c','0 1.4 0'),...ZY(3)],
+ e:[[0,2,'cadirKece',[[-6,-2,20],[0,-4,0],[6,-2,-20]],1.3],[2,2,'sofra',[[0,3,0]],.8],[1,1,'sazb',[[2,2,-15]],.75],KT(3)],zt:{0:'1740’lar',1:'1750–1780',2:'1770’ler',3:'Bugün'},
+ y:[['Gümüş işleyen el','Babası da şairdir. Hive’deki Şirgazi Medresesi’nde okur, geçimini kuyumculukla sağlar.','o',[0,1.8]],
+  ['Bahşıların dilinde','Şiirlerini “bahşı” denen halk ozanları dutarla söyler. Haksızlığı, yoksulluğu, vatanı anlatır.','g',[0,1.6]],
+  ['Bir sofrada toplanmak','Dağınık Türkmen boylarını birliğe çağırır. Ona göre gönüller bir olursa ordu bile karşılarında duramaz.','o',[0,2]],
+  ['Millî şair','Türkmenistan’da paralarda, meydanlarda, okullarda o vardır. 11. sınıfta Türk dünyası edebiyatında okunur.','o',[0,1.6]]]});
+F('Şeyh Gâlib',{z:'avlu',orman:AG,sabit:OS,gece:[2,2],b:[k(0,'Gâlib','turksivil:#2f7a5b','-1.4 2.6 40'),g(0,SF+'#3d6ea8','2.6 3.4 280','4,4'),k(1,'Hüsn','hatun','-1.6 2.4 40'),k(1,'Aşk',TS,'1.6 2.4 320'),k(3,'III. Selim',HK,'-1.6 2.4 40','1','olcek=1.6'),k(3,'Şeyh Gâlib',SF+'#2f7a5b','1.6 2.4 320'),g(4,'semazen','0 1.4 0','4,4','ara=2 1.8;olcek=1.3'),...ZY(4)],
+ e:[[1,1,'gulb',[[0,1.6,0],[-4,1,0],[4,1,0]],1.2],[2,2,'dikme:#ff8a2a',[],1],KT(4,2,3.4,.6)].filter(q=>q[3].length),
+ ek(s,S,h){h.ekle('ates',Array.from({length:26},()=>[0,0,0]),.8,(i,T,y,k,r)=>{if(T<h.t[2]||T>h.t[3])return[-30,0,.001];r[0]=-9+(i*5.3)%18;r[1]=(i%2?-3.4:3.6)+(i*.7)%1.6;r[2]=i;return[-.1+Math.sin(T*3+i)*.12,0,.8+.35*Math.sin(T*4+i*2)]});h.ekle('mumkayik',[[0,0,0]],1.7,(i,T,y,k,r)=>{const a=h.t[2],q=(T-a)/(h.t[3]-a);if(q<0||q>1)return[-30,0,.001];r[0]=-6+q*12;r[1]=.4;r[2]=0;return[.3+Math.sin(T*1.6)*.15,Math.sin(T*1.3)*.08,1]})},zt:{0:'1782',1:'Hüsn ü Aşk',2:'Hüsn ü Aşk',3:'1791–1799',4:'Bugün'},
+ y:[['Bir söz, bir meydan okuma','Bir mecliste Nâbî’nin mesnevisi göklere çıkarılır. Yirmi altı yaşındaki Gâlib daha iyisini yazarım der, altı ayda yazar.','o',[0,1.8]],
+  ['Güzellik ile Aşk','Hüsn güzellik, Aşk da bir delikanlıdır. Kavuşmak için Kalp ülkesinden kimyayı getirmesi gerekir.','g',[0,1.6]],
+  ['Ateş denizi','Aşk’ın yolu ateşten bir denize düşer. Oradan ancak mumdan bir gemiyle geçilecektir. Türk şiirinin en parlak imgelerindendir.','o',[0,1]],
+  ['Şair ve padişah','III. Selim onu çok sever, Galata Mevlevihanesi’ni onartır. Gâlib kırk iki yaşında ölür.','o',[0,1.6]],
+  ['“Hoşça bak zâtına”','İnsanı evrenin özü sayar. Divan şiirinin son büyük ustasıdır. Galata Mevlevihanesi bugün müzedir.','o',[0,1.2]]]});
+F('Dadaloğlu',{z:'kuru',savas:1,orman:SD,tepe:TP,muzik:'huzun',b:[k(0,'Dadaloğlu',TS,'-1.4 2.4 30'),g(0,TS,'0 5 180','10,10'),g(1,'mansureli','-9 4 90>-3 4 90','20,5','ara=1.2 1.2'),k(1,'Ahmed Cevdet Paşa','fespasa','-3 2 80'),g(1,TS,'6 2.6 270','8,4','ara=1.3 1.3'),k(2,'',TS,'0 1.8 0'),g(2,TS,'-3 4 120>1 4 120','8,4','ara=1.4 1.4;yavas'),k(3,'Erzurumlu Emrah',TS,'-1.4 2.2 30'),g(3,'feslisivil','2 4.8 200','8,8'),...ZY(4)],
+ e:[[0,1,'cadirKara',[[4,-.6,-10],[7,0,-30],[9,2,-50]],1.2],[0,0,'sazb',[[.6,2,-15]],.75],[2,2,'evAnadolu',[[-5,-2,20],[0,-3.4,0],[5,-2,-20]],1.3],[3,3,'sazb',[[.4,1.8,-15]],.75],[3,3,'evCumba',[[-5,-2,20],[5,-2,-20]],1.4],[4,4,'sazb',[[0,1.6,0]],1.1]],zt:{0:'19. yüzyıl',1:'1865',2:'1865–1866',3:'1800’ler',4:'Bugün'},
+ y:[['Avşar ozanı','Toroslarda göçer Avşarların ozanıdır. Babası da Dadaloğlu diye anılan bir âşıktır.','o',[0,1.6]],
+  ['“Ferman padişahın, dağlar bizimdir”','Devlet vergi ve asker almak, yolları güvene almak ister. Fırka-i Islahiye ordusu aşiretleri yerleştirmeye gelir.','o',[0,1.4]],
+  ['Yere bağlanan göç','Direniş kırılır. Kimi aşiret Çukurova’nın sıcağında sıtmadan çok kayıp verir. Kurulan köyler bugün ilçelerdir.','k',[0,1.2]],
+  ['Kent kent gezen usta','Aynı yüzyılda Erzurumlu Emrah; Sivas, Kastamonu ve Tokat’ta çıraklar yetiştirir, âşıklık geleneğini sürdürür.','o',[0,1.6]],
+  ['Yaşayan gelenek','Bu gelenek Âşık Veysel, Şeref Taşlıova, Murat Çobanoğlu ve Neşet Ertaş’a uzanır. UNESCO 2009’da âşıklığı insanlığın mirası saydı.','g',[0,1.4]]]});
+F('Tanzimat\'ın yaz',{z:'avlu',orman:AG,b:[k(0,'Şinasi',FS,'0 2.2 0'),g(0,FS,'0 5 180','10,10'),k(1,'Ahmet Mithat Efendi',FS,'-2 2.6 40','1','olcek=1.6'),g(1,FS,'3 4.4 220','6,6'),k(2,'Ziya Paşa','fespasa','0 2.2 0'),g(2,FS,'0 5 180','8,8'),k(3,'Bihruz Bey',FS,'-4 1.6 90>2 1.6 90','1','olcek=1.3'),k(3,'Recaizade Ekrem',FS,'-3 3.6 40'),k(4,'Samipaşazade Sezai',FS,'-2.6 2.8 40'),k(4,'Dilber','hatun','1.6 2 320','1','olcek=1.3'),...ZY(5)],
+ e:[[0,0,'gazeted',[[-1.8,3,15],[1.8,3,-15]],1.1],[1,1,'matbaab',[[.6,1,-15]],1.1],[2,2,'kitap',[[-2.4,1.6,15],[2.4,1.6,-15]],.9],[3,3,'araba',[[-2,.6,90]],1.2],[3,3,'agac',[[5,0,0],[7,1,0]],1.3],[4,4,'konak',[[2,-3,-10]],1.2],KT(5)],zt:{0:'1859–1862',1:'1870–1912',2:'1870’ler',3:'1896',4:'1888',5:'Bugün'},
+ y:[['İlk tiyatro','Şinasi, Şair Evlenmesi’ni yazar: Görücü usulü evlenmeyle eğlenen tek perdelik bir oyun. Noktalama işaretlerini de o yaygınlaştırır.','o',[0,1.8]],
+  ['Yazı makinesi gibi','Ahmet Mithat hem yazar hem basar hem satar. Felâtun Bey ile Râkım Efendi’de çalışkanla özentiyi karşılaştırır.','o',[0,1.6]],
+  ['Atasözü olan beyitler','Ziya Paşa’nın “Ayinesi iştir kişinin lafa bakılmaz” sözü herkesin dilindedir. Zafernâme’de sadrazamı hicveder, Terkib-i Bend’i yazar.','o',[0,1.8]],
+  ['Araba Sevdası','Recaizade Ekrem’in Bihruz Bey’i Fransızca konuşmaya ve gösterişli arabalara düşkündür. Yanlış Batılılaşmayla alay eder.','g',[0,1.6]],
+  ['Sergüzeşt','Samipaşazade Sezai, Kafkasya’dan kaçırılıp satılan Dilber’in öyküsüyle köleliği eleştirir.','k',[0,1.4]],
+  ['Yeni bir edebiyat','Roman, hikâye, tiyatro, makale ve eleştiri bu yarım yüzyılda Türkçeye girer.','o',[0,1.6]]]});
+F('Gaspıralı',{z:'kuru',orman:AG,tepe:TP,b:[k(0,'İsmail Gaspıralı','kalpaklisivil','-1.8 2.6 40'),g(0,'kalpaklisivil','3 4.4 220','6,6'),k(1,'','kalpaklisivil','0 1.6 0'),g(1,'kisi:cocuk','0 4.6 180','12,12','ara=1.2 1.1;olcek=1'),k(2,'Abay Kunanbay','kalpaklisivil:#3d6ea8','-2 2.4 40'),g(2,TS,'2.6 4.4 210','8,8'),k(3,'Abdullah Tukay','kalpaklisivil','0 2.2 0'),g(3,'kisi:cocuk','0 5 180','8,8','ara=1.3 1;olcek=1'),...ZY(4)],
+ e:[[0,0,'matbaab',[[.8,1,-15]],1.1],[0,0,'gazeted',[[4.6,1.8,-20]],1],[1,1,'yazit',[[0,-.4,0]],1],[2,2,'cadirKece',[[-6,-2,20],[5,-2.4,-20]],1.4],[2,2,'sazb',[[0,2.2,0]],.75],[3,3,'evIzba',[[-5,-2,20],[5,-2,-20]],1.4],[3,3,'kitap',[[-2.2,1.6,10],[2.2,1.6,-10]],.9],KT(4)],zt:{0:'22 Nisan 1883',1:'1884’ten beri',2:'1880–1904',3:'1905–1913',4:'Bugün'},
+ y:[['Tercüman','Bahçesaray’da çıkan gazete sade bir Türkçeyle yazılır. “Dilde, fikirde, işte birlik” der. Otuz beş yıla yakın yayımlanır.','o',[0,1.8]],
+  ['Kırk günde okuma','Çocuklar harflerin sesini öğrenir, sırada oturur, kara tahta kullanır. Kızlar için de okul açılır. Yöntem bütün Türk dünyasına yayılır.','g',[0,1.8]],
+  ['Kazak bozkırının bilgesi','Abay Kunanbay, Kazak yazı dilini kurar. Kara Sözler’de halkını okumaya ve çalışmaya çağırır. Muhtar Avezov onun romanını yazmıştır.','o',[0,1.6]],
+  ['Yirmi yedi yıllık ömür','Tatar şair Abdullah Tukay, Şüreli masalıyla çocukların, Tugan Tel şiiriyle ana dilinin şairidir.','g',[0,1.6]],
+  ['Ortak miras','Gaspıralı 1914’te Bahçesaray’da ölür. Bu üç ad 11. sınıf programında birlikte okunur.','o',[0,1.6]]]});
+F('Servetifünun',{z:'avlu',orman:AG,gece:[2,3],b:[k(0,'Tevfik Fikret',FS,'-1.8 2.6 40'),g(0,FS,'2.6 3.6 250','5,5'),k(1,'Tevfik Fikret',FS,'0 2.2 0'),k(2,'Halit Ziya Uşaklıgil',FS,'-3.4 3 50'),k(2,'Bihter','hatun','1 1.4 340','1','olcek=1.4'),k(2,'Behlül',FS,'3 1.6 320','1','olcek=1.35'),g(3,'subay','3.6 3 280','3,3'),k(3,'',FS,'-1.6 2.6 50'),...ZY(4)],
+ e:[[0,0,'dergis',[[.4,2.6,0]],1.1],[1,1,'konak',[[0,-3,0]],1.2],[1,1,'agac',[[-5,-1,0],[5,-1,0]],1.3],[2,2,'dolmabahce',[],1],[2,2,'konak',[[2,-3,-10]],1.3],[2,2,'kandil',[[0,2.6,0]],1.2],[3,3,'dergis',[[.6,2.6,0]],1.1],KT(4)].filter(q=>q[3].length),zt:{0:'1896',1:'1906',2:'1899–1900',3:'1901',4:'Bugün'},
+ y:[['Bir dergi, bir kuşak','Recaizade Ekrem öğrencisi Fikret’i derginin başına getirir. Cenap Şahabettin, Mehmet Rauf, Hüseyin Cahit de katılır.','o',[0,1.8]],
+  ['Âşiyan','Fikret, planını kendi çizdiği evine “yuva” anlamında Âşiyan adını verir. Haluk’un Defteri’nde gençlere seslenir. Ev bugün müzedir.','o',[0,1]],
+  ['Aşk-ı Memnu','Halit Ziya, Boğaz’daki bir yalıda yasak bir aşkı anlatır. Kişilerin iç dünyasını bu kadar derin işleyen ilk Türk romanıdır.','k',[1,1]],
+  ['Kapatılan dergi','Hüseyin Cahit’in Fransız İhtilali’nden söz eden çevirisi yüzünden dergi kapatılır, topluluk dağılır.','k',[0,1.8]],
+  ['Modernin başlangıcı','Mai ve Siyah ile Aşk-ı Memnu bugün de okunur, dizilere konu olur.','o',[0,1.6]]]});
+F('Genç Kalemler',{z:'avlu',orman:AG,b:[k(0,'Ömer Seyfettin',FS,'-2 2.4 40'),k(0,'Ziya Gökalp',FS,'0 1.6 0'),k(0,'Ali Canip',FS,'2 2.4 320'),g(0,FS,'0 5.2 180','8,8'),k(1,'Ömer','kisi:cocuk','-1 2.6 40','1','kisi;olcek=1.6'),k(1,'Hasan','kisi:cocuk','1 3 320','1','kisi;olcek=1.35'),k(2,'Ziya Gökalp',FS,'0 2 0'),g(2,FS,'0 5 180','10,10'),k(3,'Ahmet Haşim',FS,'0 2.4 180'),...ZY(4)],
+ e:[[0,0,'dergis',[[0,3.4,0]],1],[1,1,'atliTimarlix',[],1],[1,1,'okuz',[[4,1,-60]],1.3],[1,1,'evAnadolu',[[-5,-2,20],[6,-2.6,-20]],1.3],[2,2,'kitap',[[-2.4,1.4,15],[2.4,1.4,-15]],.9],[3,3,'golet',[[0,-1,0]],2.6],[3,3,'agac',[[-5,-2,0],[5,-2,0],[6.6,0,0]],1.4],KT(4)].filter(q=>q[3].length),gece:[3,3],zt:{0:'11 Nisan 1911',1:'1919',2:'1911–1924',3:'1909–1921',4:'Bugün'},
+ y:[['“Yeni Lisan”','Yazı, Arapça ve Farsça kurallarla doludur. Genç Kalemler “İstanbul hanımlarının konuştuğu Türkçeyle yazalım” der.','o',[0,1.8]],
+  ['Kaşağı','Ömer Seyfettin subaylıktan gelir, Balkan Savaşı’nda tutsak düşer. Kaşağı, Ant, Diyet, Forsa, Pembe İncili Kaftan gibi hikâyeleri hâlâ okunur.','g',[0,1.8]],
+  ['Ziya Gökalp','Diyarbakırlı düşünür Türkiye’de toplum bilimini kurar. Türkçülüğün Esasları, Kızıl Elma ve Altın Işık başlıca kitaplarıdır.','o',[0,1.6]],
+  ['Göl saatleri','Fecriati’nin şairi Ahmet Haşim akşamın kızıllığını, gölü, hüznü yazar. Ona göre şiir, anlaşılmaktan çok duyulmak içindir.','k',[0,.6]],
+  ['Bugün yazdığımız dil','Gazetede, kitapta, telefonda kullandığımız sade Türkçe bu tartışmayla yolunu buldu.','o',[0,1.6]]]});
+}

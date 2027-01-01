@@ -130,7 +130,9 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 /* büyük ekran */
 @media(min-width:1800px) and (min-height:900px){body{font-size:20px}#alt{width:min(1000px,70%);padding:16px 28px 20px}#alt b{font-size:22px}#alt p{font-size:28px}#am{font-size:16px}#kart{width:480px;padding:18px 24px 20px}#kart small{font-size:18px}#kart h2{font-size:34px}#kn{font-size:19px}h1{font-size:25px}#sultan{font-size:23px}#key{font-size:18px;top:76px}.lab{font-size:18px}.lab.dev{font-size:23px}#tag,.lab.drk{font-size:18px}.lab.drk.on{font-size:21px}#blm{top:72px}#blm button{font-size:18px}#dsk{max-width:920px}#dk{max-width:820px}#dsk p,#dk p,#dk li,.nt dt,.nt dd{font-size:20px}#dsk .un b{font-size:22px}#dsk .un span{font-size:18px}#pk{width:min(780px,94%)}#pm{font-size:26px}#pb{font-size:42px}#soz{width:min(820px,70vw)}#sozm{font-size:42px}#sozk{font-size:19px}#dug button{font-size:18px}#liste{width:460px}}
 @media(max-width:430px){#kd button{padding-left:11px;padding-right:11px}#kd #pay{padding:0 9px}}@media(max-height:480px){#suz,#secn{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#suz button,#secn button{white-space:nowrap;flex:none}#sor{max-height:calc(100% - 16px);bottom:8px;padding:8px 14px}#sorq{font-size:18px;margin-bottom:6px}#soro button{font-size:15px;padding:5px 10px;min-height:38px}#giris>div{padding:12px 20px;gap:7px}#giris h2{font-size:26px}#giris p{font-size:16px;margin:0}#giris button{min-height:42px}}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="cubuk.css">
+</head><body>
 <main id="app">
 <canvas id="gl" role="img" aria-label="Ülkeleri ve olayları gösteren üç boyutlu dünya küresi"></canvas>
 <div id="labs"></div><div id="tag" hidden></div>
@@ -159,6 +161,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <div id="hiz" role="group" aria-label="Hız"></div>
 </div></section>
 <aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Kişi, şehir, savaş, antlaşma…" aria-label="Kişi, şehir, savaş veya antlaşma ara" autocomplete="off"><button id="kapat">Kapat</button></div><div id="tur" role="group" aria-label="Arama türü"></div><details id="ayr"><summary>Konular ve ayarlar</summary><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="true">Sahne sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="gac">Nasıl kullanılır?</button></div></details><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><ul id="ol"></ul></aside>
+<script src="cubuk.js"></script>
 <script src="three.min.js"></script>
 <script src="ses.js"></script>
 <script src="maket.js"></script>

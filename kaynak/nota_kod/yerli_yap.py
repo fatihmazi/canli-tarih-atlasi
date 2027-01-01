@@ -26,7 +26,7 @@ def yerli(k,f,bol,hiz,kay,kit,no,uz=150,zil=0,dem=None,ahenk=None):
             z=[n[0]+n[1] for n in N if abs(n[2]-ker)<=1 and n[1]>.55 and uz*.55<n[0]*h<uz+10]
             if z:son=z[-1]
     N=[n for n in N if n[0]<son-1e-3];dz=sorted({n[2] for n in d['N']})
-    ust=lambda q:next((x for x in dz if q+3<x<=q+10),q+9);alt=lambda q:next((x for x in reversed(dz) if q-10<=x<q-3),q-9)
+    ust=lambda q:next((x for x in dz if q+3<x<=q+11),q);alt=lambda q:next((x for x in reversed(dz) if q-11<=x<q-3),q)
     G=[];m0=int(O[0][0]);M=int(O[-1][0])+1
     for m in range(m0,M):
         u=[x for x in d['U'] if x[0]<=m+.01][-1];n=u[1]*8//u[2] if u[2]<16 else u[1];kac=1

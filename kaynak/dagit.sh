@@ -3,7 +3,7 @@
 # bitmemiş ekip dosyaları ve filmi hazır olmayan edebiyatçı olayları yayına girmez
 set -e
 H=" $2 "; D=/tmp/wd; mkdir -p $D
-rm -rf $D; mkdir -p $D; tar -C /home/claude/w --exclude=./goz --exclude=./goz_site --exclude=./node_modules --exclude=./muzik_site --exclude=./nota_site --exclude=./acilis_site --exclude=./acilis --exclude='*.jpg' --exclude='./*.png' -cf - . | tar -C $D -xf -
+rm -rf $D; mkdir -p $D; tar -C /home/claude/w --exclude=./goz --exclude=./goz_site --exclude=./node_modules --exclude=./muzik_site --exclude=./nota_site --exclude=./acilis_site --exclude=./acilis --exclude='./*.jpg' --exclude='./*.png' -cf - . | tar -C $D -xf -
 cd $D
 for f in gercek1 gercek2 gercek3 gercek4; do case "$H" in *" $f "*) ;; *) echo "// hazırlanıyor" > site/$f.js;; esac; done
 python3 - "$H" <<'P'

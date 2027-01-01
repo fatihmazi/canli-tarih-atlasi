@@ -4,7 +4,7 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 
 **Siteyi aç:** https://fatihmazi.github.io/canli-tarih-atlasi/
 
-- 870 olay ve 34 kişinin doğumdan ölüme hayat filmi: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
+- 872 olay ve 34 kişinin doğumdan ölüme hayat filmi: İlk Çağ, düşünürler, bilim insanları ve besteciler, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
 - Zamanla değişen sınırlar, antlaşma parşömenleri, kendi arazisi ve dizilişiyle canlanan savaşlar
 - Kişi, şehir, savaş ve antlaşma araması
 - Ders notları, 375 yazılı soru, haritalı ve sıralamalı sorular, günlük tekrar

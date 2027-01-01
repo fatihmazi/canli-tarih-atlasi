@@ -1,0 +1,402 @@
+#u1
+Tarih|Geçmişi yer, zaman, neden ve sonuç göstererek belgelerle inceleyen bilim dalıdır. Deney ve gözlem yapılamaz.
+Olay ve olgu|Olay kısa sürer ve bir kez yaşanır: Malazgirt Savaşı. Olgu uzun süreçtir: Anadolu'nun Türkleşmesi.
+Birinci elden kaynak|Olayın yaşandığı dönemden kalan kaynaktır: ferman, para, yazıt, anı.
+İkinci elden kaynak|Sonradan birinci elden kaynaklara dayanılarak yazılan eserdir: araştırma kitabı.
+Yöntemin sırası|Kaynak arama, sınıflandırma (tasnif), çözümleme (tahlil), eleştiri (tenkit), birleştirme (sentez).
+Dönemin koşulları|Olay, bugünün değil yaşandığı günün değerleriyle yorumlanır. Tersi anakronizm hatasına yol açar.
+Kronoloji|Olayları zaman sırasına koyar. Takvim bilgisidir.
+Arkeoloji ve epigrafi|Arkeoloji kazı bilimi, epigrafi kitabe ve yazıt bilimidir.
+Nümizmatik ve paleografya|Nümizmatik para, paleografya eski yazı bilimidir.
+Diplomatik ve etnografya|Diplomatik belge bilimi, etnografya halk kültürü bilimidir.
+Türklerin kullandığı takvimler|On İki Hayvanlı, Hicri, Celali, Rumi ve Miladi. Yalnızca Hicri takvim Ay yılına göredir, ötekiler Güneş yılını esas alır.
+Yüzyıl bulma|Milattan sonra yüzler basamağına bir eklenir: 1453, 15. yüzyıldır. MÖ 209 ise MÖ 3. yüzyıldır.
+#u2
+Sümerler|Yazıyı, tekerleği ve ilk yazılı yasaları bulan site devletleri. Tapınakları ziggurat.
+Akadlar|Sargon'un kurduğu ilk imparatorluk ve ilk düzenli ordu.
+Babiller|Hammurabi yasaları, kısasa kısas, asma bahçeler.
+Asurlular|Anadolu'da karum denilen ticaret kolonileri kurdu, Anadolu'ya yazıyı getirdi. Ninova'da ilk kütüphane.
+Hititler|Hattuşa başkent, Pankuş Meclisi, Tavananna, anallar, Kadeş Antlaşması.
+Frigler|Gordion başkent. Tarımı ağır cezalarla korudular, Kibele'ye inandılar, tapates denilen kilim ve fibula yaptılar.
+Lidyalılar|Sardes başkent. Parayı buldular, Kral Yolu'nu yaptılar. Paralı ordu kullanmaları yıkılışlarını kolaylaştırdı.
+Urartular|Tuşpa başkent. Kale, sulama, maden ve mezar odaları ile tanınır.
+İyonlar|Batı Anadolu'da özgür şehirler. Felsefe ve bilimin öncüsü: Thales, Pisagor, Hipokrat.
+Mısır|Firavun, hiyeroglif, papirüs, mumyacılık, güneş takvimi. Çöl ve deniz dış etkilere karşı korudu.
+Fenikeliler|Denizci ve tüccar. İlk harf yazısını, yani alfabeyi buldu. Kartaca kolonileridir.
+İbraniler|Tek tanrılı inanca sahip ilk topluluklardan.
+Persler|Satraplık, posta örgütü, Zerdüştlük, Kral Yolu.
+Yunan|Polis, demokrasinin ilk örneği, olimpiyatlar, kolonicilik, çok tanrılı din.
+Roma|Krallık, cumhuriyet, imparatorluk. On İki Levha Kanunları Avrupa hukukunun temelidir.
+Helenizm|İskender'in seferiyle doğan Doğu-Batı karışımı kültür.
+#u3
+Kut|Yönetme yetkisinin Gök Tanrı tarafından verildiği inancı. Kan yoluyla geçtiği için taht kavgası doğurur.
+Kurultay (Toy)|Devlet işlerinin görüşüldüğü meclis. Son söz kağanındır.
+İkili teşkilat|Doğuyu kağan, batıyı yabgu yönetir. Doğu kutsal sayılır.
+Hatun|Kağanın eşi. Kurultaya katılır, elçi kabul edebilir.
+Töre|Yazısız hukuk kuralları. Değişmeyen ilkeleri adalet, eşitlik, iyilik ve insanlıktır.
+Devleti oluşturan birimler|Oguş (aile), urug (soy), bod (boy), bodun (millet), il (devlet).
+Onlu sistem|Mete Han'ın kurduğu ordu düzeni. Ordu-millet anlayışı vardır, askerlik ayrı meslek sayılmaz.
+Balbal, kurgan, yuğ|Balbal öldürülen düşman sayısınca dikilen taş, kurgan mezar, yuğ cenaze törenidir. Ahiret inancını gösterir.
+Gök Tanrı|Tek yaratıcı inancı. Uçmağ cennet, tamu cehennemdir.
+Göktürkler|Türk adıyla kurulan ilk devlet, ilk Türk alfabesi, Orhun Yazıtları.
+Uygurlar|Yerleşik hayata geçen ilk Türkler. Maniheizm, tarım, tapınak, minyatür, hareketli harf.
+Hazarlar|Museviliği benimsedi. Hoşgörü ve ticaret ülkesi: Hazar Barış Çağı.
+Türgişler|Kendi adına para bastıran ilk Türkler. Emevilerin Orta Asya'da ilerlemesini durdurdu.
+Kırgızlar|Uygurları yıktı. Manas, dünyanın en uzun destanlarındandır.
+Avarlar, Bulgarlar, Peçenekler, Kumanlar|Karadeniz'in kuzeyinden batıya göç etti. Yerleşip Hristiyan olanların çoğu benliğini yitirdi.
+Destan eşleştirme|Saka: Alp Er Tunga, Şu. Hun: Oğuz Kağan. Göktürk: Bozkurt, Ergenekon. Uygur: Türeyiş, Göç. Kırgız: Manas.
+#u4
+Cahiliye Dönemi|İslamiyet öncesi Arap toplumu. Kabile düzeni, putlar, kan davaları; şiir ve panayırlar gelişmiş.
+Hicret|622. İslam devletinin temeli, hicri takvimin başlangıcı.
+Medine Sözleşmesi|Farklı inançlardan toplulukların birlikte yaşama kuralları. İlk anayasa sayılır.
+Hudeybiye|628. Mekkeliler Müslümanları hukuken tanıdı.
+Hz. Ebubekir|Yalancı peygamberler ve Ridde olayları. Kur'an kitap hâline getirildi.
+Hz. Ömer|Divan, beytülmal, ikta, kadılık, ordugâh şehirleri, hicri takvim. Suriye, Irak, İran, Mısır alındı.
+Hz. Osman|Kur'an çoğaltıldı. İlk donanma ve Zatü's-Savari deniz zaferi.
+Hz. Ali|Cemel ve Sıffin savaşları, Hakem Olayı. Başkent Kufe oldu.
+Emeviler|Şam başkent. Saltanat, mevali siyaseti, Arapça resmî dil, ilk İslam parası.
+Abbasiler|Bağdat başkent. Eşitlik siyaseti, Türk askerler, Samarra, Avasım, Beytü'l-Hikme.
+Endülüs|756-1031 Emevi Devleti, sonra Gırnata. Kurtuba Medresesi Avrupa'da Rönesans'ı etkiledi.
+Harezmi, Farabi, İbn-i Sina|Harezmi cebir ve sıfır. Farabi Muallim-i Sani, yani ikinci öğretmen. İbn-i Sina El-Kanun fi't-Tıb.
+Biruni, İbn-i Heysem, İbn-i Rüşd|Biruni Dünya'nın ölçümü. İbn-i Heysem optik. İbn-i Rüşd Aristo yorumlarıyla Avrupa'yı etkiledi.
+Talas, 751|Türkler kitleler hâlinde Müslüman olmaya başladı, kâğıt yayıldı, Çin Orta Asya'dan çekildi.
+#u5
+Kavimler Göçü|375. Roma'nın bölünmesi, feodalite, Avrupa milletlerinin oluşumu ve Orta Çağ'ın başlangıcı.
+Feodalite|Toprağın ve gücün derebeylerde olduğu düzen. Senyör korur, vassal hizmet eder, serf toprağa bağlıdır.
+Skolastik düşünce|Kilisenin öğrettiklerini tartışmadan kabul eden, deneyi dışlayan anlayış.
+Aforoz ve enterdi|Aforoz kişiyi, enterdi bir bölgeyi kilise hizmetlerinden çıkarmaktır.
+Endüljans|Para karşılığı günah bağışlama belgesi. Reform'un nedenlerindendir.
+Toplum sınıfları|Soylular, rahipler, burjuvalar, köylüler.
+Haçlı Seferleri'nin nedenleri|Kutsal yerler, doğunun zenginliği, derebeylerin toprak isteği, Papa'nın gücünü artırma isteği, Bizans'ın yardım çağrısı.
+Haçlı Seferleri'nin sonuçları|Feodalite ve kilise zayıfladı, Akdeniz ticareti canlandı, kâğıt, barut, pusula Avrupa'ya taşındı, Türklerin batıya ilerleyişi yavaşladı.
+Magna Carta|1215. Kralın yetkisi ilk kez sınırlandı.
+Yüz Yıl Savaşları|1337-1453. İngiltere ile Fransa arasındadır. Ardından İngiltere'de Çifte Gül Savaşı çıktı.
+Justinianus|Ayasofya ve Roma hukukunun derlenmesi.
+Kara Veba|1347'den sonra nüfusun büyük bölümü öldü. İş gücü azaldı, serflik zayıfladı.
+#u6
+Karahanlılar|Orta Asya'da ilk Müslüman Türk devleti. Türkçe resmî dil, halkı Türk.
+Gazneliler|Hindistan seferleri, sultan unvanı, çok milletli ordu.
+Büyük Selçuklular|Dandanakan ile kuruldu, Malazgirt ile Anadolu'yu açtı, Katvan ile çöktü.
+Atabeylik|Şehzadeyi yetiştiren görevli. Devlet zayıflayınca atabeylikler bağımsız oldu: Zengiler, Salgurlular, İldenizliler, Böriler.
+İkta|Toprağın gelirinin hizmet karşılığı verilmesi. Üretim sürer, asker beslenir.
+Gulam|Küçük yaşta alınan kölelerin asker ve yönetici yetiştirilmesi. Devşirmenin öncüsü.
+Divan-ı Saltanat ve öteki divanlar|Saltanat genel işler, İstifa maliye, İşraf denetim, Arz askerlik, Tuğra yazışma.
+Dört eser|Kutadgu Bilig: Yusuf Has Hacib. Divanü Lügati't-Türk: Kaşgarlı Mahmud. Atabetü'l-Hakayık: Edip Ahmed. Divan-ı Hikmet: Ahmed Yesevi.
+Pasinler, Malazgirt, Miryokefalon|Pasinler ilk büyük savaş, Malazgirt kapıyı açan, Miryokefalon yurt yapan savaştır.
+Katvan, Yassıçemen, Kösedağ|Katvan Büyük Selçuklu'yu, Kösedağ Türkiye Selçuklu'yu çöküşe götürdü. Yassıçemen Harzemşahlarla yapıldı.
+Danişmentliler, Saltuklular, Mengücekliler, Artuklular, Çaka|Tokat-Sivas; Erzurum; Erzincan-Divriği; Mardin-Hasankeyf-Diyarbakır; İzmir.
+Ahilik|Esnaf örgütü. Meslek eğitimi, kalite denetimi, dayanışma. Ahi Evran kurdu, Lonca'ya öncülük etti.
+Kervansaray ve sigorta|Tüccar korunur, zararı karşılanırdı. Ticaret canlandı.
+Eyyubiler ve Memlükler|Eyyubiler Kudüs'ü geri aldı. Memlükler Moğolları durdurdu, halifeliği korudu, sultanlık güçlü komutana geçti.
+#u7
+Kuruluş görüşleri|Gibbons: din değiştiren Rumlarla yeni ırk. Wittek: gaza. Köprülü: Türkmen boyları ve Selçuklu mirası. İnalcık: gaza, göç ve uç toplumu birlikte.
+Kısa sürede büyüme nedenleri|Uç konumu, gaza, Bizans ve Balkanlardaki karışıklık, hoşgörü, merkezî yönetim, göç.
+Gaziyan, Ahiyan, Abdalan, Bacıyan-ı Rum|Savaşçılar, esnaf, dervişler ve kadınlar. Kuruluşta etkili olan gruplar.
+Orhan Bey dönemi ilkleri|İlk düzenli ordu (yaya ve müsellem), ilk divan, ilk medrese, ilk vezir, ilk donanma (Karesi).
+I. Murad dönemi ilkleri|Kapıkulu ve Yeniçeri Ocağı, tımar, Rumeli Beylerbeyliği, kazaskerlik, defterdarlık.
+Ülke hanedanın malıdır, sonra hükümdar ve oğullarınındır|I. Murad değişikliği. Merkezî otoriteyi artırmayı hedefler.
+İskân ve istimalet|İskân yerleştirme, istimalet gönül alma siyasetidir.
+Tımar|Dirliğin has, zeamet ve tımar türleri vardır. Cebelü denilen atlı asker beslenir.
+Ankara Savaşı, 1402|Anadolu birliği bozuldu, Fetret Devri başladı, İstanbul'un fethi gecikti. Balkanlarda büyük kayıp olmadı.
+Varna ve II. Kosova|Balkanlarda Türk varlığı kesinleşti. Haçlılar bir daha Türkleri Balkanlardan atmaya kalkışamadı.
+İstanbul'un fethinin Türk tarihine etkisi|Yükselme başlar, başkent olur, toprak bütünlüğü sağlanır, ticaret yolları denetlenir.
+İstanbul'un fethinin dünya tarihine etkisi|Orta Çağ'ın sonu sayılır, Bizans yıkılır, surların topla yıkılabildiği görülür, bilginler İtalya'ya gider.
+#u8
+Fatih Kanunnamesi|Kardeş katli yasalaştı, devlet örgütü belirlendi.
+Fatih'in fetihlerindeki amaçlar|Trabzon ve Amasra Karadeniz; Mora Bizans kalıntısı; Kırım İpek Yolu; Otranto İtalya.
+Yavuz dönemi|Çaldıran, Turnadağ, Mercidabık, Ridaniye. Doğu siyaseti, Baharat Yolu, kutsal emanetler.
+Kanuni dönemi kara|Belgrad, Mohaç, Viyana, Irakeyn, Zigetvar. 1533 İstanbul ve 1555 Amasya antlaşmaları.
+Kanuni dönemi deniz|Rodos, Preveze, Trablusgarp, Cerbe. Malta alınamadı. Hint seferleri kalıcı sonuç vermedi.
+Kapitülasyonlar|1536. Amaç Avrupa Hristiyan birliğini bozmak ve Akdeniz ticaretini canlandırmak. 1740'ta sürekli oldu.
+Sokollu projeleri|Süveyş ve Don-Volga kanalları. Gerçekleşmedi.
+İnebahtı|Osmanlı donanması ilk kez yakıldı. Kıbrıs yine de elde kaldı.
+Ferhat Paşa ve Nasuh Paşa|1590'da doğuda en geniş sınır, 1612'de kazançların geri verilmesi.
+Zitvatorok, 1606|Avusturya arşidükü padişaha denk sayıldı, üstünlük bitti.
+Kasr-ı Şirin, 1639|Bugünkü İran sınırının temeli.
+Bucaş, 1672|Batıda son toprak kazancı, en geniş sınır.
+Ekber ve erşed|I. Ahmed'den sonra tahta hanedanın en büyüğü geçer. Sancak usulü yerine kafes usulü.
+İstanbul isyanları|Nedeni çoğunlukla maaş ve rejim değil kişiler. Genç Osman, Sultan İbrahim ve Çınar Vakası.
+Celali isyanları|Nedeni vergi, tımarın bozulması, enflasyon, kuraklık. Halk köyünü bırakır: Büyük Kaçgun.
+17. yüzyıl ıslahatları|Kuyucu Murad, Genç Osman, IV. Murad, Tarhuncu Ahmed, Köprülüler. Yüzeysel, baskıcı ve kişilere bağlı kaldı.
+#u9
+Coğrafi Keşifler'in nedenleri|Doğuya yeni yol arayışı, pusula, gemicilik, altın isteği, dini yayma, merak.
+Coğrafi Keşifler'in sonuçları|Ticaret Atlas kıyılarına kaydı, sömürgecilik başladı, burjuva güçlendi, Osmanlı'nın ticaret geliri azaldı.
+Kaşifler|Dias Ümit Burnu, Vasco da Gama Hindistan, Kolomb Amerika, Macellan ve El Cano dünya turu.
+Rönesans|İtalya'da başladı. Hümanizm, sanat ve bilimde yenilik. Skolastik düşünce yıkılmaya başladı.
+Reform|Luther, Almanya, 1517. Protestanlık, Kalvenizm, Anglikanizm doğdu. Eğitim laikleşti.
+Augsburg, 1555|Almanya'da Protestanlık resmen tanındı.
+Vestfalya, 1648|Otuz Yıl Savaşları bitti. Egemen devletler düzeni.
+Merkantilizm|Zenginliği değerli maden miktarıyla ölçen, dışsatımı artırmayı hedefleyen ekonomi siyaseti.
+Aydınlanma|Akıl çağı. Montesquieu güçler ayrılığı, Rousseau toplum sözleşmesi, Voltaire özgürlük.
+Sanayi İnkılabı|İngiltere'de başladı. Fabrika, işçi sınıfı, kentleşme, sömürgecilik, sendika ve sosyalizm.
+Amerika'nın bağımsızlığı|1776. İnsan hakları bildirisi, ilk yazılı ulusal anayasa (1787).
+Fransız İhtilali|Milliyetçilik, eşitlik, özgürlük, ulusal egemenlik. Yakın Çağ başlar.
+Viyana Kongresi|1815. Avrupa dengesi, Şark Meselesi deyiminin ilk kullanılışı.
+#u10
+Karlofça, 1699|İlk büyük toprak kaybı. Gerileme başlar.
+İstanbul Antlaşması, 1700|Azak Rusya'ya verildi. Rusya İstanbul'da sürekli elçi bulundurma hakkı aldı.
+Prut, 1711|Azak geri alındı.
+Pasarofça, 1718|Lale Devri'ni başlatan antlaşma. Savunma siyasetine geçildi.
+Lale Devri yenilikleri|Matbaa, geçici elçilikler, Tulumbacı Ocağı, kumaş ve kâğıt fabrikası, çiçek aşısı, tercüme kurulu. Askerî ıslahat yapılmadı.
+Patrona Halil|1730. Lale Devri'ni bitirdi.
+Belgrad Antlaşması, 1739|18. yüzyılın son kazançlı antlaşması. Karadeniz Türk gölü.
+Hendesehane, 1734|Humbaracı Ahmed Paşa. İlk askerî teknik okul.
+Mühendishane-i Bahr-i Hümayun|1773. Çeşme'den sonra kurulan deniz okulu.
+Küçük Kaynarca, 1774|Kırım bağımsız, ilk savaş tazminatı, Rusya'ya kapitülasyon ve Ortodoksları koruma hakkı.
+Aynalıkavak, 1779|Kırım'ın bağımsızlığını pekiştirdi, Şahin Giray tanındı.
+III. Mustafa ve I. Abdülhamid|Baron de Tott sürat topçuları, Esham iç borçlanması, Mühendishane.
+#u11
+Nizam-ı Cedid|III. Selim. Yeni ordu, İrad-ı Cedid hazinesi, sürekli elçilikler, Kara Mühendishanesi.
+Yaş, 1792|Kırım'ın Rus toprağı olduğu kabul edildi. Dağılma başlar.
+Sened-i İttifak, 1808|Padişah ayanlarla anlaştı. Yetki ilk kez sınırlandı, halkın hakkı yoktur.
+II. Mahmud'un yenilikleri|Yeniçeri'nin kaldırılması, bakanlıklar, Takvim-i Vekayi, nüfus sayımı, muhtarlık, posta, Tıbbiye, Harbiye, müsadereye son.
+Edirne, 1829|Yunanistan bağımsız. Osmanlı'dan ayrılan ilk ulus. Sırbistan özerk.
+Hünkâr İskelesi, 1833|Boğazlar sorununu doğurdu. Osmanlı'nın Boğazlarda tek başına verdiği son karar.
+Baltalimanı, 1838|İngiltere'ye geniş ticaret hakkı. Açık pazar.
+Tanzimat, 1839|Hukukun üstünlüğü ilk kez kabul edildi. Halk isteğiyle değil padişah kararıyla.
+Boğazlar Sözleşmesi, 1841|Barışta savaş gemilerine kapalı. Boğazlar uluslararası statü kazandı.
+Islahat, 1856|Gayrimüslimlere geniş haklar. Dış baskı belirgindir.
+Paris, 1856|Osmanlı Avrupa devleti sayıldı, Karadeniz tarafsız oldu.
+Kanun-ı Esasi, 1876|İlk anayasa. Padişah meclisi kapatabilir, hükûmet padişaha sorumludur.
+Berlin, 1878|Sırbistan, Karadağ, Romanya bağımsız. Kars, Ardahan, Batum Rusya'ya. Osmanlı siyasetinde İngiltere'den Almanya'ya yöneliş.
+Duyun-u Umumiye, 1881|Muharrem Kararnamesi ile borçlar için kuruldu. Ekonomik bağımsızlık yitirildi.
+Fikir akımları|Osmanlıcılık: herkes eşit, Balkan Savaşları'yla bitti. İslamcılık: Arap isyanıyla zayıfladı. Türkçülük: Cumhuriyet'i etkiledi. Batıcılık: inkılaplara temel oldu.
+İlkler|Tercüman-ı Ahval ilk özel gazete, Darülfünun ilk üniversite, Mecelle ilk medeni kanun, ilk dış borç 1854.
+#u12
+Mustafa Kemal'in okulları|Mahalle Mektebi, Şemsi Efendi, Selanik Mülkiye, Selanik Askerî Rüştiye, Manastır İdadi, Harp Okulu, Harp Akademisi.
+Dört şehir|Selanik çok kültürlülük, Manastır milliyetçilik, İstanbul siyaset ve eğitim, Sofya Batı yaşamı ve diplomasi.
+31 Mart Olayı|Rejime karşı ilk ayaklanma. Hareket Ordusu bastırdı, adını Mustafa Kemal koydu.
+Trablusgarp|Mustafa Kemal'in ilk askerî başarısı: Derne ve Tobruk. Uşi Antlaşması'yla bitti.
+Uşi, 1912|Trablusgarp İtalya'ya kaldı, Oniki Ada geçici bırakıldı. Halk halifeye dinî yönden bağlı kaldı.
+Balkan Savaşları|I.'de Midye-Enez sınırı, II.'de Edirne geri alındı. Arnavutluk, Osmanlı'dan ayrılan son Balkan devletidir.
+I. Dünya Savaşı'nın nedenleri|Sömürge yarışı, silahlanma, Alsas-Loren, milliyetçilik, bloklaşma. Kıvılcım: Saraybosna suikastı.
+İttifak ve İtilaf|İttifak: Almanya, Avusturya-Macaristan, Osmanlı, Bulgaristan. İtilaf: İngiltere, Fransa, Rusya, sonra İtalya ve ABD.
+Taarruz cepheleri|Kafkas ve Kanal.
+Savunma cepheleri|Çanakkale, Irak, Hicaz-Yemen, Suriye-Filistin.
+Yardım cepheleri|Galiçya, Romanya, Makedonya.
+Çanakkale'nin sonuçları|Savaş uzadı, Bulgaristan İttifak'a katıldı, Rusya'da devrim yaklaştı, Mustafa Kemal tanındı.
+Kutülamare|Irak Cephesi'nde Halil Paşa komutasında kazanılan zafer.
+Brest-Litovsk|Rusya savaştan çekildi. Kars, Ardahan, Batum geri alındı.
+Mondros|7. madde işgallere, 24. madde Ermeni devletine zemin hazırlar. Osmanlı fiilen sona erer.
+Gizli antlaşmalar|Bolşevikler gizli paylaşım belgelerini açıkladı.
+#u13
+İlk işgaller|Musul İngilizler, Dörtyol Fransızlar, Antalya İtalyanlar, İzmir Yunanlılar.
+Kuvâ-yı Millîye|Halkın silahlı direnişi. Düzenli orduya zaman kazandırdı.
+Millî cemiyetler|Trakya-Paşaeli, İzmir Müdafaa, Reddi İlhak, Doğu Anadolu, Kilikyalılar, Trabzon Muhafaza, Millî Kongre.
+Millî varlığa düşman cemiyetler|Mavri Mira, Pontus, Etnik-i Eterya, Hınçak, Taşnak; Kürt Teali, İslam Teali, İngiliz Muhipleri, Wilson Prensipleri, Sulh ve Selamet.
+Amiral Bristol Raporu|İzmir'deki kıyımın sorumlusunun Yunanlılar olduğunu, bölgede Türklerin çoğunlukta bulunduğunu yazdı.
+Havza Genelgesi|Ulusal bilinci uyandırma. Mitingler.
+Amasya Genelgesi|Amaç, gerekçe ve yöntem belirlendi. “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.”
+Erzurum Kongresi|Bölgesel toplandı, ulusal karar aldı. Manda ve himaye ilk kez reddedildi, ulusal sınırlardan ilk kez söz edildi.
+Sivas Kongresi|Her yönüyle ulusal. Cemiyetler birleşti, manda kesin reddedildi, Ali Fuat Paşa Batı Cephesi'ne atandı: ilk yürütme yetkisi.
+Amasya Görüşmeleri|İstanbul Hükûmeti Temsil Heyeti'ni tanıdı.
+Misak-ı Millî|28 Ocak 1920. Ulusal sınırlar, Boğazlar, kapitülasyonlara ret. Son Osmanlı Mebusan Meclisi kabul etti.
+İstanbul'un işgali|16 Mart 1920. Meclis dağıldı, TBMM yolu açıldı.
+I. TBMM'nin özellikleri|Kurucu, olağanüstü yetkili, güçler birliği. Parti yok.
+Hıyanet-i Vataniye|TBMM'nin otoritesini korumak için çıktı. İstiklal Mahkemeleri uyguladı.
+Sevr|10 Ağustos 1920. Saltanat Şûrası imzaladı, meclis onaylamadığı için hukuken geçersizdir.
+#u14
+Doğu Cephesi|Kâzım Karabekir, Ermenistan. Gümrü: TBMM'nin ilk siyasi başarısı.
+Güney Cephesi|Fransızlara karşı halk savaştı. Maraş kahraman, Antep gazi, Urfa şanlı. Sütçü İmam, Şahin Bey.
+Batı Cephesi|Yunanlılara karşı. Düzenli ordu.
+I. İnönü|Düzenli ordunun ilk zaferi. Ardından Teşkilât-ı Esasiye, Londra Konferansı, Moskova Antlaşması, İstiklal Marşı.
+Londra Konferansı|İtilaf devletleri TBMM'yi ilk kez resmen tanıdı.
+Moskova Antlaşması|Sovyetler Misak-ı Millî'yi tanıyan ilk büyük devlet oldu. Batum Gürcistan'a bırakıldı.
+II. İnönü|“Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.” İtalya çekilmeye başladı.
+Kütahya-Eskişehir|Tek yenilgi. Başkomutanlık Yasası çıktı.
+Tekâlif-i Millîye|Başkomutanın ilk emirleri. Halk elindekinin bir bölümünü orduya verdi.
+Sakarya|Son savunma savaşı. Gazi ve mareşal unvanı. Ardından Kars ve Ankara antlaşmaları.
+Ankara Antlaşması, 1921|Fransa çekildi, Güney Cephesi kapandı. Hatay dışında Suriye sınırı çizildi.
+Büyük Taarruz|26-30 Ağustos 1922. Yurdun düşmandan kurtuluşu.
+Mudanya|11 Ekim 1922. Trakya savaşsız kurtuldu, İstanbul'un yönetimi TBMM'ye geçti. Savaşın askerî safhası bitti.
+Lozan|Sınırlar, kapitülasyonlar, borçlar, azınlıklar, Boğazlar. Musul çözülemedi. Hatay dışarıda kaldı.
+Maarif Kongresi|Savaş sürerken eğitim toplantısı. Eğitime verilen önemi gösterir.
+#u15
+Cumhuriyetçilik|Saltanatın kaldırılması, Cumhuriyet'in ilanı, TBMM, partiler, kadınlara seçme ve seçilme hakkı.
+Milliyetçilik|Türk Tarih Kurumu, Türk Dil Kurumu, Kabotaj, yeni Türk harfleri, ulusal ekonomi.
+Halkçılık|Aşarın kaldırılması, Medeni Kanun, Soyadı Kanunu, Kılık Kıyafet, Millet Mektepleri.
+Devletçilik|Sümerbank, Etibank, beş yıllık plan, demiryollarının millîleştirilmesi.
+Laiklik|Saltanat ve halifeliğin kaldırılması, Tevhid-i Tedrisat, Medeni Kanun, tekkelerin kapatılması, 1928 ve 1937 anayasa değişiklikleri.
+İnkılapçılık|Yeniliklerin tümü. Çağdaşlığı ve sürekliliği sağlar.
+Bütünleyici ilkeler|Ulusal egemenlik, bağımsızlık, birlik, akılcılık ve bilimsellik, çağdaşlık, yurtta sulh cihanda sulh, insan sevgisi.
+3 Mart 1924|Halifelik, Şer'iye ve Evkaf, Erkân-ı Harbiye kaldırıldı; Tevhid-i Tedrisat kabul edildi.
+Siyasi inkılaplar|Saltanatın kaldırılması, Ankara'nın başkent olması, Cumhuriyet, halifeliğin kaldırılması, 1921 ve 1924 anayasaları, kadın hakları.
+Medeni Kanun, 1926|İsviçre'den alındı. Resmî nikâh, tek eş, mirasta ve tanıklıkta eşitlik. Patrikhane'nin dünyevi yetkileri bitti. Siyasi hak vermez.
+Kadın hakları sırası|1930 belediye, 1933 muhtarlık, 1934 milletvekilliği.
+Misak-ı İktisadi|1923 İzmir İktisat Kongresi. Ekonomik bağımsızlık.
+Ekonomide adımlar|1924 İş Bankası, 1925 aşar, 1926 Kabotaj, 1927 Teşvik-i Sanayi, 1930 Merkez Bankası, 1933 Sümerbank, 1935 MTA ve Etibank.
+Eğitimde adımlar|1924 Tevhid, 1926 Maarif Teşkilatı, 1928 Harf, 1931 TTK, 1932 TDK ve Halkevleri, 1933 üniversite.
+#u16
+Terakkiperver Cumhuriyet Fırkası|İlk muhalefet partisi. Şeyh Said isyanı sonrası kapatıldı.
+Takrir-i Sükûn|1925-1929. Hükûmete geniş yetki veren yasa.
+Şeyh Said isyanının sonuçları|Partinin kapanması, Takrir-i Sükûn, İstiklal Mahkemeleri, Musul'da taviz.
+Serbest Cumhuriyet Fırkası|1930. Atatürk'ün isteğiyle Fethi Okyar kurdu. Kendini kapattı.
+Menemen Olayı|Çok partili hayata hazır olunmadığını gösterdi. Kubilay.
+Musul sorunu|Milletler Cemiyeti'ne gitti. 1926 Ankara Antlaşması: Irak'a bırakıldı, 25 yıl yüzde 10 petrol payı.
+Nüfus mübadelesi|“Établi” (yerleşik) sözcüğü anlaşmazlık çıkardı. 1930 Ankara Antlaşması'yla çözüldü.
+Yabancı okullar|Türkçe, tarih, coğrafya derslerini Türk öğretmen verecek. Fransa karşı çıktı.
+Dış borçlar|Lozan'da bölüşüldü. Son taksit 1954'te ödendi.
+Milletler Cemiyeti, 1932|Davetle girildi.
+Balkan Antantı, 1934|Türkiye, Yunanistan, Yugoslavya, Romanya. Bulgaristan ve Arnavutluk yok.
+Montrö, 1936|Boğazlar Komisyonu kalktı, tam egemenlik.
+Sadabat Paktı, 1937|Türkiye, İran, Irak, Afganistan.
+Hatay|1921 Ankara ile özel yönetim, 1938 Hatay Devleti, 1939 katılım. Atatürk'ün “şahsi meselem” dediği konu.
+Dış politikanın ilkeleri|Bağımsızlık, gerçekçilik, barışçılık, eşitlik, hukuka bağlılık.
+#u17
+Savaşın nedenleri|Versay'ın ağırlığı, 1929 Buhranı, faşizm ve Nazizm, sömürge isteği, Milletler Cemiyeti'nin etkisizliği.
+Mihver ve Müttefik|Mihver: Almanya, İtalya, Japonya. Müttefik: İngiltere, Fransa, SSCB, ABD, Çin.
+1929 Buhranı|New York Borsası'nın çökmesi. Türkiye'de devletçilik güçlendi.
+Türkiye'nin siyaseti|Savaş dışı kalma. İngiltere-Fransa ile 1939, Almanya ile 1941 antlaşması.
+Adana ve Kahire görüşmeleri|Churchill ve Roosevelt Türkiye'yi savaşa çekmek istedi.
+23 Şubat 1945|Türkiye BM'ye kurucu üye olabilmek için savaş ilan etti.
+Türkiye'de savaş ekonomisi|Millî Korunma Kanunu, Varlık Vergisi, Toprak Mahsulleri Vergisi, ekmek karnesi, karaborsa.
+Köy Enstitüleri|1940. Köye öğretmen yetiştirme.
+Dönüm noktaları|Stalingrad, El Alamein, Midway. Ardından Normandiya.
+Savaşın sonuçları|BM kuruldu, iki kutuplu dünya doğdu, sömürgeler bağımsız oldu, Almanya bölündü, nükleer çağ başladı.
+#u18
+Truman Doktrini, 1947|ABD'nin Türkiye ve Yunanistan'a askerî yardımı.
+Marshall Planı, 1948|Avrupa'ya ekonomik yardım.
+NATO ve Varşova Paktı|1949 ve 1955. Türkiye 1952'de NATO'ya girdi.
+OEEC ve COMECON|Batı ve Doğu'nun ekonomik örgütleri.
+Kominform ve Molotof Planı|Doğu Bloku'nun siyasi ve ekonomik karşılıkları.
+Çok partili hayat|1945 Millî Kalkınma Partisi, 1946 Demokrat Parti. 1950'de iktidar değişti.
+Kore Savaşı|Türkiye BM çağrısıyla asker gönderdi. Kunuri. NATO üyeliğini kolaylaştırdı.
+Balkan Paktı ve Bağdat Paktı|1953-54 ve 1955. Bağdat Paktı Irak çekilince 1959'da CENTO oldu.
+Bağlantısızlar|Bandung 1955. Nehru, Nâsır, Tito, Sukarno.
+Küba Krizi, 1962|Türkiye'deki Jüpiter füzeleri söküldü.
+Yumuşama (Detant)|SALT antlaşmaları, 1975 Helsinki Nihai Senedi.
+Kıbrıs|1960 Cumhuriyet, 1963 Kanlı Noel, 1964 Johnson Mektubu, 1974 Harekât, 1983 KKTC.
+1961 ve 1982 anayasaları|1961 Senato, Anayasa Mahkemesi, geniş haklar. 1982 güçlü yürütme, haklara daha çok sınır.
+Müdahaleler|27 Mayıs 1960, 12 Mart 1971, 12 Eylül 1980, 28 Şubat 1997, 27 Nisan 2007, 15 Temmuz 2016.
+Petrol Krizi, 1973|OPEC'in Arap üyeleri, İsrail'i destekleyenlere ambargo uyguladı.
+Glasnost ve Perestroyka|Gorbaçov'un açıklık ve yeniden yapılanma siyaseti.
+#u19
+SSCB'nin dağılması|1991. On beş devlet. Bağımsız Devletler Topluluğu kuruldu.
+Türk cumhuriyetleri|Azerbaycan, Kazakistan, Kırgızistan, Özbekistan, Türkmenistan. İlk tanıyan Türkiye.
+TİKA, TÜRKSOY, Türk Devletleri Teşkilatı|1992, 1993 ve 2009.
+Bosna Savaşı|1992-1995. Srebrenitsa. Dayton Antlaşması.
+Kosova|1999 NATO müdahalesi, 2008 bağımsızlık.
+Körfez Savaşları|1990-91 Kuveyt, 2003 Irak.
+Avrupa Birliği|1951 AKÇT, 1957 Roma ve AET, 1992 Maastricht ve AB.
+Türkiye-AB|1959 başvuru, 1963 Ankara, 1987 tam üyelik başvurusu, 1996 Gümrük Birliği, 1999 adaylık, 2005 müzakere.
+GAP|Güneydoğu Anadolu Projesi. Sulama ve enerji.
+Küreselleşme|Mal, bilgi, insan ve sermayenin sınır tanımadan dolaşması.
+11 Eylül|2001. Afganistan müdahalesi, küresel terör.
+Arap Baharı|2010 sonunda Tunus'ta başladı. Suriye'den Türkiye'ye kitlesel göç.
+Cumhurbaşkanlığı Hükûmet Sistemi|2017 halkoylaması, 2018 uygulama. Başbakanlık kalktı.
+Mavi Vatan|Türkiye'nin deniz yetki alanlarını anlatan kavram.
+#u20
+Divan-ı Hümayun üyeleri|Padişah ya da veziriazam, vezirler, kazasker, defterdar, nişancı; sonradan şeyhülislam, kaptan-ı derya, yeniçeri ağası, reisülküttap.
+Kazasker, defterdar, nişancı|Kazasker adalet ve eğitim, defterdar maliye, nişancı yazışma, tuğra ve tahrir.
+Seyfiye, ilmiye, kalemiye|Seyfiye asker ve yönetici, ilmiye din, hukuk, eğitim; kalemiye yazışma ve maliye.
+Yöneten ve yönetilen|Askerî sınıf vergi vermez. Reaya üretir ve vergi verir.
+Millet sistemi|Toplum etnik kökene değil inanca göre örgütlenir.
+Dirlik|Has: yüksek gelir, üst yöneticiler. Zeamet: orta. Tımar: küçük.
+Miri arazi|Devlete ait toprak. Vakıf, mülk, mukataa, ocaklık, yurtluk çeşitleri vardır.
+Vergiler|Öşür Müslümandan, haraç gayrimüslimden ürün vergisi. Cizye askerlik karşılığı. Avarız olağanüstü.
+İltizam ve malikâne|İltizam vergi toplama hakkının belirli süre, malikâne ömür boyu satılmasıdır.
+Kapıkulu ordusu|Yeniçeri, cebeci, topçu, top arabacı, humbaracı, lağımcı, atlı sipahi ve silahtar.
+Eyalet ordusu|Tımarlı sipahi, akıncı, azap, yaya, müsellem.
+Lonca|Esnaf örgütü. Narh fiyatın, gedik dükkân açma hakkının adıdır.
+Vakıf|Eğitim, sağlık, yol, su ve aşevi hizmetlerini karşılar.
+Enderun ve medrese|Enderun saray okuludur, devşirmeleri yetiştirir. Medrese kadı ve müderris yetiştirir.
+Şer'î ve örfî hukuk|Şer'î hukuk din kurallarına, örfî hukuk padişah buyruğu ve geleneğe dayanır.
+Mimar Sinan|Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye.
+Sanatlar|Minyatür Matrakçı Nasuh ve Levni, hat Şeyh Hamdullah ve Hafız Osman, müzik Itri ve Dede Efendi.
+#u1
+Arşiv|Belgelerin düzenli saklandığı kurumdur. Osmanlı belgelerinin çoğu Devlet Arşivleri'ndedir.
+Dijitalleşme ve yapay zekâ|Dijital arşivler kaynağa ulaşmayı hızlandırır. Yapay zekânın verdiği bilgi ve görseller mutlaka kaynaktan doğrulanmalıdır.
+#u3
+Sabarlar|Karadeniz'in kuzeyi ve Kafkasya'da 5-6. yüzyılda yaşadı. Bizans ve Sasani savaşlarında etkili oldu. Sibirya adının onlardan geldiği ileri sürülür.
+#u6
+Fütüvvet|Cömertlik, yiğitlik ve dürüstlüğe dayanan ahlak anlayışı. Ahiliğin temelidir.
+İbnülarabi|Endülüslü mutasavvıf. Anadolu'da da yaşadı. Fususü'l-Hikem ve Fütuhatü'l-Mekkiyye'nin yazarı.
+İbni Bibi|Selçuknâme diye bilinen eseriyle Türkiye Selçuklu tarihini anlatan tarihçi.
+#u7
+Şeyh Edebali ve Dursun Fakih|Edebali Osman Bey'in kayınpederi ve yol göstericisi. Öğrencisi Dursun Fakih'in Osman Bey adına ilk hutbeyi okuduğu anlatılır.
+Emir Sultan ve Hacı Bayram Veli|Emir Sultan Bursa'nın, Hacı Bayram Veli Ankara'nın manevi önderi. Halkı birleştirdiler, Türkçe ilahiler yayıldı.
+Molla Fenari|Bursa'da müderris ve kadı. İlk Osmanlı şeyhülislamı kabul edilir.
+Kadızade-i Rumi|Bursalı matematikçi ve gökbilimci. Semerkant'ta Uluğ Bey'in medrese ve gözlemevinde çalıştı.
+#u8
+Akşemseddin|Fatih'in hocası. Maddetü'l-Hayat'ta hastalıkların gözle görülmeyen canlılarla bulaştığını yazdı.
+Molla Gürani, Molla Hüsrev, Hocazade|Fatih döneminin bilginleri. Gürani Fatih'in hocası, Hüsrev hukukçu, Hocazade felsefe ve kelam bilginidir.
+#u10
+Nedim|Lale Devri'nin İstanbul'u, eğlenceyi ve günlük yaşamı anlatan şairi.
+Barok ve rokoko|18. yüzyılda Avrupa'dan gelen süslemeli üslup. Nuruosmaniye Camii ve III. Ahmed Çeşmesi dönemin örneklerindendir.
+Gelenbevi İsmail Efendi|18. yüzyıl matematik ve mantık bilgini. Logaritma üzerine eser yazdı, Mühendishane'de ders verdi.
+#u11
+Panslavizm|Rusya'nın bütün Slavları kendi yönetiminde birleştirme siyaseti. Balkan isyanlarını besledi.
+Liberalizm, sosyalizm, komünizm|Liberalizm bireyi ve serbest piyasayı, sosyalizm toplumsal eşitliği, komünizm özel mülkiyetin kaldırılmasını savunur.
+Emeklilik ve yoksul aylığı|19. yüzyılda asker ve memurlar için emekli sandıkları kuruldu, muhtaçlara aylık bağlandı. Sosyal devlet uygulamalarındandır.
+#u12
+Siyasi partiler|İttihat ve Terakki, Ahrar, Hürriyet ve İtilaf, İttihad-ı Muhammedî. Sonuncusu 31 Mart Olayı ile anılır.
+Adalar (Ege) Denizi ve Batı Trakya|Balkan Savaşları'nda yitirilen adalar ve Batı Trakya'daki Türk azınlık, bugünkü Türk-Yunan sorunlarının köküdür.
+#u15
+Kültür ve sanat|1924'te Mızıka-i Hümayun, Riyaset-i Cumhur Musiki Heyeti'ne dönüştü. Musiki Muallim Mektebi ve Devlet Güzel Sanatlar Akademisi geliştirildi.
+Yurt dışına öğrenci|1929 tarihli 1416 sayılı yasayla başarılı gençler devlet adına Avrupa'ya gönderildi.
+Bilim ve tarım kurumları|Tohum ıslah istasyonları, Yüksek Ziraat Enstitüsü ve sismoloji çalışmaları. Toprak Mahsulleri Ofisi 1938'de kuruldu.
+Millî bayramlar|23 Nisan 1921'de, 29 Ekim 1925'te, 30 Ağustos 1926'da, 19 Mayıs 1938'de yasayla bayram oldu.
+1981 Atatürk Yılı|UNESCO, doğumunun yüzüncü yılında dünyada Atatürk'ün anılmasını kararlaştırdı.
+#u18
+Fulbright Programı|ABD'nin öğrenci ve öğretim üyesi değişim programı. Soğuk Savaş'ta kültürel etki aracıydı.
+Türkiye ve IMF|Türkiye 1947'de üye oldu. Ekonomik bunalımlarda IMF ile anlaşmalar yapıldı, borcu 2013'te bitti.
+Planlı kalkınma|1960'ta DPT kuruldu. İlk beş yıllık kalkınma planı 1963'te başladı.
+Ege kıta sahanlığı|1970'lerden beri Türkiye ile Yunanistan arasındaki deniz ve hava sahası anlaşmazlığı. 1996'da Kardak Krizi yaşandı.
+#u19
+Maarif Vakfı, YTB, Yunus Emre Enstitüsü|Yurt dışında okul, Türk toplulukları ile ilişkiler ve Türkçe öğretimi için çalışan kurumlar.
+Gök, Siber ve Yeşil Vatan|Hava-uzay, dijital ortam ve doğanın korunmasını vatan kavramına ekleyen adlandırmalar.
+Terör örgütleri|Programda PKK/PYD, DEAŞ, FETÖ ve ASALA birlikte ele alınır.
+Sporda dönüm noktaları|1936'da Yaşar Erkan ilk olimpiyat altınını kazandı. Naim Süleymanoğlu üç olimpiyat altını aldı. Millî futbol takımı 2002'de dünya üçüncüsü oldu.
+#u2
+Ortak miras|İnsanlığın geçmişten devraldığı ve koruması gereken değerler. Somut: yapı ve eser. Somut olmayan: bayram, yemek, zanaat. UNESCO listeler.
+Çayönü ve Hacılar|Çayönü Diyarbakır'da ilk köylerden ve bakır işleyenlerdendir. Hacılar Burdur'da tarım ve çömlekle tanınır.
+#u22
+Din türleri|Tek tanrılı, çok tanrılı ve tanrı anlayışı belirgin olmayan gelenekler vardır. Yahudilik, Hristiyanlık ve İslamiyet İbrahimî dinlerdir.
+Hz. Âdem|İlk insan ve ilk peygamber. Kendisine on sayfa (suhuf) verildiği aktarılır. Yeri ve tarihi bilinmediği için haritada yoktur.
+Hz. Lokman|Kur'an'da oğluna öğütleri aktarılan bilge kişi: Allah'a ortak koşma, anne babaya iyi davran, kibirlenme.
+Hz. Zekeriya ve Hz. Yahya|Baba oğul peygamberler. Hz. Zekeriya Hz. Meryem'i korudu, Hz. Yahya Hz. İsa'yı müjdeledi.
+İlahi kitaplar|Tevrat Hz. Musa'ya, Zebur Hz. Davud'a, İncil Hz. İsa'ya, Kur'an Hz. Muhammed'e verildi.
+Suhuf|Küçük kitapçıklar: Hz. Âdem 10, Hz. Şit 50, Hz. İdris 30, Hz. İbrahim 10 sayfa.
+Yahudilik|Kutsal kitabı Tanah (Tevrat, Neviim, Ketuvim), ibadet yeri sinagog, kutsal günü cumartesi (Şabat). Din adamına haham denir.
+Hristiyanlık|Kitab-ı Mukaddes, kilise, pazar günü, vaftiz ve evharistiya. Teslis: Baba, Oğul, Kutsal Ruh.
+Hristiyan mezhepleri|Katolik: Vatikan. Ortodoks: Fener ve ulusal kiliseler. Protestan: Reform'la doğdu.
+Hinduizm|Kurucusu bilinmez. Vedalar, karma, yeniden doğuş (samsara), kast, mokşa.
+Budizm|Kurucusu Buda. Dört yüce gerçek, sekiz dilimli yol, nirvana.
+Konfüçyanizm ve Taoizm|Konfüçyüs ahlak ve toplum düzenini, Laozi doğayla uyumu öne çıkarır.
+İnançla ilgili felsefi yaklaşımlar|Teizm Tanrı'ya ve vahye inanır. Deizm yaratıcıyı kabul edip vahyi reddeder. Ateizm Tanrı'nın varlığını reddeder. Agnostisizm bilinemez der.
+#u21
+Hanif|İslamiyet'ten önce Hz. İbrahim'in tek Allah inancını sürdürenlere verilen ad.
+El-Emin|Güvenilir kişi. Hz. Muhammed'in peygamberlikten önceki sanı.
+Hilfü'l-Fudûl|Haksızlığa uğrayanı koruyan Erdemliler Birliği.
+İlk vahiy|610, Hira Mağarası. Alak suresinin ilk beş ayeti: “Oku!”
+İlk Müslümanlar|Hz. Hatice, Hz. Ali, Hz. Zeyd, Hz. Ebubekir. Toplanma yeri Erkam'ın evi.
+Mekke döneminin sırası|610 vahiy, 613 açık davet, 615 Habeşistan, 616-619 boykot, 620 Hüzün Yılı ve Taif, 621 Miraç, 621-622 Akabe, 622 Hicret.
+Muhacir ve Ensar|Muhacir Mekke'den göç eden, Ensar onlara yardım eden Medinelidir.
+Suffe|Mescid-i Nebi'nin yanındaki ilk yatılı eğitim yeri.
+Gazve ve seriyye|Gazve Hz. Muhammed'in katıldığı, seriyye katılmadığı askerî seferdir.
+Bedir, Uhud, Hendek|624 zafer, 625 kayıp ve ders, 627 savunma. Ardından 628 Hudeybiye, 630 Mekke'nin fethi.
+Mute ve Tebük|Mute Bizans'la ilk savaş, Tebük Hz. Muhammed'in son seferi.
+Ehlibeyt|Hz. Muhammed'in ailesi: Hz. Ali, Hz. Fatıma, Hz. Hasan, Hz. Hüseyin.
+Genç sahabiler|Cafer b. Ebi Talib Habeşistan'da konuştu. Mus'ab b. Umeyr Medine'nin ilk öğretmeni. Üsame b. Zeyd genç komutan. Muaz b. Cebel Yemen kadısı. Esma Hicret'te yiyecek taşıdı.
+Veda Hutbesi'nin ilkeleri|Can, mal, namus dokunulmazlığı; eşitlik; kadın hakları; kan davası ve faizin kaldırılması.
+#u4
+Hz. Ebubekir ile Hz. Ali'nin halifeliği|İlk dört halife seçim ve biatla göreve geldi. Halife, siyasi önderdir; vahiy almaz.
+Cemel, 656|Hz. Ali ile Hz. Aişe, Talha ve Zübeyr arasında. Müslümanların ilk iç savaşı.
+Sıffin ve Hakem Olayı, 657|Hz. Ali ile Muaviye arasında. Şia, Hariciler ve çoğunluk ayrımı belirginleşti.
+Muaviye|Saltanatı başlattı, Şam'ı başkent yaptı, İstanbul'u kuşattı.
+Yezid|Kerbela ve Harre olayları onun dönemindedir.
+Emevilerin yıkılışı|Mevali siyaseti, Kerbela, kabile kavgaları, Ebu Müslim'in isyanı. 750 Zap Suyu.
+Harun Reşid, Memun, Mutasım|En parlak dönem; Beytü'l-Hikme; Samarra ve Türk askerler.
+#u23
+Yorum farklılıklarının nedenleri|İnsanın yapısı, kültür, coğrafya, siyasi olaylar ve metinlerin farklı anlaşılması.
+İtikadi mezhep|İnançla ilgili yorum: Maturidilik, Eş'arilik. Siyasi ve itikadi: Şia, Haricilik, Mutezile.
+Fıkhi mezhep|İbadet ve hukukla ilgili yorum: Hanefilik, Malikilik, Şafiilik, Hanbelilik, Caferilik.
+Mezhep din değildir|Mezhepler dinin anlaşılma biçimidir. Farklılık zenginlik sayılır.
+Mutezile|Aklı vahyin önüne koyan kelam okulu. Abbasiler döneminde etkili oldu.
+Şia'nın kolları|İmamiye (Caferilik) ve Zeydiye.
+Tasavvuf|Kalbi kötülükten arındırma, ihsan bilinciyle yaşama yolu.
+Tarikatlar|Yesevilik: Ahmed Yesevi. Kadirilik: Abdülkadir Geylani. Rifailik: Ahmed er-Rifai. Mevlevilik: Mevlana. Nakşibendilik: Bahaeddin Nakşibend.
+Alevilik-Bektaşilik|Hz. Ali ve Ehlibeyt sevgisi, cem, semah, musahiplik, Dört Kapı Kırk Makam. Hacı Bektaş Veli önemli önderdir.
+Anadolu'da etkili kişiler|Ahmed Yesevi, Mevlana, Ahi Evran, Hacı Bektaş, Yunus Emre, Sarı Saltuk, Hacı Bayram, Abdal Musa.
+İslam'ın eğitim kurumları|Mescid-i Nebi ve Suffe, Beytü'l-Hikme, Nizamiye, Ezher, Kurtuba; ayrıca rasathane, darüşşifa ve kütüphaneler.
+Kütüb-i Sitte|Buhari, Müslim, Tirmizi, Ebu Davud, Nesai, İbn Mace.

@@ -79,9 +79,10 @@ mk('Hicret','Yeni yurt','Deveyi bırakın',S=>({b:[bir(S,'devez',{olcek:1.25,don
 mk('Hz. İdris','Kalemle yazan','Yıldızlara bakan göz',S=>({renk:()=>'#566078',b:[nur(S,{olcek:1.2},[0,2,5,0],[.4,2,5,0],[.7,4,2,0]),['y','','yildizk',24,24,[[0,0,0,0]],{ara:[0,0],olcek:.7,don:(i,T,y,o,r)=>{const a=i*2.4+T*.06,d=3+i*.36;r[0]=Math.cos(a)*d;r[1]=-2+Math.sin(a)*d;return[8+Math.sin(T*2+i)*.1,0,.7*sm(S*.55+i*.1,S*.55+i*.1+.6,T)]}}],['l','','levha',3,3,[[0,-2,4.6,0]],{ara:[2.6,1],gorun:[S*.1,999],olcek:.7}]],sabit:[['ziggurat',[[0,-5]],1.6],H(8,8,11,4)]}));
 }
 {const K=KLP,{tp,duz,EV}=K,{sm,cl,lerp,rnd}=Maket,D=180,kum=(x,z,h)=>h>1.6?'#a8885c':(x*.7+z)%7>3.5?'#dcc493':'#d4ba86',
-mk=(p,a,b,f)=>MKT.push({p,a,b,f:S=>{const q=f(S);K.ekle({R:14,olcek:.3,yuk:duz,renk:kum,kuru:'#9a7c4e',sure:S,yazi:[],...q,efekt:s=>q.efekt&&q.efekt(s,S)});return SAHNE_.pop()}}),
+mk=(p,a,b,f)=>MKT.push({p,a,b,f:S=>{const q=f(S);q.b=(q.b||[]).flatMap(u=>u[6]&&u[6].sancak?[u,['sn'+rnd(),'','flama:'+u[6].sancak,Math.max(1,Math.round(u[3]/16)),Math.max(1,Math.round(u[3]/16)),u[5].map(([t,x,z,a,w])=>[t,x+Math.sin(a*.01745)*1.6,z+Math.cos(a*.01745)*1.6,a,w]),{duzgun:1,ara:[5,1],gorun:u[6].gorun}]]:[u]);K.ekle({R:14,olcek:.3,yuk:duz,renk:kum,kuru:'#9a7c4e',sure:S,yazi:[],...q,efekt:s=>q.efekt&&q.efekt(s,S)});return SAHNE_.pop()}}),
 Yl=(S,p)=>p.map(([f,x,z,a,w])=>[f*S,x,z,a||0,w||1]),
-fl=(S,renk,n,k,p,o={})=>['f'+rnd(),'','flama:'+renk,n,k,Yl(S,p),{duzgun:1,ara:[1.4,1.5],...o}],
+// ordu: savaşçılar; n≥4 ise başlarında sancaktar yürür (sancak mk içinde eklenir)
+fl=(S,renk,n,k,p,o={})=>n<4?['f'+rnd(),'','flama:'+renk,n,k,Yl(S,p),{duzgun:1,ara:[1.4,1.5],...o}]:['f'+rnd(),'',(renk==BIZ?'bizansli:':renk==SAS?'persli:':renk==HAR||renk==SAM?'arapli:':'kiliclib:')+renk,Math.round(n*1.5/k)*k,k,Yl(S,p),{duzgun:1,ara:[1.25,1.3],olcek:1.1,...o,sancak:renk}],
 b1=(S,t,p,o={})=>['b'+rnd(),'',t,1,1,Yl(S,p),o],hk=(S,n,k,c,p,o={})=>['h'+rnd(),'','koylu:'+c,n,k,Yl(S,p),{ara:[1,1],...o}],H=(n,a,b,t)=>['hurmaa',EV(n,a,b,t),.9],
 ok=(s,S,a,b,x0,x1,z,yon)=>{for(let T=S*a;T<S*b;T+=.12)s.okat(T,lerp(x0,x1,rnd()),z,yon)},kil=(s,S,a,b)=>{for(let T=S*a;T<S*b;T+=1.1)s.duy(T,'kilic',.8)},
 ALI='#2f7a4f',SAM='#2c2c34',MED='#1f766a',BIZ='#6d4b8d',SAS='#b0702a',AIS='#a8433a',HAR='#7a2f2a';

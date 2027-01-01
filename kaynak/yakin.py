@@ -1,3 +1,12 @@
+import fcntl,time,os
+def _kilit():
+    while True:
+        for i in(1,2,3):
+            f=open(f'/tmp/kilit{i}','w')
+            try:fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB);return f
+            except OSError:f.close()
+        time.sleep(1)
+_K=_kilit()
 # modelleri tek tek, üç çeyrek açıdan, kendi ışığıyla yakından çizer
 import asyncio,sys,base64
 from playwright.async_api import async_playwright

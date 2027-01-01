@@ -1,1 +1,1 @@
-{"name":"Canlı Tarih Atlası","short_name":"Tarih Atlası","start_url":"./","display":"standalone","background_color":"#e9e2d3","theme_color":"#2a1913","lang":"tr","icons":[{"src":"simge.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{"name":"Canlı Tarih Atlası","short_name":"Tarih Atlası","start_url":"./","display":"fullscreen","display_override":["fullscreen","standalone"],"background_color":"#e9e2d3","theme_color":"#2a1913","lang":"tr","icons":[{"src":"simge.png","sizes":"512x512","type":"image/png","purpose":"any"}]}

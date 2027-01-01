@@ -1,0 +1,276 @@
+#Gazi Giray Han|1554–1607|Kırım hanı. Hem savaşçı hem şair hem besteciydi|Gazi Giray
+Mahur Peşrev|1600 dolayı|@mahur--pesrev--duyek----
+Hüzzam Peşrev|1600 dolayı|@huzzam--pesrev--fahte----
+Hüzzam Saz Semaisi|1600 dolayı|@huzzam--sazsemaisi--aksaksemai----
+Mahur Saz Semaisi|1600 dolayı|@mahur--sazsemaisi--aksaksemai----
+Acemaşiran Peşrev|1600 dolayı|@acemasiran--pesrev--muhammes----
+Acemaşiran Saz Semaisi|1600 dolayı|@acemasiran--sazsemaisi--aksaksemai----
+Hicazkâr Peşrev|1600 dolayı|@hicazkar--pesrev--berefsan----
+Hicazkâr Saz Semaisi|1600 dolayı|@hicazkar--sazsemaisi--aksaksemai----
+Zirefkend Peşrev|1600 dolayı|@zirefkend--pesrev--darbifetih----
+#Itri|1640 dolayı–1712|Bayram tekbirinin ve Neva Kâr’ın bestecisi|Itri
+Bayram Tekbiri|17. yüzyıl|@segah--tekbir--durakevferi--allah_u_ekber--
+Salât-ı Ümmiye|17. yüzyıl|@segah--salatiummiye--aksaksemaievferi--allahumme_salli--
+Neva Kâr|17. yüzyıl|@neva--kar--nimsakil--ey_gulbun-i--
+Tûti-i Mucize-gûyem|17. yüzyıl|@segah--yuruksemai--yuruksemai--tuti_i_mucize--
+Buselik Beste, Her Gördüğü|17. yüzyıl|@buselik--beste--hafif--her_gordugu--
+İsfahan Beste, Gel Ey|17. yüzyıl|@isfahan--beste--zencir--gel_ey--
+Mahur Ağır Semai, Cihânı Lâl-i|17. yüzyıl|@mahur--agirsemai--aksaksemai--cihani_lal-i--
+Neva Murabba, Piyâleler ki|17. yüzyıl|@neva--murabba--zencir--piyaleler_ki--
+Acemaşiran Yürük Semai|17. yüzyıl|@acemasiran--yuruksemai--yuruksemai--bileydi_dil--
+#III. Selim|1761–1808|Padişah, neyzen ve besteci. Suzidilara makamını buldu|III\. Selim|Nizam-ı Cedid
+Suzidilara Peşrev|1800 dolayı|@suzidilara--pesrev--agirduyek----
+Suzidilara Yürük Semai|1800 dolayı|@suzidilara--yuruksemai--yuruksemai--ab_u_tab--
+Pesendide Saz Semaisi|1800 dolayı|@pesendide--sazsemaisi--aksaksemai----
+Hüseyni Peşrev|1800 dolayı|@huseyni--pesrev--devrikebir----
+Uşşak Peşrev|1800 dolayı|@ussak--pesrev--devrikebir----
+Ey Gaziler|1800 dolayı|@isfahan--sarki--devrihindi--ey_gaziler--
+Bir Nevcivane|1800 dolayı|@sehnaz--sarki--aksak--bir_nevcivane--
+Gönül Verdim|1800 dolayı|@huzzam--sarki--aksak--gonul_verdim--
+Ne Ararsam|1800 dolayı|@mahur--tavsanca--duyek--ne_ararsam--
+Ey Serv-i|1800 dolayı|@sevkefza--sarki--aksak--ey_serv-i--
+#Dede Efendi|1778–1846|Osmanlı müziğinin en büyük bestecilerinden. Mevlevi dervişi|Dede Efendi
+Yine Bir Gülnihal|19. yüzyıl başı|@rast--sarki--semai--yine_bir_gulnihal--
+Gülizar Köçekçe|19. yüzyıl başı|@gulizar--kocekce--aksak--nazli_nazli--
+Yine Zevrak-ı Derûnum|19. yüzyıl başı|@mahur--yuruksemai--yuruksemai--yine_zevrak-i--
+Ferahfeza Peşrev|19. yüzyıl başı|@ferahfeza--pesrev--devrikebir----
+Bu Gece Ben Yine|19. yüzyıl başı|@ferahfeza--yuruksemai--yuruksemai_ii--bu_gece--
+Yürük Değirmenler|19. yüzyıl başı|@sehnaz--ilahi--evsat--yuruk_degirmenler--
+Kâr-ı Nev, Gözümde Daim|19. yüzyıl başı|@rast--kar_i_nev--agirduyek--gozumde_daim--
+Karşıdan Yâr|19. yüzyıl başı|@beyati--sarki--aksak--karsidan_yar--
+Ey Çeşm-i Âhû|19. yüzyıl başı|@hicaz--beste--agirduyek--ey_cesm-i--
+Reh-i Aşkında|19. yüzyıl başı|@huzzam--yuruksemai--yuruksemai--reh-i_askinda--
+#Hacı Arif Bey|1831–1885|Şarkı biçiminin büyük ustası|Hacı Arif
+Olmaz İlaç|19. yüzyıl|@segah--sarki--curcuna--olmaz_ilac--
+Vücud İkliminin Sultanısın|19. yüzyıl|@nihavent--sarki--curcuna--vucud_ikliminin--
+Gurub Etti|19. yüzyıl|@kurdilihicazkar--sarki--kapali_curcuna--gurub_etti--
+Bakmıyor Çeşm-i|19. yüzyıl|@nihavent--sarki--aksak--bakmiyor_cesm-i--
+Esti Nesim-i Nevbahar|19. yüzyıl|@rast--sarki--turkaksagi--esti_nesim-i_nevbahar--
+Vuslatından Gayrı|19. yüzyıl|@rast--sarki--musemmen--vuslatindan_gayri--
+Humarı Yok|19. yüzyıl|@muhayyer--sarki--aksak--humari_yok--
+Bir Melek|19. yüzyıl|@ussak--sarki--aksak--bir_melek--
+Kurdu Meclis|19. yüzyıl|@hicaz_uzzal--sarki--aksak--kurdu_meclis--
+Açıl Ey Gonce|19. yüzyıl|@hicazkar--sarki--aksak--acil_ey_gonce--
+#Tatyos Efendi|1858–1913|İstanbullu Ermeni kemancı ve besteci|Tatyos
+Hüseyni Saz Semaisi|1900 dolayı|@huseyni--sazsemaisi--aksaksemai----
+Gamzedeyim Devâ Bulmam|1900 dolayı|@ussak--sarki--sofyan--gamzedeyim_deva--
+Bu Akşam|1900 dolayı|@ussak--sarki--aksak--bu_aksam--
+Mani Oluyor|1900 dolayı|@hicazkar--sarki--kapali_curcuna--mani_oluyor--
+Çektim Elimi|1900 dolayı|@huseyni--sarki--curcuna--cektim_elimi--
+Kürdilihicazkâr Saz Semaisi|1900 dolayı|@kurdilihicazkar--sazsemaisi--aksaksemai----
+Suzinak Peşrev|1900 dolayı|@suzinak--pesrev--cenber----
+Rast Peşrev|1900 dolayı|@rast--pesrev--muhammes----
+Karcığar Peşrev|1900 dolayı|@karcigar--pesrev--cifteduyek----
+Gözüm Hasretle|1900 dolayı|@huzzam--sarki--iraksak--gozum_hasretle--
+#Tanburi Cemil Bey|1873–1916|Tanbur, kemençe ve yaylı tanburun efsanesi|Cemil Bey
+Çeçen Kızı|1900 dolayı|@huseyni--oyunhavasi--nimsofyan--cecen_kizi--
+Nikriz Longa|1900 dolayı|@nikriz--longa--nimsofyan----
+Nikriz Sirto|1900 dolayı|@nikriz--sirto--nimsofyan----
+Nikriz Zeybek|1900 dolayı|@nikriz--zeybek--aksak--1--
+Şedaraban Saz Semaisi|1900 dolayı|@sedaraban--sazsemaisi--aksaksemai----
+Ferahfeza Saz Semaisi|1900 dolayı|@ferahfeza--sazsemaisi--aksaksemai----
+Muhayyer Saz Semaisi|1900 dolayı|@muhayyer--sazsemaisi--aksaksemai----
+Dağda Tavşanlar (Ninni)|1900 dolayı|@hicaz--ninni--sofyan--dagda_tavsanlar--
+Mahur Peşrev|1900 dolayı|@mahur--pesrev--muhammes----
+Hicazkâr Saz Semaisi|1900 dolayı|@hicazkar--sazsemaisi--aksaksemai----
+#Claudio Monteverdi|1567–1643|Operanın ilk büyük bestecisi, İtalyan|Monteverdi
+Orfeo Operası, Toccata|1607|Orfeo - Toccata.ogg
+Arianna’nın Yakınması|1608|Monteverdi Lamento d Arianna sung by the dwsChorale.ogg
+Su Perisinin Yakınması|1638|Monteverdi - Lamento della Ninfa.ogg
+Cruda Amarilli|1605|Monteverdi - cruda amarilli.ogg
+Tancredi ile Clorinda’nın Savaşı|1624|Monteverdi - Combattimento - Battle music.ogg
+Penelope’nin Şarkısı (Ulisse)|1640|Penelope - Di misera regina.ogg
+#Antonio Vivaldi|1678–1741|Venedikli keman ustası ve rahip|Vivaldi
+Dört Mevsim, İlkbahar, 1. bölüm|1725|Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga
+Dört Mevsim, İlkbahar, 2. bölüm|1725|Vivaldi - Four Seasons 1 Spring mvt 2 Largo - John Harrison violin.oga
+Dört Mevsim, Yaz, Fırtına|1725|Vivaldi - Four Seasons 2 Summer mvt 3 Presto - John Harrison violin.oga
+Dört Mevsim, Sonbahar, 1. bölüm|1725|Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin.oga
+Dört Mevsim, Sonbahar, Av|1725|Vivaldi - Four Seasons 3 Autumn mvt 3 Allegro - John Harrison violin.oga
+Dört Mevsim, Kış, 1. bölüm|1725|Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - John Harrison violin.oga
+Dört Mevsim, Kış, 2. bölüm|1725|11 - Vivaldi Winter mvt 2 Largo - John Harrison violin.ogg
+İki Keman Konçertosu, La minör|1711|Vivaldi - Concerto for Two Violins in A minor, Op. 3, No. 8 - 3. Allegro.ogg
+Mandolin Konçertosu, Do majör|1725 dolayı|Antonio Vivaldi, Mandolin Concerto in C major, RV 425.ogg
+#Johann Sebastian Bach|1685–1750|Alman org ustası. Barok müziğin doruğu|Bach
+Re Minör Tokata ve Füg|1704–1707 dolayı|Toccata and Fugue in D Minor (ISRC USUAN1100350).mp3
+Sol Teli Üzerine Arya|1730 dolayı|Air (Bach).ogg
+Çello Süiti No. 1, Prelüd|1720 dolayı|Bach - Cello Suite no. 1 in G major, BWV 1007 - I. Prélude.ogg
+Do Majör Prelüd|1722|Kimiko Ishizaka - Bach - Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.ogg
+Brandenburg Konçertosu No. 3, 1. bölüm|1721|Bach - Brandenburg Concerto No. 3 - 1. Allegro.ogg
+Brandenburg Konçertosu No. 5, 1. bölüm|1721|Bach - Brandenburg Concerto 5 - 1. Allegro.ogg
+İki Keman Konçertosu, 1. bölüm|1730 dolayı|Johann Sebastian Bach - Concerto for Two Violins in D minor - 1. Vivace.ogg
+Chaconne|1720|Johann Sebastian Bach - Chaconne for violin alone.ogg
+Goldberg Çeşitlemeleri, Arya|1741|Bach, Goldberg Variations, Aria (Musopen version).ogg
+Badinerie|1739 dolayı|Bach, Johann Sebastian - Suite No.2 in B Minor - X. Badinerie.ogg
+İnsanların Sevinci İsa|1723|Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3
+#Georg Friedrich Händel|1685–1759|Almanya’da doğdu, Londra’da ün kazandı|Händel
+Mesih, Halleluya|1742|Messiah Hallelujah Chorus 1916.ogg
+Su Müziği, Hornpipe|1717|Handel's Water Music - 12. Alla hornpipe - Chamber Orchestra - United States Marine Band.opus
+Havai Fişek Müziği, Sevinç|1749|George Frideric Handel - Music for the Royal Fireworks 4 (La Rejouissance).ogg
+Rahip Zadok (taç giyme ilahisi)|1727|Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga
+Sarabande|1733|Zero-project - Sarabande (George Frideric Handel).ogg
+Saba Melikesi’nin Gelişi|1748|Handel - Arrival of the Queen of Sheba.ogg
+Passacaglia (Halvorsen düzenlemesi)|1720, düzenleme 1894|Johan Halvorsen - Passacaglia on a theme by Handel.ogg
+Mesih, Sinfonia|1742|Handel - messiah - 01 sinfony - New version (deleted 3 coughs).ogg
+#Joseph Haydn|1732–1809|Senfoninin babası denir, Avusturyalı|Haydn
+Askerî Senfoni, 2. bölüm|1794|Haydn; Symphony No. 100 In G Major "Military"- 2. Allegretto.ogg
+Sürpriz Senfonisi, 2. bölüm|1791|Haydn; Symphony No. 94 "Surprise", 2. Andante.ogg
+Saat Senfonisi, 2. bölüm|1794|The Geneva Camerata - Haydn's Symphony No.101 in D major (The Clock), Hob.I-101 - II. Andante.ogg
+Trompet Konçertosu, 1. bölüm|1796|Real Filharmonía de Galicia - Haydn's Trumpet Concerto in E-flat major, Hob.VIIe-1 - I. Allegro.ogg
+Çello Konçertosu No. 1, 1. bölüm|1765 dolayı|The Metropolitan Chamber Orchestra - Haydn's Cello Concerto No. 1 in C major, Hob.VIIb-1 - I. Moderato.ogg
+Londra Senfonisi, Finale|1795|London Philharmonic Orchestra - Symphony No. 104 in D major 'London' (Haydn) - 4th Movement - Allegro spiritoso - Columbia-lx858-cax8603.ogg
+Piyano Sonatı No. 52, Finale|1794|Marek Kozak - Haydn's Keyboard Sonata No. 52 in E-flat major, Hob.XVI-52 - III. Finale presto.ogg
+#Wolfgang Amadeus Mozart|1756–1791|Otuz beş yılda 600’den fazla eser yazdı|Mozart
+Türk Marşı|1783 dolayı|Mozart-Marsz turecki-(Romuald Greiss).ogg
+Küçük Bir Gece Müziği, 1. bölüm|1787|Mozart K525 Serenade in G Major 1 - Allegro.ogg
+40. Senfoni, 1. bölüm|1788|Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac
+Requiem, Lacrimosa|1791|W. A. Mozart - Requiem - 8. Lacrimosa (Herbert von Karajan, Wiener Philharmoniker, Wiener Singverein, 1960).ogg
+Requiem, Dies Irae|1791|W. A. Mozart - Requiem - 3. Dies iræ (Herbert von Karajan, Wiener Philharmoniker, Wiener Singverein, 1960).ogg
+Figaro’nun Düğünü Uvertürü|1786|Mozart, The Marriage of Figaro (overture).ogg
+Sihirli Flüt, Gece Kraliçesi|1791|W. A. Mozart - Die Zauberflöte - 18. Der Hölle Rache kocht in meinem Herzen (Ferenc Fricsay, 1953).ogg
+Klarnet Konçertosu, 2. bölüm|1791|Wolfgang Amadeus Mozart - Clarinet Concerto - 2. Adagio.ogg
+Ave Verum Corpus|1791|Ave verum Mozart Senftenberg2008.ogg
+Jüpiter Senfonisi, 1. bölüm|1788|Wolfgang Amadeus Mozart - Symphony No. 41 1st Movement (Jupiter), K.551.ogg
+Re Minör Fantezi|1782 dolayı|W. A. Mozart - Fantasia in d minor K 397.ogg
+#Ludwig van Beethoven|1770–1827|İşitmesini yitirirken en büyük eserlerini yazdı|Beethoven
+5. Senfoni, 1. bölüm|1808|Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg
+Ay Işığı Sonatı, 3. bölüm|1801|Beethoven Moonlight 3rd movement.ogg
+Ay Işığı Sonatı, 2. bölüm|1801|Beethoven Moonlight 2nd movement.ogg
+Elise’ye (Für Elise)|1810|For Elise (Für Elise) Beethoven JMC Han.ogg
+Neşeye Övgü (Avrupa Marşı)|1824|Ode to Joy on the Netherlands Carillon.ogg
+7. Senfoni, Allegretto (çello ile)|1812|JOHN MICHEL CELLO-BEETHOVEN SYMPHONY 7 Allegretto.ogg
+Pastoral Senfoni, 1. bölüm|1808|Ludwig van Beethoven - symphony no. 6 in f major 'pastoral', op. 68 - i. allegro non troppo.ogg
+Kahramanlık Senfonisi, 1. bölüm|1804|Beethoven - Symphony No. 3 in E flat major, Op. 55 'Eroica' - I. Allegro con brio (Musopen Symphony).flac
+Patetik Sonat, 2. bölüm|1799|Beethoven, Sonata No. 8 in C Minor Pathetique, Op. 13 - II. Adagio cantabile.ogg
+İmparator Konçertosu, 2. bölüm|1809|Beethoven Piano Concerto No 5 Movement 2.ogg
+Egmont Uvertürü|1810|Beethoven EgmontOvertureOp.84 LudwigVanBeethoven-EgmontOvertureOp.84.ogg
+Türk Marşı|1811|Ludwig van Beethoven - Turkish March.ogg
+#Gioachino Rossini|1792–1868|İtalyan opera ustası|Rossini
+Guillaume Tell Uvertürü|1829|Rossini-William Tell Overture.ogg
+Guillaume Tell, Edison plağı|1829|William Tell Overture - Edison.ogg
+Tarantella (La Danza), Caruso|1835|Caruso-Rossini-LaDanza.ogg
+Sevil Berberi, İftira Aryası|1816|Rossini La calunnia.ogg
+Çarmıh (Crucifixus)|1864|Alessandro Moreschi - Crucifixus (Rossini), 1902.ogg
+Küçük Kapris|1857–1868|G. Rossini - Petit caprice (style Offenbach).ogg
+#Franz Schubert|1797–1828|Altı yüzden fazla şarkı yazdı, otuz bir yaşında öldü|Schubert
+Ave Maria|1825|Free Tim - Schuberts Ave Maria.ogg
+Serenat|1828|Ständchen (Schubert)-Serenade D957 No.4, Player Jason, Han.ogg
+Erlkönig|1815|Schubert - Schumann-Heink - Erlkönig.ogg
+Askerî Marş|1818|Schubert Marche Militaire.ogg
+Sol Bemol Impromptu|1827|Schubert Gb Impromptu Andriy Bondarenko (Live).ogg
+Do Minör Impromptu|1827|Schubert Impromptu 1 Cmin.ogg
+#Felix Mendelssohn|1809–1847|On yedi yaşında başyapıtını yazdı|Mendelssohn
+Düğün Marşı|1842|A Midsummer Night's Dream Op. 61 Wedding March (Mendelssohn) European Archive.ogg
+Hebridler Uvertürü|1830|Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac
+Keman Konçertosu, 1. bölüm|1844|Hankyung Arte Philharmonic - Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14 - I. Allegro molto appassionato.ogg
+Keman Konçertosu, 2. bölüm|1844|Hankyung Arte Philharmonic - Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14 - II. Andante.ogg
+Sözsüz Şarkı, İplikçi Kız|1845|Mendelssohn Songs without Words - Spinner's Song.ogg
+Sözsüz Şarkı, Cenaze Marşı|1843|Mendelssohn Songs without Words Funeral March.ogg
+#Frédéric Chopin|1810–1849|Piyanonun şairi, Polonyalı|Chopin
+Nocturne, Op. 9 No. 2|1832|Nocturne in E flat major, Op. 9 no. 2.mp3
+Cenaze Marşı|1839|Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg
+Fantezi-Impromptu|1834|Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.ogg
+Devrim Etüdü|1831 dolayı|Chopin - 12 Études, Op. 10 - No. 12 in C minor 'Revolutionary' (Edward Neeman).flac
+Hüzün Etüdü (Tristesse)|1832|Chopin - 12 Études, Op. 10 - No. 3 in E major 'Tristesse' (Edward Neeman).flac
+Dakika Valsi|1847|Muriel-Nguyen-Xuan-Chopin-valse-opus64-1.ogg
+1. Ballade|1835|Chopin - Ballade No. 1 in G minor, Op. 23 (Frank Levy).flac
+Do Diyez Minör Nocturne|1830|Chopin, Nocturne in C-sharp minor, Op. Posth.ogg
+La Minör Vals|1840’lar|Chopin - Waltz No. 19 in A minor, B. 150 (Aya Higuchi).flac
+2. Scherzo|1837|Frederic Chopin - scherzo no. 2 in b flat minor, op. 31.ogg
+Yağmur Damlası Prelüdü|1838|Chopin - Prelude in D-flat Op-28 No-15 (Raindrop) (Piano Performance by eldüendesüarez).wav
+#Franz Liszt|1811–1886|Macar piyano ustası. 1847’de İstanbul’da konser verdi|Liszt
+Macar Rapsodisi No. 2|1847|Hungarian Rhapsody No 2.ogg
+Aşk Düşü No. 3|1850|Franz Liszt - Liebestraum, Ab Major.ogg
+La Campanella|1851|Liszt-La Campanella-Greiss.ogg
+Teselli No. 3|1850|Franz Liszt - Consolation 3.ogg
+Mephisto Valsi|1862 dolayı|Liszt- Mephisto Waltz.ogg
+İç Çekiş (Un Sospiro)|1849|Franz Liszt - Un Sospiro Etude, Db Major.ogg
+Ölüm Dansı|1849|Liszt Totentanz.ogg
+Macar Rapsodisi No. 6|1847|Hungarian Rhapsody No. 6 - United States Marine Band.mp3
+#Giuseppe Verdi|1813–1901|İtalyan operasının simgesi|Verdi
+Aida, Zafer Marşı|1871|Triumphal March from Aida.ogg
+Aida, Celeste Aida|1871|Celeste Aida (1902).opus
+Nabucco, Tutsaklar Korosu|1842|ICBSA Verdi - Nabucco, Va pensiero.ogg
+Rigoletto, La Donna è Mobile|1851|La Donna E Mobile Rigoletto.ogg
+Requiem, Dies Irae|1874|ICBSA Verdi - Messa da requiem parte 03, Dies irae.ogg
+Kaderin Gücü Uvertürü|1862|Verdi - La forza del destino - Overture (Toscanini, 1944).flac
+La Traviata, 1. Perde Prelüdü|1853|PDP-CH - New York Philharmonic - Arturo Toscanini - La traviata - Prelude - Act 1 - Electrola-ej423-6-0755.flac
+#Richard Wagner|1813–1883|Dev müzikli dramların Alman bestecisi|Wagner
+Valkürlerin Uçuşu|1856|Richard Wagner - Ride of the Valkyries.ogg
+Gelin Korosu (Lohengrin)|1850|Wagner Bridal Chorus (ISRC USUAN1100021).mp3
+Tannhäuser Uvertürü|1845|Overture to Tannhauser - U.S. Marine Band.ogg
+Siegfried’in Cenaze Marşı|1876|Siegfrieds funeral march and finale.ogg
+Tristan ve Isolde, Prelüd|1859|Richard Wagner - Tristan und Isolde - Vorspiel.ogg
+#Johann Strauss|1825–1899|Valslerin kralı, Viyanalı|Johann Strauss
+Mavi Tuna|1867|Strauss, An der schönen blauen Donau.ogg
+Viyana Ormanlarından Masallar|1868|Johann Strauss - G'schichten aus dem Wienerwald, Op.325.ogg
+Tritsch-Tratsch Polka|1858|Akkordeonorchester Hof - Tritsch-Tratsch Polka - audio.ogg
+İmparator Valsi|1889|Strauss, Kaiserwalzer.ogg
+Pizzicato Polka|1869|Polydor-15319a-1421gs.ogg
+Radetzky Marşı (babası Johann Strauss)|1848|Radetzky March.ogg
+#Johannes Brahms|1833–1897|Alman. Ninnisi bütün dünyada bilinir|Brahms
+Macar Dansı No. 1|1869|Hungarian Dance No. 1 Brahms US Air Force Bands.ogg
+Macar Dansı No. 5|1869|Johannes Brahms - Ungarischer Tanz 5 g-moll.ogg
+Ninni|1868|Johannes Brahms ninna nanna op 49 n 4.ogg
+3. Senfoni, 3. bölüm|1883|Brahms, Symphony No. 3 in F Major, Op. 90 - III. Poco allegretto.ogg
+4. Senfoni, 1. bölüm|1885|Brahms - Symphony No. 4 in E minor, Op. 98 - I. Allegro non troppo (Musopen Symphony).flac
+1. Senfoni, Finale|1876|Brahms - Symphony No. 1 in C minor, Op. 68 - IV. Adagio - Piu andante - Allegro non troppo, ma con brio - Piu allegro (Musopen Symphony).flac
+Akademik Festival Uvertürü|1880|Johannes Brahms - academic festival overture, op. 80.ogg
+La Majör Intermezzo|1893|Brahms - Intermezzo in A Op-118 No-2 (Piano Performance by eldüendesüarez).wav
+La Bemol Vals|1865|Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav
+#Pyotr İlyiç Çaykovski|1840–1893|Balelerin büyük Rus bestecisi|Çaykovski
+Kuğu Gölü, Sahne|1876|Tchaikovsky Swan Lake Op.20 No.10. Scène.ogg
+Fındıkkıran, Şeker Perisinin Dansı|1892|Kevin MacLeod - P I Tchaikovsky Dance of the Sugar Plum Fairy.ogg
+Fındıkkıran, Çiçeklerin Valsi|1892|P.I. Tchaikovsky's Waltz of the Flowers Performed by The U.S. Army Band, c. 2019.mp3
+1812 Uvertürü|1880|1812 Overture - United States Marine Band.opus
+Romeo ve Juliet Uvertürü|1870|Pyotr Ilyich Tchaikovsky - romeo and juliet- overture-fantasy.ogg
+1. Piyano Konçertosu, 1. bölüm|1875|Tchaikovsky, Concerto No.1 in B-flat minor Op.23, I. Allegro.ogg
+Keman Konçertosu, 3. bölüm|1878|Violinist CARRIE REHKOPF-TCHAIKOVSKY VIOLIN CONCERTO 3rd mvt.ogg
+Patetik Senfoni, 3. bölüm|1893|Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Pathétique' - III. Allegro molto vivace (Musopen Symphony).flac
+Slav Marşı|1876|Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg
+Yaylılar Serenadı|1880|Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg
+Uyuyan Güzel Valsi|1889|PDP-CH - Marek Weber, piano - The Sleeping Beauty Waltz - Tchaikovsky - Hmv-fkx110-2b4657.flac
+#Edvard Grieg|1843–1907|Norveç’in sesi|Grieg
+Dağ Kralının Salonunda|1875|Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac
+Anitra’nın Dansı|1875|Grieg, Peer Gynt Suite No. 1, Op. 46 - III. Anitra's Dance.ogg
+Aase’nin Ölümü|1875|Grieg - Peer Gynt Suite No. 1, Op. 46 - II. The Death of Aase (Musopen Symphony).flac
+Troldhaugen’de Düğün Günü|1896|Edvard-Grieg-Lyric-Pieces-Op-65 -No-6-Wedding-Day-at-Troldhaugen.ogg
+Kelebek, Grieg kendisi çalıyor|1886|Grieg+plays+Grieg+Butterfly+(1906).ogg
+Holberg Süiti, Arya|1884|Grieg Holberg Suite 4 Air.ogg
+#Claude Debussy|1862–1918|Fransız. Müzikte izlenimciliğin öncüsü|Debussy
+Birinci Arabesk|1891|Claude Debussy - Première Arabesque - Patrizia Prati.ogg
+İkinci Arabesk|1891|Claude Debussy - Deuxième Arabesque - Patrizia Prati.ogg
+Ay Işığı (Clair de Lune)|1905|Moonlight - Clair de Lune (As the rememberance of Sir Debussy.ogg
+Keten Saçlı Kız|1910|The Girl with the Flaxen Hair.ogg
+Batık Katedral|1910|La Cathédrale engloutie - Claude Debussy - performed by Ivan Ilic.ogg
+Düş (Rêverie)|1890|Reverie.ogg
+Çocuk Köşesi|1908|Claude Debussy - Children's Corner.ogg
+Deniz, 1. bölüm|1905|La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3
+#Erik Satie|1866–1925|Yalın ve sıra dışı Fransız besteci|Satie
+Gymnopédie No. 1|1888|Erik Satie - gymnopedies - la 1 ere. lent et douloureux.ogg
+Gymnopédie No. 2|1888|Kevin MacLeod - Erik Satie Gymnopedie No 2.ogg
+Gymnopédie No. 3|1888|Kevin MacLeod - Erik Satie Gymnopedie No 3.ogg
+Gnossienne No. 1|1890 dolayı|Satie - Gnossienne 1.ogg
+Gnossienne No. 3|1890 dolayı|Gnossienne 3 (Satie).ogg
+Gnossienne No. 4|1891|Gnossienne 4 (Satie).ogg
+#Scott Joplin|1868–1917|Ragtime’ın kralı, Amerikalı|Joplin
+The Entertainer|1902|Scott Joplin - The Entertainer (1902).ogg
+Maple Leaf Rag, Joplin kendisi|1899|Maple Leaf Rag - played by Scott Joplin 1916 sample.ogg
+Solace|1909|Scott Joplin - Solace (1909).ogg
+Bethena|1905|Scott Joplin - Bethena (1905).ogg
+The Cascades|1904|Scott Joplin - The Cascades (1904).ogg
+Original Rags|1899|Scott Joplin - Original Rags (1899).ogg
+#Sergey Rahmaninov|1873–1943|Son büyük romantik Rus|Rahmaninov
+Do Diyez Minör Prelüd, kendisi çalıyor|1892|Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg
+2. Piyano Konçertosu, 1. bölüm|1901|Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - i. moderato.ogg
+2. Piyano Konçertosu, 2. bölüm|1901|Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - ii. adagio sostenuto.ogg
+Vocalise|1915|Rachmaninoff - Vocalise transcribed for Violin and Piano.ogg
+Si Minör Prelüd|1910|Rachmaninoff Prelude in B Minor, Op. 32, No. 10.oga
+Müzikal An No. 3|1896|Sergei Rachmaninoff - Six Moments Musicaux - No 3, B minor.ogg
+Etüt-Tablo No. 5|1917|Sergei Rachmaninoff - Etudes-Tableaux, Op. 39, No. 5.oga
+#George Gershwin|1898–1937|Cazı senfoniyle buluşturan Amerikalı|Gershwin
+Mavi Rapsodi, Gershwin piyanoda|1924|Rhapsody in Blue - Original 1924 Recording.opus
+Mavi Rapsodi, orkestra|1924|US Marine Band Rhapsody in Blue.oga
+Swanee, Al Jolson|1919|Al Jolson, George Gershwin, Irving Caesar, Swanee 1920.ogg
+Prelüd No. 1|1926|3 Preludes (Gershwin), No. 1.ogg
+Prelüd No. 2|1926|Gershwin Prelude No 2 Brian E Young.ogg
+Somebody Loves Me|1924|Somebody Loves Me-Victor 19414-Paul Whiteman Orchestra.mp3

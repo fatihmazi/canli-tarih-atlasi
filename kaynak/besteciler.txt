@@ -1,3 +1,27 @@
+#Besteci padişahlar ve şehzadeler|15. – 19. yüzyıl|Osmanlı hanedanından beste yapanlar. III. Selim’in on eseri kendi adıyla ayrıca durur|IV\. Murad|II?\. Mahmud
+Kürdî Peşrev, Şehzade Korkut’a bağlanır|1500 dolayı (gelenek)|@kurdi--pesrev--devrikebir----sehzade_korkut
+Beyati Yürük Semai, Gelse Nesîm-i, IV. Murad|1630’lar|@beyati--yuruksemai--senginsemai--gelse_nesim-i--iv_murad
+Şevkâver Peşrev, I. Mahmud|1740 dolayı|@sevkaver--pesrev--hafif----i_mahmut
+Suzidilara Peşrev, III. Selim|1800 dolayı|@suzidilara--pesrev--agirduyek----iii_selim
+Söylemez Miydim Sana, II. Mahmud|1820 dolayı|@hicaz--sarki--agiraksak--soylemez_miydim--ii_mahmud
+Ebrûlerinin Zahmı, II. Mahmud|1820 dolayı|@hicaz--kalenderi--aksak--ebrulerinin_zahmi--ii_mahmud
+Aldı Aklım, Tavşanca, II. Mahmud|1820 dolayı|@mahur--tavsanca--aksak--aldi_aklim--ii_mahmud
+Aman Ey, Hisarbuselik Şarkı, II. Mahmud|1820 dolayı|@hisarbuselik--sarki--aksak--aman_ey--ii_mahmud
+#Padişah marşları|1829 – 1912|Padişahlar için bestelenen, törenlerde çalınan marşlar|^$
+Mahmudiye Marşı, II. Mahmud için, Donizetti Paşa|1829|Mahmudiye Marşı.ogg
+Mecidiye Marşı, Abdülmecid için, Donizetti Paşa|1839|Mecidiye Marşı.ogg
+Hamidiye Marşı, II. Abdülhamid için, Necip Paşa|1876 dolayı|Hamidiye March by Nedjib Pasha.ogg
+Hamidiye Marşı, ikinci kayıt|1876 dolayı|Marche de sa Majesté Impériale Le Sultan Abdul-Hamid-Han II. par S. E. Nédjib Pacha.ogg
+Reşadiye Marşı, V. Mehmed için, Italo Selvelli|1909 dolayı|Marche de sa Majesté Impériale Le Sultan Mohammed V. par Italo Selvelli.ogg
+#Besteci krallar, kraliçeler ve hanlar|1193 – 1878|Taç giyip beste de yapan başka hükümdarlar|^$
+Esir Bir Kralın Şarkısı, Aslan Yürekli Richard|1193|%80
+Santa Maria, Strela do Dia, Kastilya kralı X. Alfonso’nun derlemesi|13. yüzyıl|Santa Maria.ogg
+Hoşça Vakit, İngiltere kralı VIII. Henry|1510 dolayı|Henry VIII pastime with good company performed by the dwsChorale.ogg
+Çobanpüskülü Yeşerir, İngiltere kralı VIII. Henry|1515 dolayı|Grene growith the holy.ogg
+Mahur Peşrev, Kırım hanı Gazi Giray|1600 dolayı|@mahur--pesrev--duyek----gazi_giray_han
+Muhalif Peşrev, Ahmed Çoban Giray|17. yüzyıl|@muhalif--pesrev--cenber----ahmet_coban_giray
+Hino da Carta, Portekiz kralı IV. Pedro|1821|Hino da Carta.ogg
+Aloha Oe, Hawaii kraliçesi Liliuokalani|1878|Madam Alapai, Henry N. Clark - Aloha Oe.ogg
 #Gazi Giray Han|1554–1607|Kırım hanı. Hem savaşçı hem şair hem besteciydi|Gazi Giray
 Mahur Peşrev|1600 dolayı|@mahur--pesrev--duyek----
 Hüzzam Peşrev|1600 dolayı|@huzzam--pesrev--fahte----

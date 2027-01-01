@@ -279,7 +279,7 @@ class Sahne{
  ciz(T){U.uT.value=T;const M=new THREE.Matrix4(),q=new THREE.Quaternion(),e=new THREE.Euler(),p=new THREE.Vector3(),s=new THREE.Vector3();
   for(const b of this.birim){const an=b.m.geometry.attributes.anim.array;
    for(let i=0;i<b.n;i++){const u=b.u[i],Tt=Math.min(T,u.o),r=this.yer(b,i,Tt);let yon=r[2],hiz=0,dn=0;
-    if(!u.sb){const r0=this.yer(b,i,Tt-.12),dx=r[0]-r0[0],dz=r[1]-r0[1];hiz=Math.hypot(dx,dz)/.12;if(hiz>.4&&!b.sabityon){let h=Math.atan2(dx,dz),f=((h-yon+Math.PI*9)%(Math.PI*2))-Math.PI;yon+=f*cl((hiz-.4)/1.4)}}
+    if(!u.sb){const r0=this.yer(b,i,Tt-.12),dx=r[0]-r0[0],dz=r[1]-r0[1];hiz=Math.hypot(dx,dz)/.12;if(hiz>.12&&!b.sabityon){let h=Math.atan2(dx,dz),f=((h-yon+Math.PI*9)%(Math.PI*2))-Math.PI;yon+=f*cl((hiz-.12)/.45)}}
     let y=this.y(r[0],r[1]);if(b.gemi)y=y<0?-.12+Math.sin(T*1.6+u.p)*.06:y+.22;else if(y<-.1&&!b.sabit)y=Math.max(y,-.55);
     let rz=0,rx=0;const ol=T-u.o;if(ol>0){if(b.gemi){rz=u.f*sm(0,2.5,ol)*.7;y-=sm(.6,4.8,ol)*2.6}else{rz=u.f*sm(0,.55,ol)*1.5;y+=sm(0,.5,ol)*.12-sm(3.2,5,ol)*1.6}hiz=0}else if(b.at)y+=Math.abs(Math.sin(T*7+u.p))*cl(hiz*.05,0,.22);
     if(b.gemi&&hiz>.1){const e1=this.y(r[0]+Math.sin(yon),r[1]+Math.cos(yon)),e0=this.y(r[0]-Math.sin(yon),r[1]-Math.cos(yon));if(e1>0||e0>0)rx=-Math.atan2(Math.max(0,e1)-Math.max(0,e0),2)}

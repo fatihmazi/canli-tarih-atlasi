@@ -57,3 +57,19 @@ print('kapsanmayan',[ (int(E[i][0]),E[i][1]) for i in range(len(E)) if i not in 
 json.dump([dict(id=u['id'],ad=t(u['ad']),sinif=u['sinif'],ol=u['ol'],n=u['not_'],s=u['soru']) for u in U],open('site/ders.json','w'),ensure_ascii=False,separators=(',',':'))
 for u in U:print(u['id'],u['ad'],len(u['ol']),len(u['not_']),len(u['soru']))
 print(len(S))
+# film sonunda sorulabilecek sorular: yalnız elle yazılmış ve o olayın adını içerenler
+f=lambda x:x.replace('’',"'");SS={}
+for u in U:
+    for q in u['soru']:
+        if len(q)>6:continue
+        bes=None
+        for i in u['ol']:
+            k=re.sub(r"\s*\(.*?\)","",f(E[i][1]))
+            if k.startswith(('Mustafa Kemal ve 19',"Habeşistan'a")):continue
+            for z in [k]+[x for x in re.split(r" ve |, |: ",k) if len(x)>7 and len(x.split())>1]:
+                z=re.sub(r"(ı|i|u|ü)$","",z)
+                if len(z)>=6 and (z in f(q[0]) or z in f(q[1])):
+                    p=(z in f(q[0]))*100+len(z)
+                    if not bes or p>bes[0]:bes=(p,i)
+        if bes:SS.setdefault(bes[1],[]).append(q)
+open('site/sahnesoru.js','w').write('window.SSR='+json.dumps(SS,ensure_ascii=False,separators=(',',':'))+';\n');print('film sorusu',len(SS))

@@ -48,7 +48,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 #key span{display:flex;gap:8px;align-items:center;justify-content:flex-end}
 #key i{width:20px;height:13px;border-radius:2px;border-bottom:3px solid #0004}
 #ust{position:absolute;right:16px;top:12px;display:flex;gap:8px}
-#ust button{background:var(--pale);padding:0 16px;font-weight:700}#ac{display:flex;align-items:center;gap:9px}#ac svg{width:18px;height:18px;flex:none}#ac .u{font-weight:500;color:#5b4a3c}#ac .k{display:none}@media(max-width:1000px){#ac .u{display:none}#ac .k{display:inline}}#tur{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}#tur button{min-height:40px;padding:0 7px;font-size:15px;font-weight:700;white-space:nowrap;flex:none;border:2px solid var(--ink)}#tur [aria-pressed=true]{background:var(--ink);color:var(--pale)}#ayr summary{min-height:32px;cursor:pointer;font-weight:700;padding:4px 0}#ayr[open]{display:grid;gap:8px}#ayr #suz{margin:4px 0 8px}#ol small{display:block;font-size:14px;color:#6b5a4a}#yok{font-weight:500}
+#ust button{background:var(--pale);padding:0 16px;font-weight:700}#ac{display:flex;align-items:center;gap:9px}#ac svg{width:18px;height:18px;flex:none}#ac .u{font-weight:500;color:#5b4a3c}#ac .k{display:none}@media(max-width:1000px){#ac .u{display:none}#ac .k{display:inline}}#tur{display:flex;flex-wrap:wrap;gap:4px;scrollbar-width:none}#tur button{min-height:40px;padding:0 7px;font-size:15px;font-weight:700;white-space:nowrap;flex:none;border:2px solid var(--ink)}#tur [aria-pressed=true]{background:var(--ink);color:var(--pale)}#ayr summary{min-height:32px;cursor:pointer;font-weight:700;padding:4px 0}#ayr[open]{display:grid;gap:8px}#ayr #suz{margin:4px 0 8px}#ol small{display:block;font-size:14px;color:#6b5a4a}#yok{font-weight:500}
 .lab{position:absolute;left:0;top:0;font-weight:700;font-size:15px;white-space:nowrap;pointer-events:none;text-shadow:0 0 3px #fff8ea,0 0 3px #fff8ea,0 0 5px #fff8ea}
 .lab.drk{font-size:14px;font-weight:600;background:#f6eeddd9;color:#2b1a12;text-shadow:none;border-radius:5px;padding:2px 8px}.lab.drk.on{background:#2b1a12;color:#f6c65b;font-size:16px;font-weight:700}
 .lab.dev{font:600 italic 18px Alegreya,Georgia,serif;letter-spacing:.04em}
@@ -159,7 +159,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <button id="ileri" aria-label="Sonraki olay"><svg viewBox="0 0 20 20"><path d="M14 3h3v14h-3zM3 3v14l10-7z"/></svg></button>
 <div id="hiz" role="group" aria-label="Hız"></div>
 </div></section>
-<aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Kişi, şehir, savaş, antlaşma…" aria-label="Kişi, şehir, savaş veya antlaşma ara" autocomplete="off"><button id="kapat">Kapat</button></div><div id="tur" role="group" aria-label="Arama türü"></div><details id="ayr"><summary>Konular ve ayarlar</summary><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="true">Sahne sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="gac">Nasıl kullanılır?</button></div></details><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><ul id="ol"></ul></aside>
+<aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Kişi, şehir, savaş, antlaşma…" aria-label="Kişi, şehir, savaş veya antlaşma ara" autocomplete="off"><button id="kapat">Kapat</button></div><div id="tur" role="group" aria-label="Arama türü"></div><details id="ayr"><summary>Konular ve ayarlar</summary><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="false">Ara sıra film sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="gac">Nasıl kullanılır?</button></div></details><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><ul id="ol"></ul></aside>
 <script src="cubuk.js"></script>
 <script src="three.min.js"></script>
 <script src="ses.js"></script>
@@ -180,6 +180,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <script src="savas4.js"></script>
 <script src="bilgin.js"></script>
 <script src="parsomen.js"></script>
+<script src="sahnesoru.js"></script>
 <script src="ders.js"></script>
 <script src="kiyafet.js"></script>
 <script src="yapilar.js"></script>

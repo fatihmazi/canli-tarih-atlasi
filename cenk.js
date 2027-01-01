@@ -3,7 +3,7 @@
 const CENK=(()=>{const K=KLP,{sm,rnd,cl,lerp,yolda}=Maket,{ele,tp,EV}=K,hyp=Math.hypot;
 const Z={cayir:['#a9b06a','#b9b56f'],bozkir:['#c0b077','#b3a468'],col:['#dcc791','#cfb87f'],kar:['#eef0ee','#dfe5e6'],orman:['#8f9d58','#9ba763'],camur:['#9a8a62','#8b7c57'],tas:['#b9ad90','#a89d82'],kuru:['#c9b277','#b89f62'],avlu:['#cdbd97','#c2b18a']};
 const cizgi=(p,x,z)=>{let m=1e9;for(let i=1;i<p.length;i++){const[a,b]=p[i-1],[c,d]=p[i],t=cl(((x-a)*(c-a)+(z-b)*(d-b))/((c-a)**2+(d-b)**2));m=Math.min(m,hyp(x-a-t*(c-a),z-b-t*(d-b)))}return m};
-const CEK={g:[37,35],o:[25,17],y:[19,9.5],a:[13,6.6],u:[60,34],k:[31,26]};
+const CEK={g:[37,35],o:[25,17],y:[19,9.5],a:[13,6.6],u:[60,34],k:[31,26],h:[40,15.5],i:[25,9.6]};
 // arazi: nehir{yol,en,gecit:[[x,z,r]]}, tepe[x,z,r,h], deniz(x,z)=>derinlik, orman[x,z,r,n,tip]
 function arazi(o){const te=o.tepe||[],ne=o.nehir?[].concat(o.nehir):[];return(x,z)=>{let h=.34+Math.sin(x*.5+1)*Math.cos(z*.45)*.09;for(const[a,b,r,y]of te)h+=tp(x,z,a,b,r,y);for(const n of ne){const d=cizgi(n.yol,x+Math.sin(z*.5)*.35,z+Math.sin(x*.45)*.4);let g=0;for(const[a,b,r]of n.gecit||[])g=Math.max(g,1-sm(r*.6,r,hyp(x-a,z-b)));const k=1-sm(n.en*.5,n.en*.5+1,d);h=lerp(h,lerp(-1,-.09,g),k)}if(o.deniz){const k=o.deniz(x,z);h=lerp(h,-1,sm(0,1.6,k))}if(o.duz)h=o.duz(x,z,h);return h}}
 const bol=s=>s?s.split(';').map(q=>q.trim()).filter(Boolean):[];

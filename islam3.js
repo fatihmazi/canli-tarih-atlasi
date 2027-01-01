@@ -1,4 +1,5 @@
 // Filmler: 632 – 751. Dört halife, Hz. Hasan ve Hz. Hüseyin gösterilmez; yerlerini sancak ya da ışık tutar.
+FM.ask=1;
 {const{birles,B,Y,K,KON,insan}=Maket.ic,M=Maket.model,{sm,lerp,rnd}=Maket,T3=THREE,KR=(r,k=1,n=9)=>new T3.SphereGeometry(r,n,7).scale(1,k,1),AR='arapsivil',YS='flama:#1f766a',KRA='flama:#1d1d22',HR=[[-12,5,3.2,7,'hurmaa',1],[12.4,5,3.2,7,'hurmaa',1]],AL='#f0c23a';
 Object.assign(M,{
  sekizgen:()=>birles([[new T3.CylinderGeometry(4,4,2.6,8),'#3f7fa8',0,1.3,0],[new T3.CylinderGeometry(4.06,4.06,.9,8),'#e6dcc4',0,.45,0],[new T3.CylinderGeometry(4.1,4.1,.16,8),'#e9dcae',0,2.65,0],[Y(2,2,1.2,18),'#2f6f98',0,3.2,0],[new T3.SphereGeometry(2.05,20,10,0,6.3,0,1.57).scale(1,1.12,1),'#e9b92a',0,3.8,0],[Y(.05,.05,1,6),AL,0,6.5,0],...[0,1,2,3].map(i=>[B(1,1.7,.2),'#2b2420',Math.sin(i*1.5708)*3.72,.85,Math.cos(i*1.5708)*3.72,0,i*1.5708]),...Array.from({length:24},(_,i)=>[B(.34,.7,.12),i%2?'#e9dcae':'#1f5f86',Math.sin(i*.2618+.13)*3.86,1.75,Math.cos(i*.2618+.13)*3.86,0,i*.2618+.13])]),
@@ -67,6 +68,7 @@ FM('Muaviye ve İstanbul',{savas:1,z:'cayir',deniz:(x,z)=>z-1+Math.sin(x*.4)*.5,
   ['Bulunan kabir','Fetihten sonra Akşemseddin’in kabrin yerini gösterdiği anlatılır. Sultan II. Mehmed buraya türbe ve cami yaptırır.','o',[0,-1]],
   ['Eyüpsultan','Osmanlı padişahları tahta çıkınca burada kılıç kuşanmıştır. Semt bugün de onun adını taşır.','o',[0,0]]]});
 /* Kerbela */
+FM.ask=0;
 FM('Kerbela',{z:'col',nehir:{yol:[[-18,-9],[-6,-10.4],[6,-9],[18,-11]],en:3},gece:[2,2],muzik:'huzun',
  b:[[0,0,`kaf:Hz. Hüseyin’in kafilesi|deve|8,2`,'-16 6 90>2 5 90','ara=1.6 2.6;yavas'],[0,0,`yan:|${YS}|8,2`,'-14 8 90>3 7.6 90','ara=1.3 1.6;yavas'],[1,3,'ord:Yezid’in ordusu|flama:#8a2a22|80,20','0 -18 0>0 -6 0','ara=1.2 1.4;duzgun'],[1,2,`yn2:|${YS}|12,6`,'0 6 180','ara=1.6 1.4'],[3,3,`yn3:|${YS}|9,9`,'0 3 180','ara=1.8 1'],[4,4,`zey:|${AR}|12,6`,'0 6 180','ara=1.3 1.3'],[5,5,`yas:|${AR}|40,20`,'0 6 180','ara=1.1 1.2']],
  e:[[1,3,'cadirKara',[[-4,8,10],[0,9,0],[4,8,-10]],1.1],[2,2,'susuz',[[-2,4.4,0],[0,4.8,0],[2,4.4,0]],1],[4,4,'cadirKara',[[-3,1,20],[3,1,-20]],1.1],[5,5,'kumbet',[[0,-3,0]],1.6]],gece2:0,zt:{0:'Eylül 680',1:'2 Ekim 680',2:'7–9 Ekim 680',3:'10 Ekim 680',5:'Bugün'},
@@ -78,6 +80,7 @@ FM('Kerbela',{z:'col',nehir:{yol:[[-18,-9],[-6,-10.4],[6,-9],[18,-11]],en:3},gec
   ['Ortak yas','Sünni, Şii, Alevi, bütün Müslümanlar bu acıyı paylaşır. Muharrem’de oruç tutulur, aşure pişirilir. Hz. Hüseyin haksızlığa boyun eğmemenin simgesidir.','o',[0,0]]],
  ek(s,S,h){h.ekle('nur',[[0,5,0]],1.2,(i,T,y,k)=>{const a=h.t[3]+(h.t[4]-h.t[3])*.55,q=sm(a,h.t[4],T);return[y+.1+q*7,0,T>h.t[1]-.3&&T<h.t[4]?k*(1-q)*sm(h.t[1]-.3,h.t[1]+1,T):0]})}});
 /* II. Göktürk */
+FM.ask=1;
 FM('II. Göktürk',{savas:1,z:'bozkir',tepe:[[-10,-11,6,4.6],[4,-14,7,5.6],[12,-9,4,3]],orman:[[13,7,3,6,'sedir',1.1]],gece:[0,0],
  b:[[0,0,'kut:Kutluk|hakan:#2f7a5b|1','0 1 0','olcek=1.6'],[0,0,'on7:On yedi kişi|atliGok|17,9','0 5 180','ara=1.5 1.7'],[1,1,'yd:|atliGok|35,7','-13 8 110>-1 4 130','ara=1.5 1.7'],[1,1,'yd2:|atliGok|35,7','13 8 250>6 5 230','ara=1.5 1.7'],[2,2,'ku2:İlteriş Kağan|hakan:#2f7a5b|1','-1.4 2 20','olcek=1.6'],[2,2,'ton:Vezir Tonyukuk|bey|1','1.4 2 340','olcek=1.6'],[2,2,'bey:|atliGok|16,8','0 7 180','ara=1.6 1.8'],[3,3,'akn:|atliGok|40,8','-14 4 90>3 2 70','ara=1.5 1.8'],[3,3,'cin:|cinli|24,8','6 -3 250>12 -6 60','ara=1.1 1.2'],[4,4,'bil:Bilge Kağan ve Kül Tigin|hakan:#34608f|2,2','0 2 0','ara=1.8 1;olcek=1.55'],[4,4,'hlk:|turksivil|20,10','0 6 180','ara=1.3 1.3']],
  e:[[2,2,'otagKece',[[-4,-2,20],[0,-3.4,0],[4,-2,-20]],1.3],[3,3,'surCin',[[4,-7,0],[6.6,-7,0],[9.2,-7,0]],1.4],[4,4,'kulten',[[-3.4,-1,10],[3.4,-1,-10]],1]],carpis:[[3,5,-1,3]],ses:[[3,.2,'nal',1],[3,.5,'nara',1]],zt:{1:'682',3:'682–716',4:'716–734'},
@@ -208,3 +211,4 @@ FM('Talas Savaşı',{savas:1,z:'bozkir',nehir:{yol:[[-18,-10],[-6,-11],[6,-9.8],
   ['Bilgi ucuzlar','Bağdat’ta kâğıt fabrikası açılır, kitaplar çoğalır. Kâğıt Endülüs üzerinden Avrupa’ya ancak dört yüz yıl sonra ulaşır.','o',[0,2]],
   ['Türkler ve İslam','Orta Asya Çin egemenliğinden kurtulur. Türkler ile Müslümanlar arasında dostluk ve ticaret artar. Büyük çaplı İslamlaşma iki yüzyıl içinde gerçekleşir.','k',[0,2]]]});
 }
+FM.ask=0;

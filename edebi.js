@@ -72,12 +72,12 @@ window.EDEB=(()=>{const V={
 'Drina':{a:'İvo Andriç ve Balkan romancıları',t:'1945–1981',k:[['Drina Köprüsü','1945, Andriç','Dört yüzyıllık bir köprünün tanıklığı'],['Zorba','1946, Kazancakis','Yaşamayı bilen adam'],['Derviş ve Ölüm','1966, Meşa Selimoviç','Bosna’da bir şeyhin hesaplaşması'],['Kırık Nisan','1980, İsmail Kadare','Arnavutluk’ta kan davası']]},
 'Orhan Pamuk':{a:'Orhan Pamuk',t:'1952 doğumlu',k:[['Cevdet Bey ve Oğulları','1982','Nişantaşı’nda üç kuşak'],['Kara Kitap','1990','İstanbul’da kayıp karısını arayan adam'],['Benim Adım Kırmızı','1998','Saray nakkaşhanesinde cinayet'],['Kar','2002','Kars’ta üç gün'],['Masumiyet Müzesi','2008','Gerçek müzesi de olan aşk romanı']]}};
 const $=i=>document.getElementById(i),d=x=>x.replace(/’/g,"'"),sm=Maket.sm,RN=['#7b2d26','#23495a','#3f5a3c','#6a4a86','#8a5a1f','#2f2f3a','#7a3350','#1f5f5b'];
-const bul=e=>{const a=d(e.ad);for(const k in V)if(a.startsWith(k))return V[k];return null};
+const bul=e=>{const a=d(e.ad);for(const k in V)if(a.startsWith(k))return V[k];if(e.s&&e.s.mesaj)return{a:e.ad.replace(/’/g,"'").replace(/ (ve|Mısır|yolculu).*$/,''),t:'',k:[],nebi:1,s:e.s.mesaj.map(([m,k])=>['“'+m+'”',k])};return null};
 // sahnenin sonuna bölümler ekler
 function uza(e){const s=e.s;if(!s||s.edeb!==undefined)return s&&s.edeb;const v=bul(e);if(!v)return s.edeb=null;const L=[];let t=s.sure;s.asil=t;
  if(v.k.length){const n=v.k.length,b=3.4+n*3;L.push({t,b:t+b,tur:'k',v});t+=b}
  for(const q of v.s||[]){const sat=q[0].split('/'),b=5.2+sat.length*1.9+(q[2]?q[2].length*.045:0);L.push({t,b:t+b,tur:'s',v,sat,kay:q[1],acik:q[2],kim:q[3]});t+=b}
- s.sure=t;if(s.zt){const y=e.y<0?'MÖ '+-e.y:''+e.y;s.zt={...s.zt,Eserleri:y,Kaleminden:y}}s.yazi=[...s.yazi,...L.map(l=>[l.t,l.tur=='k'?'Eserleri':'Kaleminden',l.tur=='k'?l.v.k.map(q=>q[0]+' ('+q[1]+')').join(', '):'“'+l.sat.join(' / ')+'” '+l.kay,''])];return s.edeb=L}
+ s.sure=t;if(s.zt){const y=e.y<0?'MÖ '+-e.y:''+e.y;s.zt={...s.zt,Eserleri:y,Kaleminden:y}}s.yazi=[...s.yazi,...L.map(l=>[l.t,l.tur=='k'?'Eserleri':l.v.nebi?'Kalan söz':'Kaleminden',l.tur=='k'?l.v.k.map(q=>q[0]+' ('+q[1]+')').join(', '):(l.v.nebi?l.sat.join(' '):'“'+l.sat.join(' / ')+'”')+' '+l.kay,''])];return s.edeb=L}
 let son=null;const E=(t,c,x)=>{const h=document.createElement(t);if(c)h.className=c;if(x!=null)h.textContent=x;return h};
 function kur(l){son=l;const k=$('edi');k.className=l.tur=='k'?'kit':'say';
  if(l.tur=='k'){const r=E('div','raf');l.v.k.forEach((q,i)=>{const b=E('i','srt'),y=[...q[0]].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)>>>0;b.style.setProperty('--r',RN[(y+i)%RN.length]);b.style.setProperty('--h',78+y%5*5.5+'%');b.style.setProperty('--w',q[0].length>24?1.35:1);b.append(E('span','',d(q[0])));r.append(b)});

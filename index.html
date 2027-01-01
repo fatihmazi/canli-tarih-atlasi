@@ -156,6 +156,9 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 #fad{display:none}.sahne #fad{display:block;font:800 22px/1.2 Alegreya,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8f231c}#app:not([data-ad*=a]) #fad{display:none}#app:not([data-ad*=b]) #kim{display:none}.sahne #head{padding:5px 14px 8px}.sahne #head #yil,.sahne #head #sultan{display:inline;font-size:17px;line-height:1.15}.sahne #head #sultan::before{content:', '}.sahne #head #sultan:empty::before{content:none}
 #kim{position:absolute;left:0;top:0;background:var(--red);color:#fff8e8;padding:3px 12px 4px;border-radius:5px;font:700 19px/1.25 Alegreya,Georgia,serif;white-space:nowrap;pointer-events:none;box-shadow:0 2px 8px #0005}#kim::after{content:'';position:absolute;left:50%;top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:var(--red);border-bottom:0}
 .lab.drk::before,#at .yer::before{content:'';display:inline-block;width:.62em;height:.62em;margin:0 .42em .08em 0;background:currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);vertical-align:middle}.lab.drk{font-style:italic}.lab.drk.on{background:#f6eedd;color:#2b1a12}
+@media(max-width:700px){#yil.uzun{font-size:14px!important;line-height:1.2;max-width:calc(100vw - 246px);white-space:normal}}
+#at .kay{font:italic 500 .7em/1.25 inherit;font-family:inherit;color:#e9dcbd;margin-left:.8em;opacity:.9}
+#karart{display:flex;align-items:center;justify-content:center;color:#f3e3bd;font:600 clamp(22px,4vw,44px)/1.2 Alegreya,serif;text-align:center;padding:0 8vw}
 #at .yer{font:italic 600 .78em/1 inherit;font-family:inherit;color:#f3ead6;margin-left:.9em;white-space:nowrap}#app #alt b{flex-wrap:wrap}.sozde #kim{visibility:hidden}
 @media(max-width:760px){.sahne #head{padding:3px 12px 5px}.sahne #head #sultan{display:none}.sahne #head #yil{font-size:17px}.sahne #fad{position:absolute;left:0;top:calc(100% + 23px);background:var(--pale);border-radius:6px;padding:2px 10px 3px;box-shadow:0 2px 8px #0003}#kim{font-size:17px}.sahne #muz{top:104px}}@media(max-height:500px){.sahne #head{padding:3px 12px 5px}.sahne #head #yil{font-size:15px}}@media(min-width:1800px) and (min-height:900px){.sahne #head #yil,.sahne #head #sultan{font-size:22px}#kim{font-size:25px}}
 #mzl{position:absolute;right:0;top:0;bottom:var(--b);width:min(440px,100%);background:var(--pale);display:flex;flex-direction:column;box-shadow:-8px 0 0 #0002;z-index:5}#mzl[hidden]{display:none}#mzl header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 6px}.sahne #muz{pointer-events:auto;cursor:pointer}@media(max-width:760px){#mzb{font-size:0!important}#mzb::before{content:'♪';font-size:20px}}
@@ -252,8 +255,8 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 #app.edeb #head{opacity:0}#app.edeb #labs,#app.edeb #tag,#app.edeb #kim,#app.edeb #blm{visibility:hidden}#app.edeb #cik{z-index:3}@media(max-width:760px){#app.edeb #muz{visibility:hidden}}#edo[hidden]{display:none}
 @media(max-height:500px){#edb{padding:48px 14px 8px}#edi .raf{height:108px;margin-top:6px;border-bottom-width:8px}#edi .onk{margin-top:18px;min-height:74px}#edi .sus{display:none}#edi .dz p{font-size:20px;line-height:1.4}#edi .dz.uzun p{font-size:17px}#edi .ack{margin-top:8px;font-size:14px}#edi .cz{margin:10px 0 8px}#edi .srt span{font-size:12px}}
 </style>
-<link rel="stylesheet" href="cubuk.css?s=6b37fa2d">
-<script>(f=>{window.fetch=(u,o)=>f(typeof u=='string'&&/^[\w.]+\.json$/.test(u)?u+'?s=6b37fa2d':u,o)})(fetch)</script>
+<link rel="stylesheet" href="cubuk.css?s=6b38013a">
+<script>(f=>{window.fetch=(u,o)=>f(typeof u=='string'&&/^[\w.]+\.json$/.test(u)?u+'?s=6b38013a':u,o)})(fetch)</script>
 </head><body>
 <main id="app" data-ad="ab">
 <canvas id="gl" role="img" aria-label="Ülkeleri ve olayları gösteren üç boyutlu dünya küresi"></canvas>
@@ -262,7 +265,7 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <div id="key"><span id="ks1">Doğrudan yönetilen<i style="background:#c8382e"></i></span><span id="ks2">Bağlı ülke<i style="background:repeating-linear-gradient(135deg,#d8755f 0 4px,#e7a48f 4px 8px)"></i></span><span id="ks3">İşgal altında<i style="background:repeating-linear-gradient(135deg,#8d8478 0 4px,#c8382e 4px 8px)"></i></span><span id="kh" hidden>Türk devleti<i style="background:#36858f"></i></span><span id="km" hidden>İslam devleti<i style="background:#5f8a50"></i></span><span id="kb2" hidden>Diğer devletler<i style="background:#a07c8d"></i></span><span id="kt" hidden>Türkiye<i style="background:#2e7875"></i></span><span id="kx" hidden>İttifak / Mihver<i style="background:#5c616b"></i></span><span id="ky2" hidden>İtilaf / Müttefik<i style="background:#8c9e6b"></i></span></div>
 <div id="mercek" aria-hidden="true"></div><div id="perde" aria-hidden="true"></div><div id="jen" aria-hidden="true"><b id="jna"></b><span id="jny"></span></div><div id="karart"></div><div id="soz" hidden><p id="sozm"></p><small id="sozk"></small></div><div id="edb" hidden><div id="edi"></div></div><div id="par" hidden><div id="pk"><i class="rl"></i><div id="pi"><svg id="tz" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"></svg><small id="pt"></small><h2 id="pb"></h2><ol id="pm"></ol><div id="mu"><div><b></b><span></span></div><div><b></b><span></span></div></div></div><i class="rl"></i></div><svg id="tuy" viewBox="0 0 60 90" aria-hidden="true"><path d="M6 88 14 62C10 40 22 14 52 2c2 26-8 50-32 58L10 88z" fill="#fbf7ea" stroke="#5b3b22" stroke-width="1.6"/><path d="M7 88C16 60 28 34 50 5" fill="none" stroke="#5b3b22" stroke-width="1.4"/><path d="M6 89l5-9 3 1z" fill="#2a1913"/></svg></div>
 <div id="ust"><button id="dbt" hidden>Ders ve sınav</button><button id="ses"></button><button id="mzb">Müzikler</button><button id="kaz" aria-label="Kişiler, alfabetik liste">Kişiler<span> A-Z</span></button><button id="ac" aria-label="Ara: kişi, şehir, savaş, antlaşma"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12.8 12.8L18 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="u">Kişi, şehir, savaş, antlaşma ara</span><span class="k">Ara</span></button></div>
-<div id="muz" hidden aria-label="Çalan müzik"></div><button id="aab" hidden aria-expanded="false" aria-controls="ays" aria-label="Altyazı ayarları" title="Altyazı ayarları">Aa</button><button id="cik" hidden>Haritaya dön</button><div id="blm" hidden><button id="bog" aria-label="Önceki bölüm">Önceki</button><button id="bos" aria-label="Sonraki bölüm">Sonraki bölüm</button></div>
+<button id="muz" type="button" hidden aria-haspopup="dialog" aria-expanded="false"></button><button id="aab" hidden aria-expanded="false" aria-controls="ays" aria-label="Altyazı ayarları" title="Altyazı ayarları">Aa</button><button id="cik" hidden>Haritaya dön</button><div id="blm" hidden><button id="bog" aria-label="Önceki bölüm">Önceki</button><button id="bos" aria-label="Sonraki bölüm">Sonraki bölüm</button></div>
 <div id="kart" hidden><small id="kk"></small><h2 id="kb" aria-live="polite"></h2><div id="ky"></div><dl id="kn"><dt>Neden</dt><dd id="kne"></dd><dt>Sonuç</dt><dd id="kso"></dd></dl><div id="kd"><button id="ks" hidden>Sahneyi oynat</button><button id="dac" class="ince">Daha derin bilgi</button><button id="kes" hidden>Eserlerini dinle</button><button id="edo" hidden>Eserleri</button><button id="pay" class="ince" aria-label="Bağlantıyı paylaş" title="Bağlantıyı paylaş"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2v10M6 6l4-4 4 4M4 10v7h12v-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div></div>
 <section id="derin" role="dialog" aria-modal="true" aria-labelledby="db" hidden><div id="dk"><button id="dkap" class="ince">Kapat</button><small id="dt"></small><h2 id="db" tabindex="-1"></h2><div id="dg"></div><div id="dalt"><button id="dpay" class="ince">Bağlantıyı paylaş</button><button id="dsl" class="ince">Sesli oku</button><a id="dv" target="_blank" rel="noopener">Vikipedi’de ara</a><a id="dv2" target="_blank" rel="noopener">TDV İslam Ansiklopedisi’nde ara</a></div></div></section>
 <div id="unb" hidden><span id="una"></span><button id="unk">Üniteden çık</button></div>
@@ -285,48 +288,53 @@ h1{margin:0;font:700 20px/1.1 Alegreya,Georgia,serif}
 <div id="hiz" role="group" aria-label="Hız"></div>
 </div></section>
 <aside id="mzl" hidden aria-label="Müzikler"></aside><aside id="liste" hidden aria-label="Olay listesi"><header><div><input id="ara" type="search" placeholder="Kişi, şehir, savaş, antlaşma…" aria-label="Kişi, şehir, savaş veya antlaşma ara" autocomplete="off"><button id="kapat">Kapat</button></div><div id="tur" role="group" aria-label="Arama türü"></div><details id="ayr"><summary>Konular ve ayarlar</summary><div id="suz" role="group" aria-label="Konular"></div><div id="secn"><button id="yb" aria-pressed="false">Yalnızca büyük sahneler</button><button id="sorb" aria-pressed="false">Ara sıra film sonunda soru</button><button id="okb" aria-pressed="false">Yazıları sesli oku</button><button id="ayb">Altyazı ayarları</button><button id="gac">Nasıl kullanılır?</button></div></details><p id="yok" hidden>Bulunamadı. Başka bir sözcükle dene.</p></header><div id="harf" role="group" aria-label="Harfe git" hidden></div><div id="hbal" aria-hidden="true" hidden></div><p id="knt" hidden>Soru işareti, kesin bilinmeyen yılı gösterir.</p><ul id="ol"></ul></aside>
-<script src="cubuk.js?s=6b37fa2d"></script>
-<script src="three.min.js?s=6b37fa2d"></script>
-<script src="kayit.js?s=6b37fa2d"></script>
-<script src="omur.js?s=6b37fa2d"></script><script src="ses.js?s=6b37fa2d"></script><script src="muztarih.js?s=6b37fa2d"></script><script src="besteci.js?s=6b37fa2d"></script>
-<script src="maket.js?s=6b37fa2d"></script>
-<script src="sahneler.js?s=6b37fa2d"></script>
-<script src="kalip.js?s=6b37fa2d"></script>
-<script src="s1.js?s=6b37fa2d"></script>
-<script src="s2.js?s=6b37fa2d"></script>
-<script src="s3.js?s=6b37fa2d"></script>
-<script src="s4.js?s=6b37fa2d"></script>
-<script src="s5.js?s=6b37fa2d"></script>
-<script src="s6.js?s=6b37fa2d"></script>
-<script src="s7.js?s=6b37fa2d"></script>
-<script src="cenk.js?s=6b37fa2d"></script>
-<script src="savas1.js?s=6b37fa2d"></script>
-<script src="savas2.js?s=6b37fa2d"></script>
-<script src="savas3.js?s=6b37fa2d"></script>
-<script src="savas4.js?s=6b37fa2d"></script>
-<script src="bilgin.js?s=6b37fa2d"></script><script src="gobekli.js?s=6b37fa2d"></script><script src="ilkcag.js?s=6b37fa2d"></script><script src="ilkcag2.js?s=6b37fa2d"></script><script src="ilkcag3.js?s=6b37fa2d"></script><script src="film.js?s=6b37fa2d"></script><script src="ilkcag4.js?s=6b37fa2d"></script><script src="ilkcag5.js?s=6b37fa2d"></script><script src="ortacag1.js?s=6b37fa2d"></script><script src="ortacag2.js?s=6b37fa2d"></script><script src="islam1.js?s=6b37fa2d"></script><script src="islam2.js?s=6b37fa2d"></script><script src="islam3.js?s=6b37fa2d"></script><script src="islam4.js?s=6b37fa2d"></script><script src="selcuk1.js?s=6b37fa2d"></script><script src="selcuk2.js?s=6b37fa2d"></script><script src="osman1.js?s=6b37fa2d"></script><script src="osman2.js?s=6b37fa2d"></script><script src="fatih1.js?s=6b37fa2d"></script><script src="kanuni1.js?s=6b37fa2d"></script><script src="kanuni2.js?s=6b37fa2d"></script><script src="on7.js?s=6b37fa2d"></script><script src="on8.js?s=6b37fa2d"></script><script src="buda.js?s=6b37fa2d"></script><script src="on9.js?s=6b37fa2d"></script><script src="on9b.js?s=6b37fa2d"></script>
-<script src="surgun1.js?s=6b37fa2d"></script>
-<script src="bilim8.js?s=6b37fa2d"></script>
-<script src="edeb1.js?s=6b37fa2d"></script>
-<script src="edeb2.js?s=6b37fa2d"></script>
-<script src="edeb3.js?s=6b37fa2d"></script>
-<script src="demir1.js?s=6b37fa2d"></script>
-<script src="milli1.js?s=6b37fa2d"></script>
-<script src="cumhur1.js?s=6b37fa2d"></script>
-<script src="dunya1.js?s=6b37fa2d"></script>
-<script src="dunya2.js?s=6b37fa2d"></script>
-<script src="cumhur2.js?s=6b37fa2d"></script>
-<script src="cumhur3.js?s=6b37fa2d"></script>
-<script src="perde.js?s=6b37fa2d"></script>
-<script src="nebi0.js?s=6b37fa2d"></script>
-<script src="nebi1.js?s=6b37fa2d"></script>
-<script src="nebi2.js?s=6b37fa2d"></script>
-<script src="nebi3.js?s=6b37fa2d"></script>
-<script src="parsomen.js?s=6b37fa2d"></script>
-<script src="sahnesoru.js?s=6b37fa2d"></script>
-<script src="ders.js?s=6b37fa2d"></script>
-<script src="kiyafet.js?s=6b37fa2d"></script>
-<script src="yapilar.js?s=6b37fa2d"></script>
-<script src="edebi.js?s=6b37fa2d"></script>
-<script src="atlas.js?s=6b37fa2d"></script><script src="muzikler.js?s=6b37fa2d"></script>
+<script src="cubuk.js?s=6b38013a"></script>
+<script src="three.min.js?s=6b38013a"></script>
+<script src="kayit.js?s=6b38013a"></script>
+<script src="omur.js?s=6b38013a"></script><script src="ses.js?s=6b38013a"></script><script src="muztarih.js?s=6b38013a"></script><script src="besteci.js?s=6b38013a"></script>
+<script src="maket.js?s=6b38013a"></script>
+<script src="sahneler.js?s=6b38013a"></script>
+<script src="kalip.js?s=6b38013a"></script>
+<script src="s1.js?s=6b38013a"></script>
+<script src="s2.js?s=6b38013a"></script>
+<script src="s3.js?s=6b38013a"></script>
+<script src="s4.js?s=6b38013a"></script>
+<script src="s5.js?s=6b38013a"></script>
+<script src="s6.js?s=6b38013a"></script>
+<script src="s7.js?s=6b38013a"></script>
+<script src="cenk.js?s=6b38013a"></script>
+<script src="savas1.js?s=6b38013a"></script>
+<script src="savas2.js?s=6b38013a"></script>
+<script src="savas3.js?s=6b38013a"></script>
+<script src="savas4.js?s=6b38013a"></script>
+<script src="bilgin.js?s=6b38013a"></script><script src="gobekli.js?s=6b38013a"></script><script src="ilkcag.js?s=6b38013a"></script><script src="ilkcag2.js?s=6b38013a"></script><script src="ilkcag3.js?s=6b38013a"></script><script src="film.js?s=6b38013a"></script><script src="ilkcag4.js?s=6b38013a"></script><script src="ilkcag5.js?s=6b38013a"></script><script src="ortacag1.js?s=6b38013a"></script><script src="ortacag2.js?s=6b38013a"></script><script src="islam1.js?s=6b38013a"></script><script src="islam2.js?s=6b38013a"></script><script src="islam3.js?s=6b38013a"></script><script src="islam4.js?s=6b38013a"></script><script src="selcuk1.js?s=6b38013a"></script><script src="selcuk2.js?s=6b38013a"></script><script src="osman1.js?s=6b38013a"></script><script src="osman2.js?s=6b38013a"></script><script src="fatih1.js?s=6b38013a"></script><script src="kanuni1.js?s=6b38013a"></script><script src="kanuni2.js?s=6b38013a"></script><script src="on7.js?s=6b38013a"></script><script src="on8.js?s=6b38013a"></script><script src="buda.js?s=6b38013a"></script><script src="on9.js?s=6b38013a"></script><script src="on9b.js?s=6b38013a"></script>
+<script src="surgun1.js?s=6b38013a"></script>
+<script src="bilim8.js?s=6b38013a"></script>
+<script src="edeb1.js?s=6b38013a"></script>
+<script src="edeb2.js?s=6b38013a"></script>
+<script src="edeb3.js?s=6b38013a"></script>
+<script src="demir1.js?s=6b38013a"></script>
+<script src="milli1.js?s=6b38013a"></script>
+<script src="cumhur1.js?s=6b38013a"></script>
+<script src="dunya1.js?s=6b38013a"></script>
+<script src="dunya2.js?s=6b38013a"></script>
+<script src="cumhur2.js?s=6b38013a"></script>
+<script src="cumhur3.js?s=6b38013a"></script>
+<script src="insan.js?s=6b38013a"></script>
+<script src="perde.js?s=6b38013a"></script>
+<script src="nebimetin.js?s=6b38013a"></script>
+<script src="nebi0.js?s=6b38013a"></script>
+<script src="nebi1.js?s=6b38013a"></script>
+<script src="nebi2.js?s=6b38013a"></script>
+<script src="nebi3.js?s=6b38013a"></script>
+<script src="nebi4.js?s=6b38013a"></script>
+<script src="nebi5.js?s=6b38013a"></script>
+<script src="nebi6.js?s=6b38013a"></script>
+<script src="parsomen.js?s=6b38013a"></script>
+<script src="sahnesoru.js?s=6b38013a"></script>
+<script src="ders.js?s=6b38013a"></script>
+<script src="kiyafet.js?s=6b38013a"></script>
+<script src="yapilar.js?s=6b38013a"></script>
+<script src="edebi.js?s=6b38013a"></script>
+<script src="atlas.js?s=6b38013a"></script><script src="muzikler.js?s=6b38013a"></script><script src="begeni.js?s=6b38013a"></script>
 </body></html>

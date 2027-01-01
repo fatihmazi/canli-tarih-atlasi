@@ -71,3 +71,13 @@ tir=lambda x:re.sub(r"(?<=\w)'(?=\w)","’",x)
 open('site/s6.js','w').write(open('s6bas.js').read()+'for(const q of '+tir(json.dumps(S6,ensure_ascii=False,separators=(',',':')))+')kur(...q);\n'+open('s6son.js').read())
 open('site/s7.js','w').write(open('mkt.js').read()+open('mktislam.js').read()+open('s7bas.js').read()+'for(const q of '+tir(json.dumps(S7,ensure_ascii=False,separators=(',',':')))+')hayat(...q);\n'+open('s7son.js').read())
 print(len(E),'olay',c,'derin',len(S6))
+# dönemin giysisi ve yapısı
+DN={}
+for f,k in(('giysi.tsv',0),('yapi.tsv',1)):
+    for l in open(f):
+        p=l.rstrip('\n').split('\t')
+        if len(p)<2:continue
+        i=next((i for i,e in enumerate(E) if e[1].replace('’',"'").startswith(p[0].replace('’',"'"))),None)
+        if i is None:print('giysi/yapı eşleşmedi',p[0]);continue
+        DN.setdefault(i,['',''])[k]=tir(p[1])
+json.dump(DN,open('site/donem.json','w'),ensure_ascii=False,separators=(',',':'))

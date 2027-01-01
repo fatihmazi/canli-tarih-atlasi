@@ -8,6 +8,7 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 - Zamanla değişen sınırlar, antlaşma parşömenleri, kendi arazisi ve dizilişiyle canlanan savaşlar
 - Ders notları, 360 yazılı soru, haritalı ve sıralamalı sorular, günlük tekrar
 - Her olayın paylaşılabilir bağlantısı
+- Dönemine göre giydirilmiş 128 figür ve 130 yapı modeli
 - Dönemin ezgileri
 - Telefon, tablet ve bilgisayar için ayrı ekran düzenleri
 
@@ -15,7 +16,7 @@ Hz. Muhammed ve dört halife figürle gösterilmez. Öteki peygamberler maket fi
 
 ## Önemli not
 
-Metinleri ve soruları yapay zekâ (Claude) yazdı, bir öğretmen ya da uzman denetlemedi. Ayet ve hadis numaraları tek tek kaynaktan doğrulanmadı. Eski peygamberlerin tarihleri ve bazı yerler geleneğe dayanır. Yanlış görürsen Issues bölümünden yaz.
+Metinleri ve soruları yapay zekâ (Claude) yazdı, bir öğretmen ya da uzman denetlemedi. Ayet ve hadis numaraları tek tek kaynaktan doğrulanmadı. Giysi, silah ve yapı bilgileri de genel tarih bilgisine dayanır. Eski peygamberlerin tarihleri ve bazı yerler geleneğe dayanır. Yanlış görürsen Issues bölümünden yaz.
 
 ## Dosyalar
 

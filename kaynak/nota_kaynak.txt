@@ -112,3 +112,6 @@ GagakuXML: CC BY 4.0. Como Poden sayfası: CC BY-SA 3.0. hildegard-symphonia ve 
 - Guatelli, Osmaniye Marşı: basım görüntüsü çok küçük. Guatelli, La Prise de Domokos ve Isaac Strauss, Polka du Padischah: IMSLP onay penceresi istediği için açılmadı.
 - Jiang Kui: silkqin.com bot engeli koydu. Kassia, Süryani ve Gürcü ezgileri aranmadı ya da makinece okunur notası bulunmadı.
 - La Cumparsita, El Choclo, La Paloma, Napoliten şarkılar, Träumerei, Chopin Op. 9 No. 2: güvenilir, makinece okunur nota elde edilemedi (sonuncusunun gerçek kaydı listede).
+
+YERLİ EZGİLER: GİTAR VE KLARNETLE (site/yerli/*.mp3, 28 parça)
+Nota: SymbTr (CC BY-NC-SA 4.0). Çalan: GarageBand'in yazılım çalgıları (Apple, kendi projesinde telifsiz kullanım; tek tek ses örnekleri dağıtılmaz). Darbuka: FreePats (CC0). Diğer vurmalılar: VCSL (CC0). Ticari kullanılmaz.

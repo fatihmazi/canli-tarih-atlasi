@@ -8,7 +8,7 @@ const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform=='Mac
 if(!izin&&(uyg()||!ios&&!matchMedia('(pointer:coarse)').matches))return;
 const S=D.createElement('style');S.textContent=`.tamb{display:grid;place-items:center}.tamb svg{width:20px;height:20px;display:block}
 #ust .tamb{width:46px;padding:0}#tamf{position:absolute;right:200px;top:12px;width:48px;background:var(--pale);z-index:2;display:none}.sahne #tamf{display:grid}.film.jen #tamf,.sozde #tamf{opacity:0}
-@media(max-width:760px){#tamf{right:196px}}@media(max-height:500px){#tamf{top:8px;right:196px}}@media(min-width:1800px) and (min-height:900px){#tamf{width:56px;right:254px}}
+@media(max-width:760px){#tamf{right:196px}}@media(max-width:560px) and (min-height:501px){#tamf{right:10px;top:64px;height:44px}.sahne #muz{margin-right:56px}}@media(max-height:500px){#tamf{top:8px;right:196px}}@media(min-width:1800px) and (min-height:900px){#tamf{width:56px;right:254px}}
 #tamf,#aab,#cik,#blm{transition:opacity .4s}html.bosta .sahne :is(#tamf,#aab,#cik,#blm){opacity:0;pointer-events:none}html.bosta .sahne #gl{cursor:none}
 #tamy{position:fixed;inset:0;z-index:60;background:#1c110bb8;display:grid;place-items:center;padding:16px}#tamy>div{width:min(430px,100%);background:var(--pale);border-radius:8px;border-top:8px solid var(--red);padding:20px 24px;font-size:18px}#tamy h2{font:800 28px/1.1 Alegreya,Georgia,serif;margin:0 0 8px}#tamy ol{padding-left:22px;margin:0 0 16px}#tamy button{width:100%;background:var(--ink);color:var(--pale);font-weight:700;min-height:48px}
 @media(max-width:480px) and (min-height:501px){#ust #tam{display:none}}

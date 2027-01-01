@@ -11,6 +11,8 @@ for l in [*open('besteciler.txt'),'@@',*open('dunya.txt')]:
     if l[0]=='#':p=l[1:].split('|',3);G.append([*p,[]]);continue
     ad,y,f=l.split('|')
     if f[0]=='%':G[-1][4].append([ad,y,'',int(f[1:]),0]);continue
+    if f[0]=='*':
+        V=json.load(open('vals.json'));N[f[1:]]=V[f[1:]];N[f[1:]+'#']=V[f[1:]+'#'];G[-1][4].append([ad,y,'',f[1:],round(sum(V[f[1:]][1::2])/100)]);continue
     if f[0]=='@':
         a=[x for x in os.listdir(D) if x.startswith(f[1:])];n=[];k0=G[-1][0]
         from_=dict(zip('ığüşöçİ','igusoci'));s=''.join(from_.get(c,c) for c in k0.lower()).replace('.','').replace('i̇','i').split()

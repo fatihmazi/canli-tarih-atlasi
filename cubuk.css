@@ -55,3 +55,36 @@ body:has(:is(#giris,#derin,#ders):not([hidden])) #balon,.cubuk-b:has(:is(#giris,
 @media(max-width:760px) and (min-height:501px){:is(.cubuk-b,.cubuk-c) #kart{max-height:calc(100% - 200px)}}
 @media(max-height:500px){:is(.cubuk-b,.cubuk-c) #kart{max-height:calc(100% - 104px)}.cubuk-a #bar{padding-block:0}body.cubuk-a{--b:54px}}
 @media(min-width:1800px) and (min-height:900px){body.cubuk-a{--b:68px}body.cubuk-b{--b:60px}body.cubuk-c{--b:54px}.cubuk-a #cizgi{height:60px}body:is(.cubuk-a,.cubuk-b,.cubuk-c) #bar button{font-size:18px}.cubuk-b #bar #oynat{--d:52px;top:-28px}.cubuk-b #oynat::after{height:13px}#imlec{bottom:22px}.cubuk-c #bar>button,.cubuk-c #bar #oynat{height:46px}#balon{font-size:18px}#balon b{font-size:21px}}
+
+/* yakınlaştırma ve geniş görünüm (A) */
+#ibre,#gst,#cip{display:none}
+.cubuk-a #zaman.uzak::-webkit-slider-thumb{opacity:0}.cubuk-a #zaman.uzak::-moz-range-thumb{opacity:0}
+.cubuk-a #cizgi{touch-action:none}
+.cubuk-a #cizgi.yak::before{content:'';position:absolute;top:-4px;left:0;right:0;height:3px;background:#f6eedd26;border-radius:2px;pointer-events:none}
+.cubuk-a #cizgi.yak::after{content:'';position:absolute;top:-4px;left:var(--p0);right:var(--p1);min-width:6px;height:3px;background:var(--gold);border-radius:2px;pointer-events:none}
+.cubuk-a #bar :is(#ceks,#cart){min-width:40px;font-size:22px;padding:0;box-shadow:inset 0 0 0 1px #f6eedd55}
+.cubuk-a #bar #ctum{box-shadow:inset 0 0 0 1px #f6eedd55}
+.cubuk-a #bar #cgen{grid-auto-flow:column;gap:6px;box-shadow:inset 0 0 0 1px #f6eedd55}
+.cubuk-a #bar button:disabled{opacity:.35;cursor:default}
+.cubuk-a:not(.cubuk-genis) #ctum{display:none!important}
+.cubuk-a:has(#app.sahne) #bar #cgen{display:none}
+@media(max-height:520px){.cubuk-a #bar #cgen{display:none}}
+@media(max-width:1000px){.cubuk-a #bar #cgen span{display:none}.cubuk-a #bar #cgen{min-width:44px;padding:0}.cubuk-a:not(.cubuk-genis) #bar :is(#ceks,#cart){display:none}}
+@media(max-width:600px){.cubuk-a #bar #cgen{min-width:40px}.cubuk-a:not(.cubuk-genis) #bar #geri{display:none}}
+body.cubuk-a.cubuk-genis{--b:min(266px,46vh)}
+.cubuk-genis #bar{flex-wrap:wrap!important;align-content:flex-start;padding:6px 14px 8px!important;gap:6px!important}
+.cubuk-genis #bar #ceks{margin-left:auto}
+.cubuk-genis #bar #hizt{order:-1}.cubuk-genis #bar :is(#bas,#geri,#oynat,#ileri){order:-2}
+.cubuk-genis #bar #cizgi{order:5;flex:0 0 100%;margin:0;height:calc(var(--b) - 92px);user-select:none;-webkit-user-select:none;cursor:grab}
+.cubuk-genis #cizgi:active{cursor:grabbing}
+.cubuk-genis #cizgi.yak::before,.cubuk-genis #cizgi.yak::after{display:none}
+.cubuk-genis #zaman{pointer-events:none;height:100%;opacity:0}
+.cubuk-genis #ibre:not([hidden]){display:block;position:absolute;top:-2px;bottom:16px;width:3px;margin-left:-1.5px;background:var(--gold);box-shadow:0 0 0 1px var(--bar);pointer-events:none}
+.cubuk-genis #ibre::before{content:'';position:absolute;left:50%;top:-3px;margin-left:-7px;border:7px solid transparent;border-top:9px solid var(--gold);border-bottom:0}
+.cubuk-genis #gst{display:block;order:6;flex:0 0 100%;position:relative;height:20px;background:#f6eedd1a;border-radius:10px;touch-action:none;cursor:pointer}
+#gsp{position:absolute;top:0;bottom:0;min-width:26px;background:#f6eedd66;border-radius:10px;cursor:grab}
+#gsp i{position:absolute;top:3px;bottom:3px;width:5px;border-radius:3px;background:var(--pale);left:5px;cursor:ew-resize}#gsp i+i{left:auto;right:5px}
+#gsn{position:absolute;top:2px;bottom:2px;width:3px;margin-left:-1.5px;background:var(--gold);pointer-events:none}
+.cubuk-genis #cip:not([hidden]){display:block;position:absolute;bottom:calc(100% + 6px);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;background:var(--pale);color:var(--ink,#2a1913);padding:4px 10px;border-radius:5px;font-size:16px;pointer-events:none;box-shadow:0 3px 12px #0006;z-index:2}
+#cip b{color:#b92f26}
+@media(max-width:600px){body.cubuk-a.cubuk-genis #bar{padding:6px 8px 8px!important;gap:4px 3px!important}.cubuk-genis #bar #ctum{display:none}.cubuk-genis #bar>button{min-width:40px!important}.cubuk-genis #bar #oynat{width:52px!important}body.cubuk-a.cubuk-genis{--b:min(266px,38vh)}}

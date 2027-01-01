@@ -1,0 +1,145 @@
+#u1
+M:Bir araştırmacı, Kurtuluş Savaşı'nda cephede bulunan dedesinin 1921 tarihli mektuplarını inceler. Aynı olayı anlatan gazete haberleriyle mektupları karşılaştırır ve çelişen noktaları not eder.
+Araştırmacının yaptığı karşılaştırma tarih araştırmasının hangi aşamasına örnektir?|Tenkit (eleştiri)|Terkip (sentez)|Tasnif (sınıflandırma)|Kaynak arama|Belgedeki bilginin doğruluğunu başka kaynakla sınamak iç tenkittir.
+Ö:Tarihî olaylar deneyle tekrarlanabilir.;Yeni belgeler bulundukça bilgiler değişebilir.;Olaylar yer ve zaman belirtilerek incelenir.
+Tarih bilimiyle ilgili yukarıdaki bilgilerden hangileri doğrudur?|II ve III|Yalnız I|I ve II|I, II ve III|Tarihî olay bir kez yaşanır, deneyle tekrarlanamaz. Öteki iki bilgi doğrudur.
+M:Bir müze, eski yazmaların yüksek çözünürlüklü görüntülerini internette yayımlar. Dünyanın her yerinden araştırmacılar bu görüntüler üzerinde çalışabilir.
+Bu uygulamanın tarihçiye sağladığı en önemli yarar hangisidir?|Kaynaklara erişimi kolaylaştırması|Kaynak eleştirisini gereksiz kılması|Olayları değiştirmesi|Yorum yapmayı engellemesi|Dijital tarihçilik erişimi kolaylaştırır, ama eleştiri yapma gereğini ortadan kaldırmaz.
+#u2
+T:Uygarlık;Katkı/Sümerler;Çivi yazısı/Lidyalılar;Madenî para/Fenikeliler;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Alfabe|Tekerlek|Piramit|Anal (yıllık)|Ticaretle uğraşan Fenikeliler 22 harfli bir alfabe geliştirdi.
+M:Hitit kralı ölüm cezası verirken soylulardan oluşan Pankuş Meclisi'ne danışmak zorundaydı. Kraliçe (Tavananna) de dinî törenlere katılır, yabancı krallarla yazışırdı.
+Bu bilgilere göre Hititlerle ilgili hangisine ulaşılabilir?|Kralın yetkisi sınırlanmıştır|Kral seçimle başa gelmiştir|Kadınlar yönetimden dışlanmıştır|Halk yasaları kendisi yapmıştır|Meclise danışma zorunluluğu kralın gücünü sınırlar. Metinde seçimden söz edilmez.
+M:Babil Kralı Hammurabi'nin yasalarında “Bir adam başka birinin gözünü çıkarırsa onun da gözü çıkarılır” kuralı vardır. Aynı suç bir köleye karşı işlenirse yalnızca para ödenir.
+Bu bilgiden çıkarılabilecek yargı hangisidir?|Toplumda sınıflar arası eşitsizlik vardır|Yasalar sözlüdür|Ceza uygulanmamaktadır|Kölelik yasaklanmıştır|Cezanın kişinin konumuna göre değişmesi eşitsizliği gösterir.
+#u3
+M:Orhun Yazıtları'nda Bilge Kağan, “Türk milleti için gece uyumadım, gündüz oturmadım” anlamında sözler söyler; aç milleti doyurduğunu, çıplak milleti giydirdiğini anlatır.
+Bu sözler Türk devlet anlayışının hangi özelliğini yansıtır?|Hükümdarın halka karşı sorumlu olması|Ülkenin hanedan malı sayılması|Kağanın dinî önder olması|Yönetimin meclise bırakılması|Kağan kut'u halka hizmet için taşır, bu sosyal devlet anlayışıdır.
+Ö:Yerleşik hayata geçmeleri;Mani dinini benimsemeleri;Kağıt ve matbaa kullanmaları
+Uygurların öteki ilk Türk devletlerinden ayrılan özellikleri hangileridir?|I, II ve III|Yalnız I|I ve II|II ve III|Üçü de Uygurları öteki Türk devletlerinden ayırır.
+T:Devlet;Kurucu/Asya Hun;Teoman/I. Göktürk;Bumin Kağan/II. Göktürk;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Kutluk (İlteriş) Kağan|Mete Han|İstemi Yabgu|Kutluk Bilge Kül Kağan|682'de Çin'e karşı ayaklanıp devleti kurdu. Kutluk Bilge Kül Uygurların kurucusudur.
+#u22
+M:Kur'an'a göre Hz. İbrahim putları kırıp baltayı en büyüğünün yanına bırakır. “Bunu kim yaptı?” diye sorulunca “Belki şu büyükleri yapmıştır, konuşabiliyorlarsa onlara sorun” der.
+Hz. İbrahim'in bu davranışla anlatmak istediği nedir?|Putların hiçbir gücünün olmadığı|Büyük putun ötekilerden üstün olduğu|Putların konuşabildiği|Halkın suçsuz olduğu|Konuşamayan, kendini koruyamayan bir nesneye tapmanın tutarsızlığını gösterir.
+T:Kitap;Peygamber/Tevrat;Hz. Musa/Zebur;?/İncil;Hz. İsa
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Hz. Davud|Hz. Süleyman|Hz. İbrahim|Hz. Yahya|İslam inancına göre Zebur Hz. Davud'a verilmiştir.
+Ö:Hz. Yusuf;Hz. Musa;Hz. Süleyman
+Yukarıdaki peygamberlerden hangilerinin hayatında Mısır önemli bir yer tutar?|I ve II|Yalnız I|Yalnız III|I, II ve III|Yusuf Mısır'da yönetici olur, Musa Firavun'un karşısına orada çıkar. Süleyman Kudüs'te hüküm sürer.
+#u21
+M:Hudeybiye Antlaşması'na göre Müslümanlar o yıl umre yapmadan dönecek, Medine'ye sığınan Mekkeliler geri verilecekti. Ağır görünen bu maddelere karşın Kur'an antlaşmayı “apaçık bir fetih” diye niteledi.
+Antlaşmanın fetih sayılmasının nedeni hangisidir?|Mekkelilerin Müslümanları resmen tanıması|Mekke'nin hemen ele geçirilmesi|Kâbe'nin putlardan temizlenmesi|Kureyş'in vergi ödemesi|Antlaşma yapan taraf muhatap kabul edilir. Barış ortamında İslamiyet hızla yayıldı.
+Ö:Mescid-i Nebi'nin yapılması;Ensar ile Muhacir arasında kardeşlik kurulması;Veda Hutbesi'nin okunması
+Yukarıdakilerden hangileri Hicret'ten hemen sonra Medine'de yapılmıştır?|I ve II|Yalnız III|II ve III|I, II ve III|Veda Hutbesi on yıl sonra, 632'de Arafat'ta okunmuştur.
+T:Savaş;Önemi/Bedir;İlk büyük zafer/Uhud;Okçuların yerini terk etmesi/?;Şehrin çevresine hendek kazılması
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Hendek|Hayber|Mute|Huneyn|627'de Selman-ı Farisi'nin önerisiyle hendek kazıldı.
+#u4
+T:Halife;Öne çıkan gelişme/Hz. Ebubekir;Kur'an'ın kitap hâline getirilmesi/Hz. Ömer;?/Hz. Osman;Kur'an'ın çoğaltılması
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Divan örgütünün kurulması|Başkentin Kufe'ye taşınması|İlk altın paranın basılması|Saltanata geçilmesi|Hz. Ömer döneminde divan, ordugâh kentler ve illere ayırma başladı.
+M:Emeviler, Arap olmayan Müslümanlara “mevali” dedi, onlardan haraç ve cizye almayı sürdürdü. Abbasiler ise yönetime ve orduya Türkler ile İranlıları da aldı.
+Bu bilgiye göre Abbasilerin izlediği siyaset hangisidir?|Ümmetçilik|Arap milliyetçiliği|Laiklik|Sömürgecilik|Müslümanları ırk ayırmadan birlikte görmek ümmetçi anlayıştır.
+Ö:Türklerle Arapların yakınlaşması;Kâğıdın batıya yayılması;Anadolu'nun Türkleşmesi
+Yukarıdakilerden hangileri 751 Talas Savaşı'nın sonuçlarındandır?|I ve II|Yalnız I|II ve III|I, II ve III|Anadolu'nun Türkleşmesi 1071 Malazgirt'ten sonra hızlandı.
+#u23
+M:Bir kişi, “Kur'an'ı ve sünneti anlamada akıl yürütmeye ve kıyasa geniş yer veren, Irak'ın Kufe kentinde doğan mezhebi inceliyorum” der.
+Bu kişinin incelediği mezhep hangisidir?|Hanefilik|Malikilik|Hanbelilik|Şafiilik|Ebu Hanife Kufe'de yetişti. Malikilik Medine'de doğdu.
+T:Kurucu;Ait olduğu yorum/İmam Maturidi;İtikadi/Ebu Hanife;?/Ahmed Yesevi;Tasavvufi
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Fıkhi (ameli)|Siyasi|İtikadi|Tasavvufi|Hanefilik ibadet ve günlük işlerle ilgili bir fıkıh mezhebidir.
+#u5
+M:Orta Çağ Avrupası'nda kral toprağı soylulara, soylular da küçük şövalyelere bırakırdı. Toprakta çalışan serfler, toprakla birlikte alınıp satılırdı.
+Bu düzenin sonucu hangisidir?|Merkezî otoritenin zayıf olması|Serflerin özgürce göç edebilmesi|Krallığın güçlenmesi|Toplumsal eşitliğin sağlanması|Güç toprak sahipleri arasında bölündüğü için kral zayıftı. Buna feodalite denir.
+M:1215'te İngiliz soyluları Kral John'a bir belge imzalattı. Kral artık kurulun onayı olmadan yeni vergi koyamayacak, kimseyi yargılamadan hapse atamayacaktı.
+Bu belgenin Avrupa tarihindeki önemi hangisidir?|Kralın yetkilerinin ilk kez yazılı olarak sınırlanması|Cumhuriyet yönetiminin kurulması|Köleliğin yasaklanması|Bütün halka oy hakkı verilmesi|Magna Carta, anayasalı yönetime giden yolun başlangıcı sayılır.
+#u6
+M:I. Alaeddin Keykubad yol boylarına kervansaraylar yaptırdı, soyguna uğrayan tüccarın zararını devlet ödedi, Kırım'daki Suğdak limanına sefer düzenledi.
+Bu uygulamaların ortak amacı nedir?|Ticareti geliştirmek|İslamiyet'i yaymak|Bizans'ı yıkmak|Moğolları durdurmak|Kervansaray, bir tür sigorta ve liman siyaseti ticareti canlandırmaya yöneliktir.
+T:Savaş;Sonuç/Malazgirt (1071);Anadolu'nun kapılarının açılması/Miryokefalon (1176);?/Kösedağ (1243);Moğol egemenliği
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Anadolu'nun Türk yurdu olduğunun kesinleşmesi|Anadolu Selçuklu Devleti'nin kurulması|Haçlıların Kudüs'ü alması|İlk Türk beyliklerinin kurulması|Bizans'ın Türkleri Anadolu'dan atma umudu sona erdi.
+Ö:Kutbüddin Aybek tarafından kurulması;Hindistan'da hüküm sürmesi;Başkentinin Semerkant olması
+Delhi Türk Sultanlığı ile ilgili yukarıdaki bilgilerden hangileri doğrudur?|I ve II|Yalnız I|II ve III|I, II ve III|Semerkant Timur Devleti'nin başkentidir.
+#u7
+M:Osmanlılar Rumeli'de aldıkları yerlere Anadolu'dan Türkmen aileler yerleştirdi. Gidenler gönüllü olanlardan ya da kendi yerinde anlaşmazlığı olanlardan seçildi, bir süre vergi alınmadı.
+Metinde anlatılan siyaset ve amacı hangisidir?|İskân: fethedilen yerleri kalıcı yurt yapmak|Devşirme: orduya asker yetiştirmek|Müsadere: devlet gelirini artırmak|Kapitülasyon: ticareti canlandırmak|Göçle yerleştirmeye iskân denir, hoşgörülü yönetime istimalet denir.
+Ö:İlk düzenli birliklerin (yaya ve müsellem) kurulması;İlk medresenin İznik'te açılması;İstanbul'un fethedilmesi
+Yukarıdakilerden hangileri Orhan Bey döneminde gerçekleşmiştir?|I ve II|Yalnız III|II ve III|I, II ve III|İstanbul'u 1453'te II. Mehmed aldı.
+T:Savaş;Önemi/Koyunhisar (1302);Bizans'a karşı ilk zafer/Sazlıdere (1363);?/Niğbolu (1396);Haçlılara karşı zafer
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Edirne'nin yolunun açılması|Bursa'nın alınması|Fetret Devri'nin başlaması|Anadolu birliğinin bozulması|Sazlıdere zaferinden sonra Edirne alındı.
+#u8
+M:Fatih, İstanbul'u aldıktan sonra Ortodoks Patrikhanesi'nin sürmesine izin verdi, kentten kaçan Rumları geri çağırdı, onlara ev ve vergi kolaylığı sağladı.
+Fatih'in bu uygulamalarla ulaşmak istediği amaçlardan biri hangisidir?|Ortodoksların Katoliklerle birleşmesini önlemek|Rumları Müslüman olmaya zorlamak|Patrikhaneyi Edirne'ye taşımak|Şehri boşaltmak|Ortodoksları himaye ederek Hristiyan birliğini önledi ve kenti canlandırdı.
+T:Padişah;Gelişme/Yavuz Sultan Selim;Mısır'ın alınması/Kanuni Sultan Süleyman;Mohaç Savaşı/II. Selim;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Kıbrıs'ın alınması|Rodos'un alınması|Kırım'ın alınması|Girit'in alınması|Kıbrıs 1571'de alındı. Rodos 1522, Kırım 1475, Girit 1669'dur.
+M:I. Ahmed'den sonra şehzadeler sancağa gönderilmedi, sarayda “kafes” denen bölümde yaşadı. Tahta, hanedanın en yaşlı ve aklı başında üyesi geçti.
+Bu değişikliğin sonucu hangisi olmuştur?|Yönetim deneyimi olmayan padişahların tahta çıkması|Taht kavgalarının artması|Merkezî otoritenin güçlenmesi|Şehzadelerin orduya komuta etmesi|Sancakta yöneticilik öğrenmeyen şehzadeler hazırlıksız padişah oldu.
+#u9
+M:İngiltere'de 1811'den sonra bazı dokuma işçileri geceleri fabrikalara girip makineleri kırdı. Hükûmet bu eyleme ölüm cezası getirdi.
+İşçilerin makineleri kırmasının temel nedeni nedir?|Makineleşmenin işsizlik ve düşük ücret getirmesi|Makinelerin yabancı ülkelerden gelmesi|Fabrikaların devlete ait olması|Kilisenin makineyi yasaklaması|Luddist denen işçiler el emeğinin değersizleşmesine tepki gösterdi.
+T:Gelişme;Sonuç/Sanayi Devrimi;Ham madde ve pazar arayışı/Fransız İhtilali;?/Coğrafi Keşifler;Atlas limanlarının önem kazanması
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Milliyetçiliğin yayılması|Feodalitenin doğması|Kilisenin güçlenmesi|İpek Yolu'nun canlanması|Milliyetçilik çok uluslu imparatorlukların dağılmasını hızlandırdı.
+Ö:Ham maddelerin dışarı taşınması;Yerli üretimin çökmesi;Yerli dillerin bastırılması
+Yukarıdakilerden hangileri sömürgeciliğin sömürülen topluma etkilerindendir?|I, II ve III|Yalnız I|I ve II|II ve III|Sömürgecilik hem ekonomiyi hem kültürü etkiler.
+#u10
+M:Lale Devri'nde Paris'e gönderilen Yirmisekiz Çelebi Mehmed, gördüğü sarayları, gözlemevini ve tiyatroyu sefaretnamesinde anlattı. Kısa süre sonra İstanbul'da köşkler yapıldı, matbaa kuruldu.
+Bu gelişmeler neyi gösterir?|Osmanlı'nın Batı'yı ilk kez örnek almaya başladığını|Osmanlı'nın Fransa'yı yendiğini|Medreselerin kapatıldığını|Yeniçeriliğin kaldırıldığını|Batı'nın üstünlüğü kabul edilmeye, yenilikler alınmaya başlandı.
+T:Antlaşma;Önemi/Karlofça (1699);İlk büyük toprak kaybı/Küçük Kaynarca (1774);?/Belgrad (1739);Son kazançlı antlaşma
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Kırım'ın Osmanlı'dan ayrılması|Mora'nın Venedik'e verilmesi|Mısır'ın yitirilmesi|Azak'ın ilk kez Rusya'ya geçmesi|Halkı Müslüman olan bir yer ilk kez elden çıktı. 1783'te Rusya Kırım'ı ilhak etti.
+#u11
+M:1856'da ilan edilen bir ferman, Müslüman olmayanların devlet memuru olabileceğini, kendi okullarını açabileceğini ve eşit vergi ödeyeceğini bildirdi. Ferman, Paris Barışı öncesinde Avrupa'nın isteğiyle hazırlandı.
+Metinde sözü edilen belge hangisidir?|Islahat Fermanı|Tanzimat Fermanı|Kanun-i Esasi|Sened-i İttifak|1856 Islahat Fermanı gayrimüslimlere geniş haklar verdi.
+M:1830'larda Feshane, 1843'te Hereke fabrikası kuruldu. Ama makineler, ustalar ve kömürün çoğu dışarıdan getirildi, İngiliz kumaşı ülkeye düşük gümrükle girdi.
+Osmanlı sanayisinin gelişememesinde metne göre hangisi etkili olmuştur?|Dışa bağımlılık ve düşük gümrük vergisi|Devletin hiç fabrika kurmaması|Halkın kumaş kullanmaması|İşçilerin makineleri kırması|1838 Balta Limanı Antlaşması yerli üreticiyi korumasız bıraktı.
+Ö:Darülaceze'nin açılması;Hamidiye Etfal Hastanesi'nin açılması;Kanun-i Esasi'nin yeniden yürürlüğe girmesi
+Yukarıdakilerden hangileri II. Abdülhamid'in sosyal devlet uygulamalarına örnektir?|I ve II|Yalnız III|II ve III|I, II ve III|Üçüncüsü siyasi bir gelişmedir, 1908'de II. Meşrutiyet'le gerçekleşti.
+#u12
+M:25 Nisan 1915'te Anzaklar Arıburnu'na çıktı. Yedekteki 19. Tümen'in komutanı Mustafa Kemal, üstlerinden emir gelmesini beklemeden birliğini Conkbayırı'na yürüttü ve ilerleyişi durdurdu.
+Bu olay Mustafa Kemal'in hangi özelliğini en iyi gösterir?|Sorumluluk alması ve ileri görüşlülüğü|Çok yönlülüğü|Barışseverliği|Sanatseverliği|Emir beklemeden doğru kararı vermesi sorumluluk ve öngörü ister.
+T:Cephe;Türü/Çanakkale;Savunma/Kafkas;?/Galiçya;Müttefiklere yardım
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Taarruz|Savunma|Müttefiklere yardım|Ticaret|Kafkas ve Kanal taarruz; Çanakkale, Irak, Suriye, Hicaz savunma cepheleridir.
+Ö:Fahreddin Paşa'nın Medine'yi savunması;Şerif Hüseyin'in ayaklanması;Kâzım Karabekir'in Kars'ı geri alması
+Yukarıdakilerden hangileri Hicaz-Yemen Cephesi ile ilgilidir?|I ve II|Yalnız I|II ve III|I, II ve III|Kars'ın geri alınması 1920'de Doğu Cephesi'ndedir.
+#u13
+M:“Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” Bu cümle, 22 Haziran 1919'da yayımlanan bir genelgede yer alır.
+Bu cümlenin taşıdığı en önemli düşünceler hangisidir?|Ulusal bağımsızlık ve ulusal egemenlik|Manda ve himaye|Saltanat ve halifelik|Osmanlıcılık ve ümmetçilik|Amasya Genelgesi'nde bağımsızlık amaç, milletin kararı yöntemdir.
+T:Kongre;Özelliği/Erzurum;Toplanışı bölgesel, kararları ulusal/Sivas;?/Balıkesir;Bölgesel
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Hem toplanışı hem kararları ulusal|Hem toplanışı hem kararları bölgesel|Padişahın çağrısıyla toplanan|İtilaf devletlerinin katıldığı|Sivas'a bütün yurttan temsilci çağrıldı, cemiyetler birleştirildi.
+Ö:Misak-ı Millî'nin kabulü;İstanbul'un resmen işgali;TBMM'nin açılması
+Yukarıdaki gelişmelerin eskiden yeniye sıralanışı hangisidir?|I, II, III|I, III, II|II, I, III|III, I, II|28 Ocak 1920, 16 Mart 1920, 23 Nisan 1920.
+#u14
+M:Sakarya Savaşı sırasında Mustafa Kemal, “Hattımüdafaa yoktur, sathımüdafaa vardır. O satıh bütün vatandır” dedi.
+Bu sözle anlatılmak istenen hangisidir?|Savunmanın bir çizgide değil bütün yurtta yapılacağı|Ordunun Ankara'ya çekileceği|Savaşın yalnızca cephede süreceği|Barış görüşmelerine başlanacağı|Bir mevzi düşse de her birlik bulunduğu yerde savunmayı sürdürür.
+T:Antlaşma;Karşı taraf/Gümrü;Ermenistan/Moskova;?/Ankara (1921);Fransa
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Sovyet Rusya|İngiltere|Yunanistan|İtalya|16 Mart 1921'de TBMM'yi tanıyan ilk büyük devlet Sovyet Rusya oldu.
+M:Tekâlif-i Milliye Emirleri ile her evden bir kat çamaşır, çorap ve çarık istendi, tüccarın elindeki kumaşın yüzde kırkına ileride ödenmek üzere el kondu.
+Bu emirler Kurtuluş Savaşı'nın hangi özelliğini gösterir?|Topyekûn bir savaş olduğunu|Yalnızca ordunun savaştığını|Dış borçla yürütüldüğünü|Saltanatı korumak için yapıldığını|Halk bütün varlığıyla savaşa katıldı.
+#u15
+M:1926'da İsviçre'den uyarlanan bir yasa, resmî nikâhı ve tek eşliliği zorunlu kıldı, kadına mirasta ve boşanmada eşit hak tanıdı.
+Bu yasa hangisidir?|Türk Medeni Kanunu|Tevhid-i Tedrisat Kanunu|Kabotaj Kanunu|Kılık Kıyafet Kanunu|Medeni Kanun kadına siyasi hak vermez; bu haklar 1930-1934 arasında geldi.
+T:İlke;İnkılap/Halkçılık;Soyadı Kanunu/Milliyetçilik;Türk Tarih Kurumu/?;Halifeliğin kaldırılması
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Laiklik|Devletçilik|Halkçılık|Milliyetçilik|Din ve devlet işlerinin ayrılması laiklik ilkesidir.
+Ö:Aşar vergisinin kaldırılması;Kabotaj Kanunu'nun çıkarılması;Harf İnkılabı
+Yukarıdakilerden hangileri ekonomi alanında yapılmıştır?|I ve II|Yalnız III|II ve III|I, II ve III|Harf İnkılabı eğitim ve kültür alanındadır.
+#u16
+M:1930'larda İtalya Akdeniz'de yayılmaya, Almanya silahlanmaya başladı. Türkiye, Lozan'daki Boğazlar düzeninin değiştirilmesini istedi ve bunu savaşmadan, görüşmeyle başardı.
+Metinde anlatılan gelişme hangisidir?|Montrö Boğazlar Sözleşmesi|Balkan Antantı|Sadabat Paktı|Ankara Antlaşması|20 Temmuz 1936'da Boğazlar yeniden Türk egemenliğine geçti.
+T:Girişim;Güvence altına alınan yön/Balkan Antantı;Batı sınırı/Sadabat Paktı;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Doğu sınırı|Batı sınırı|Kuzey kıyıları|Boğazlar|1937'de İran, Irak ve Afganistan ile imzalandı.
+#u17
+M:Türkiye savaşa girmedi, ama bir milyona yakın kişiyi silah altında tuttu. Tarlada çalışacak insan azaldı, ekmek karneye bağlandı, fiyatlar yükseldi.
+Bu bilgilere göre hangisi söylenebilir?|Savaşa girmeyen ülkeler de savaştan etkilenmiştir|Türkiye toprak yitirmiştir|Türkiye'de tarım gelişmiştir|Ordu dağıtılmıştır|Seferberlik üretimi düşürdü, kıtlık ve enflasyon yaşandı.
+Ö:Normandiya Çıkarması;Almanya'nın Polonya'ya saldırması;Hiroşima'ya atom bombası atılması
+Yukarıdaki gelişmelerin eskiden yeniye sıralanışı hangisidir?|II, I, III|I, II, III|II, III, I|III, II, I|1 Eylül 1939, 6 Haziran 1944, 6 Ağustos 1945.
+#u18
+M:1947'de ABD Başkanı Truman, Sovyet baskısı altındaki Türkiye ve Yunanistan'a askerî ve ekonomik yardım yapılacağını açıkladı.
+Bu yardımın temel amacı nedir?|Sovyet yayılmasını durdurmak|Almanya'yı cezalandırmak|Petrol bölgelerini satın almak|Sömürgeleri geri kazanmak|Truman Doktrini, çevreleme siyasetinin başlangıcıdır.
+T:Örgüt;Önderi/NATO;ABD/?;SSCB
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Varşova Paktı|Avrupa Konseyi|Bağlantısızlar Hareketi|Bağdat Paktı|Varşova Paktı 1955'te NATO'ya karşı kuruldu.
+#u19
+Ö:Berlin Duvarı'nın yıkılması;SSCB'nin dağılması;Türk cumhuriyetlerinin bağımsız olması
+Yukarıdakilerden hangileri Soğuk Savaş'ın bittiğini gösterir?|I, II ve III|Yalnız I|I ve II|II ve III|1989-1991 arasındaki üç gelişme de iki kutuplu dünyanın sonudur.
+M:TİKA 1992'de kuruldu. Orta Asya ve Balkanlarda okul, hastane ve tarihî eser onarımı gibi projeler yürüttü.
+TİKA'nın kurulmasında hangi gelişme doğrudan etkili olmuştur?|Türk cumhuriyetlerinin bağımsızlığını kazanması|Türkiye'nin NATO'ya girmesi|Kore Savaşı'nın çıkması|Avrupa Birliği'nin kurulması|SSCB dağılınca bağımsız olan ülkelerle iş birliği için kuruldu.
+#u20
+M:Kudüs'teki Haseki Sultan İmareti'nde her gün yüzlerce kişiye ücretsiz çorba ve ekmek dağıtıldı. Gideri, vakfa bağlanan köylerin geliriyle karşılandı.
+Bu bilgiye göre vakıflarla ilgili hangisi söylenebilir?|Sosyal dayanışmaya katkı sağladıkları|Kâr amacıyla çalıştıkları|Yalnızca askerlere hizmet verdikleri|Devlet gelirini artırdıkları|Vakıf, malın gelirini kalıcı olarak kamu yararına ayırır.
+T:Görevli;Alanı/Defterdar;Maliye/Nişancı;Yazışma ve tapu/Kazasker;?
+Tabloda soru işaretiyle gösterilen yere hangisi yazılmalıdır?|Adalet ve eğitim|Donanma|Saray mutfağı|Yeniçeri Ocağı|Kazasker kadı ve müderrisleri atar, büyük davalara bakar.

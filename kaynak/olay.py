@@ -1,7 +1,7 @@
 import json,subprocess,re
 subprocess.run(['python3','ev.py'],check=True)
 E=json.load(open('site/olaylar.json'))
-s=json.load(open('/tmp/sira.json'));n=[l.split('|') for l in open('ns.txt').read().strip().split('\n')]
+s=json.load(open('sira.json'));n=[l.split('|') for l in open('ns.txt').read().strip().split('\n')]
 assert len(s)==len(n)==len(E)
 key=lambda e:(e[1],int(e[0]))
 B={key(a):b for a,b in zip(s,n)};assert len(B)==len(s)
@@ -41,7 +41,7 @@ for blok in re.split(r'^@',open('peygamber.txt').read()+open('islam.txt').read()
 assert len(EKL)==len(EK),set(EK)-EKL
 assert len(KUL)==len(KU),[k[0] for k in KU if k[0] not in KUL]
 FL=('Bedir','Uhud','Hendek',"Hayber'in","Mekke'nin Fethi",'Mute','Huneyn')
-for f in('pre.txt','din.txt','post.txt'):
+for f in('pre.txt','din.txt','post.txt','yeni_olay.txt'):
   for l in open(f):
     if not l.strip():continue
     y,ad,k,d,yer,la,lo,ne,so,sah,t1,m1,t2,m2,der=l.rstrip('\n').split('|')
@@ -50,6 +50,13 @@ for f in('pre.txt','din.txt','post.txt'):
     B[q]=[ne,so]+([der] if der else []);c+=bool(der)
     if not ad.startswith(('Malazgirt','Miryokefalon')+FL) and key(e) not in PG:S6.append([y,ad,sah,[[t1,m1]]+([[t2,m2]] if t2 else [])])
 E.sort(key=lambda e:e[0])
+for ad,la,lo,yer in(('Salankamen',45.14,20.25,'Tuna, Sırbistan'),('Pasarofça',44.62,21.18,'Pasarofça ve İstanbul'),('Ecnadeyn',31.69,34.96,None),('Kadisiye',31.75,44.15,None),('Yermük Savaşı',32.8,35.95,'Yermük Vadisi, Ürdün'),('Cengiz Han ve',48.8,110.5,'Onon Irmağı, Moğolistan'),('Vasco da Gama',11.26,75.78,'Kalikut, Hindistan'),('Delhi Türk',28.61,77.21,'Lahor ve Delhi')):
+    e=next(e for e in E if e[1].startswith(ad));e[5],e[6]=la,lo
+    if yer:e[4]=yer
+# aynı yıl içindeki doğru sıra
+for a,b in(('Ayastefanos','Berlin Antlaşması'),('Gırnata düşer','İspanya'),('Gırnata düşer','Kolomb'),('Çeşme','Kartal')):
+    i=next(i for i,e in enumerate(E) if e[1].startswith(a));j=next(j for j,e in enumerate(E) if e[1].startswith(b));assert E[i][0]==E[j][0],(a,b,E[i],E[j])
+    if i>j:E.insert(j,E.pop(i))
 names={}
 for e in E:names.setdefault(e[1],[]).append(e)
 json.dump(E,open('site/olaylar.json','w'),ensure_ascii=False,separators=(',',':'))

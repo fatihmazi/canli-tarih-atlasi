@@ -7,16 +7,16 @@
 39.61 24.47~Medine~Üç kabile~Kaynuka kuyumculukla, Nadir ve Kurayza tarımla geçinir. Sözleşme onlara din özgürlüğü tanır, şehri birlikte savunma görevi verir.
 +Kaynuka, 624~Bedir'den sonra çarşıda çıkan bir kavga çatışmaya dönüşür. İslam kaynaklarına göre sözleşme bozulur. Kuşatılan kabile şehirden ayrılıp Suriye'ye gider.
 39.29 25.7~Hayber~Nadir, 625~Hz. Muhammed'e suikast hazırlamakla suçlanırlar. Mallarının bir bölümünü alıp ayrılırlar, çoğu Hayber'e yerleşir. Hendek kuşatmasını hazırlayanlar arasında onlar da vardır.
-39.61 24.47~Medine~Kurayza, 627~Hendek Savaşı sırasında kuşatanlarla anlaştıkları gerekçesiyle kuşatılırlar. Hakem Sa'd b. Muaz savaşçıların öldürülmesine karar verir. Olayın ayrıntıları ve sayılar tarihçilerce bugün de tartışılır.
+39.61 24.47~Medine~Kurayza, 627~Hendek Savaşı sırasında kuşatanlarla anlaştıkları gerekçesiyle kuşatılırlar. Hakem Sa'd b. Muaz savaşçıların öldürülmesine, kadın ve çocukların esir alınmasına karar verir. Olayın ayrıntıları ve sayılar tarihçilerce bugün de tartışılır.
 @628.1|Hudeybiye: savaşsız kazanç|39.61 24.47|Hudeybiye, Mekke yakını|Müslümanlar altı yıldır Kâbe'yi görmemiştir.|Kur'an bu antlaşmaya “apaçık fetih” der.
 39.61 24.47~Medine~Silahsız yolculuk~1.400 kişi yalnız yolcu kılıcıyla, umre için yola çıkar. Kurbanlık develer yanlarındadır. Amaçları savaş değildir.
 39.63 21.44~Hudeybiye~Çöken deve~Kasva Hudeybiye'de çöker, kalkmaz. Hz. Muhammed burada konaklar. Hz. Osman elçi olarak Mekke'ye gider, öldürüldüğü söylentisi yayılır.
 +Rıdvan Biatı~Bir ağacın altında herkes ölene dek ayrılmayacağına söz verir. Kur'an bu sözü verenlerden Allah'ın razı olduğunu bildirir. Sonra Hz. Osman'ın sağ olduğu anlaşılır.
 +Ağır görünen maddeler~On yıl savaş yapılmayacak, o yıl Kâbe ziyaret edilmeyecek, Medine'ye sığınan Mekkeli geri verilecektir. Hz. Ömer bile üzülür. Oysa Mekke Müslümanları ilk kez eşit taraf saymıştır.
-+İki yılda iki katı~Barışta insanlar birbirini tanır. Halid b. Velid ve Amr b. As bu dönemde Müslüman olur. İki yıl sonra Mekke'ye yürüyen ordu on bin kişidir.
++İki yılda kat kat~Barışta insanlar birbirini tanır. Halid b. Velid ve Amr b. As bu dönemde Müslüman olur. İki yıl sonra Mekke'ye yürüyen ordu on bin kişidir.
 @632.6|Hz. Ebubekir halife seçilir|39.61 24.47|
 39.61 24.47~Medine~Sakife toplantısı~Ensar yeni bir önder seçmek için toplanır. Hz. Ebubekir, Hz. Ömer ve Ebu Ubeyde yetişir. Tartışmanın sonunda Hz. Ömer, Hz. Ebubekir'e biat eder.
-+Hz. Ali'nin durumu~Hz. Ali o sırada cenaze işleriyle ilgilenmektedir, bir süre sonra biat eder. Halifeliğin onun hakkı olduğunu düşünenler de vardır. Şii ve Sünni düşünceler bu konuda ayrılır.
++Hz. Ali'nin durumu~Hz. Ali o sırada cenaze işleriyle ilgilenmektedir, bir süre sonra biat eder. Halifeliğin onun hakkı olduğunu düşünenler Gadîr-i Hum'daki sözü kanıt gösterir. Şii ve Sünni düşünceler bu konuda ayrılır.
 +“Doğru yaparsam yardım edin”~Halife ilk konuşmasında “En iyiniz olmadığım hâlde başınıza geçtim. Yanlış yaparsam düzeltin” der. Güçsüzün hakkını alana kadar güçlü sayılacağını söyler.
 35.5 31.3~Belka, Suriye sınırı~Üsame'nin ordusu~Hz. Muhammed'in hazırlattığı orduyu 18-20 yaşındaki Üsame yönetir. Hz. Ebubekir onu uğurlarken çocuk, yaşlı ve kadın öldürmemelerini, ağaç kesmemelerini öğütler.
 39.61 24.47~Medine~İki yıl, büyük işler~Es-Sıddık, “doğrulayan” diye anılır. Gençliğinden beri Hz. Muhammed'in en yakın dostudur. 634'te vefat eder ve onun yanına gömülür.
@@ -35,7 +35,7 @@
 44.4 32.03~Kufe~Ordugâh şehirler~Basra, Kufe ve Fustat kurulur. Askerler ve aileleri buralara yerleşir. Zamanla büyük bilim ve ticaret merkezlerine dönüşürler.
 36.3 33.51~Şam~Devlet kurulur~Ülke illere ayrılır, vali ve kadı atanır. Divan gelir gideri ve asker maaşlarını yazar. Beytülmal devlet hazinesidir. Valilerin malı göreve başlarken kaydedilir.
 39.61 24.47~Medine~Takvim ve adalet~638'de Hicret başlangıç alınıp hicri takvim düzenlenir. Hz. Ömer'in adaleti dillere destandır. Duvarlardaki “Adalet mülkün temelidir” sözü de ona bağlanır.
-+Suikast~644'te sabah namazında Ebu Lü'lü adlı bir köle tarafından hançerlenir. Ölmeden önce halifeyi seçmesi için altı kişilik kurul (şûra) belirler, oğlunu aday yapmaz.
++Suikast~644'te sabah namazında Ebu Lü'lüe adlı bir köle tarafından hançerlenir. Ölmeden önce halifeyi seçmesi için altı kişilik kurul (şûra) belirler, oğlunu aday yapmaz.
 @636|Yermük Savaşı|39.61 24.47|
 36.3 33.51~Şam~Bizans geri geliyor~İmparator Herakleios, Suriye'yi geri almak için büyük bir ordu toplar. Müslümanlar Şam'ı boşaltırken koruyamayacakları halktan aldıkları cizyeyi geri verir.
 35.95 32.81~Yermük Irmağı~Altı gün~Ağustos 636'da iki ordu derin vadiler arasındaki ovada karşılaşır. Bizans daha kalabalıktır. Komutan Ebu Ubeyde, savaşı yöneten Halid b. Velid'dir.
@@ -45,13 +45,13 @@
 @636.7|Kadisiye Savaşı|39.61 24.47|Kadisiye, Irak|Sasaniler Irak'ı geri almak için komutan Rüstem'i görevlendirir.|Irak alınır, Sasani başkenti Medain düşer.
 39.61 24.47~Medine~Sa'd b. Ebi Vakkas~Hz. Ömer orduyu kendisi yönetmek ister, danıştıkları engel olur. Görev Sa'd b. Ebi Vakkas'a verilir. Halifeye haberler düzenli ulaklarla gelir.
 44.15 31.75~Kadisiye~Fillerle karşılaşma~Sasani ordusunda savaş filleri vardır, atlar ürker. Askerler fillerin gözlerini ve hortumlarını hedef alıp onları geri döndürür.
-+Kum fırtınası~Son gün rüzgâr Sasanilerin yüzüne kum savurur. Rüstem öldürülür. Üç yüzyıllık Sasani bayrağı Direfş-i Kâviyan ele geçirilir.
++Kum fırtınası~Son gün rüzgâr Sasanilerin yüzüne kum savurur. Rüstem öldürülür. Ünlü Sasani bayrağı Direfş-i Kâviyan ele geçirilir.
 44.58 33.09~Medain~Kisra'nın sarayı~Dicle atlarla geçilir, başkent alınır. Sarayın dev kemeri Tâk-ı Kisrâ bugün de ayaktadır. Süraka'ya söylenen bilezik rivayeti burada gerçekleşir.
 @638|Hz. Ömer Kudüs'te|39.61 24.47|
 35.23 31.78~Kudüs~Patriğin koşulu~Kuşatılan şehrin patriği Sophronios anahtarı yalnız halifenin kendisine vereceğini söyler. Haber Medine'ye ulaşır.
-39.61 24.47~Medine~Bir deve, iki yolcu~Hz. Ömer hizmetlisiyle tek deveyle yola çıkar, sırayla binerler. Şehre girerken binme sırası hizmetlidedir, halife yularını çekerek yürür.
+39.61 24.47~Medine~Bir deve, iki yolcu~Rivayete göre Hz. Ömer hizmetlisiyle tek deveyle yola çıkar, sırayla binerler. Şehre girerken binme sırası hizmetlidedir, halife yularını çekerek yürür.
 35.23 31.78~Kudüs~Emanname~Halkın canı, malı, kiliseleri ve haçları güvence altına alınır. Kutsal Kabir Kilisesi'nde namaz kılması önerilir. “Sonra burayı camiye çevirirler” diye dışarıda kılar.
-+Yahudilere izin~Roma ve Bizans döneminde Yahudilerin şehirde oturması çoğunlukla yasaktı. Bu dönemden sonra yeniden yerleşebildiler. Kudüs üç din için açık bir şehir oldu.
++Yahudilere izin~Roma ve Bizans döneminde Yahudilerin şehirde oturması çoğunlukla yasaktı. Kimi kaynaklardaki emannamede bu yasak sürer, kimilerine göre kısa süre sonra yeniden yerleştiler. Kudüs üç din için açık bir şehir oldu.
 @639.3|Kıtlık ve Amvas vebası|39.61 24.47|Medine ve Filistin|Arabistan'a yağmur yağmaz, Filistin'de veba çıkar.|Devlet ilk büyük yardım ve sağlık önlemlerini alır.
 39.61 24.47~Medine~Kül Yılı~Topraklar kül rengine döner. Hz. Ömer halk doyana kadar yağ ve et yemez. Mısır ve Suriye'den develerle tahıl getirilir.
 36.6 29.2~Serğ~Kaderden kadere~Suriye'ye giderken veba haberi gelir, geri döner. “Allah'ın kaderinden mi kaçıyorsun?” diyenlere “Evet, yine Allah'ın kaderine” der.
@@ -99,7 +99,7 @@
 +Herîr gecesi~Son gece sabaha kadar savaşılır. Malik el-Eşter Muaviye'nin çadırına yaklaşır. Şam ordusu yenilmek üzeredir.
 +Mızraklardaki sayfalar~Amr b. As'ın önerisiyle mızrakların ucuna Kur'an sayfaları takılır: “Aramızda Allah'ın kitabı hakem olsun.” Hz. Ali bunun oyun olduğunu söyler, askerlerinin çoğu savaşmak istemez.
 35.44 30.33~Ezruh~Hakemler~Hz. Ali adına Ebu Musa el-Eş'ari, Muaviye adına Amr b. As seçilir. Yaygın anlatıya göre ikisini de görevden almayı kararlaştırırlar. Ebu Musa bunu açıklar, Amr ise Muaviye'yi görevde bıraktığını söyler.
-+Üçe bölünen topluluk~Sorun çözülmez. Hz. Ali'yi tutanlara Şia, hakeme karşı çıkıp ayrılanlara Hariciler denir. Çoğunluk iki uçtan uzak durur. Bu siyasi ayrılık sonradan inanç yorumlarını da etkiler.
++Üçe bölünen topluluk~Sorun çözülmez. Hz. Ali'yi tutanlara Şia, hakeme karşı çıkıp ayrılanlara Hariciler denir. Çoğunluk ise ayrı bir yolda kalır. Bu siyasi ayrılık sonradan inanç yorumlarını da etkiler.
 @658|Nehrevan ve Hariciler|44.4 32.03|
 44.33 32.1~Harura~Ayrılanlar~On iki bin kişi “Hüküm yalnız Allah'ındır” diyerek ordudan ayrılır. Hz. Ali “Doğru bir söz, ama yanlış bir amaç için” der. Abdullah b. Abbas onlarla konuşur, binlercesi geri döner.
 44.7 33.2~Nehrevan~Abdullah b. Habbab~Kalan grup yolda karşılaştığı bir sahabi oğlunu ve hamile eşini öldürür. Kendileri gibi düşünmeyen Müslümanları dinden çıkmış sayarlar. Hz. Ali suçluların verilmesini ister.

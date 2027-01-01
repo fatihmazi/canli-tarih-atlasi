@@ -1,0 +1,185 @@
+1303|Dimbos (Dinboz) Savaşı|S|O|Bursa yakını|40.3|29.4
+1328|İlk düzenli ordu ve Divan|T|K|Bursa|40.19|29.06
+1331.5|İznik Medresesi|B|K|İznik|40.43|29.72
+1352|Çimpe Kalesi Osmanlı'ya verilir|A|K|Gelibolu Yarımadası|40.5|26.8
+1363.1|Sazlıdere Savaşı|S|K|Edirne yakını|41.5|26.7
+1364|Sırpsındığı Savaşı|S|O|Meriç Nehri|41.7|26.3
+1381|Germiyan ve Hamit toprakları|A|K|Kütahya, Isparta|38.8|30.1
+1388|Ploşnik Savaşı|S|K|Güney Sırbistan|43.2|21.35
+1390|Anadolu beylikleri katılır|A|K|Batı Anadolu|38.2|28.2
+1416.3|Venedik'le ilk deniz savaşı|S|K|Gelibolu|40.35|26.6
+1422|Düzmece Mustafa isyanı|T|K|Ulubat|40.2|28.4
+1443|İzladi Derbendi Savaşı|S|K|Balkan geçidi|42.7|24.1
+1454|Patrikhane'ye güvence|F|K|İstanbul|41.03|28.95
+1460|Mora ve Amasra alınır|S|K|Mora, Amasra|37.5|22.4
+1470.5|Eğriboz'un alınması|S|K|Eğriboz|38.46|23.6
+1472|Ali Kuşçu İstanbul'da|B|K|İstanbul|41.01|28.97
+1474|Karamanoğulları sona erer|A|K|Konya, Karaman|37.4|33
+1477|Fatih Kanunnamesi|T|K|İstanbul|41.01|28.98
+1479|Venedik Antlaşması|A|K|İstanbul|41.01|28.97
+1495|Cem Sultan'ın sürgünü ve ölümü|T|K|Rodos, Fransa, Napoli|40.85|14.27
+1515|Turnadağ Savaşı|S|K|Maraş, Elbistan|38.1|37
+1521.5|Canberdi Gazali isyanı|F|K|Şam|33.5|36.3
+1527|Kalender Çelebi isyanı|F|K|Orta Anadolu|38.6|36.5
+1533.5|İstanbul Antlaşması (Avusturya)|A|K|İstanbul|41.01|28.97
+1536.1|Fransa'ya kapitülasyonlar|A|O|İstanbul|41.01|28.97
+1559|Şehzade Bayezid ile Selim'in savaşı|T|K|Konya|37.87|32.49
+1568|Süveyş kanalı girişimi|B|K|Süveyş|30.4|32.4
+1579|Sokollu Mehmed Paşa'nın ölümü|T|K|İstanbul|41.01|28.97
+1601|Kanije Savunması|S|O|Kanije|46.45|16.99
+1612|Nasuh Paşa Antlaşması|A|K|İstanbul|41.01|28.97
+1618.5|Serav Antlaşması|A|K|Serav|37.9|47.5
+1631|Koçi Bey Risalesi|B|K|İstanbul|41.01|28.97
+1633.5|Lagari Hasan Çelebi'nin roketi|B|K|Sarayburnu|41.02|28.99
+1640.5|Evliya Çelebi yollarda|B|O|İstanbul'dan Mısır'a|41.01|28.97
+1648.5|Kâtip Çelebi'nin Cihannümâ'sı|B|K|İstanbul|41.01|28.97
+1657|Çanakkale ablukası kırılır|S|K|Çanakkale|40.05|26.2
+1663|Uyvar'ın alınması|S|K|Uyvar|47.98|18.16
+1664.5|Vasvar Antlaşması|A|K|Vasvar|47.05|16.8
+1678|Çehrin Seferi|S|K|Çehrin|49.08|32.67
+1681|Bahçesaray Antlaşması|A|K|Bahçesaray|44.75|33.86
+1684|Kutsal İttifak kurulur|A|K|Linz, Venedik|48.3|14.3
+1700|İstanbul Antlaşması (Rusya)|A|K|İstanbul|41.01|28.97
+1720|Tulumbacı Ocağı ve Paris elçiliği|F|K|İstanbul|41.01|28.97
+1734|Hendesehane açılır|B|K|Üsküdar|41.03|29.02
+1740|Fransa'ya sürekli kapitülasyon|A|K|İstanbul|41.01|28.97
+1746|Kerden Antlaşması|A|K|Kerden|35.9|50.8
+1779|Aynalıkavak Tenkihnamesi|A|K|İstanbul|41.04|28.95
+1791|Ziştovi Antlaşması|A|K|Ziştovi|43.62|25.35
+1793.5|İlk sürekli elçilik, Londra|A|K|Londra|51.5|-0.12
+1801|Mısır'ın geri alınması|A|K|El-Ariş, Kahire|31.1|33.8
+1812|Bükreş Antlaşması|A|K|Bükreş|44.43|26.1
+1827.2|Tıphane-i Âmire açılır|B|K|İstanbul|41.01|28.95
+1831.2|İlk nüfus sayımı|F|K|İstanbul|41.01|28.97
+1833|Hünkâr İskelesi Antlaşması|A|K|Beykoz|41.14|29.09
+1834|Mekteb-i Harbiye|B|K|İstanbul|41.05|28.99
+1838|Baltalimanı Ticaret Antlaşması|A|K|İstanbul|41.1|29.05
+1840|Londra Antlaşması ve Boğazlar Sözleşmesi|A|K|Londra|51.5|-0.12
+1851|Şirket-i Hayriye vapurları|B|K|İstanbul Boğazı|41.08|29.05
+1854.5|İlk dış borç ve telgraf|F|K|Londra, Kırım|46|24
+1856.3|Paris Antlaşması|A|O|Paris|48.86|2.35
+1860.5|Tercüman-ı Ahval|B|K|İstanbul|41.01|28.97
+1863|Darülfünun|B|K|İstanbul|41.01|28.96
+1868|Mekteb-i Sultani (Galatasaray)|B|K|İstanbul|41.03|28.98
+1878.1|Ayastefanos Antlaşması|A|K|Yeşilköy|40.96|28.82
+1878.6|Kıbrıs yönetimi İngiltere'ye|A|K|Kıbrıs|35.1|33.4
+1883|Osman Hamdi Bey ve Sanayi-i Nefise|B|K|İstanbul|41.01|28.98
+1889|İttihat ve Terakki'nin doğuşu|T|K|İstanbul|41.01|28.97
+1908.76|Bosna, Bulgaristan ve Girit|A|K|Balkanlar|43.5|21
+1912.79|Uşi Antlaşması|A|K|Lozan|46.5|6.63
+1913.42|Londra ve Bükreş Antlaşmaları|A|K|Londra, Bükreş|44.43|26.1
+1914.49|Saraybosna suikastı|S|O|Saraybosna|43.86|18.43
+1914.6|I. Dünya Savaşı başlar|S|O|Avrupa|50|8
+1914.83|Yavuz ve Midilli, savaşa giriş|S|O|Karadeniz|44.6|33.2
+1915.1|Kanal Harekâtı|S|O|Süveyş Kanalı|30.4|32.4
+1916.6|Galiçya Cephesi|S|K|Galiçya|49.4|24.9
+1917.26|ABD savaşa girer, Rusya'da devrim|A|K|Washington, Petrograd|59.9|30.3
+1918.17|Brest-Litovsk Antlaşması|A|K|Brest-Litovsk|52.1|23.7
+1918.87|I. Dünya Savaşı biter|A|O|Compiègne|49.4|2.9
+1919.47|Amasya Genelgesi|T|O|Amasya|40.65|35.83
+1919.56|Erzurum Kongresi|T|K|Erzurum|39.9|41.27
+1919.68|Sivas Kongresi|T|K|Sivas|39.75|37.02
+1920.08|Misak-ı Millî|A|O|İstanbul|41.04|29
+1920.31|Büyük Millet Meclisi açılır|T|O|Ankara|39.94|32.85
+1920.2|Maraş, Urfa, Antep savunmaları|S|O|Antep|37.06|37.38
+1920.92|Gümrü Antlaşması|A|K|Gümrü|40.79|43.85
+1921.03|I. İnönü Savaşı|S|O|İnönü|39.82|30.15
+1921.2|Moskova Antlaşması ve İstiklal Marşı|A|K|Moskova, Ankara|55.75|37.6
+1921.25|II. İnönü Savaşı|S|O|İnönü|39.82|30.15
+1921.58|Tekâlif-i Milliye|F|O|Kastamonu, Ankara|40.6|33.3
+1921.8|Ankara ve Kars Antlaşmaları|A|K|Ankara, Kars|39.93|32.86
+1922.69|İzmir'in kurtuluşu|S|O|İzmir|38.42|27.14
+1922.78|Mudanya Ateşkesi|A|O|Mudanya|40.37|28.88
+1923.83|Cumhuriyet ilan edilir|T|O|Ankara|39.94|32.85
+1455|Gutenberg ve baskı makinesi|D|K|Mainz|50|8.27
+1492.1|Kolomb Amerika'ya ulaşır|D|O|Atlas Okyanusu|24|-74
+1498|Vasco da Gama Hindistan'a varır|D|K|Ümit Burnu|-34.3|18.5
+1517.5|Reform başlar|D|K|Wittenberg|51.87|12.65
+1522.5|Dünya ilk kez dolaşılır|D|O|Bütün okyanuslar|-10|120
+1648.6|Vestfalya Barışı|D|K|Münster, Osnabrück|52|7.8
+1769|Buhar makinesi ve Sanayi İnkılabı|D|O|İngiltere|53|-2
+1776|Amerika bağımsızlığını ilan eder|D|K|Philadelphia|39.95|-75.15
+1789.5|Fransız İhtilali|D|O|Paris|48.86|2.35
+1815|Viyana Kongresi|D|K|Viyana|48.21|16.37
+1848|1848 ihtilalleri|D|K|Paris, Viyana, Peşte|48.2|12
+1868.5|Meiji Dönemi, Japonya|D|K|Tokyo|35.68|139.76
+1871|İtalya ve Almanya birliği|D|K|Versay, Roma|48.8|10
+1884|Afrika'nın paylaşılması|D|O|Berlin Konferansı|2|20
+1905.5|Rus-Japon Savaşı|D|K|Tsuşima|34.6|129.6
+1922.98|Sovyetler Birliği kurulur|D|K|Moskova|55.75|37.6
+1924.92|Mübadele: iki yakadan göç|F|O|Ege|38.8|25
+1925.12|Şeyh Said isyanı|F|K|Diyarbakır, Palu|38.5|40
+1925.9|Şapka, takvim ve saat|T|K|Kastamonu, Ankara|41.38|33.78
+1926.12|Medeni Kanun|T|O|Ankara|39.93|32.86
+1926.42|Musul sorunu biter|A|K|Ankara, Musul|36.34|43.13
+1926.5|Kabotaj Bayramı|F|K|Türkiye kıyıları|40.9|29
+1927.8|Nutuk|B|K|Ankara|39.93|32.86
+1928.84|Harf İnkılabı|B|O|İstanbul, Sarayburnu|41.01|28.98
+1929.82|Dünya Ekonomik Buhranı|D|K|New York|40.7|-74
+1930.95|Menemen Olayı|F|K|Menemen|38.61|27.07
+1932.5|Milletler Cemiyeti'ne üyelik|A|K|Cenevre|46.2|6.15
+1933.82|Onuncu yıl|T|O|Ankara|39.93|32.86
+1934.93|Kadınlara seçme ve seçilme hakkı|T|O|Ankara|39.93|32.86
+1936.55|Montrö Boğazlar Sözleşmesi|A|O|Montrö|46.43|6.91
+1937.5|Sadabat Paktı|A|K|Tahran|35.7|51.4
+1938.1|Dersim 1937-1938|F|K|Tunceli|39.1|39.5
+1938.86|Atatürk'ün ölümü|T|O|İstanbul, Dolmabahçe|41.04|29
+1939.55|Hatay anavatana katılır|A|O|Antakya|36.2|36.16
+1939.67|II. Dünya Savaşı başlar|S|O|Polonya|52.2|21
+1939.98|Erzincan depremi|F|O|Erzincan|39.75|39.5
+1940.29|Köy Enstitüleri|B|O|Hasanoğlan, Ankara|39.98|33.2
+1940.45|Fransa düşer, Londra bombalanır|S|O|Paris, Londra|50|1.5
+1941.47|Barbarossa Harekâtı|S|O|Sovyetler Birliği|54|30
+1941.93|Pearl Harbor|S|O|Hawaii|21.36|-157.95
+1942.15|Struma faciası ve karneli yıllar|F|O|Karadeniz, İstanbul|41.4|29.3
+1942.85|Varlık Vergisi|F|K|İstanbul, Aşkale|39.92|40.7
+1943.08|Stalingrad ve Adana Görüşmesi|S|O|Stalingrad, Yenice|48.7|44.5
+1944.43|Normandiya Çıkarması|S|O|Normandiya|49.35|-0.9
+1945.05|Auschwitz ve Holokost|F|O|Auschwitz|50.03|19.2
+1945.15|Türkiye savaş ilan eder|A|K|Ankara|39.93|32.86
+1945.6|Hiroşima ve savaşın sonu|S|O|Hiroşima|34.39|132.45
+1945.81|Birleşmiş Milletler kurulur|A|K|San Francisco|37.77|-122.4
+1946.05|Çok partili hayata geçiş|T|K|Ankara|39.93|32.86
+1947.2|Truman Doktrini ve Marshall|A|K|Washington, Ankara|38.9|-77
+1947.62|Hindistan ve Pakistan|D|K|Delhi, Karaçi|28.6|77.2
+1948.37|İsrail'in kuruluşu ve ilk savaş|D|K|Filistin|31.9|34.9
+1949.75|Çin Halk Cumhuriyeti|D|K|Pekin|39.9|116.4
+1950.37|Beyaz Devrim, 14 Mayıs seçimi|T|O|Ankara|39.93|32.86
+1950.9|Kore Savaşı ve Kunuri|S|O|Kunuri, Kore|39.7|125.9
+1952.13|Türkiye NATO'da|A|K|Lizbon, Ankara|38.72|-9.14
+1953.86|Anıtkabir|B|O|Ankara|39.925|32.837
+1955.68|6-7 Eylül olayları|F|K|İstanbul|41.03|28.98
+1960.4|27 Mayıs darbesi|T|O|Ankara|39.93|32.86
+1961.71|Yassıada ve idamlar|T|O|Yassıada, İmralı|40.86|28.99
+1961.63|Berlin Duvarı|D|K|Berlin|52.52|13.4
+1961.83|Almanya'ya işçi göçü|F|O|İstanbul'dan Münih'e|48.14|11.56
+1962.8|Küba Krizi|D|O|Küba, İzmir|23|-80
+1963.7|Ankara Anlaşması (AET)|A|K|Ankara|39.93|32.86
+1965.2|Vietnam Savaşı|D|K|Vietnam|16|107.5
+1969.55|Ay'a ilk adım|D|O|Florida, Ay|28.6|-80.6
+1971.2|12 Mart muhtırası|T|K|Ankara|39.93|32.86
+1973.83|Boğaziçi Köprüsü|B|O|İstanbul|41.045|29.034
+1974.55|Kıbrıs Harekâtı|S|O|Girne, Lefkoşa|35.33|33.3
+1980.7|12 Eylül darbesi|T|O|Ankara|39.93|32.86
+1983.85|KKTC ilan edilir|A|K|Lefkoşa|35.2|33.4
+1984.62|PKK saldırıları ve çatışma yılları|F|K|Eruh, Şemdinli|37.75|42.2
+1989.45|Bulgaristan'dan zorunlu göç|F|O|Kapıkule|41.72|26.35
+1989.86|Berlin Duvarı yıkılır|D|O|Berlin|52.52|13.4
+1991.98|Sovyetler dağılır, Türk cumhuriyetleri|D|O|Orta Asya|41|64
+1992.15|Hocalı Katliamı|D|K|Karabağ|39.9|46.8
+1992.55|Atatürk Barajı ve GAP|B|O|Şanlıurfa|37.48|38.32
+1995.52|Bosna Savaşı ve Srebrenitsa|D|O|Srebrenitsa|44.1|19.3
+1996.01|Gümrük Birliği|A|K|Brüksel, Ankara|50.85|4.35
+1997.16|28 Şubat süreci|T|K|Ankara|39.93|32.86
+1999.63|Marmara depremi|F|O|Gölcük|40.72|29.85
+2001.15|2001 ekonomik krizi|F|K|Ankara|39.93|32.86
+2001.7|11 Eylül saldırıları|D|K|New York|40.71|-74.01
+2002.84|3 Kasım 2002 seçimi|T|K|Ankara|39.93|32.86
+2005.76|AB ile üyelik görüşmeleri|A|K|Lüksemburg|49.6|6.13
+2013.42|Gezi Parkı eylemleri|F|K|İstanbul|41.04|28.99
+2013.83|Marmaray|B|K|İstanbul Boğazı|41.01|29.0
+2016.54|15 Temmuz darbe girişimi|T|O|Ankara, İstanbul|39.93|32.86
+2018.48|Cumhurbaşkanlığı sistemi|T|K|Ankara|39.93|32.86
+2020.2|Covid-19 salgını|D|K|Dünya|30|60
+2023.1|6 Şubat depremleri|F|O|Kahramanmaraş, Hatay|37.3|37
+2023.83|Cumhuriyetin yüzüncü yılı|T|O|Ankara|39.93|32.86

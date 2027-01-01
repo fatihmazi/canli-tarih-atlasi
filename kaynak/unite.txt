@@ -5,7 +5,7 @@ u22|Peygamberler ve dinler tarihi|N-9999,569;Milano;Kiliseler;Reform|20
 u21|Hz. Muhammed'in hayatı|N569,632.45|6,9,20
 u4|İslam tarihi: halifelerden Abbasilere|I632.45,1026|6,9,20
 u23|İslam düşüncesi: mezhepler ve tasavvuf|=Cafer;Ebu Hanife;Kurtuba;İmam Malik;İmam Şafii;Ahmed b.;Buhari;Eş'ari;Maturidi;Ezher;Karahanlılar İs;İtil;Talas;Murabıtlar;Gazali;Nizamiye;Ahmed Yesevi;Kadirilik;Ahi Evran;Mevlana;Hacı Bektaş, Sarı;İslamiyet Afrika;Nakşibendilik;Hacı Bayram;Gırnata;Moriskoların;Tekke;Diyanet;İslam İşbirliği|20
-u5|Orta Çağ Avrupası|=Milano;Kavimler;Roma ikiye;Batı Roma;Ayasofya;I. Haçlı;IV. Haçlı;Magna;Kara Veba|9
+u5|Orta Çağ Avrupası|=Milano;Kavimler;Roma ikiye;Batı Roma;Ayasofya;I. Haçlı;IV. Haçlı;Magna;Kara Veba;Mayalar;Aztekler;İnka|9
 u6|Türk-İslam devletleri ve Türkiye Selçukluları|868,1298|6,10
 u7|Beylikten devlete Osmanlı|1299,1453.9|10
 u8|Cihan devleti Osmanlı|1453,1683.9|7,10

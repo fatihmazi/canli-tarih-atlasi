@@ -53,11 +53,11 @@ Bosna kralı vergiyi keser, Macaristan'a yaklaşır.|Bosna'da kalıcı bir Müsl
 Yeni başkente bilim ve ibadet merkezi gerekir.|İstanbul İslam dünyasının bilim merkezlerinden biri olur.
 Venedik ile on altı yıllık savaş sürmektedir.|Ege'de Venedik gücü büyük yara alır.
 Fatih, dönemin bilginlerini İstanbul'a çağırır.|Matematik ve gökbilim eğitimi gelişir.
-Uzun Hasan Anadolu'da üstünlük ister, Venedik onu destekler.|Akkoyunlular çöker, Doğu Anadolu yolu açılır.
+Uzun Hasan Anadolu'da üstünlük ister, Venedik onu destekler.|Akkoyunlular güç yitirir, Doğu Anadolu yolu açılır.
 Karaman beyleri Venedik ve Akkoyunlularla iş birliği yapar.|Orta Anadolu'da rakip kalmaz.
 Ceneviz ticareti ve Kırım'daki taht kavgası fırsat verir.|İpek Yolu'nun kuzey kolu Osmanlı'ya geçer.
 Büyüyen devletin kuralları dağınıktır.|Merkezî otorite güçlenir, kardeş katli yazıya geçer.
-Devlete yeni bir yönetim merkezi gerekir.|Divan, Enderun ve Harem burada toplanır.
+Devlete yeni bir yönetim merkezi gerekir.|Divan ve Enderun burada toplanır, Harem sonradan büyür.
 İki taraf da uzun savaştan yorulur.|Venedik ticaret hakkı ve sürekli elçilik kazanır.
 Fatih, Roma'ya uzanan bir hedefle İtalya'ya yönelir.|Fatih'in ölümüyle sefer yarım kalır.
 Tahta kimin geçeceğini belirleyen kesin kural yoktur.|Cem dışarıda koz olur, fetihler yavaşlar.
@@ -139,7 +139,7 @@ IV. Murad'ın kızının doğum şenlikleri yapılmaktadır.|Havacılık tarihin
 Safevilerin elindeki kaleler geri alınmak istenir.|Başarı geçici olur, asıl hedef Bağdat kalır.
 Bağdat 1624'te Safevilere geçmiştir.|Irak üç yüzyıla yakın Osmanlı'da kalır.
 İki taraf da sınırın netleşmesini ister.|Türkiye-İran sınırı büyük ölçüde bu çizgiye dayanır.
-IV. Murad çocuk bırakmadan ölür.|Hanedan onun oğullarıyla sürer.
+IV. Murad erkek çocuk bırakmadan ölür.|Hanedan onun oğullarıyla sürer.
 Merak, görev ve sofra sohbetleri onu yola çıkarır.|17. yüzyıl Osmanlı dünyasının en zengin kaynağı doğar.
 Korsanlar, Hac yolundaki bir gemiyi yağmalar.|Yirmi dört yıl sürecek pahalı bir savaş başlar.
 Savurganlık, vergiler ve Çanakkale ablukası tepki toplar.|Yedi yaşında padişah gelir, iktidar kavgası büyür.
@@ -152,7 +152,7 @@ Venedik, Girit'e yardımı kesmek ister.|İstanbul'da kıtlık biter, adalar ger
 Ahşap yapılar, kuraklık ve lodos etkilidir.|Şehrin nüfus ve mahalle yapısı değişir.
 Avusturya Erdel'e karışır.|Osmanlı Orta Avrupa'da son büyük kalesini alır.
 Osmanlı Viyana yönünde ilerler.|Avrupa ordularının ateş üstünlüğü ortaya çıkar.
-İki taraf da başka cephelerle uğraşır.|Osmanlı son kez üstün taraf olarak anlaşır.
+İki taraf da başka cephelerle uğraşır.|Osmanlı, Avusturya ile son kez üstün taraf olarak anlaşır.
 Girit'in son büyük kalesidir.|Yirmi dört yıllık savaş biter, Girit alınır.
 Lehistan, Osmanlı'ya bağlanan Kazaklara saldırır.|Batıda en geniş sınıra ulaşılır.
 Rusya Ukrayna'ya yayılır.|Osmanlı-Rus çekişmesi başlar.
@@ -261,7 +261,7 @@ Hac yolu ve asker sevki kolaylaştırılmak istenir.|İslam birliği siyasetinin
 Meşrutiyet'e karşı olanlar ve alaylı askerler ayaklanır.|Yetki padişahtan meclise geçer.
 İtalya, birliğini geç kurduğu için sömürge arar.|Mustafa Kemal ilk askerî başarısını kazanır.
 Balkan Savaşı iki cepheyi imkânsız kılar.|Kuzey Afrika'daki son toprak yitirilir.
-Balkan devletleri Rusya'nın desteğiyle birleşir.|Edirne'ye kadar bütün Rumeli yitirilir.
+Balkan devletleri Rusya'nın desteğiyle birleşir.|Edirne dahil Rumeli'nin neredeyse tümü yitirilir.
 Edirne'nin bırakılacağı haberi yayılır.|Enver, Talat ve Cemal paşalar dönemi başlar.
 Bulgaristan'a karşı eski müttefikleri savaş açar.|Meriç, bugünkü batı sınırının temeli olur.
 Balkan savaşlarını sonuçlandırmak gerekir.|Arnavutluk kurulur, büyük göç sürer.
@@ -271,12 +271,12 @@ Almanya yeni cephe, Osmanlı kaybettiği toprakları ister.|Osmanlı sekizden fa
 Kars, Ardahan ve Batum geri alınmak istenir.|Doğu Anadolu Rus işgaline açılır.
 Almanya, İngiltere'nin sömürge yolunu kesmek ister.|İngiltere Filistin'e ilerlemeye başlar.
 İstanbul'u almak ve Rusya'ya yardım ulaştırmak istenir.|Savaş uzar, Rusya'da devrim yaklaşır, Mustafa Kemal tanınır.
-Hükûmet Van'daki çatışmaları ve Rus cephesini gerekçe gösterir.|Anadolu'daki Ermeni varlığı büyük ölçüde sona erer.
+Hükûmet Van'daki çatışmaları ve Rus cephesini gerekçe gösterip Sevk ve İskân Kanunu'nu çıkarır.|Anadolu'daki Ermeni varlığı büyük ölçüde sona erer.
 İngiltere petrol ve Bağdat için ilerler.|İngiliz saygınlığı sarsılır, Bağdat 1917'de düşer.
 McMahon mektupları bağımsızlık sözü verir.|Hicaz yitirilir, bölge sonra manda yönetimlerine bölünür.
 Müttefik Avusturya ordusu zordadır.|Asıl cepheler zayıflar.
 Denizaltı savaşı ve Rusya'daki yoksulluk etkilidir.|Bir taraf güçlenir, öteki cephe kapanır.
-İngiltere Kudüs'ü Noel'den önce almak ister.|Filistin yitirilir, Balfour Bildirisi yayımlanır.
+İngiltere Kudüs'ü Noel'den önce almak ister.|Filistin yitirilir, bölgede İngiliz yönetimi başlar.
 Bolşevikler barış sözü vermiştir.|Osmanlı 1878'de yitirdiği yerleri geri alır.
 V. Mehmed Reşad ölür.|İşgal ve direniş yılları onun dönemine rastlar.
 Azerbaycan yardım ister, Bakü petrolü önemlidir.|Azerbaycan'ın bağımsızlığı desteklenir.
@@ -291,22 +291,22 @@ Temsil Heyeti'nin hedefleri mecliste karşılık bulur.|İstanbul resmen işgal 
 Fransızlar Ermeni birlikleriyle güneyi işgal eder.|Fransa Ankara ile anlaşmaya yönelir.
 İstanbul'un işgali ulusal bir meclis gerektirir.|Yeni Türk devleti fiilen kurulur.
 İtilaf devletleri Osmanlı'yı paylaşmak ister.|Halk direnişe daha çok sarılır.
-Ermeni kuvvetleri doğuda ilerler.|Doğu cephesi kapanır, TBMM uluslararası alanda tanınır.
+Ermeni kuvvetleri doğuda ilerler.|Doğu cephesi kapanır, TBMM ilk siyasi ve askerî başarısını kazanır.
 Yunan ordusu Eskişehir'i almak ister.|Düzenli orduya güven artar.
 Sovyetler de batıya karşı müttefik arar.|Doğu sınırı güvenceye alınır, silah gelir.
 Londra Konferansı'ndan sonuç çıkmaz.|İtalya güneyden çekilmeye başlar.
 Kütahya-Eskişehir yenilgisi orduyu yoksul bırakır.|Halk ve ordu tek hedefte birleşir.
 Yunan ordusu Ankara'yı alıp savaşı bitirmek ister.|Savunma biter, saldırı sırası Türk ordusuna geçer.
 Sakarya, Ankara'nın gücünü kanıtlar.|İtilaf bloku parçalanır.
-Yunan ordusunu yurttan atmak için bir yıl hazırlanılır.|Millî Mücadele'nin askerî safhası zaferle kapanır.
+Yunan ordusunu yurttan atmak için bir yıl hazırlanılır.|Yunan ordusu yenilir, askerî safhayı bitirecek Mudanya Ateşkesi'nin yolu açılır.
 Büyük Taarruz Yunan ordusunu dağıtır.|Batı Anadolu üç yıl sonra kurtulur.
 Türk ordusu Çanakkale'de İngilizlerle yüz yüze gelir.|Trakya savaşmadan kurtulur, Lozan yolu açılır.
 İtilaf devletleri Lozan'a İstanbul Hükûmeti'ni de çağırır.|Osmanlı Devleti hukuken biter.
 Bolşevikler iç savaşı kazanır.|Yirminci yüzyılın iki süper gücünden biri doğar.
 Mudanya'dan sonra kalıcı barış gerekir.|Türkiye bağımsız ve eşit devlet olarak tanınır.
-Yeni devletin yönetim biçimi ve başkanı belirsizdir.|Egemenlik kayıtsız şartsız milletin olur.
+Yeni devletin yönetim biçimi ve başkanı belirsizdir.|Rejimin adı konur, devlet başkanlığı sorunu çözülür.
 Halife, eski düzeni isteyenlerin umudu hâline gelir.|Laiklik yolunda en büyük adımlardan biri atılır.
-İki devlet daha türdeş bir nüfus ister.|Milyonlarca insan yurdunu yitirir, köyler ve meslekler değişir.
+İki devlet daha türdeş bir nüfus ister.|Yaklaşık 1,6 milyon insan yurdundan ayrılır, köyler ve meslekler değişir.
 Halifeliğin kalkması ve Kürt örgütlenmesi etkilidir.|Musul siyaseti zayıflar, çok partili deneme ertelenir.
 Görünüşte ve hukukta eski ayrımlar kaldırılmak istenir.|Uluslararası takvim, saat ve ölçüler yerleşir.
 Aile hukukunda birlik ve eşitlik istenir.|Kadının toplumsal konumu köklü biçimde değişir.
@@ -365,7 +365,7 @@ Kürt sorunu, yoksulluk, 1980 dönemi baskıları ve örgütün silahlı stratej
 Jivkov yönetimi Türk kimliğini yok etmek ister.|İkinci Dünya Savaşı'ndan sonra Avrupa'nın en büyük göçlerinden biri yaşanır.
 Gorbaçov'un açılımı ve ekonomik bunalım rejimleri çözer.|Almanya birleşir, Soğuk Savaş sona yaklaşır.
 Ekonomik çöküş ve bağımsızlık hareketleri birliği dağıtır.|Türkiye için Orta Asya'da yeni bir alan açılır.
-Karabağ üzerindeki anlaşmazlık savaşa döner.|Türkiye 1993'te Ermenistan sınırını kapatır.
+Karabağ üzerindeki anlaşmazlık savaşa döner.|Savaş büyür, 1993'te Kelbecer de işgal edilir.
 Bölgenin kuraklığı ve enerji açığı giderilmek istenir.|Tarım gelişir, su paylaşımı ve göç tartışılır.
 Sırp milliyetçiliği Bosna'nın bağımsızlığını kabul etmez.|Dayton Antlaşması savaşı bitirir, ülke karmaşık biçimde bölünür.
 Türkiye Avrupa pazarına bağlanmak ister.|Sanayi rekabete açılır, dışsatım artar.

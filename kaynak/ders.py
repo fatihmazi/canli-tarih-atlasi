@@ -16,6 +16,25 @@ for c,p in oku('notlar.txt'):
 S=set()
 for c,p in oku('soru.txt'):
     assert len(p)==6,(len(p),p);assert len(set(p[1:5]))==4,p;assert p[0] not in S,p;S.add(p[0]);c['soru'].append([t(x) for x in p])
+DG=[l.rstrip('\n').split('|') for l in open('dengele.txt') if l.strip()];dk=set()
+for u in U:
+    for s in u['soru']:
+        for g in DG:
+            if s[1].startswith(t(g[0])) and g[0] not in dk and max(map(len,s[2:5]))<len(s[1]):
+                yen=[t(x) for x in g[1:4]];assert len(set(yen+[s[1]]))==4,g;s[2:5]=yen;dk.add(g[0]);break
+if len(dk)<len(DG):print('kullanılmayan denge',[g[0] for g in DG if g[0] not in dk])
+c=None;ek={}
+for l in open('soru2.txt'):
+    l=l.strip()
+    if not l:continue
+    if l[0]=='#':c=I[l[1:]];assert not ek;continue
+    if l[:2]=='M:':ek['m']=t(l[2:]);continue
+    if l[:2]=='T:':ek['t']=[[t(y) for y in x.split(';')] for x in l[2:].split('/')];assert len({len(x) for x in ek['t']})==1,l;continue
+    if l[:2]=='Ö:':ek['o']=[t(x) for x in l[2:].split(';')];continue
+    p=[t(x) for x in l.split('|')];assert len(p)==6 and ek and len(set(p[1:5]))==4,(len(p),p,ek)
+    k=p[0]
+    if k in S:p[0]=k
+    S.add((k,str(ek)));c['soru'].append(p+[ek]);ek={}
 kap=set()
 for u in U:
     f=u['f']

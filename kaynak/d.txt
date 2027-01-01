@@ -1,0 +1,199 @@
+1299|Osman Gazi ve beyliğin kuruluşu|T|O|Söğüt|Çadırlar kurulur, sancak dikilir; harita ilk küçük toprakla başlar. 1299 geleneksel tarihtir
+1302|Koyunhisar (Bafeus) Savaşı|S|B|Yalova yöresi|Hafif atlılar ani hücumla Bizans saflarını yarar
+1324|Orhan Gazi başa geçer|T|K|Bursa yöresi|Taht maketi. Tarih yaklaşıktır
+1326|Bursa'nın alınması|S|O|Bursa|Uzun abluka, aç kalan şehir teslim olur
+1329|Pelekanon Savaşı|S|O|Darıca yöresi|Tepedeki okçular Bizans ordusunu yıpratır
+1331|İznik'in alınması|S|K|İznik|Kuşatma halkası, sur kapısı açılır
+1337|İzmit'in alınması|S|K|İzmit|Sancak değişir
+1345|Karesi Beyliği'nin katılması|A|K|Balıkesir|Toprak rengi birleşir. Tarih yaklaşıktır
+1347|Kara Veba|F|K|İstanbul|Gemilerle yayılan hastalık yolu haritada çizilir
+1354|Gelibolu depremi ve Rumeli'ye yerleşme|S|O|Gelibolu|Deprem surları yıkar, birlikler Boğaz'ı geçer
+1363.2|Edirne'nin alınması|S|O|Edirne|Kuşatma. Kaynaklarda 1361-1369 arası verilir
+1362|I. Murad tahta çıkar|T|K|Bursa|Taht maketi
+1363.5|Yeniçeri Ocağı'nın kuruluşu|T|K|Edirne|Yeniçeri figürü ilk kez görünür. Tarih yaklaşıktır
+1371|Çirmen Savaşı|S|O|Meriç Nehri|Gece kampına baskın, kaçanlar nehre düşer
+1373|Savcı Bey isyanı|T|K|Trakya|Şehzade ile Bizans prensi birlikte ayaklanır
+1389|I. Kosova Savaşı|S|B|Kosova Ovası|Merkezde yaya, kanatlarda atlı; I. Murad savaş alanında öldürülür
+1389|Yıldırım Bayezid tahta çıkar, kardeşi Yakup öldürülür|T|O|Kosova Ovası|Kansız: çadırın ışığı söner, sahne kararır
+1394|İstanbul'un ilk uzun ablukası|S|K|İstanbul|Kara tarafı kapanır; ardından Anadolu Hisarı yükselir
+1396|Niğbolu Savaşı|S|B|Niğbolu|Haçlı şövalyeleri kazıklara takılır, yedekteki atlılar kuşatır
+1400|Bursa Ulu Camii tamamlanır|B|K|Bursa|Yirmi kubbe tek tek yükselir
+1402|Ankara Savaşı|S|B|Ankara, Çubuk Ovası|Timur suyu keser, filler ilerler, bazı birlikler saf değiştirir
+1402|Fetret Devri|T|O|Anadolu ve Rumeli|Harita şehzadeler arasında renklere bölünür
+1413|Çelebi Mehmed birliği sağlar|T|K|Edirne|Renkler yeniden birleşir
+1416|Şeyh Bedreddin isyanı|F|O|Deliorman ve Karaburun|İki ayrı bölgede ayaklanma. İdamın yılı kaynaklarda değişir
+1421|II. Murad tahta çıkar|T|K|Bursa|Taht maketi
+1430|Selanik'in alınması|S|K|Selanik|Sura merdivenlerle hücum
+1444|Edirne-Segedin Antlaşması|A|K|Edirne, Segedin|Mühür ve ateşkes çizgisi
+1444|Varna Savaşı|S|B|Varna|Genç kral Vladislav yeniçeri merkezine dalar ve ölür
+1448|II. Kosova Savaşı|S|O|Kosova Ovası|Macar arabalı kalesine karşı topçu ve yeniçeri
+1451|II. Mehmed ikinci kez tahta çıkar|T|K|Edirne|Taht maketi
+1452|Rumeli Hisarı yapılır|B|O|İstanbul|Kuleler birkaç ayda yükselir, Boğaz kapanır
+1453|İstanbul'un fethi|S|B|İstanbul|Büyük toplar, karadan yürüyen gemiler, son hücum
+1453|Çandarlı Halil Paşa'nın idamı|T|O|Edirne|Kansız: sadrazam mührü masada kalır, sahne kararır
+1456|Belgrad Kuşatması|S|O|Belgrad|Nehirde gemi savaşı, Hunyadi'nin karşı hücumu
+1461|Trabzon'un alınması|S|K|Trabzon|Dağ yolundan gelen ordu ve denizden donanma
+1462|Eflak seferi ve gece baskını|S|O|Tırgovişte|Vlad'ın meşaleli gece saldırısı
+1463|Bosna'nın alınması|S|K|Bosna|Hızlı ilerleyen ordu oku
+1470|Fatih Camii ve Sahn-ı Seman medreseleri|B|K|İstanbul|Külliye yapı yapı kurulur
+1473|Otlukbeli Savaşı|S|B|Erzincan-Tercan yöresi|Akkoyunlu atlıları tüfek ve top ateşiyle karşılaşır
+1475|Kefe'nin alınması, Kırım'ın bağlanması|A|O|Kırım|Donanma çıkarması; Kırım bağlı yer tonuna döner
+1478|Topkapı Sarayı'nın ilk bölümü|B|K|İstanbul|Avlular ve köşkler belirir
+1480|Otranto çıkarması|S|O|Otranto, İtalya|Donanma Adriyatik'i geçer
+1481|Bayezid ile Cem Sultan'ın taht kavgası|T|O|Yenişehir|İki ordu; Cem'in Rodos ve Avrupa yolculuğu çizilir
+1484|Kili ve Akkerman'ın alınması|S|K|Karadeniz kıyısı|İki liman kalesi düşer
+1492|İspanya'dan gelen Yahudiler|F|O|Endülüs'ten Selanik ve İstanbul'a|Gemi yolları Akdeniz'i aşar
+1499|Sapienza deniz savaşı ve İnebahtı'nın alınması|S|O|Mora kıyısı|Büyük göke gemileri ve gemi topları
+1509|İstanbul depremi|F|O|İstanbul|Minareler sallanır, surlar çatlar
+1511|Şahkulu isyanı|F|O|Antalya'dan Sivas'a|İsyan yolu Anadolu'yu boydan boya geçer
+1512|I. Selim babasını tahttan indirir|T|O|İstanbul|Yeniçeri desteğiyle taht el değiştirir
+1513|Piri Reis'in dünya haritası|B|K|Gelibolu|Harita küre üzerinde açılır
+1514|Çaldıran Savaşı|S|B|Çaldıran Ovası|Zincirli top arabaları Safevi atlılarını durdurur
+1516|Mercidabık Savaşı|S|O|Halep yakını|Memlük atlıları ateş gücüne yenilir
+1517|Ridaniye Savaşı|S|B|Kahire yakını|Sabit Memlük toplarının arkasına dolanma
+1517|Hicaz'ın bağlanması|A|K|Mekke ve Medine|Kutsal emanetlerin İstanbul yolu
+1520|I. Süleyman tahta çıkar|T|K|İstanbul|Taht maketi
+1521|Belgrad'ın alınması|S|O|Belgrad|Lağım patlar, kale düşer
+1522|Rodos'un alınması|S|O|Rodos|Uzun lağım savaşı, şövalyeler adayı bırakır
+1526|Mohaç Savaşı|S|B|Mohaç|Macar zırhlı atlıları top hattına çekilir
+1529|I. Viyana Kuşatması|S|O|Viyana|Yağmur, çamur, geride kalan ağır toplar
+1533|Barbaros kaptan-ı derya olur|T|K|Cezayir, İstanbul|Cezayir donanması İstanbul'a gelir
+1534|Bağdat'ın alınması|S|K|Bağdat|Dağları aşan uzun sefer yolu
+1536|Pargalı İbrahim Paşa'nın öldürülmesi|T|O|İstanbul|Kansız: saray koridorunda gölgeler, sahne kararır
+1538|Preveze Deniz Savaşı|S|B|Preveze|Rüzgâr kesilir, kadırgalar yelkenlilere üstün gelir
+1538|Hint seferi ve Diu Kuşatması|S|K|Diu, Hindistan|Donanma Süveyş'ten okyanusa açılır
+1541|Budin doğrudan yönetime geçer|A|K|Budin|Bağlı toprak ana renge döner
+1541|V. Karl'ın Cezayir bozgunu|S|O|Cezayir|Fırtına İspanyol donanmasını dağıtır
+1543|Nice Kuşatması, donanma Toulon'da|S|K|Nice ve Toulon|Fransız ve Osmanlı gemileri yan yana
+1551|Trablusgarp'ın alınması|S|K|Trablus|Kıyıdan top atışı
+1553|Şehzade Mustafa'nın öldürülmesi|T|O|Konya Ereğlisi|Kansız: şehzade çadıra girer, perde kapanır
+1555|Amasya Antlaşması|A|K|Amasya|Safevi sınırı çizilir
+1557|Süleymaniye Camii|B|O|İstanbul|Mimar Sinan'ın iskeleleri, kubbe yükselir
+1560|Cerbe Deniz Savaşı|S|O|Cerbe Adası|Ani baskınla dağılan Haçlı donanması
+1565|Malta Kuşatması|S|B|Malta|St. Elmo'ya hücumlar, limanda kuşatma
+1566|Zigetvar Kuşatması ve Süleyman'ın ölümü|S|O|Zigetvar|Kale yanar; padişahın ölümü ordudan saklanır
+1566|II. Selim tahta çıkar|T|K|Belgrad, İstanbul|Taht maketi
+1569|Don-Volga kanalı girişimi|B|K|Don ve Volga nehirleri|Kazı başlar, yarım kalır
+1571|Kıbrıs'ın alınması|S|O|Mağusa|Sur altında lağımlar ve topçu
+1571|İnebahtı Deniz Savaşı|S|B|Patras Körfezi|Venedik'in yüzen kaleleri galeaslar Osmanlı hattını bozar
+1574|Tunus'un geri alınması|S|K|Tunus|Büyük donanma çıkarması
+1574|III. Murad tahta çıkar, beş kardeşi öldürülür|T|K|İstanbul|Kansız: beş kandil söner
+1575|Selimiye Camii|B|O|Edirne|Tek büyük kubbe ve dört minare
+1577|Takiyüddin'in gözlemevi|B|O|İstanbul|Aletler gökyüzünü izler; 1580'de yıkılır
+1578|Vadisseyl Savaşı|S|O|Fas|Üç kralın öldüğü savaş; Portekiz ordusu kuşatılır
+1578|Çıldır Savaşı|S|K|Çıldır|Kafkas seferi başlar
+1583|Meşaleler Savaşı|S|O|Dağıstan|Gece meşale ışığında çarpışma
+1590|İstanbul (Ferhat Paşa) Antlaşması|A|K|İstanbul|Doğuda sınır Hazar'a ulaşır
+1595|III. Mehmed tahta çıkar, 19 kardeşi öldürülür|T|O|İstanbul|Kansız: 19 kandil söner. Kısa, kaynaklı metin
+1596|Haçova Savaşı|S|B|Mezőkeresztes|Kaybedilen savaş, ordugâh hizmetlilerinin karşı koymasıyla döner
+1596|Celali isyanları|F|O|Anadolu|İsyan noktaları yayılır, köyler boşalır
+1603|I. Ahmed tahta çıkar, kardeşini öldürtmez|T|K|İstanbul|Taht usulü değişmeye başlar
+1606|Zitvatorok Antlaşması|A|K|Tuna|Avusturya ile eşitlik
+1607|Canbolatoğlu isyanının bastırılması|S|O|Oruç Ovası|Kuyucu Murad Paşa'nın topçu tuzağı
+1617|Sultanahmet Camii|B|K|İstanbul|Altı minare yükselir
+1617|I. Mustafa tahta çıkar|T|K|İstanbul|Taht ilk kez oğula değil kardeşe geçer
+1618|II. Osman tahta çıkar|T|K|İstanbul|Taht maketi
+1621|Hotin Kuşatması|S|O|Hotin|Siperli kampa karşı sonuçsuz hücumlar
+1622|Genç Osman'ın öldürülmesi|T|O|Yedikule, İstanbul|Kansız: zindan kapısı kapanır, ışık söner
+1623|IV. Murad tahta çıkar|T|K|İstanbul|Çocuk padişah, arkasında Kösem Sultan
+1632|Hezarfen Ahmed Çelebi'nin uçuşu|B|K|Galata'dan Üsküdar'a|Kanatlı figür. Tek kaynak Evliya Çelebi'dir, anlatı olarak sunulur
+1633|Cibali yangını ve tütün yasağı|F|K|İstanbul|Alevler Haliç kıyısını sarar
+1635|Revan'ın alınması|S|K|Revan (Erivan)|Kısa kuşatma
+1638|Bağdat'ın geri alınması|S|B|Bağdat|Siperler, büyük toplar, kırk günlük kuşatma
+1639|Kasr-ı Şirin Antlaşması|A|K|Kasr-ı Şirin|Bugünkü İran sınırına yakın çizgi
+1640|Sultan İbrahim tahta çıkar|T|K|İstanbul|Taht maketi
+1645|Girit seferi başlar|S|K|Hanya|Çıkarma
+1648|Sultan İbrahim'in tahttan indirilmesi ve öldürülmesi|T|O|İstanbul|Kansız: kapı aralığından ışık, sonra karanlık. IV. Mehmed tahta çıkar
+1651|Kösem Sultan'ın öldürülmesi|T|O|İstanbul|Kansız: harem koridorunda fenerler söner
+1656|Çınar Vakası|T|O|Sultanahmet Meydanı|Kansız: çınarın gölgesi meydana düşer
+1656|Köprülü Mehmed Paşa sadrazam olur|T|K|İstanbul|Mühür teslimi
+1660|Büyük İstanbul yangını|F|O|İstanbul|Yangın mahalle mahalle yayılır
+1664|St. Gotthard Savaşı|S|O|Raba Nehri|Nehir geçişi yarıda kalır, birlikler bölünür
+1669|Kandiye'nin alınması|S|O|Kandiye, Girit|Yeraltında lağım ve karşı lağım
+1672|Bucaş Antlaşması|A|K|Podolya|Avrupa'da en geniş sınır
+1683|II. Viyana Kuşatması|S|B|Viyana|Lağımlar surları açar; Kahlenberg'den atlılar iner
+1683|Merzifonlu Kara Mustafa Paşa'nın idamı|T|O|Belgrad|Kansız: ferman okunur, sahne kararır
+1687|II. Mohaç yenilgisi, II. Süleyman tahta çıkar|T|K|Mohaç, İstanbul|IV. Mehmed tahttan indirilir
+1691|Salankamen Savaşı, II. Ahmed tahta çıkar|S|K|Tuna|Sadrazam Köprülü Fazıl Mustafa Paşa ölür
+1695|II. Mustafa tahta çıkar|T|K|Edirne|Sefere çıkan son padişahlardan
+1697|Zenta Savaşı|S|B|Tisa Nehri|Ordu köprüden geçerken Prens Eugen saldırır
+1699|Karlofça Antlaşması|A|O|Karlofça|Macaristan haritadan kopar
+1703|Edirne Vakası, III. Ahmed tahta çıkar|T|O|İstanbul'dan Edirne'ye|Asker ve halk yürüyüşe geçer
+1711|Prut Savaşı|S|B|Prut Nehri|Çar Petro'nun ordusu nehir kıvrımında sarılır
+1717|Belgrad'ın kaybı|S|K|Belgrad|Cephanelik patlaması
+1718|Pasarofça Antlaşması ve Lale Devri|A|K|İstanbul|Sınır geriler, Haliç'te bahçeler açar
+1729|Müteferrika matbaasının ilk kitabı|B|O|İstanbul|Baskı makinesi çalışır, sayfalar uçuşur
+1730|Patrona Halil isyanı, I. Mahmud tahta çıkar|T|O|İstanbul|Kalabalık sokaklardan saraya yürür
+1739|Belgrad Antlaşması|A|K|Belgrad|Belgrad geri alınır
+1754|III. Osman tahta çıkar|T|K|İstanbul|Taht maketi
+1755|Nuruosmaniye Camii|B|K|İstanbul|Batı etkili kıvrımlı avlu
+1757|III. Mustafa tahta çıkar|T|K|İstanbul|Taht maketi
+1766|İstanbul depremi|F|O|İstanbul|Fatih Camii'nin kubbesi çöker
+1770|Kartal (Kagul) Savaşı|S|O|Kagul Nehri|Rus kareleri büyük orduyu dağıtır
+1770|Çeşme Deniz Savaşı|S|B|Çeşme|Ateş gemileri limandaki donanmayı yakar
+1773|Deniz mühendishanesi|B|K|İstanbul|Yeni usul subay eğitimi
+1774|Küçük Kaynarca Antlaşması, I. Abdülhamid|A|O|Kaynarca|Kırım bağlı yer olmaktan çıkar
+1783|Kırım'ın Rusya'ya katılması|A|K|Kırım|Renk değişir
+1788|Özi Kalesi'nin düşmesi|S|K|Özi|Kışın buz üstünde hücum
+1789|III. Selim tahta çıkar|T|K|İstanbul|Taht maketi
+1792|Yaş Antlaşması|A|K|Yaş|Sınır Dinyester'e çekilir
+1793|Nizam-ı Cedid ordusu|T|K|İstanbul|Yeni üniformalı talim
+1798|Napolyon'un Mısır seferi|S|O|İskenderiye, Kahire|Piramitler yakınında Fransız kareleri
+1799|Akka Savunması|S|O|Akka|Cezzar Ahmed Paşa surda, İngiliz gemileri denizde
+1804|Sırp ayaklanması|F|K|Sırbistan|İlk milliyetçi ayaklanmalardan
+1805|Kavalalı Mehmed Ali Mısır valisi olur|T|K|Kahire|Mısır farklı tona döner
+1807|Kabakçı Mustafa isyanı, IV. Mustafa tahta çıkar|T|O|İstanbul|Boğaz yamakları saraya yürür
+1808|III. Selim öldürülür, II. Mahmud tahta çıkar|T|O|İstanbul|Kansız: saray kapısı zorlanır; Mahmud damdan kaçırılır
+1808|Sened-i İttifak|A|K|İstanbul|Ayanların mühürleri
+1821|Yunan ayaklanması|F|O|Mora|İki tarafın sivil kayıpları da metinde yer alır
+1826|Yeniçeri Ocağı'nın kaldırılması|T|O|İstanbul|Toplar kışlaya döner, yeniçeri figürleri haritadan silinir
+1827|Navarin Deniz Savaşı|S|B|Navarin|Limanda demirli donanma üç devletin toplarıyla yok olur
+1829|Edirne Antlaşması|A|K|Edirne|Yunanistan'ın yolu açılır
+1830|Fransa Cezayir'i alır|A|K|Cezayir|Renk değişir
+1831|Takvim-i Vekayi|B|K|İstanbul|İlk resmî gazete basılır
+1832|Konya Savaşı|S|O|Konya|Mısır ordusu siste sadrazamı esir alır
+1839|Nizip yenilgisi, Abdülmecid tahta çıkar|S|K|Nizip|Mısır ordusu yine kazanır
+1839|Tanzimat Fermanı|T|O|Gülhane, İstanbul|Ferman kalabalığa okunur
+1853|Sinop Baskını|S|B|Sinop|Patlayan mermiler ahşap gemileri yakar
+1854|Silistre ve Sivastopol|S|O|Tuna ve Kırım|Tabya savunması, sonra müttefik siperleri
+1856|Islahat Fermanı, Dolmabahçe Sarayı|T|K|İstanbul|Yeni saray kıyıda belirir
+1860|Lübnan ve Şam olayları|F|K|Lübnan, Şam|Yalnızca yer işareti ve kaynaklı metin
+1861|Abdülaziz tahta çıkar|T|K|İstanbul|Taht maketi
+1864|Büyük Çerkes göçü|F|O|Kafkasya'dan Karadeniz limanlarına|Göç gemilerinin yolları
+1869|Süveyş Kanalı açılır|B|K|Süveyş|Kanal açılır, deniz yolu kısalır
+1876|Üç padişahlı yıl ve ilk anayasa|T|O|İstanbul|Abdülaziz, V. Murad, II. Abdülhamid; Kanun-i Esasi
+1877|Plevne Savunması|S|B|Plevne|Siperler ve seri ateşli tüfekler dalga dalga hücumu durdurur
+1877|Aziziye Tabyası|S|O|Erzurum|Halk ve asker gece tabyayı geri alır
+1878|93 Harbi göçü|F|O|Balkanlar'dan İstanbul'a|Kar altında kağnı ve tren kolları
+1878|Berlin Antlaşması|A|O|Berlin|Sırbistan, Karadağ, Romanya ayrılır
+1881|Tunus'un kaybı ve Duyun-u Umumiye|A|K|Tunus, İstanbul|Renk değişir, borç idaresi kurulur
+1882|İngiltere Mısır'ı işgal eder|A|K|İskenderiye|Renk çizgili hale gelir
+1890|Ertuğrul Fırkateyni faciası|F|O|Kuşimoto, Japonya|Uzun yolculuk, tayfun, köylülerin yardımı
+1894|İstanbul depremi|F|K|İstanbul|Kapalıçarşı hasar görür
+1894|1894-1896 Ermeni olayları|F|K|Doğu Anadolu, İstanbul|Yalnızca yer işareti ve kaynaklı metin
+1897|Dömeke Savaşı|S|O|Teselya|Modern tüfekli hücum, Yunan ordusu çekilir
+1905|Yıldız suikastı|T|K|İstanbul|Araba patlar, II. Abdülhamid kurtulur
+1908|II. Meşrutiyet|T|K|Selanik, İstanbul|Meydanlarda kutlama
+1908|Hicaz Demiryolu Medine'ye ulaşır|B|K|Şam'dan Medine'ye|Tren çizgi boyunca ilerler
+1909|31 Mart Olayı, V. Mehmed Reşad tahta çıkar|T|O|İstanbul|Hareket Ordusu Selanik'ten gelir
+1911|Trablusgarp Savaşı|S|O|Libya|Tarihte uçaktan atılan ilk bombalar
+1912|Balkan Savaşı ve büyük göç|S|O|Kırklareli, Lüleburgaz|Hızlı geri çekiliş ve göç kolları
+1913|Bâbıâli Baskını|T|O|İstanbul|Subaylar hükümet binasına girer
+1913|Edirne'nin düşmesi ve geri alınması|S|O|Edirne|Uzun kuşatma, sonra atlıların dönüşü
+1914|Sarıkamış Harekâtı|S|B|Sarıkamış|Kar altında dağ kuşatması; soğuk orduyu yıkar
+1915|Çanakkale Savaşı|S|B|Çanakkale|Mayın hattı 18 Mart'ı durdurur; ardından siper savaşı
+1915|Ermeni tehciri|F|O|Anadolu'dan Suriye'ye|Figür yok: sürgün yolları, kayıp tahminleri ve farklı görüşler kaynaklarıyla
+1916|Kutülamare Kuşatması|S|B|Kut, Irak|Dicle kıvrımında sarılan İngiliz tümeni teslim olur
+1916|Arap isyanı ve Medine savunması|S|O|Hicaz|Demiryolu baskınları, Fahreddin Paşa'nın direnişi
+1917|Birüssebi, Gazze ve Kudüs'ün kaybı|S|O|Filistin|Atlı hücum, siper hattının yandan aşılması
+1918|VI. Mehmed Vahdeddin tahta çıkar|T|K|İstanbul|Son padişah
+1918|Kafkas İslam Ordusu Bakü'de|S|K|Bakü|Kısa süren son ilerleme
+1918|Nablus (Megiddo) bozgunu|S|O|Filistin|Uçak ve atlı birlikte cepheyi çökertir
+1918|Mondros Mütarekesi|A|K|Mondros|Cepheler donar
+1919|İzmir'in işgali ve Samsun'a çıkış|S|O|İzmir, Samsun|İki gemi, iki kıyı
+1920|Sevr Antlaşması|A|O|İstanbul, Sevr|Harita antlaşmaya göre parçalanır; onaylanıp uygulanmadığı belirtilir
+1921|Sakarya Savaşı|S|B|Polatlı|Geniş cephede tepe tepe savunma
+1922|Büyük Taarruz|S|B|Afyon, Dumlupınar|Gizli yığınak, topçu ateşi, atlı kuşatma
+1922|Saltanatın kaldırılması|T|O|Ankara, İstanbul|1 Kasım: taht maketi boşalır; Vahdeddin gemiyle ayrılır
+1923|Lozan Antlaşması|A|K|Lozan|Kapanış notu: yeni sınırlar
+1924|Halifeliğin kaldırılması|T|K|Ankara|Kapanış notu: hanedan yurt dışına çıkar

@@ -5,7 +5,7 @@
 36.28 33.54~Kasiyun Dağı, Şam~Habil ile Kabil~Kabil kıskançlıkla kardeşini öldürür. Yerel gelenek olayı Kasiyun'da gösterir.
 K:Bakara 30-37 ve A'râf 11-25. Tövbesi kabul edilir, günah çocuklarına geçmez. Habil ve Kabil kıssası Mâide 27-31'dedir.
 T:Yaratılış 1-4. Aden bahçesi, Dicle ve Fırat'ın adı geçer. Havva, Âdem'in kaburgasından yaratılır.
-I:Pavlus, İsa'yı “ikinci Âdem” diye anar. Hristiyanlıkta ilk günahın insanlığa geçtiği öğretilir.
+I:Pavlus, İsa'yı “son Âdem” diye anar. Hristiyanlıkta ilk günahın insanlığa geçtiği öğretilir.
 @-3300|Hz. İdris|44.42 32.54|Babil'den Mısır'a (rivayet)|İnsanlar ilk topluluklarında doğru yoldan uzaklaşır.|Bilgi ve sabrın örneği sayılır.
 44.42 32.54~Babil~Kalemle yazan~Rivayetlere göre ilk kalemle yazan, terzilik ve yıldız bilgisiyle uğraşan kişidir.
 31.25 29.85~Memfis, Mısır~Yeni yurt~Geleneğe göre Mısır'a göç eder, şehirler kurmayı öğretir.
@@ -140,7 +140,7 @@ K:Bakara 251, Sâd 17-26, Sebe 10-11, Enbiyâ 78-80. Hem hükümdar hem peygambe
 T:Samuel ve Krallar kitapları. Kraldır; 73 mezmur onun adını taşır. Bat-Şeva olayında günah işler ve tövbe eder; İslam geleneği peygamberlere büyük günah yakıştırmaz.
 I:Mesih'in Davud soyundan geleceğine inanılır. Matta 1, İsa'yı ona bağlar.
 @-957|Hz. Süleyman ve Mabet|35.23 31.78||
-35.23 31.78~Kudüs~Bilge hükümdar~Tahta genç geçer. Tevrat'ta bir bebeğe sahip çıkan iki kadının davasını zekâsıyla çözer.
+35.23 31.78~Kudüs~Bilge hükümdar~Tahta genç geçer. Eski Ahit'te bir bebeğe sahip çıkan iki kadının davasını zekâsıyla çözer.
 35.235 31.778~Mabet Tepesi~Beytülmakdis~Büyük mabedi yaptırır. Kur'an'da cinler de buyruğunda çalışır.
 34.65 31.67~Karınca Vadisi~Karıncanın sözü~Karıncanın uyarısını duyar, gülümseyip şükreder. Kuşların dilini bilir; rüzgâr buyruğuna verilmiştir.
 45.33 15.43~Marib, Sebe ülkesi~Hüdhüd ve kraliçe~Hüdhüd kuşu güneşe tapan Sebe kraliçesinden haber getirir. Süleyman ona mektup gönderir.
@@ -149,16 +149,16 @@ K:Neml 15-44, Sebe 12-14, Sâd 30-40. Bakara 102, onun inkâra düşmediğini a�
 T:1. Krallar 1-11. Mabet yedi yılda yapılır. Özdeyişler ona atfedilir. Yaşlılığında yabancı tanrılara yöneldiği yazılır, İslam bunu kabul etmez.
 I:Matta 12:42, Güney kraliçesinin onun bilgeliğini dinlemeye geldiğini hatırlatır.
 @-860|Hz. İlyas|35.6 32.3|Gilead, Karmel ve Sina|Halk Baal adlı puta tapmaya başlar.|Tek Allah inancının kararlı savunucusu olarak anılır.
-35.6 32.35~Gilead~Kralın karşısında~Tevrat'a göre Kral Ahav'a kuraklık geleceğini haber verir.
+35.6 32.35~Gilead~Kralın karşısında~Eski Ahit'e göre Kral Ahav'a kuraklık geleceğini haber verir.
 36.2 34~Baalbek~Baal'e tapanlar~Kur'an'da kavmine “Yaratanların en güzelini bırakıp Baal'e mi yalvarıyorsunuz?” der. Kentin adı da bu puttan gelir.
-35.05 32.67~Karmel Dağı~Ateş sınavı~Tevrat'a göre Baal'in din adamlarıyla karşılaşır, duası kabul olur ve yağmur yağar.
+35.05 32.67~Karmel Dağı~Ateş sınavı~Eski Ahit'e göre Baal'in din adamlarıyla karşılaşır, duası kabul olur ve yağmur yağar.
 33.97 28.54~Horev (Sina)~İnce bir ses~Kırk gün yürür. Tanrı'nın rüzgârda ya da ateşte değil, ince bir seste olduğunu duyar.
-35.55 31.84~Şeria Nehri~Göğe alınış~Tevrat'a göre ateşten arabayla göğe alınır, yerine Elyesa'yı bırakır.
+35.55 31.84~Şeria Nehri~Göğe alınış~Eski Ahit'e göre ateşten arabayla göğe alınır, yerine Elyesa'yı bırakır.
 K:Sâffât 123-132, En'âm 85.
 T:1. Krallar 17'den 2. Krallar 2'ye. Yahudiler Pesah sofrasında ona bir kadeh ayırır, Mesih'ten önce döneceğine inanır.
 I:Yahya, İlyas'ın ruhu ve gücüyle gelen kişi sayılır. Matta 17'de Musa ile birlikte görünür.
 @-840|Hz. Elyesa|35.55 32.4|Şeria Vadisi ve Samiriye|Hz. İlyas'ın görevini sürdürecek biri gerekir.|Halkın içinde yaşayan, yardım eden peygamber olarak anılır.
-35.55 32.38~Şeria Vadisi~Tarladan çağrı~Tevrat'a göre çift sürerken Hz. İlyas hırkasını omzuna bırakır, onu izler.
+35.55 32.38~Şeria Vadisi~Tarladan çağrı~Eski Ahit'e göre çift sürerken Hz. İlyas hırkasını omzuna bırakır, onu izler.
 35.46 31.87~Eriha~Acı su~Kentin kötü suyunu içilir duruma getirir.
 35.19 32.28~Samiriye~Yardım eden~Borçlu bir dul kadının yağını çoğaltır, kuşatma altındaki kente umut verir.
 35.52 32.3~Şeria Nehri~Yabancı komutan~Cüzzamlı Suriyeli Naaman nehirde yıkanıp iyileşir.
@@ -192,7 +192,7 @@ I:Luka 1. Mabette görevli kâhindir, müjdeye inanmadığı için dili tutulur.
 @-4|Hz. İsa'nın doğumu|35.3 32.7||
 35.3 32.7~Nasıra~Meryem'e müjde~Melek Cebrail, Hz. Meryem'e babasız bir oğlu olacağını bildirir.
 35.25 32.2~Yol~Doğum yaklaşır~İncil'e göre nüfus sayımı için Yusuf ile Beytüllahim'e giderler. Kur'an Yusuf'tan söz etmez.
-35.2 31.7~Beytüllahim~Doğum~Kur'an'da bir hurma ağacının altında, İncil'de bir ahırda doğar. Beşikteyken konuşup annesini savunur (Meryem 30).
+35.2 31.7~Beytüllahim~Doğum~Kur'an'da bir hurma ağacının altında, İncil'de bir yemliğe yatırılır; gelenek burayı ahır sayar. Beşikteyken konuşup annesini savunur (Meryem 30).
 31.25 30~Mısır~Sığınma~İncil'e göre Kral Hirodes'ten kaçıp Mısır'a giderler, o ölünce dönerler.
 K:Meryem 16-34, Âl-i İmrân 45-49. Meryem adına sure bulunan tek kadındır.
 T:Yahudiler Mesih'i bekler, İsa'yı Mesih kabul etmez.
@@ -209,11 +209,11 @@ I:Dört İncil'de Vaftizci Yahya diye geçer. Matta 14'te başı kesilir.
 @30|Hz. İsa'nın daveti ve sonu|35.3 32.7||
 35.3 32.7~Nasıra~Marangozun evinde~Çocukluğu ve gençliği burada geçer.
 35.55 31.84~Şeria Nehri~Görevin başlangıcı~Otuz yaş dolaylarında Yahya ile buluşur, sonra çölde kırk gün oruç tutar.
-35.57 32.88~Kefernahum, Celile~Havariler~Balıkçılardan on iki havari seçer. Hastaları iyileştirir, çamurdan kuşa can verir. Mucizeleri Allah'ın izniyledir.
-35.55 32.88~Celile kıyısı~Dağdaki vaaz~“Ne mutlu barışı sağlayanlara” der. Havarilerin isteğiyle gökten sofra iner; Mâide suresi adını bundan alır.
+35.57 32.88~Kefernahum, Celile~Havariler~Aralarında balıkçıların da olduğu on iki havari seçer. Hastaları iyileştirir, çamurdan kuşa can verir. Mucizeleri Allah'ın izniyledir.
+35.55 32.88~Celile kıyısı~Dağdaki vaaz~“Ne mutlu barışı sağlayanlara” der. Bu, İncil'deki ünlü vaazdır. Kur'an'da ise havariler gökten bir sofra ister; Mâide suresi adını bundan alır.
 35.23 31.78~Kudüs~Son günler~Mabetteki satıcılara karşı çıkar, son yemeği yer. Yahuda ihanet eder.
 35.24 31.779~Zeytin Dağı~İki anlatı~İncil'e göre çarmıhta ölür, üçüncü gün dirilir ve göğe yükselir. Kur'an'a göre öldürülmez, Allah onu katına yükseltir.
-K:Âl-i İmrân 45-59, Mâide 110-118, Nisâ 157-159, Meryem 30-36. Allah'ın kulu, elçisi ve kelimesidir; Tanrı ya da Tanrı'nın oğlu değildir.
+K:Âl-i İmrân 45-59, Mâide 110-118, Nisâ 157-159, Meryem 30-36. Allah'ın kulu, elçisi ve kelimesidir; Kur'an'a göre Tanrı ya da Tanrı'nın oğlu değildir.
 T:Yahudilik onu peygamber ya da Mesih saymaz.
 I:Matta, Markos, Luka ve Yuhanna. Hristiyanlar onu Tanrı'nın Oğlu ve kurtarıcı kabul eder.
 @632.41|Hz. Muhammed'in hayatı, durak durak|39.83 21.42|Mekke'den Medine'ye|Arabistan'da putperestlik, kan davaları ve eşitsizlik yaygındır.|Yirmi üç yılda yeni bir inanç, toplum ve devlet doğar.
@@ -228,7 +228,7 @@ I:Matta, Markos, Luka ve Yuhanna. Hristiyanlar onu Tanrı'nın Oğlu ve kurtarı
 39.61 24.47~Medine~Kurulan toplum~24 Eylül 622'de Medine'ye girer. Mescit, kardeşlik ve Medine Sözleşmesi. Bedir, Uhud ve Hendek bu yıllardadır.
 39.83 21.423~Mekke~11 Ocak 630, fetih~On bin kişiyle girer, genel af ilan eder. Kâbe'yi putlardan arındırır.
 39.98 21.35~Arafat~Mart 632, Veda Hutbesi~İnsanların eşitliğini ve haklarını duyurur.
-39.61 24.471~Medine~8 Haziran 632~Altmış üç yaşında vefat eder. Arkasında Kur'an'ı ve sünnetini bırakır.
+39.61 24.471~Medine~8 Haziran 632~Altmış üç yaşında vefat eder. Veda sözlerinde kimi rivayetlerde Kur'an ve sünneti, kimilerinde Kur'an ve Ehlibeyt'i emanet ettiği aktarılır. Yaşı ay yılıyla hesaplanır.
 K:Adı dört yerde Muhammed, bir yerde Ahmed diye geçer. Ahzâb 40 onu peygamberlerin sonuncusu, Kalem 4 yüce ahlak sahibi diye anar.
 T:Yahudilik onu peygamber kabul etmez. Bazı Müslüman bilginler Tesniye 18:18'deki sözü ona işaret sayar.
 I:Hristiyanlık onu peygamber kabul etmez. Bazı Müslüman bilginler Yuhanna'daki “Paraklit” sözünü ona işaret sayar, Hristiyanlar bunu Kutsal Ruh diye yorumlar.
@@ -236,7 +236,7 @@ I:Hristiyanlık onu peygamber kabul etmez. Bazı Müslüman bilginler Yuhanna'da
 39.83 21.42~Mekke~Suikast planı~Her kabileden bir genç seçilir, Hz. Muhammed'i birlikte öldüreceklerdir. Hz. Ali yatağına yatar.
 39.85 21.377~Sevr Mağarası~Üç gün saklanış~Eylül 622'de evden gizlice ayrılır. Hz. Ebubekir ile güneye, ters yöne gider. Esma yiyecek taşır, Abdullah haber getirir.
 39.13 21.75~Kızıldeniz kıyı yolu~Az bilinen yol~Kılavuz Abdullah b. Uraykıt onları kervan yolundan uzak geçirir. Süraka peşlerine düşer, sonra vazgeçer.
-39.1 22.9~Hicaz~Sıcak altında~Yaklaşık 450 kilometreyi on iki günü aşan bir yolculukla alırlar.
+39.1 22.9~Hicaz~Sıcak altında~Yaklaşık 450 kilometrelik yolu sekiz günde alıp Kuba'ya varırlar.
 39.62 24.44~Kuba~İlk mescit~20 Eylül 622'de Kuba'ya varırlar, ilk mescidi yaparlar. Hz. Ali de burada yetişir.
 39.61 24.47~Medine~Yeni yurt~24 Eylül 622 Cuma günü şehre girilir. Yesrib'in adı Medine olur. Mekkeliler (Muhacir) ile Medineliler (Ensar) kardeş ilan edilir.
 39.612 24.472~Medine~Medine Sözleşmesi~Müslümanlar, Yahudiler ve öteki kabileler şehri birlikte savunacak, herkes inancında serbest olacaktır. Hicret, hicri takvimin başlangıcıdır.

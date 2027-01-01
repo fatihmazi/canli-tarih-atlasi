@@ -45,13 +45,13 @@ Kur'an-ı Kerim'in kitap hâline getirilmesi ve çoğaltılması sırasıyla han
 Emevilerin Arap olmayan Müslümanlara uyguladığı siyasete ne denir?|Mevali|İkta|İstimalet|Avasım|Bu ayrımcı siyaset Emevilerin yıkılışında etkili oldu.
 Halifelik hangi dönemde babadan oğula geçen saltanata dönüştü?|Emeviler|Dört Halife|Abbasiler|Eyyubiler|Muaviye, oğlu Yezid'i veliaht ilan etti.
 Abbasilerin Türkler için kurduğu ordugâh şehri hangisidir?|Samarra|Kufe|Basra|Fustat|Halife Mutasım döneminde kuruldu.
-751 Talas Savaşı'nın sonuçlarından biri değildir?|Anadolu'nun kapılarının Türklere açılması|Türklerin kitleler hâlinde Müslüman olmaya başlaması|Kâğıdın batıya yayılması|Orta Asya'nın Çin egemenliğinden kurtulması|Anadolu'nun kapılarını 1071 Malazgirt açtı.
+Aşağıdakilerden hangisi 751 Talas Savaşı'nın sonuçlarından biri değildir?|Anadolu'nun kapılarının Türklere açılması|Türklerin kitleler hâlinde Müslüman olmaya başlaması|Kâğıdın batıya yayılması|Orta Asya'nın Çin egemenliğinden kurtulması|Anadolu'nun kapılarını 1071 Malazgirt açtı.
 Beytü'l-Hikme hangi amaçla kurulmuştur?|Çeviri ve bilimsel araştırma|Asker yetiştirme|Vergi toplama|Ticareti denetleme|Yunan, Hint ve İran eserleri Arapçaya çevrildi.
 Cebir biliminin kurucusu sayılan bilgin hangisidir?|Harezmi|İbn-i Sina|İbn-i Rüşd|Gazali|Algoritma sözcüğü de onun adından gelir.
 El-Kanun fi't-Tıb adlı eser kimindir?|İbn-i Sina|Biruni|Farabi|İbn-i Heysem|Avrupa üniversitelerinde yüzyıllarca okutuldu.
 Medine Sözleşmesi'nin en önemli özelliği nedir?|Farklı inançlardan toplulukların haklarını belirlemesi|Mekke'yi başkent yapması|Halifeliği babadan oğula geçirmesi|Savaşı tümüyle yasaklaması|Müslümanlar, Yahudiler ve öteki kabileler birlikte yaşama kurallarında anlaştı.
 #u5
-Kavimler Göçü'nün sonuçlarından biri değildir?|İslamiyet'in doğması|Roma'nın ikiye ayrılması|Feodalitenin ortaya çıkması|Avrupa'nın etnik yapısının değişmesi|İslamiyet 610'da Arabistan'da, bu göçten bağımsız doğdu.
+Aşağıdakilerden hangisi Kavimler Göçü'nün sonuçlarından biri değildir?|İslamiyet'in doğması|Roma'nın ikiye ayrılması|Feodalitenin ortaya çıkması|Avrupa'nın etnik yapısının değişmesi|İslamiyet 610'da Arabistan'da, bu göçten bağımsız doğdu.
 Feodal düzende toprağa bağlı yaşayan köylüye ne denir?|Serf|Senyör|Vassal|Burjuva|Serf toprakla birlikte alınıp satılabilirdi.
 Deneyi ve sorgulamayı dışlayan, kilisenin öğretisini esas alan düşünce hangisidir?|Skolastik|Hümanizm|Pozitivizm|Merkantilizm|Rönesans'la etkisini yitirmeye başladı.
 Haçlı Seferleri'nin sonuçlarından hangisi Avrupa'da merkezî krallıkların güçlenmesini sağladı?|Derebeylerin güç yitirmesi|Pusulanın öğrenilmesi|Kâğıdın öğrenilmesi|Baharatın tanınması|Seferlerde ölen ya da yoksullaşan derebeylerin toprakları krallara geçti.
@@ -82,7 +82,7 @@ Osmanlı'ya katılan ve donanma kazandıran ilk Anadolu beyliği hangisidir?|Kar
 Yeniçeri Ocağı hangi padişah döneminde kuruldu?|I. Murad|Osman Bey|Orhan Bey|II. Mehmed|Devşirme sistemi de sonradan bu ocağı besledi.
 Osmanlı ile Haçlılar arasındaki ilk savaş hangisidir?|Sırpsındığı|Niğbolu|Varna|I. Kosova|1364'te Hacı İlbey'in gece baskınıyla kazanıldı.
 Yerli halka hoşgörü gösterip gönül kazanma siyasetine ne denir?|İstimalet|İskân|İltizam|Müsadere|İskân ise Türk ailelerin yerleştirilmesidir.
-Ankara Savaşı'nın sonuçlarından biri değildir?|Osmanlı'nın Balkanlardaki topraklarının tamamını yitirmesi|Fetret Devri'nin başlaması|Anadolu birliğinin bozulması|İstanbul'un fethinin gecikmesi|İskân ve istimalet sayesinde Balkanlarda büyük kayıp yaşanmadı.
+Aşağıdakilerden hangisi Ankara Savaşı'nın sonuçlarından biri değildir?|Osmanlı'nın Balkanlardaki topraklarının tamamını yitirmesi|Fetret Devri'nin başlaması|Anadolu birliğinin bozulması|İstanbul'un fethinin gecikmesi|İskân ve istimalet sayesinde Balkanlarda büyük kayıp yaşanmadı.
 Fetret Devri'ne son veren ve ikinci kurucu sayılan padişah kimdir?|I. Mehmed (Çelebi)|II. Murad|I. Bayezid|II. Mehmed|1413'te kardeşlerini yenerek birliği sağladı.
 Balkanlarda Türk egemenliğini kesinleştiren savaş hangisidir?|II. Kosova|Çirmen|Ankara|Ploşnik|1448'den sonra Haçlılar savunmaya geçti.
 İstanbul'un fethinin dünya tarihi açısından sonucu hangisidir?|Orta Çağ'ın kapanıp Yeni Çağ'ın başlaması|Osmanlı'nın başkentinin değişmesi|Boğazların Osmanlı denetimine girmesi|Anadolu ile Rumeli'nin birleşmesi|Öteki seçenekler Türk tarihi açısından sonuçlardır.
@@ -99,14 +99,14 @@ Osmanlı'nın Avusturya karşısındaki üstünlüğünü sona erdiren antlaşma
 Bugünkü Türkiye-İran sınırının temelini oluşturan antlaşma hangisidir?|Kasr-ı Şirin|Amasya|Ferhat Paşa|Serav|IV. Murad'ın Bağdat'ı geri almasından sonra 1639'da yapıldı.
 Osmanlı'nın batıda en geniş sınıra ulaştığı antlaşma hangisidir?|Bucaş|Ferhat Paşa|Vasvar|Zitvatorok|Podolya alındı. Ferhat Paşa ise doğudaki en geniş sınırdır.
 I. Ahmed döneminde getirilen “ekber ve erşed” sisteminin olumsuz sonucu nedir?|Şehzadelerin deneyimsiz yetişmesi|Kardeş katlinin artması|Sancak sayısının artması|Padişahın sefere çıkması|Şehzadeler sancağa gönderilmeyip kafeste tutuldu.
-Celali isyanlarının nedenlerinden biri değildir?|Milliyetçilik düşüncesinin yayılması|Ağır vergiler|Tımar sisteminin bozulması|Enflasyon ve kuraklık|Milliyetçilik 1789'dan sonra yayıldı.
+Aşağıdakilerden hangisi Celali isyanlarının nedenlerinden biri değildir?|Milliyetçilik düşüncesinin yayılması|Ağır vergiler|Tımar sisteminin bozulması|Enflasyon ve kuraklık|Milliyetçilik 1789'dan sonra yayıldı.
 Yeniçeri Ocağı'nı kaldırmayı düşünen ve bu yüzden öldürülen ilk padişah kimdir?|II. Osman|IV. Murad|III. Selim|I. İbrahim|Hotin Seferi'nde yeniçerilerin disiplinsizliğini gördü.
 17. yüzyıl ıslahatlarının başarısız olmasının nedenlerinden biri hangisidir?|Kişilere bağlı kalması ve köklü olmaması|Avrupa'nın örnek alınması|Halkın yönetime katılması|Anayasa yapılması|Islahatçı ölünce ya da görevden gidince yenilikler de bitti.
 Sokollu'nun Don-Volga Kanalı'yla ulaşmak istediği amaç hangisidir?|Rusya'nın güneye inmesini önlemek ve Orta Asya Türkleriyle bağ kurmak|Hindistan'a ulaşmak|Akdeniz'i Kızıldeniz'e bağlamak|Viyana'yı kuşatmak|Akdeniz ile Kızıldeniz'i bağlayacak olan Süveyş Kanalı projesidir.
 Çaldıran Savaşı hangi devletle yapıldı?|Safeviler|Memlükler|Akkoyunlular|Dulkadiroğulları|Yavuz 1514'te Şah İsmail'i yendi.
 #u9
 Coğrafi Keşifler'in Osmanlı'ya olumsuz etkisi hangisidir?|İpek ve Baharat yollarının önemini yitirmesi|Matbaanın gecikmesi|Yeniçerilerin bozulması|Tımarların dağıtılması|Ticaret Atlas Okyanusu'na kayınca gümrük gelirleri azaldı.
-Rönesans'ın İtalya'da başlamasının nedenlerinden biri değildir?|İtalya'nın siyasi birliğini tamamlamış olması|Ticaretle zenginleşmesi|Antik Roma eserlerinin bulunması|Sanatçıyı koruyan kişilerin olması|İtalya birliğini ancak 1871'de tamamladı.
+Aşağıdakilerden hangisi Rönesans'ın İtalya'da başlamasının nedenlerinden biri değildir?|İtalya'nın siyasi birliğini tamamlamış olması|Ticaretle zenginleşmesi|Antik Roma eserlerinin bulunması|Sanatçıyı koruyan kişilerin olması|İtalya birliğini ancak 1871'de tamamladı.
 Reform hareketi hangi ülkede ve kimin öncülüğünde başladı?|Almanya, Martin Luther|Fransa, Calvin|İngiltere, VIII. Henry|İtalya, Machiavelli|1517'de 95 tezle endüljansa karşı çıkıldı.
 Dünyayı ilk kez dolaşan seferi başlatan ve tamamlayan denizciler sırasıyla hangisidir?|Macellan ve El Cano|Kolomb ve Vespucci|Dias ve Vasco da Gama|Vasco da Gama ve Macellan|Macellan Filipinler'de öldü.
 Modern egemen devletler düzeninin başlangıcı sayılan antlaşma hangisidir?|Vestfalya|Viyana|Versay|Augsburg|1648'de Otuz Yıl Savaşları'nı bitirdi.
@@ -136,7 +136,7 @@ Osmanlı'dan ayrılarak bağımsız olan ilk ulus hangisidir?|Yunanlılar|Sırpl
 Tanzimat Fermanı'nın en önemli özelliği hangisidir?|Padişahın kendi gücünün üstünde yasa gücünü tanıması|Meclisin açılması|Seçim hakkı verilmesi|Saltanatın kaldırılması|Can, mal, namus güvenliği ve açık yargılama sözü verdi.
 Islahat Fermanı ile Tanzimat Fermanı arasındaki fark nedir?|Islahat'ın doğrudan gayrimüslimlere haklar vermesi|Islahat'ı halkın istemesi|Tanzimat'ın dış baskıyla hazırlanmış tek belge olması|Islahat'ın anayasa olması|Tanzimat herkesi, Islahat özellikle gayrimüslimleri kapsar.
 Osmanlı'nın Avrupa devleti sayıldığı antlaşma hangisidir?|Paris (1856)|Berlin (1878)|Londra (1841)|Viyana (1815)|Kırım Savaşı'nı bitirdi, toprak bütünlüğü Avrupa güvencesine alındı.
-Osmanlı ilk dış borcu hangi savaş sırasında aldı?|Kırım Savaşı|93 Harbi|Balkan Savaşı|Trablusgarp Savaşı|1854'te İngiltere'den alındı.
+Osmanlı ilk dış borcu hangi savaş sırasında aldı?|Kırım Savaşı|93 Harbi|Balkan Savaşı|Trablusgarp Savaşı|1854'te İngiliz ve Fransız bankerlerden alındı.
 İlk Osmanlı anayasası hangisidir?|Kanun-ı Esasi|Mecelle|Teşkilât-ı Esasiye|Tanzimat Fermanı|23 Aralık 1876'da ilan edildi.
 Duyun-u Umumiye İdaresi'nin kurulması neyi gösterir?|Ekonomik bağımsızlığın zedelendiğini|Borçların bittiğini|Sanayinin geliştiğini|Kapitülasyonların kaldırıldığını|Alacaklı devletler tuz, tütün gibi gelirleri doğrudan topladı.
 1838 Baltalimanı Antlaşması'nın sonucu hangisidir?|Osmanlı'nın açık pazar hâline gelmesi|Mısır'ın alınması|Boğazların kapatılması|Yunanistan'ın bağımsızlığı|Yerli üretici ucuz İngiliz malıyla yarışamadı.
@@ -155,7 +155,7 @@ I. Dünya Savaşı'nı başlatan kıvılcım hangisidir?|Saraybosna suikastı|Al
 Osmanlı'nın savaşa resmen girmesine yol açan olay hangisidir?|Yavuz ve Midilli'nin Rus limanlarını bombalaması|Çanakkale'nin geçilememesi|Kanal Harekâtı|Kapitülasyonların kaldırılması|29 Ekim 1914'te Sivastopol ve Odessa vuruldu.
 Osmanlı'nın taarruz cepheleri hangileridir?|Kafkas ve Kanal|Çanakkale ve Irak|Galiçya ve Romanya|Hicaz ve Suriye|Galiçya, Romanya ve Makedonya yardım; ötekiler savunma cepheleridir.
 Çanakkale Cephesi'nin sonuçlarından biri hangisidir?|Rusya'ya yardım ulaşamaması ve devrimin hızlanması|Osmanlı'nın savaştan çekilmesi|ABD'nin savaşa girmesi|Almanya'nın teslim olması|Savaşın uzamasına da yol açtı.
-Osmanlı'nın I. Dünya Savaşı'nda yitirdiği toprakları geri aldığı antlaşma hangisidir?|Brest-Litovsk|Mondros|Uşi|Sykes-Picot|1918'de Kars, Ardahan ve Batum alındı.
+Osmanlı'nın 1878'de Rusya'ya bıraktığı Kars, Ardahan ve Batum'u geri aldığı antlaşma hangisidir?|Brest-Litovsk|Mondros|Uşi|Sykes-Picot|3 Mart 1918'de Sovyet Rusya ile yapıldı. Bu yerler 1877-1878 Osmanlı-Rus Savaşı'nda yitirilmişti.
 Irak Cephesi'nde kazanılan zafer hangisidir?|Kutülamare|Sarıkamış|Birüssebi|Medine Müdafaası|General Townshend 29 Nisan 1916'da teslim oldu.
 Mondros'un 7. maddesi neden çok tehlikelidir?|İtilaf devletlerine istedikleri yeri işgal etme olanağı verdiği için|Orduyu artırdığı için|Başkenti değiştirdiği için|Borçları artırdığı için|“Güvenliklerini tehdit eden durum” gerekçe yapılabiliyordu.
 Arap isyanı ve cihat çağrısının etkisiz kalması hangi düşünce akımını zayıflattı?|İslamcılık|Türkçülük|Batıcılık|Osmanlıcılık|Müslüman Araplardan bir bölümü İngilizlerle birlikte savaştı.
@@ -178,7 +178,7 @@ Sevr Antlaşması hukuken neden geçersizdir?|Mebusan Meclisi tarafından onayla
 TBMM'nin uluslararası alandaki ilk siyasi başarısı hangisidir?|Gümrü Antlaşması|Moskova Antlaşması|Ankara Antlaşması|Londra Konferansı|3 Aralık 1920'de Ermenistan'la yapıldı.
 Düzenli ordunun Batı Cephesi'ndeki ilk zaferi hangisidir?|I. İnönü|II. İnönü|Sakarya|Büyük Taarruz|Ocak 1921'de kazanıldı.
 İtilaf devletlerinin TBMM'yi ilk kez resmen tanıdığı gelişme hangisidir?|Londra Konferansı|Mudanya Ateşkesi|Sevr Antlaşması|Lozan Antlaşması|I. İnönü zaferinin sonucudur.
-I. İnönü Savaşı'nın sonuçlarından biri değildir?|Başkomutanlık Yasası'nın çıkması|Moskova Antlaşması|İstiklal Marşı'nın kabulü|Londra Konferansı|Başkomutanlık Yasası Kütahya-Eskişehir yenilgisinden sonradır.
+Aşağıdakilerden hangisi I. İnönü Savaşı'nın sonuçlarından biri değildir?|Başkomutanlık Yasası'nın çıkması|Moskova Antlaşması|İstiklal Marşı'nın kabulü|Londra Konferansı|Başkomutanlık Yasası Kütahya-Eskişehir yenilgisinden sonradır.
 Tekâlif-i Millîye Emirleri hangi savaşın hazırlığıdır?|Sakarya|I. İnönü|II. İnönü|Kütahya-Eskişehir|Mustafa Kemal'in başkomutan olarak yayımladığı ilk emirlerdir.
 “Hattı müdafaa yoktur, sathı müdafaa vardır” sözü hangi savaşta söylendi?|Sakarya|Çanakkale|Büyük Taarruz|II. İnönü|Savunma bütün vatan yüzeyine yayıldı.
 Fransa'nın işgal ettiği yerlerden çekilmesini sağlayan antlaşma hangisidir?|Ankara (1921)|Kars|Moskova|Gümrü|Sakarya zaferinden sonra 20 Ekim 1921'de yapıldı.
@@ -227,7 +227,7 @@ Churchill ile İnönü'nün Ocak-Şubat 1943'teki görüşmesi nerede yapıldı?
 Türkiye 1945'te neden savaş ilan etti?|Birleşmiş Milletler'e kurucu üye olmak için|Toprak kazanmak için|Almanya saldırdığı için|Boğazlar işgal edildiği için|San Francisco Konferansı'na katılmanın koşuluydu.
 Savaş yıllarında Türkiye'de uygulanmayan hangisidir?|Kabotaj Kanunu'nun ilk kez çıkarılması|Ekmek karnesi|Varlık Vergisi|Millî Korunma Kanunu|Kabotaj 1926'dadır.
 Savaşın sonunda atom bombası atılan şehirler hangileridir?|Hiroşima ve Nagazaki|Tokyo ve Osaka|Berlin ve Dresden|Seul ve Pusan|6 ve 9 Ağustos 1945.
-II. Dünya Savaşı'nın nedenlerinden biri değildir?|NATO'nun kurulması|Versay'ın ağır koşulları|1929 Ekonomik Buhranı|Faşist yönetimlerin yayılmacılığı|NATO savaştan sonra, 1949'da kuruldu.
+Aşağıdakilerden hangisi II. Dünya Savaşı'nın nedenlerinden biri değildir?|NATO'nun kurulması|Versay'ın ağır koşulları|1929 Ekonomik Buhranı|Faşist yönetimlerin yayılmacılığı|NATO savaştan sonra, 1949'da kuruldu.
 Savaştan sonra barışı korumak için kurulan örgüt hangisidir?|Birleşmiş Milletler|Milletler Cemiyeti|Varşova Paktı|Kızılhaç|Milletler Cemiyeti I. Dünya Savaşı'nın ürünüdür.
 Köye öğretmen yetiştirmek için 1940'ta açılan kurumlar hangisidir?|Köy Enstitüleri|Millet Mektepleri|Halkevleri|İmam hatip okulları|Hasan Âli Yücel ve İsmail Hakkı Tonguç öncülük etti.
 #u18
@@ -310,7 +310,7 @@ Uhud Savaşı'nda yaşanan kaybın temel nedeni hangisidir?|Okçuların yerini t
 Bedir'de okuma yazma bilen esirlerin on kişiye okuma öğretme karşılığı bırakılması neyi gösterir?|Eğitime verilen önemi|Ticarete verilen önemi|Savaşın sürdüğünü|Köleliğin kaldırıldığını|İslamiyet'in ilk emri de “Oku”dur.
 Bizans ile yapılan ilk savaş hangisidir?|Mute|Hayber|Huneyn|Bedir|629'da yapıldı. Yermük Hz. Ömer dönemindedir.
 Hz. Muhammed'in katıldığı askerî sefere ne denir?|Gazve|Seriyye|Biat|Sefaret|Katılmadıklarına seriyye denir.
-Aşağıdakilerden hangisi Veda Hutbesi'nde yer almaz?|Halifenin kim olacağı|Kan davasının kaldırılması|Kadınların hakları|İnsanların eşitliği|Kimin halife olacağı konusu vefatından sonra tartışıldı.
+Aşağıdakilerden hangisi Veda Hutbesi'nde yer almaz?|Halifenin kim olacağı|Kan davasının kaldırılması|Kadınların hakları|İnsanların eşitliği|Hutbe metninde yer almaz. Şii gelenek bu konuda dönüş yolundaki Gadîr-i Hum konuşmasını esas alır.
 Mekke dönemi olaylarının doğru sırası hangisidir?|Habeşistan'a hicret, boykot, Hüzün Yılı, Akabe Biatları|Akabe Biatları, boykot, Habeşistan'a hicret, Hüzün Yılı|Boykot, Akabe Biatları, Hüzün Yılı, Habeşistan'a hicret|Hüzün Yılı, Habeşistan'a hicret, Akabe Biatları, boykot|615, 617-620, 620 ve 621-622.
 #u4
 Cemel Savaşı kimler arasında yapıldı?|Hz. Ali ile Hz. Aişe, Talha ve Zübeyr|Hz. Ali ile Muaviye|Hz. Hüseyin ile Yezid|Hz. Ali ile Hariciler|Hz. Ali ile Muaviye Sıffin'de, Haricilerle Nehrevan'da savaştı.
@@ -325,7 +325,7 @@ Divan-ı Hikmet'in yazarı ve Yeseviliğin kurucusu kimdir?|Ahmed Yesevi|Yunus E
 Dört Kapı Kırk Makam öğretisi hangi eserde anlatılır?|Makalat|Mesnevi|Muvatta|Risale|Hacı Bektaş Veli'nin eseridir. Kapılar şeriat, tarikat, marifet ve hakikattir.
 Aşağıdaki eşleştirmelerden hangisi yanlıştır?|Kadirilik: Ahmed er-Rifai|Mevlevilik: Mevlana|Yesevilik: Ahmed Yesevi|Nakşibendilik: Bahaeddin Nakşibend|Kadirilik Abdülkadir Geylani'ye dayanır; Ahmed er-Rifai Rifailiğin kurucusudur.
 En güvenilir altı hadis kitabına ne ad verilir?|Kütüb-i Sitte|Siyasetname|Divan-ı Hikmet|Makalat|Buhari ve Müslim en tanınmışlarıdır.
-Dinî yorum farklılıklarının nedenlerinden biri değildir?|Birden çok Kur'an metni bulunması|Kültür ve coğrafya farkı|Siyasi olaylar|İnsanların farklı düşünmesi|Kur'an metni tektir, farklılık anlaşılma biçimindedir.
+Aşağıdakilerden hangisi Dinî yorum farklılıklarının nedenlerinden biri değildir?|Birden çok Kur'an metni bulunması|Kültür ve coğrafya farkı|Siyasi olaylar|İnsanların farklı düşünmesi|Kur'an metni tektir, farklılık anlaşılma biçimindedir.
 Alevi-Bektaşi geleneğinde cem sırasında dönülen törensel hareketlere ne denir?|Semah|Sema|Semai|Zikir|Sema Mevlevilikteki törenin adıdır.
 İslam'ın Endonezya ve Malezya'da yayılmasında en etkili olan kimlerdir?|Tüccarlar ve dervişler|Emevi orduları|Haçlılar|Yeniçeriler|Bölgeye fetih ordusu gitmemiştir.
 Endülüs'teki son Müslüman devlet hangi şehirdeydi?|Gırnata|Kurtuba|İşbiliye|Tuleytula|Beni Ahmer Devleti 1492'de sona erdi.

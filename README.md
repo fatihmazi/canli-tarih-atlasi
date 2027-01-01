@@ -4,9 +4,10 @@ MÖ 9600'den bugüne insanlık tarihini 3B kabartma bir küre üzerinde canland�
 
 **Siteyi aç:** https://fatihmazi.github.io/canli-tarih-atlasi/
 
-- 666 olay: İlk Çağ, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
-- Zamanla değişen sınırlar, maket askerlerle savaşlar, antlaşma parşömenleri
-- Ders notları ve sınav soruları
+- 695 olay: İlk Çağ, peygamberler, İslam tarihi, Selçuklu, Osmanlı, dünya savaşları, Cumhuriyet
+- Zamanla değişen sınırlar, antlaşma parşömenleri, kendi arazisi ve dizilişiyle canlanan savaşlar
+- Ders notları, 360 yazılı soru, haritalı ve sıralamalı sorular, günlük tekrar
+- Her olayın paylaşılabilir bağlantısı
 - Dönemin ezgileri
 - Telefon, tablet ve bilgisayar için ayrı ekran düzenleri
 

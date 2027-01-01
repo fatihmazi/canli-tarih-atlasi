@@ -11,6 +11,7 @@ Nümizmatik ve paleografya|Nümizmatik para, paleografya eski yazı bilimidir.
 Diplomatik ve etnografya|Diplomatik belge bilimi, etnografya halk kültürü bilimidir.
 Türklerin kullandığı takvimler|On İki Hayvanlı, Hicri, Celali, Rumi ve Miladi. Yalnızca Hicri takvim Ay yılına göredir, ötekiler Güneş yılını esas alır.
 Yüzyıl bulma|Milattan sonra yüzler basamağına bir eklenir: 1453, 15. yüzyıldır. MÖ 209 ise MÖ 3. yüzyıldır.
+Dijital tarihçilik|Belge, harita ve ses kayıtlarını bilgisayar ortamında toplama ve inceleme. Kaynağa erişimi kolaylaştırır, ama belgenin doğruluğu yine sınanmalıdır.
 #u2
 Sümerler|Yazıyı, tekerleği ve ilk yazılı yasaları bulan site devletleri. Tapınakları ziggurat.
 Akadlar|Sargon'un kurduğu ilk imparatorluk ve ilk düzenli ordu.
@@ -73,6 +74,7 @@ Magna Carta|1215. Kralın yetkisi ilk kez sınırlandı.
 Yüz Yıl Savaşları|1337-1453. İngiltere ile Fransa arasındadır. Ardından İngiltere'de Çifte Gül Savaşı çıktı.
 Justinianus|Ayasofya ve Roma hukukunun derlenmesi.
 Kara Veba|1347'den sonra nüfusun büyük bölümü öldü. İş gücü azaldı, serflik zayıfladı.
+Maya, Aztek, İnka|Maya: yazı, takvim, sıfır. Aztek: göl üstünde Tenochtitlan. İnka: And Dağları'nda yollar ve düğümlü ip kipu. Aztek ve İnka devletlerini 16. yüzyılda İspanyollar yıktı.
 #u6
 Karahanlılar|Orta Asya'da ilk Müslüman Türk devleti. Türkçe resmî dil, halkı Türk.
 Gazneliler|Hindistan seferleri, sultan unvanı, çok milletli ordu.
@@ -88,6 +90,7 @@ Danişmentliler, Saltuklular, Mengücekliler, Artuklular, Çaka|Tokat-Sivas; Erz
 Ahilik|Esnaf örgütü. Meslek eğitimi, kalite denetimi, dayanışma. Ahi Evran kurdu, Lonca'ya öncülük etti.
 Kervansaray ve sigorta|Tüccar korunur, zararı karşılanırdı. Ticaret canlandı.
 Eyyubiler ve Memlükler|Eyyubiler Kudüs'ü geri aldı. Memlükler Moğolları durdurdu, halifeliği korudu, sultanlık güçlü komutana geçti.
+Delhi Türk Sultanlığı|1206-1526 (Lodiler Afgan kökenlidir). Kurucusu Kutbüddin Aybek. Kutub Minar. Raziye Begüm ilk kadın Türk hükümdarlardandır.
 #u7
 Kuruluş görüşleri|Gibbons: din değiştiren Rumlarla yeni ırk. Wittek: gaza. Köprülü: Türkmen boyları ve Selçuklu mirası. İnalcık: gaza, göç ve uç toplumu birlikte.
 Kısa sürede büyüme nedenleri|Uç konumu, gaza, Bizans ve Balkanlardaki karışıklık, hoşgörü, merkezî yönetim, göç.
@@ -101,6 +104,7 @@ Ankara Savaşı, 1402|Anadolu birliği bozuldu, Fetret Devri başladı, İstanbu
 Varna ve II. Kosova|Balkanlarda Türk varlığı kesinleşti. Haçlılar bir daha Türkleri Balkanlardan atmaya kalkışamadı.
 İstanbul'un fethinin Türk tarihine etkisi|Yükselme başlar, başkent olur, toprak bütünlüğü sağlanır, ticaret yolları denetlenir.
 İstanbul'un fethinin dünya tarihine etkisi|Orta Çağ'ın sonu sayılır, Bizans yıkılır, surların topla yıkılabildiği görülür, bilginler İtalya'ya gider.
+Timur Devleti|1370'te Semerkant'ta kuruldu. Ankara Savaşı'nda Osmanlı'yı yendi. Uluğ Bey ve Ali Şir Nevai bu dönemde yetişti.
 #u8
 Fatih Kanunnamesi|Kardeş katli yasalaştı, devlet örgütü belirlendi.
 Fatih'in fetihlerindeki amaçlar|Trabzon ve Amasra Karadeniz; Mora Bizans kalıntısı; Kırım İpek Yolu; Otranto İtalya.
@@ -118,6 +122,7 @@ Ekber ve erşed|I. Ahmed'den sonra tahta hanedanın en büyüğü geçer. Sancak
 İstanbul isyanları|Nedeni çoğunlukla maaş ve rejim değil kişiler. Genç Osman, Sultan İbrahim ve Çınar Vakası.
 Celali isyanları|Nedeni vergi, tımarın bozulması, enflasyon, kuraklık. Halk köyünü bırakır: Büyük Kaçgun.
 17. yüzyıl ıslahatları|Kuyucu Murad, Genç Osman, IV. Murad, Tarhuncu Ahmed, Köprülüler. Yüzeysel, baskıcı ve kişilere bağlı kaldı.
+Şehzade yetiştirme|Şehzadeler lalalarıyla sancağa gidip yönetim öğrenirdi. 17. yüzyıl başında sancağa çıkma bırakıldı, sarayda kafes usulü ve en yaşlının başa geçmesi (ekber ve erşed) yerleşti. Sonuç: deneyimsiz padişahlar.
 #u9
 Coğrafi Keşifler'in nedenleri|Doğuya yeni yol arayışı, pusula, gemicilik, altın isteği, dini yayma, merak.
 Coğrafi Keşifler'in sonuçları|Ticaret Atlas kıyılarına kaydı, sömürgecilik başladı, burjuva güçlendi, Osmanlı'nın ticaret geliri azaldı.
@@ -132,6 +137,8 @@ Sanayi İnkılabı|İngiltere'de başladı. Fabrika, işçi sınıfı, kentleşm
 Amerika'nın bağımsızlığı|1776. İnsan hakları bildirisi, ilk yazılı ulusal anayasa (1787).
 Fransız İhtilali|Milliyetçilik, eşitlik, özgürlük, ulusal egemenlik. Yakın Çağ başlar.
 Viyana Kongresi|1815. Avrupa dengesi, Şark Meselesi deyiminin ilk kullanılışı.
+Sanayi Devrimi'nin öteki yüzü|Çocuk işçiler, uzun çalışma saatleri, hava ve su kirliliği. Makine kıran Luddistler (1811). Sendikalar ve sosyalizm bu ortamda güçlendi.
+Sömürgeciliğin etkileri|Ham madde ve emek sömürüldü, yerli üretim çöktü, diller ve kültürler bastırıldı. Cetvelle çizilen sınırlar bugünkü çatışmaların bir nedenidir.
 #u10
 Karlofça, 1699|İlk büyük toprak kaybı. Gerileme başlar.
 İstanbul Antlaşması, 1700|Azak Rusya'ya verildi. Rusya İstanbul'da sürekli elçi bulundurma hakkı aldı.
@@ -162,6 +169,8 @@ Berlin, 1878|Sırbistan, Karadağ, Romanya bağımsız. Kars, Ardahan, Batum Rus
 Duyun-u Umumiye, 1881|Muharrem Kararnamesi ile borçlar için kuruldu. Ekonomik bağımsızlık yitirildi.
 Fikir akımları|Osmanlıcılık: herkes eşit, Balkan Savaşları'yla bitti. İslamcılık: Arap isyanıyla zayıfladı. Türkçülük: Cumhuriyet'i etkiledi. Batıcılık: inkılaplara temel oldu.
 İlkler|Tercüman-ı Ahval ilk özel gazete, Darülfünun ilk üniversite, Mecelle ilk medeni kanun, ilk dış borç 1854.
+Osmanlı'da sanayileşme|Feshane, Hereke, Beykoz gibi devlet fabrikaları. Islah-ı Sanayi Komisyonu esnafı şirketleştirmeye çalıştı. Engeller: kapitülasyonlar, 1838 Balta Limanı, sermaye ve usta yokluğu.
+II. Abdülhamid ve sosyal devlet|Darülaceze, Hamidiye Etfal Hastanesi, yeni okullar ve demiryolları.
 #u12
 Mustafa Kemal'in okulları|Mahalle Mektebi, Şemsi Efendi, Selanik Mülkiye, Selanik Askerî Rüştiye, Manastır İdadi, Harp Okulu, Harp Akademisi.
 Dört şehir|Selanik çok kültürlülük, Manastır milliyetçilik, İstanbul siyaset ve eğitim, Sofya Batı yaşamı ve diplomasi.
@@ -179,6 +188,9 @@ Kutülamare|Irak Cephesi'nde Halil Paşa komutasında kazanılan zafer.
 Brest-Litovsk|Rusya savaştan çekildi. Kars, Ardahan, Batum geri alındı.
 Mondros|7. madde işgallere, 24. madde Ermeni devletine zemin hazırlar. Osmanlı fiilen sona erer.
 Gizli antlaşmalar|Bolşevikler gizli paylaşım belgelerini açıkladı.
+Sevk ve İskân Kanunu|27 Mayıs 1915. Savaş içinde Ermenilerin Suriye yönüne göç ettirilmesini düzenledi. Halk arasında Tehcir Kanunu denir.
+Hicaz-Yemen Cephesi|Kutsal yerleri koruma cephesi. Fahreddin Paşa Medine'yi Ocak 1919'a dek savundu.
+19. Tümen|Mustafa Kemal'in Çanakkale'de komuta ettiği tümen. Conkbayırı'nı emir beklemeden tuttu. 57. Alay bu tümendendir.
 #u13
 İlk işgaller|Musul İngilizler, Dörtyol Fransızlar, Antalya İtalyanlar, İzmir Yunanlılar.
 Kuvâ-yı Millîye|Halkın silahlı direnişi. Düzenli orduya zaman kazandırdı.
@@ -285,6 +297,7 @@ Küreselleşme|Mal, bilgi, insan ve sermayenin sınır tanımadan dolaşması.
 Arap Baharı|2010 sonunda Tunus'ta başladı. Suriye'den Türkiye'ye kitlesel göç.
 Cumhurbaşkanlığı Hükûmet Sistemi|2017 halkoylaması, 2018 uygulama. Başbakanlık kalktı.
 Mavi Vatan|Türkiye'nin deniz yetki alanlarını anlatan kavram.
+1982 Anayasası|12 Eylül sonrasında halkoyuyla kabul edildi. Yürütmeyi güçlendirdi. 2017 değişikliğiyle cumhurbaşkanlığı hükûmet sistemine geçildi.
 #u20
 Divan-ı Hümayun üyeleri|Padişah ya da veziriazam, vezirler, kazasker, defterdar, nişancı; sonradan şeyhülislam, kaptan-ı derya, yeniçeri ağası, reisülküttap.
 Kazasker, defterdar, nişancı|Kazasker adalet ve eğitim, defterdar maliye, nişancı yazışma, tuğra ve tahrir.
@@ -303,6 +316,7 @@ Enderun ve medrese|Enderun saray okuludur, devşirmeleri yetiştirir. Medrese ka
 Şer'î ve örfî hukuk|Şer'î hukuk din kurallarına, örfî hukuk padişah buyruğu ve geleneğe dayanır.
 Mimar Sinan|Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye.
 Sanatlar|Minyatür Matrakçı Nasuh ve Levni, hat Şeyh Hamdullah ve Hafız Osman, müzik Itri ve Dede Efendi.
+İmaret|Vakıf gelirleriyle çalışan, yoksula, öğrenciye ve yolcuya ücretsiz yemek veren aşevi. Haseki Sultan İmareti Kudüs'tedir.
 #u1
 Arşiv|Belgelerin düzenli saklandığı kurumdur. Osmanlı belgelerinin çoğu Devlet Arşivleri'ndedir.
 Dijitalleşme ve yapay zekâ|Dijital arşivler kaynağa ulaşmayı hızlandırır. Yapay zekânın verdiği bilgi ve görseller mutlaka kaynaktan doğrulanmalıdır.
@@ -352,7 +366,7 @@ Ortak miras|İnsanlığın geçmişten devraldığı ve koruması gereken değer
 Çayönü ve Hacılar|Çayönü Diyarbakır'da ilk köylerden ve bakır işleyenlerdendir. Hacılar Burdur'da tarım ve çömlekle tanınır.
 #u22
 Din türleri|Tek tanrılı, çok tanrılı ve tanrı anlayışı belirgin olmayan gelenekler vardır. Yahudilik, Hristiyanlık ve İslamiyet İbrahimî dinlerdir.
-Hz. Âdem|İlk insan ve ilk peygamber. Kendisine on sayfa (suhuf) verildiği aktarılır. Yeri ve tarihi bilinmediği için haritada yoktur.
+Hz. Âdem|İlk insan ve ilk peygamber. Kendisine on sayfa (suhuf) verildiği aktarılır. Yeri ve tarihi bilinmez; haritadaki duraklar rivayetlere dayanır.
 Hz. Lokman|Kur'an'da oğluna öğütleri aktarılan bilge kişi: Allah'a ortak koşma, anne babaya iyi davran, kibirlenme.
 Hz. Zekeriya ve Hz. Yahya|Baba oğul peygamberler. Hz. Zekeriya Hz. Meryem'i korudu, Hz. Yahya Hz. İsa'yı müjdeledi.
 İlahi kitaplar|Tevrat Hz. Musa'ya, Zebur Hz. Davud'a, İncil Hz. İsa'ya, Kur'an Hz. Muhammed'e verildi.
@@ -392,8 +406,8 @@ Yorum farklılıklarının nedenleri|İnsanın yapısı, kültür, coğrafya, si
 İtikadi mezhep|İnançla ilgili yorum: Maturidilik, Eş'arilik. Siyasi ve itikadi: Şia, Haricilik, Mutezile.
 Fıkhi mezhep|İbadet ve hukukla ilgili yorum: Hanefilik, Malikilik, Şafiilik, Hanbelilik, Caferilik.
 Mezhep din değildir|Mezhepler dinin anlaşılma biçimidir. Farklılık zenginlik sayılır.
-Mutezile|Aklı vahyin önüne koyan kelam okulu. Abbasiler döneminde etkili oldu.
-Şia'nın kolları|İmamiye (Caferilik) ve Zeydiye.
+Mutezile|Dini anlamada akla büyük yer veren kelam okulu. Abbasiler döneminde etkili oldu.
+Şia'nın kolları|İmamiye (Caferilik), Zeydiye ve İsmailiye.
 Tasavvuf|Kalbi kötülükten arındırma, ihsan bilinciyle yaşama yolu.
 Tarikatlar|Yesevilik: Ahmed Yesevi. Kadirilik: Abdülkadir Geylani. Rifailik: Ahmed er-Rifai. Mevlevilik: Mevlana. Nakşibendilik: Bahaeddin Nakşibend.
 Alevilik-Bektaşilik|Hz. Ali ve Ehlibeyt sevgisi, cem, semah, musahiplik, Dört Kapı Kırk Makam. Hacı Bektaş Veli önemli önderdir.

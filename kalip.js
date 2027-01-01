@@ -29,10 +29,10 @@ function idam(olay,yazi,o={}){const S=o.sure||16,cd=o.yer=='cadir',n=o.kisi||1;r
   s.duy(1,'davul',.5);s.duy(S*.3,'davul',.5);s.duy(S*.5,'davul',.65);s.duy(ka,'davul',.9);s.duy(S*.79,'can',.9)}})}
 /* ---- antlaşma: masa başında iki taraf, sonra parşömen ---- */
 function antlasma(olay,o){const M=o.madde,t0=3.4;let t=t0+1.5;const bas=t;t+=1.1;const ma=M.map(m=>{const a=t;t+=m.length*.03+.55;return[a,m]});const mh=t+.2;t+=2.4+(o.bekle||1.6);const kap=t,S=t+1.3;const a=o.renk?.[0]||'#c3342b',b=o.renk?.[1]||'#3b5fa3';
- return ekle({olay,kisa:1,sure:S,muzik:'huzun',yuk:()=>.25,renk:(x,z)=>hyp(x,z)<7?((Math.atan2(x,z)*6/3.14|0)%2?'#a93228':'#8f231c'):(Math.floor(x/1.8)+Math.floor(z/1.8))%2?'#ddd0b0':'#cdbd97',kam:[[0,0,0,36,28],[3,0,0,26,15],[S,0,0,30,18]],yazi:[[0,o.bas||'Antlaşma',o.giris]],
+ const yl=+((o.tarih||'').match(/\d{4}/)||[0])[0],biz=yl>1922?'lider:#2f3b3f':yl>1838?'lider:#22282c:#b92f26':'vezir:'+(o.renk?.[0]||'#c3342b'),msk=yl>=1908?'er:#8a7a52:#6f6240':yl>1826?'nizam':'yeniceri',oms=yl>=1908?'er:#6d7352:#4a4f38':yl>1700?'nizam:'+(o.renk?.[1]||'#3b5fa3')+':#e6ddc8':'piyade:'+(o.renk?.[1]||'#3b5fa3');return ekle({olay,kisa:1,sure:S,muzik:'huzun',yuk:()=>.25,renk:(x,z)=>hyp(x,z)<7?((Math.atan2(x,z)*6/3.14|0)%2?'#a93228':'#8f231c'):(Math.floor(x/1.8)+Math.floor(z/1.8))%2?'#ddd0b0':'#cdbd97',kam:[[0,0,0,36,28],[3,0,0,26,15],[S,0,0,30,18]],yazi:[[0,o.bas||'Antlaşma',o.giris]],
  par:{t0,bas,ma,mh,kap,baslik:o.baslik,tarih:o.tarih,taraf:o.taraf,renk:[a,b]},
- b:[['el1','','vezir:'+a,3,3,[[0,-9,2,90],[2.3,-2.9,.2,90]],{olcek:1.35,ara:[1.5,1],duzgun:1}],['el2','',(o.karsi||'piyade')+':'+b,3,3,[[0,9,2,270],[2.3,2.9,.2,270]],{olcek:1.35,ara:[1.5,1],duzgun:1}],
-  ['as1','','yeniceri',10,2,[[0,-9,0,90]],{duzgun:1,ara:[1.5,1.4]}],['as2','','piyade:'+b,10,2,[[0,9,0,270]],{duzgun:1,ara:[1.5,1.4]}]],
+ b:[['el1','',biz,3,3,[[0,-9,2,90],[2.3,-2.9,.2,90]],{olcek:1.35,ara:[1.5,1],duzgun:1}],['el2','',(o.karsi||'piyade')+':'+b,3,3,[[0,9,2,270],[2.3,2.9,.2,270]],{olcek:1.35,ara:[1.5,1],duzgun:1}],
+  ['as1','',msk,10,2,[[0,-9,0,90]],{duzgun:1,ara:[1.5,1.4]}],['as2','',oms,10,2,[[0,9,0,270]],{duzgun:1,ara:[1.5,1.4]}]],
  sabit:[['masa',[[0,0,0]],1.25],['samdan',[[-4,-4],[4,-4]],1.1],['sancakO',[[-6,-5,90]],1.3],['sancakO:'+b,[[6,-5,90]],1.3]],
  efekt(s){s.duy(t0,'parsomen',1);for(const[a1,m]of[[bas,o.baslik],...ma])for(let q=0;q<m.length*.03;q+=.13)s.duy(a1+q,'kalem',1);s.duy(mh+.35,'muhur',1);s.duy(mh+1.05,'muhur',1);s.duy(kap,'parsomen',.9);for(const x of[-4,4])for(let T=0;T<4.5;T+=.16)s.ekle('alev',{t:T,o:.3,x,y:2.85,z:-4,vy:.6,r:.13})}})}
 /* ferman: meydanda okunur */

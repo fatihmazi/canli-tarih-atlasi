@@ -337,3 +337,10 @@ Semerkant'ta gözlemevi kurduran ve yıldız cetvelleri hazırlayan hükümdar k
 Gezegenlerin Güneş çevresinde elips çizdiğini bulan bilim insanı kimdir?|Kepler|Batlamyus|Kopernik|Galileo|Kopernik yolları daire sanıyordu, Kepler elips olduğunu gösterdi.
 2015 Nobel Kimya Ödülü'nü DNA onarımı çalışmalarıyla alan Türk bilim insanı kimdir?|Aziz Sancar|Cahit Arf|Hulusi Behçet|Ali Kuşçu|Cahit Arf matematikçi, Hulusi Behçet cilt hekimidir.
 İki ayrı bilim dalında Nobel Ödülü kazanan bilim insanı kimdir?|Marie Curie|Albert Einstein|Rosalind Franklin|Alexander Fleming|1903'te fizik, 1911'de kimya ödülünü aldı.
+
+#u25
+Yeniçeri Ocağı kaldırıldıktan sonra Batı tarzı saray bandosunu kuran müzikçi kimdir?|Giuseppe Donizetti|Franz Liszt|Giuseppe Verdi|Dimitri Kantemir|Donizetti Paşa 1828'de Mızıka-yı Hümayun'un başına geçti.
+Avrupa orkestralarına büyük davul ve zil hangi müzik geleneğinin etkisiyle girmiştir?|Mehter müziği|Gregoryen ilahiler|Flamenko|Opera|Haydn ve Mozart'ın “alla turca” eserlerinde bu etki açıkça duyulur.
+Bugün Avrupa Birliği'nin marşı olan ezgi kimin eserinden alınmıştır?|Beethoven|Mozart|Bach|Chopin|9. Senfoni'nin son bölümündeki Neşeye Övgü ezgisidir.
+Verdi'nin Aida operası ilk kez hangi şehirde oynanmıştır?|Kahire|İstanbul|Viyana|Paris|Hidiv İsmail Paşa'nın isteğiyle yazıldı, 24 Aralık 1871'de sahnelendi.
+“Yine Bir Gülnihal” adlı eserin bestecisi kimdir?|Hammamizade İsmail Dede Efendi|Itri|Tanburi Cemil Bey|III. Selim|Dede Efendi III. Selim ve II. Mahmud dönemlerinde yaşadı.

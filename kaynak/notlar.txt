@@ -433,3 +433,17 @@ Newton|Kütleçekim ve hareket yasaları, Principia (1687).
 Descartes ve Kant|“Düşünüyorum, öyleyse varım” ve “Aklını kullanma cesareti”.
 Marie Curie ve Einstein|Radyoaktivite ve görelilik kuramı.
 Cahit Arf, Hulusi Behçet, Aziz Sancar|Arf değişmezi, Behçet hastalığı, DNA onarımı (2015 Nobel).
+
+#u25
+Itri|17. yüzyıl. Bayram Tekbiri ve Neva Kâr'ın bestecisi.
+Bach|Barok dönem. Füg sanatının ustası, kilise müzikçisi.
+Vivaldi|Dört Mevsim. Hızlı-yavaş-hızlı konçerto biçimini yaydı.
+Mozart|Türk Marşı, Sihirli Flüt, Requiem. Otuz beş yaşında öldü.
+Haydn|Senfoninin babası. Askerî Senfoni'de mehter çalgıları duyulur.
+Beethoven|İşitmesini yitirdi, 9. Senfoni'yi yazdı. Ezgisi Avrupa Birliği marşıdır.
+Donizetti Paşa|1828'de Mızıka-yı Hümayun'un başına geçti. Mahmudiye ve Mecidiye marşları.
+Dede Efendi|Yine Bir Gülnihal. Klasik Türk müziğinin son büyük ustası.
+Chopin ve Liszt|Romantik dönem piyanistleri. Liszt 1847'de İstanbul'da çaldı.
+Verdi|Aida, 1871'de Osmanlı Mısırı'nda, Kahire'de ilk kez oynandı.
+Çaykovski|Kuğu Gölü ve Fındıkkıran baleleri, 1812 Uvertürü.
+Tanburi Cemil Bey|Tanbur ve kemençe ustası. Plakları Osmanlı müziğinin en değerli kayıtlarıdır.

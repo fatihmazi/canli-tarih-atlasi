@@ -256,3 +256,89 @@ Savur'dan Stockholm'e~Mardin'in Savur ilçesinde doğan Aziz Sancar, İstanbul T
 Bozulan DNA~Güneş'in morötesi ışınları ve sigara dumanı DNA'yı bozar. Bu hasar onarılmazsa kanser gelişebilir.
 Hücrenin tamircileri~Hücre bozuk parçayı keser, yerine yenisini koyar. Sancar bu onarımın haritasını çıkarır.
 Ödül Anıtkabir'de~2015 Nobel Kimya Ödülü'nü iki bilim insanıyla paylaşır. Madalyasını 19 Mayıs 2016'da Anıtkabir'e verir.
+@1723|Johann Sebastian Bach|D|O|Leipzig|51.34|12.37|Barok dönemde müzik kilise ve saray için yazılır.|Besteleri bugün bütün müzik okullarında temel derstir.|Ölümünden sonra neredeyse unutuldu. Mendelssohn 1829'da Matthäus Passion'u yeniden çaldırınca değeri anlaşıldı.
+peruklu:#2f3b3f|peruklu|duvar;avlu|org 2 -3.4 0 1.5;nota -.6 1.4 20 1.2;keman 4.6 1.2 40 1.4 y:T1;nota 5.6 2.2 -20 1.2 y:T1|
+Kilisenin müzikçisi~Bach, Leipzig'de Aziz Thomas Kilisesi'nde çalışır. Yıllarca neredeyse her pazar için yeni bir eser yazar.
+Sesler birbirini kovalar~Füg türünde bir ezgi başlar, öteki sesler onu arkadan yakalar. Bach bu sanatın doruğu sayılır.
+Yirmi çocuklu bir ev~İki evliliğinden yirmi çocuğu olur, yarısı küçük yaşta ölür. Dört oğlu da besteci olarak tanınır.
+@1725|Antonio Vivaldi ve Dört Mevsim|D|O|Venedik|45.43|12.34|Venedik'te konserler ve operalar halkın eğlencesidir.|Bach onun konçertolarını inceleyip yeniden düzenler.|Besteleri iki yüzyıl unutuldu. Büyük el yazması koleksiyonu 1920'lerde bulundu.
+kisi:vivaldi|hatun|duvar;avlu|keman 1.2 -.8 30 1.9;nota 2.8 -1.8 0 1.3;agac 6.4 -4 0 1.7;ispinoz:#c98a2b 4.2 .8 20 1.5 y:T1;ispinoz:#6fb0d8 5.2 .2 -20 1.5 y:T1+1;keman 5.4 2.4 -30 1.3 y:T2|
+Kızıl saçlı rahip~Vivaldi, Venedik'te kimsesiz kızların yetiştiği Pietà kurumunda keman öğretir. Kızların orkestrası bütün Avrupa'da ün kazanır.
+Müzikle anlatılan doğa~“Dört Mevsim” 1725'te yayımlanır. Kemanlar kuş sesini, gök gürültüsünü, kışın titremesini canlandırır.
+Beş yüz konçerto~Hızlı-yavaş-hızlı bölümlü konçertoyu yaygınlaştırır. 1741'de Viyana'da yoksulluk içinde ölür.
+@1742|Händel ve Mesih oratoryosu|D|K|Dublin|53.34|-6.27|İngiltere'de İtalyan operası gözden düşer.|Oratoryo halkın sevdiği bir tür olur.|Almanya'da Bach'la aynı yıl, 1685'te doğdu. İngiltere yurttaşı oldu.
+peruklu:#8f231c|peruklu|duvar;avlu|klavsen 1.6 -1.4 0 1.4;nota -.6 1.6 20 1.2;nota 4.6 1 -20 1.2 y:T1;nota 5.6 0 -20 1.2 y:T1|
+Almanya'dan Londra'ya~Georg Friedrich Händel İngiltere'ye yerleşir, kral için “Su Müziği”ni yazar. Müzik Thames Nehri'nde tekneden çalınır.
+Yirmi dört günde Mesih~“Messiah” oratoryosunu üç haftayı biraz aşan bir sürede yazar. İlk kez 1742'de Dublin'de, hayır için seslendirilir.
+Ayağa kalkılan bölüm~“Halleluya” korosunda dinleyicinin ayağa kalkması bir gelenek olur.
+@1783|Mozart ve Türk Marşı|D|O|Viyana|48.21|16.37|Viyana'da mehterden esinlenen “alla turca” müziği moda olur.|Opera, senfoni ve piyano müziğinin en parlak örnekleri doğar.|Zehirlendiği söylentisi kanıtlanmamıştır. “Saraydan Kız Kaçırma” operası bir Osmanlı sarayında geçer.
+peruklu:#b92f26|peruklu|duvar;avlu|klavsen 1.6 -1.4 0 1.5;kartlar 1.4 1.8 15 1.1;davulm 4.6 .8 0 1.3 y:T1;zil 5.8 0 0 1.3 y:T1+.6;nota -.8 2 20 1.2 y:T2|ses 5 T1 .6;ses 5 T1+1 .6
+Altı yaşında saray turnesi~Wolfgang Amadeus Mozart beş yaşında beste yapar. Babası onu Avrupa saraylarında konserlere götürür.
+Mehterin izi~Yaklaşık 1783'te yazdığı piyano sonatının son bölümü “Alla Turca”dır. Davul ve zilin ritmini piyanoda duyurur.
+Otuz beş yıla sığan dünya~Altı yüzden fazla eser bırakır. 1791'de “Requiem”i bitiremeden ölür.
+@1794|Joseph Haydn ve Askerî Senfoni|D|K|Londra ve Eisenstadt|47.85|16.53|Zengin aileler kendi orkestralarını besler.|Senfoni ve yaylı çalgılar dörtlüsü bugünkü biçimini alır.|Yüzden fazla senfoni yazdı. Mozart'ın dostu, Beethoven'in öğretmeniydi.
+peruklu:#34608f|peruklu|duvar;avlu|keman 1 -1 30 1.5;keman 2.6 -1.6 0 1.5;kontrbas 4.4 -1.6 -20 1.4;nota 1.8 .8 0 1.2;davulm 5.8 1 0 1.3 y:T1;zil 6.6 0 0 1.3 y:T1|ses 5 T1+.5 .6
+Esterházy Sarayı'nda otuz yıl~Haydn bir prensin hizmetinde çalışır, orkestrayı her gün deneyler için kullanır. Kendisine “senfoninin babası” denir.
+Senfonide mehter çalgıları~1794 tarihli “Askerî” senfonisinde büyük davul, zil ve üçgen duyulur. Bunlar Avrupa orkestrasına mehterden geçmiştir.
+Uyuyanı uyandıran şaka~“Sürpriz” senfonisinde usul usul giden müzik birden gürler. Haydn şakacı bir bestecidir.
+@1824|Beethoven ve Dokuzuncu Senfoni|D|O|Viyana|48.2|16.38|Besteci artık sarayın hizmetkârı değil, özgür bir sanatçıdır.|Müzik duyguların ve özgürlüğün dili olur. Romantik dönem başlar.|3. Senfoni'yi Napolyon'a adamıştı. Napolyon kendini imparator ilan edince adını sildi.
+bey:#3a3f4a:#5b5048:0:1|silindirli|duvar;avlu|piyano 1.8 -1.4 0 1.5;nota -.6 2 20 1.2;keman 5 .8 -20 1.4 y:T2;kontrbas 6.2 -.6 -30 1.4 y:T2;davulm 6.6 1.6 0 1.2 y:T2|
+İşitmesini yitiren besteci~Beethoven'in kulakları yirmili yaşlarının sonunda ağırlaşır. Umutsuzluğa kapılır ama sanatı için yaşamayı seçer.
+Dört notalık kapı~5. Senfoni üç kısa, bir uzun sesle başlar. II. Dünya Savaşı'nda bu ritim zaferin işareti olur.
+Alkışı duymayan adam~7 Mayıs 1824'te 9. Senfoni çalınır. Beethoven alkışı duymaz, bir şarkıcı onu salona doğru çevirir.
+Neşeye Övgü~Son bölümde koro kardeşliği söyler. Bu ezgi bugün Avrupa Birliği'nin marşıdır.
+@1828|Donizetti Paşa ve Mızıka-yı Hümayun|B|O|İstanbul|41.04|29.0|Yeniçeri Ocağı ile birlikte mehter de kaldırılmıştır.|Batı müziği eğitimi başlar. Kurum bugünkü Cumhurbaşkanlığı Senfoni Orkestrası'nın köküdür.|Ünlü opera bestecisi Gaetano Donizetti'nin ağabeyidir. 1856'da İstanbul'da öldü.
+bey:#2f3b6b:#5b4a3a:#5b4a3a|nizam|duvar;avlu|nota .6 -.6 0 1.4;davulm 3.6 -1.6 0 1.5;zil 4.8 -2 0 1.4;borazan 5.8 -.8 -20 1.6;kartlar 2 1.4 15 1.1|ses 5 T0+2 .6;ses 5 T1 .6
+Mehter susar, bando başlar~II. Mahmud yeni ordusu için Avrupa tarzı bir bando ister. 1828'de İtalya'dan Giuseppe Donizetti gelir.
+Hamparsum'dan notaya~Öğrencilerinin bildiği Hamparsum işaretlerini öğrenir, Batı notasını bunların üzerinden öğretir.
+İlk Osmanlı marşları~Padişah için “Mahmudiye”, Abdülmecid için “Mecidiye” marşını yazar. Kendisine paşa unvanı verilir.
+@1827.5|Franz Schubert, şarkıların ustası|D|K|Viyana|48.22|16.35|Şiir ile müzik evlerdeki toplantılarda buluşur.|Almanca sanat şarkısı “lied” bağımsız bir tür olur.|Kırk yıl sonra bulunan “Bitmemiş” senfonisi 1865'te ilk kez çalındı.
+bey:#5b4a3a:#4a2f1c:0:1|silindirli|duvar;avlu|piyano 1.8 -1.4 0 1.5;samdan 3.8 -.6 0 1;kartlar -.4 2 15 1.1;kartlar .8 2.4 -15 1.1 y:T1;kartlar 2 2.4 10 1.1 y:T1+.6|
+Dost meclislerinde müzik~Franz Schubert yoksuldur, çoğu eserini arkadaşlarının evinde çalar. Bu akşamlara “Schubertiade” denir.
+Altı yüz şarkı~“Erlkönig” ve “Ave Maria” gibi şarkılarda piyano da hikâye anlatır. Atın nal sesi bile duyulur.
+Otuz bir yıllık ömür~1828'de genç yaşta ölür, isteği üzerine Beethoven'in yakınına gömülür.
+@1831|Frédéric Chopin, piyanonun şairi|D|O|Paris|48.87|2.34|Varşova'daki ayaklanma Rus ordusunca bastırılır.|Piyano tek başına büyük bir anlatım çalgısı olur.|Bedeni Paris'te, kalbi vasiyeti üzerine Varşova'da bir kilisededir.
+bey:#4a3f5a:#a5703a|silindirli|duvar;avlu;gece|piyano 1.8 -1.4 0 1.6;samdan 4 -.6 0 1.1;kartlar 1 2 15 1.1;gok:#dfe4e8:.5 6 -6 0 1 h:6|
+Yurdundan ayrı~Chopin yirmi yaşında Polonya'dan ayrılır. Ayaklanma bastırılınca bir daha dönemez, Paris'e yerleşir.
+Gece müziği~Nocturne'leri bir insan sesi gibi şarkı söyler. Neredeyse bütün eserlerini piyano için yazar.
+Vatan özlemi~Polonya danslarından mazurka ve polonezler yazar. Schumann onun müziğini çiçekler altına gizlenmiş toplara benzetir.
+@1839.5|Hammamizade İsmail Dede Efendi|B|O|İstanbul|41.02|28.94|Saray III. Selim ve II. Mahmud döneminde musikiyi korur.|Klasik Türk müziğinin son büyük ustası sayılır.|1846'da hac sırasında Mekke'de koleradan öldü. Hz. Hatice'nin mezarı yakınına gömüldü.
+kisi:dede|turksivil|duvar;avlu|tanburm 1.4 -.8 20 1.7;neym 3 -1.4 0 1.7;halka 4.4 1.4 0 1.1;nota 5.4 -.6 -20 1.2;kartlar 1 2 15 1 y:T1|
+Yenikapı Mevlevihanesi'nden saraya~İsmail Dede çile çıkarırken bestelediği bir şarkı III. Selim'e ulaşır. Padişah onu huzuruna çağırır.
+Beş yüzü aşkın eser~Ayinler, ilahiler, köçekçeler ve şarkılar besteler. “Yine Bir Gülnihal” valse benzeyen ölçüsüyle yeni bir ses getirir.
+Notasız kalan hazineler~Eserleri öğrencilerine ezberden geçer, buna meşk denir. Yaklaşık üç yüzü günümüze ulaşır.
+@1847|Franz Liszt İstanbul'da|D|K|İstanbul|41.03|28.98|Abdülmecid Batı müziğine büyük ilgi duyar.|Saray ve Beyoğlu'nda konser geleneği güçlenir.|Kaldığı evin yerinde, Beyoğlu Nuru Ziya Sokağı'nda bir anma levhası vardır.
+bey:#22201e:#c9a46a|feslisivil|duvar;avlu|piyano 1.8 -1.4 0 1.7;samdan 4 -.6 0 1.1;cumerkek:#2b2622 5 1.4 220 1.6 y:T1;kartlar .6 2 15 1|
+Avrupa'nın ilk sahne yıldızı~Franz Liszt piyanoyu orkestra gibi çalar. Hayranları eldivenini ve mendilini kapışır.
+Çırağan'da konser~1847'de İstanbul'a gelir, Abdülmecid'in önünde çalar. Padişah onu bir nişanla ödüllendirir.
+Macar ezgileri~Macar Rapsodileri'nde halk ezgilerini kullanır. Donizetti Paşa'nın Mecidiye Marşı üzerine de bir parça yazar.
+@1869.5|Johannes Brahms ve Macar Dansları|D|K|Viyana|48.19|16.37|Besteciler halk ezgilerini konser salonuna taşır.|Romantik duyguyu klasik biçimle birleştirir.|Bach ve Beethoven ile birlikte Alman müziğinin “üç B”si diye anılır.
+bey:#3a322b:#8a8276:#b9b2a6|silindirli|duvar;avlu|piyano 1.8 -1.4 0 1.5;keman 4.6 .2 -20 1.6 y:T1;keman 5.6 1.2 -40 1.6 y:T1;nota .2 2 20 1.2|
+Yirmi yıl bekleyen senfoni~Brahms, Beethoven'in gölgesinden çekinir. İlk senfonisini ancak kırk üç yaşında bitirir.
+Macar Dansları~1869'da yayımlanan danslar büyük sevgi görür. Ezgileri çingene orkestralarından duymuştur.
+Herkesin bildiği ninni~“İyi akşamlar, iyi geceler” ninnisi onundur. Bugün müzik kutularında hâlâ çalar.
+@1871.7|Verdi ve Kahire'de Aida|D|O|Kahire|30.05|31.25|Hidiv İsmail Paşa Kahire'ye bir opera binası yaptırır.|Aida dünyanın en çok sahnelenen operalarından olur.|Kahire Operası 1869'da Rigoletto ile açıldı, 1971'de yandı.
+bey:#2b2622:#c9c5bc:#d9d5cc|feslisivil|duvar;col|piramit 5.6 -5.4 0 1.1;misirli 2 -2.2 0 1.6;misirli 3.4 -2.2 0 1.6;borazan 4.8 -.6 -20 1.8 y:T1;borazan 5.8 .4 -30 1.8 y:T1;nota .2 1.2 20 1.3|
+Osmanlı Mısırı'ndan bir sipariş~Hidiv İsmail Paşa, Giuseppe Verdi'den Mısır'da geçen bir opera ister. Kostümler Paris'te hazırlanır.
+Kuşatma yüzünden gecikir~Fransa-Prusya Savaşı'nda Paris kuşatılınca kostümler dışarı çıkamaz. Opera ancak 24 Aralık 1871'de oynanır.
+Zafer Marşı~Sahneye uzun borazanlarla askerler girer. Verdi'nin ezgileri İtalyan birliğinin de sesi olmuştur.
+@1876.6|Richard Wagner ve Bayreuth|D|K|Bayreuth|49.95|11.58|Wagner şiiri, müziği ve sahneyi tek sanatta birleştirmek ister.|Opera ve film müziği ondan derinden etkilenir.|Yahudi karşıtı yazıları ağır biçimde eleştirilir. Naziler müziğini propaganda için kullandı.
+bey:#4a2f3a:#8a8276|silindirli|duvar;avlu;gece|nota .6 -.4 0 1.5;keman 2.6 -1.6 0 1.4;keman 3.8 -1.6 0 1.4;kontrbas 5.2 -1.4 -20 1.5;borazan 6 .6 -20 1.7;davulm 4.6 1.6 0 1.3|
+Kendi operasına kendi binası~Wagner, orkestrayı seyircinin göremeyeceği bir çukura yerleştirir. Bayreuth'taki tiyatro 1876'da açılır.
+Sultan Abdülaziz'in bağışı~Binanın yapımına para gönderenlerden biri de Osmanlı Padişahı Abdülaziz'dir.
+On beş saatlik destan~“Nibelung Yüzüğü” dört akşamda oynanır. Her kişinin kendi ezgisi vardır, film müzikleri bugün de bunu yapar.
+@1877.2|Çaykovski ve Kuğu Gölü|D|O|Moskova|55.76|37.62|Rusya'da bale saray eğlencesi sayılır.|Kuğu Gölü, Uyuyan Güzel ve Fındıkkıran baleyi büyük sanat yapar.|Ölümünden dokuz gün önce son senfonisi “Patetik”i yönetti.
+bey:#3a3f4a:#c9c5bc:#d9d5cc|hatun|duvar;avlu;gece|golet 2.6 -2 0 1.3;kuguk 2 -2.2 40 1.5 o:2.6,-2,1.4,.3,.5;kuguk 3.4 -1.8 -40 1.5 o:2.6,-2,1.4,.3,.5,3.1;nota -.4 1.6 20 1.3;keman 5.6 1 -20 1.5 y:T1|
+Beğenilmeyen başyapıt~“Kuğu Gölü” 1877'de Moskova'da ilk kez oynanır ve soğuk karşılanır. Değeri bestecinin ölümünden sonra anlaşılır.
+Toplarla çalınan müzik~Napolyon'un yenilgisini anlattığı “1812 Uvertürü”nde gerçek top atışları istenir.
+Mektupla gelen destek~Nadejda von Meck on üç yıl ona para gönderir. Hiç konuşmazlar, binden fazla mektup yazarlar.
+@1905.5|Claude Debussy ve Ay Işığı|D|K|Paris|48.85|2.33|Ressamlar ışığı ve anı yakalamaya çalışır.|20. yüzyıl müziğinin kapısı açılır.|1889 Paris Sergisi'nde duyduğu Cava gamelan müziği onu çok etkiledi.
+bey:#2f3b3f:#20140e:#20140e|silindirli|duvar;avlu;gece|piyano 1.8 -1.4 0 1.6;gok:#eef0ea:.8 5 -6 0 1 h:6;golet 5.4 1.4 0 1;kartlar .6 2 15 1|
+Sesle çizilen resim~Debussy alışılmış kuralları bırakır. Akorları renk gibi yan yana koyar.
+Ay Işığı~“Clair de lune” 1905'te yayımlanır. Suda titreyen ışığı duyurur.
+Deniz~Aynı yıl “La Mer” çalınır. Dalgaları, rüzgârı ve günün değişen ışığını orkestraya taşır.
+@1910.6|Tanburi Cemil Bey plakta|B|O|İstanbul|41.01|28.95|Gramofon İstanbul'a gelmiş, plak şirketleri usta aramaktadır.|Osmanlı müziğinin en değerli ses kayıtları doğar.|Oğlu Mesud Cemil de ünlü bir tanburi ve radyocu oldu.
+bey:#2b2622:#20140e:b|feslisivil|duvar;avlu|tanburm 1.2 -.6 20 1.8;gramofon 3.8 -1.2 -20 1.7;kemencem 5.4 .8 0 1.7;kartlar .6 2 15 1|
+Her çalgıda usta~Cemil Bey tanbur, kemençe, yaylı tanbur ve lavta çalar. Tanburda yeni bir çalış biçimi yaratır.
+Boruya çalınan taksim~Ses bir boruda toplanıp balmumuna kazınır. Her plak yaklaşık üç dakikalıktır.
+Kırk üç yıllık ömür~1916'da veremden ölür. Yüzü aşkın plağı bugün de konservatuvarlarda örnek alınır.

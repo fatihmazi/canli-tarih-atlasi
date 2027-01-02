@@ -15,10 +15,12 @@ for a,b in json.load(open(T+'ayni.json')).items():
     if b in M:M[a]=[*M[b],b]
 open(W+'site/gb.js','w').write("/* GarageBand ile çalınan kayıtlar: [süre, çalgılar, dosya adı farklıysa o ad] */\nwindow.GBK="+json.dumps(M,ensure_ascii=False,separators=(',',':'))+";\nwindow.GBU=k=>{const g=window.GBK[k];return g?'gb/'+(g[2]||k)+'.m4a':''};\n")
 def yama(p,L):
+    if p=='muzikler.js' and 'b.kyt' in open(W+'site/'+p).read():return # yamalar uygulanmış, sonra elle geliştirilmiş
     s=open(W+'site/'+p).read();n=0
     for a,b in L:
         if b in s:continue
-        assert s.count(a)==1,(p,s.count(a),a[:80]);s=s.replace(a,b);n+=1
+        if s.count(a)!=1:print('atlandı (sonradan değişmiş)',p,a[:60]);continue
+        s=s.replace(a,b);n+=1
     open(W+'site/'+p,'w').write(s);print(p,n)
 yama('ses.js',[
 ("let au=null,akz=null,kay=null,bekci=0,degisti=null;","/* bilgisayar yerine GarageBand kaydı: gb.js. Açılamazsa bu dosyadaki sentez çalar */\nconst GBO={},gbAn=(g,s,m)=>{const q=g&&g.dag;return q?q.t=='e'?'e'+q.i:q.ek!=null?'e'+q.ek:q.nota?(window.GBK&&GBK['c_'+q.nota]?'c_':'n_')+q.nota:'':g?EK.indexOf(g)<0?'':'e'+EK.indexOf(g):'s_'+s+(m=='huzun'?'_h':'')},gbK=(m,e)=>{if(!window.GBK)return null;const[g,s]=say(m,e),k=gbAn(g,s,m);if(!k||!GBK[k])return null;const o=GBO[k]||(GBO[k]={gb:k,u:GBU(k),kt:'GarageBand ile çalındı',bas:0,ses:0,ad:g?g[0]:'',kim:g?g[1]:''});return o.bozuk?null:o};\nlet au=null,akz=null,kay=null,bekci=0,degisti=null;"),

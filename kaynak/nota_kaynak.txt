@@ -126,3 +126,23 @@ Nota: SymbTr (CC BY-NC-SA 4.0). Çalan: GarageBand'in yazılım çalgıları (Ap
 GARAGEBAND KAYITLARI (site/gb/*.m4a, 334 parça)
 Notadan çalınan bütün ezgiler ve film fon müzikleri. Çalan: GarageBand'in yazılım çalgıları (Apple; kendi projesinde telifsiz kullanım, tek tek ses örnekleri dağıtılmaz). Türk müziği perdeleri 53 komalık düzene göre ayarlandı. Ud, ney, kanun, kemençe yerine gitar, flüt, arp ve yaylılar kullanıldı. Vurmalılar: FreePats ve VCSL (CC0). Nota kaynağı her parçanın kendi kaynağıdır; SymbTr'den gelenler CC BY-NC-SA 4.0, ticari kullanılmaz. Kayıt açılamazsa tarayıcı aynı notayı kendi sesiyle çalar.
 Üretim: arac/garageband (toplu_yap.py, ayir_toplu.py, gb_yama.py).
+
+
+KLASİKLER, GARAGEBAND İCRASI (site/gb/k_*.m4a, 16 eser)
+Ay Işığı Sonatı, 1. bölüm – Ludwig van Beethoven: Stewart Holmes, CC BY-SA 2.5. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O27/moonlight
+Ay Işığı (Clair de Lune) – Claude Debussy: Keith OHara, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair
+Nocturne, Op. 9 No. 2 – Frédéric Chopin: Renato Biolcati Rinaldi, CC BY-SA 4.0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ChopinFF/O9/chopin_nocturne_op9_n2
+Kanon, Re majör – Johann Pachelbel: Michael Fischer v. Mollard, CC BY 4.0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/PachelbelJ/Canon_per_3_Violini_e_Basso
+Sol Teli Üzerine Arya – Johann Sebastian Bach: Jeff Covey, CC BY-SA 4.0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV1068/bach-air
+Düş (Träumerei) – Robert Schumann: Ying-Chun Liu, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O15/SchumannOp15No07
+Ave Maria – Franz Schubert: Ph. Raynaud, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchubertF/D839/SchubertF-D839_AveMaria
+Gymnopédie No. 1 – Erik Satie: Evin Robertson, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SatieE/gymnopedie_1
+Çello Süiti No. 1, Prelüd, gitarla – Johann Sebastian Bach: Andreas Scherer, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV1007/bwv1007
+Elise’ye (Für Elise) – Ludwig van Beethoven: Stelios Samelis, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/WoO59/fur_Elise_WoO59
+Serenat (Ständchen) – Franz Schubert: OpenScore Lieder, CC0. https://github.com/OpenScore/Lieder
+Dört Mevsim, Kış, 2. bölüm – Antonio Vivaldi: Mutopia, CC BY-SA 4.0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/VivaldiA/O8/winter
+Patetik Sonat, 2. bölüm – Ludwig van Beethoven: Chris Sawer, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O13/pathetique-2
+Mi Minör Prelüd – Frédéric Chopin: Magnus Lewis-Smith, CC0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ChopinFF/O28/Chop-28-4
+Ninni – Johannes Brahms: Shogo Mori, telifsiz. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O49/Wiegenlied
+Yeni Dünya Senfonisi, 2. bölüm (Largo) – Antonín Dvořák: Keith OHara, CC BY-SA 4.0. https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/DvorakA/O95/Sym9
+Notası CC BY-SA olanların kaydı da CC BY-SA ile paylaşılır. Notalar MIDI'ye çevrildi; tempo, ses yüksekliği, pedal ve çalgı seçimi bu proje için yapıldı.

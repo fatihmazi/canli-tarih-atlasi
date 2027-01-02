@@ -4,6 +4,13 @@ W='/home/claude/w/';T=W+'arac/garageband/toplu/';M={}
 for f in sorted(glob.glob(T+'yer*.json')):
     for k,(o,s,c,v) in json.load(open(f))['parca'].items():
         if os.path.exists(f'{W}site/gb/{k}.m4a'):M[k]=[round(s),', '.join(c)+(', vurmalı' if v else '')]
+for f in sorted(glob.glob(T+'klasik_yer*.json')):# klasik_icra.py
+    for k,(o,s,c,v) in json.load(open(f))['parca'].items():
+        k='k_'+k;C=[]
+        for x in c:
+            x={'Keman':'yaylılar','Keman 2':'yaylılar','Viyola':'yaylılar','Cello':'yaylılar','Bas yaylilar':'yaylılar','Flut':'flüt'}.get(x,x.lower())
+            if x not in C:C.append(x)
+        if os.path.exists(f'{W}site/gb/{k}.m4a'):M[k]=[round(float(__import__('subprocess').check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'{W}site/gb/{k}.m4a']))),', '.join(C)]
 for a,b in json.load(open(T+'ayni.json')).items():
     if b in M:M[a]=[*M[b],b]
 open(W+'site/gb.js','w').write("/* GarageBand ile çalınan kayıtlar: [süre, çalgılar, dosya adı farklıysa o ad] */\nwindow.GBK="+json.dumps(M,ensure_ascii=False,separators=(',',':'))+";\nwindow.GBU=k=>{const g=window.GBK[k];return g?'gb/'+(g[2]||k)+'.m4a':''};\n")

@@ -8,11 +8,12 @@ ADK=json.load(open(W+'toplu/adlar.json'));H,PR,PAN=I.hepsi()
 ANT=re.compile('Hurri|Seikilos|Delfi|Mesomedes|Orestes|Zenon|Oksirinkos|Dunhuang|Şukoşi|Hildegard|Como Poden|Dies Irae|Aslan Yürekli');BAN=re.compile('Marş|Mehter|Polka|Ceddin|Estergon|Tekbir')
 S=[[k for k in H if k.startswith('yerli_')],[k for k in H if ADK.get(k,['x',''])[0][0]=='4' and ANT.search(ADK[k][1])],sorted([k for k in H if ADK.get(k,['x'])[0][0]=='1'],key=lambda k:ADK[k][1])]
 print([len(x) for x in S]);B=[];cur=[];t=0
+IL={x[0] for x in S[1:] if x} # her grup yeni dosyada başlar
 for k in sum(S,[]):
     s=H[k][2]+8
     kur={*sum([list(c[1]) for c in cur],[])}
     M,o,u,v=H[k];P=I.coz(M,o,u);ad=ADK[k][1];tur='bando' if BAN.search(ad) else 'usul' if v or k[:2]=='c_' else 'serbest'
-    if cur and(t+s>3480 or len(kur|set(P))>15):B.append(cur);cur=[];t=0
+    if cur and(k in IL or t+s>3480 or len(kur|set(P))>15):B.append(cur);cur=[];t=0
     cur.append((k,P,v,tur));t+=s
 B.append(cur);C='/mnt/user-data/outputs/icra/';os.makedirs(C,exist_ok=True)
 for n,L in enumerate(B,1):

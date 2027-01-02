@@ -177,6 +177,8 @@ Su Perisinin Yakınması|1638|Monteverdi - Lamento della Ninfa.ogg
 Cruda Amarilli|1605|Monteverdi - cruda amarilli.ogg
 Tancredi ile Clorinda’nın Savaşı|1624|Monteverdi - Combattimento - Battle music.ogg
 Penelope’nin Şarkısı (Ulisse)|1640|Penelope - Di misera regina.ogg
+#Johann Pachelbel|1653–1706|Nürnbergli org ustası. Kanon’u yüzyıllarca unutuldu, 1970’lerde dünyaya yayıldı|^$
+Kanon, Re majör|1680 dolayı|Canon (2004) - Strolling Strings - United States Air Force Band.mp3
 #Antonio Vivaldi|1678–1741|Venedikli keman ustası ve rahip|Vivaldi
 Dört Mevsim, İlkbahar, 1. bölüm|1725|Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga
 Dört Mevsim, İlkbahar, 2. bölüm|1725|Vivaldi - Four Seasons 1 Spring mvt 2 Largo - John Harrison violin.oga
@@ -216,6 +218,8 @@ Trompet Konçertosu, 1. bölüm|1796|Real Filharmonía de Galicia - Haydn's Trum
 Çello Konçertosu No. 1, 1. bölüm|1765 dolayı|The Metropolitan Chamber Orchestra - Haydn's Cello Concerto No. 1 in C major, Hob.VIIb-1 - I. Moderato.ogg
 Londra Senfonisi, Finale|1795|London Philharmonic Orchestra - Symphony No. 104 in D major 'London' (Haydn) - 4th Movement - Allegro spiritoso - Columbia-lx858-cax8603.ogg
 Piyano Sonatı No. 52, Finale|1794|Marek Kozak - Haydn's Keyboard Sonata No. 52 in E-flat major, Hob.XVI-52 - III. Finale presto.ogg
+#Luigi Boccherini|1743–1805|İtalyan çellist. Ömrünün çoğunu Madrid’de geçirdi|^$
+Menuet, piyanoyla|1771|Boccherini - Minuet (Piano Performance by eldüendesüarez).wav
 #Wolfgang Amadeus Mozart|1756–1791|Otuz beş yılda 600’den fazla eser yazdı|Mozart
 Türk Marşı|1783 dolayı|Mozart-Marsz turecki-(Romuald Greiss).ogg
 Küçük Bir Gece Müziği, 1. bölüm|1787|Mozart K525 Serenade in G Major 1 - Allegro.ogg
@@ -241,6 +245,8 @@ Patetik Sonat, 2. bölüm|1799|Beethoven, Sonata No. 8 in C Minor Pathetique, Op
 İmparator Konçertosu, 2. bölüm|1809|~Beethoven Piano Concerto No 5 Movement 2.ogg
 Egmont Uvertürü|1810|Beethoven EgmontOvertureOp.84 LudwigVanBeethoven-EgmontOvertureOp.84.ogg
 Türk Marşı|1811|~Ludwig van Beethoven - Turkish March.ogg
+#Niccolò Paganini|1782–1840|Cenovalı keman sihirbazı. Hızına şeytanla anlaştı diyen çıktı|^$
+24. Kapris|1817 dolayı|Paganini Caprice-24.ogg
 #Gioachino Rossini|1792–1868|İtalyan opera ustası|Rossini
 Guillaume Tell Uvertürü|1829|Gioachino Rossini, William Tell Overture (military band version, 2000).ogg
 Guillaume Tell, Edison plağı|1829|William Tell Overture - Edison.ogg
@@ -274,6 +280,8 @@ Do Diyez Minör Nocturne|1830|Chopin, Nocturne in C-sharp minor, Op. Posth.ogg
 La Minör Vals|1840’lar|Chopin - Waltz No. 19 in A minor, B. 150 (Aya Higuchi).flac
 2. Scherzo|1837|Frederic Chopin - scherzo no. 2 in b flat minor, op. 31.ogg
 Yağmur Damlası Prelüdü|1838|Chopin - Prelude in D-flat Op-28 No-15 (Raindrop) (Piano Performance by eldüendesüarez).wav
+#Robert Schumann|1810–1856|Alman romantik. Çocuk Sahneleri’ni yetişkinler için yazdı|^$
+Düş (Träumerei)|1838|Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg
 #Franz Liszt|1811–1886|Macar piyano ustası. 1847’de İstanbul’da konser verdi|Liszt
 Macar Rapsodisi No. 2|1847|Hungarian Rhapsody No 2.ogg
 Aşk Düşü No. 3|1850|Franz Liszt - Liebestraum, Ab Major.ogg
@@ -297,6 +305,12 @@ Gelin Korosu (Lohengrin)|1850|~Wagner Bridal Chorus (ISRC USUAN1100021).mp3
 Tannhäuser Uvertürü|1845|Overture to Tannhauser - U.S. Marine Band.ogg
 Siegfried’in Cenaze Marşı|1876|Siegfrieds funeral march and finale.ogg
 Tristan ve Isolde, Prelüd|1859|Richard Wagner - Tristan und Isolde - Vorspiel.ogg
+#Jacques Offenbach|1819–1880|Köln’de doğdu, Paris’i operetleriyle güldürdü|^$
+Kankan (Orfe Cehennemde)|1858|Offenbach - Orpheus in the Underworld - Overture, Can Can section.ogg
+Orfe Cehennemde, Uvertür|1858|Offenbach - Orpheus in the Underworld - Overture.ogg
+Barkarol (Hoffmann’ın Masalları), kısa bölüm|1881|Barcarolle - Offenbach.ogg
+#Bedřich Smetana|1824–1884|Çek müziğinin babası. Vltava’yı işitmesini yitirdikten sonra besteledi|^$
+Vltava (Moldau)|1874|Smetana, Má vlast - Vltava - The Moldau.ogg
 #Johann Strauss|1825–1899|Valslerin kralı, Viyanalı|Johann Strauss
 Mavi Tuna|1867|Strauss, An der schönen blauen Donau.ogg
 Viyana Ormanlarından Masallar|1868|Johann Strauss - G'schichten aus dem Wienerwald, Op.325.ogg
@@ -304,6 +318,8 @@ Tritsch-Tratsch Polka|1858|Akkordeonorchester Hof - Tritsch-Tratsch Polka - audi
 İmparator Valsi|1889|Strauss, Kaiserwalzer.ogg
 Pizzicato Polka|1869|Polydor-15319a-1421gs.ogg
 Radetzky Marşı (babası Johann Strauss)|1848|Radetzky March.ogg
+#Aleksandr Borodin|1833–1887|Mesleği kimya profesörlüğüydü, besteyi boş zamanında yaptı|^$
+Poloveç Dansları (Prens İgor), eski plak|1890|PDP-CH - Staatskapelle Berlin - Leo Blech - Prince Igor - Alexander Borodin - Dance No. 8 - Electrola-ej609-62-788.flac
 #Johannes Brahms|1833–1897|Alman. Ninnisi bütün dünyada bilinir|Brahms
 Macar Dansı No. 1|1869|Hungarian Dance No. 1 Brahms US Air Force Bands.ogg
 Macar Dansı No. 5|1869|Johannes Brahms - Ungarischer Tanz 5 g-moll.ogg
@@ -314,6 +330,19 @@ Ninni|1868|Johannes Brahms ninna nanna op 49 n 4.ogg
 Akademik Festival Uvertürü|1880|Johannes Brahms - academic festival overture, op. 80.ogg
 La Majör Intermezzo|1893|Brahms - Intermezzo in A Op-118 No-2 (Piano Performance by eldüendesüarez).wav
 La Bemol Vals|1865|Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav
+#Camille Saint-Saëns|1835–1921|Fransız harika çocuk. Hayvanlar Karnavalı’nı yaşarken yayımlatmadı, yalnız Kuğu’ya izin verdi|^$
+Kuğu|1886|JOHN MICHEL CELLO-SAINT SAENS CARNIVAL OF ANIMALS THE SWAN.ogg
+Ölüm Dansı (Danse Macabre)|1874|Saint-Saëns - Danse macabre (Fourestier, 1953).flac
+#Léo Delibes|1836–1891|Fransız bale ve opera bestecisi|^$
+Çiçek Düeti (Lakmé), kısaltılmış|1883|PMM-Delibes-Flower-Duet-MASTER V1.ogg
+#Georges Bizet|1838–1875|Carmen’in ilk gecesi soğuk karşılandı. Üç ay sonra, zaferini göremeden öldü|^$
+Carmen, Prelüd|1875|Carmen - Prelude to Act 1.ogg
+Carmen, Toreador Şarkısı|1875|Bizet - Carmen - Toreador Song (French, Musopen).ogg
+Carmen, Habanera|1875|~Kevin MacLeod - Georges Bizet Habanera.ogg
+#Modest Musorgski|1839–1881|Rus. Memurluk yaparken besteledi, kuralları hiç dinlemedi|^$
+Çıplak Dağda Bir Gece|1867|Modest Mussorgsky - night on bald mountain.ogg
+Bir Sergiden Tablolar, Gezinti|1874|Modest Mussorgsky - pictures at an exhibition - promenade - allegro giusto, nel modo russico senza allegrezza, ma.ogg
+Bir Sergiden Tablolar, Eski Şato|1874|Modest Mussorgsky - pictures at an exhibition - ii. il vecchio castello - andante.ogg
 #Pyotr İlyiç Çaykovski|1840–1893|Balelerin büyük Rus bestecisi|Çaykovski
 Kuğu Gölü, Sahne|1876|Tchaikovsky Swan Lake Op.20 No.10. Scène.ogg
 Fındıkkıran, Şeker Perisinin Dansı|1892|~Kevin MacLeod - P I Tchaikovsky Dance of the Sugar Plum Fairy.ogg
@@ -326,13 +355,31 @@ Patetik Senfoni, 3. bölüm|1893|Tchaikovsky - Symphony No. 6 in B minor, Op. 74
 Slav Marşı|1876|~Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg
 Yaylılar Serenadı|1880|~Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg
 Uyuyan Güzel Valsi|1889|PDP-CH - Marek Weber, piano - The Sleeping Beauty Waltz - Tchaikovsky - Hmv-fkx110-2b4657.flac
+#Antonín Dvořák|1841–1904|Çek köylüsü bir kasabın oğlu. Yeni Dünya’yı New York’ta yazdı|^$
+Yeni Dünya Senfonisi, 2. bölüm (Largo)|1893|Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg
+Yeni Dünya Senfonisi, 4. bölüm|1893|Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - iv. allegro con fuoco.ogg
+#Jules Massenet|1842–1912|Fransız opera ustası|^$
+Thaïs Meditasyonu|1894|Meditation from Thais - Bomsori Kim.opus
 #Edvard Grieg|1843–1907|Norveç’in sesi|Grieg
 Dağ Kralının Salonunda|1875|Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac
+Sabah (Peer Gynt)|1875|Musopen - Morning.ogg
 Anitra’nın Dansı|1875|Grieg, Peer Gynt Suite No. 1, Op. 46 - III. Anitra's Dance.ogg
 Aase’nin Ölümü|1875|Grieg - Peer Gynt Suite No. 1, Op. 46 - II. The Death of Aase (Musopen Symphony).flac
 Troldhaugen’de Düğün Günü|1896|Edvard-Grieg-Lyric-Pieces-Op-65 -No-6-Wedding-Day-at-Troldhaugen.ogg
 Kelebek, Grieg kendisi çalıyor|1886|Grieg+plays+Grieg+Butterfly+(1906).ogg
 Holberg Süiti, Arya|1884|Grieg Holberg Suite 4 Air.ogg
+Piyano Konçertosu, 1. bölüm|1868|Edvard Grieg - piano concerto in a minor, op. 16 - i. allegro molto moderato.ogg
+#Nikolay Rimski-Korsakov|1844–1908|Deniz subayıydı, orkestrayı renkleriyle bilen büyük bir hoca oldu|^$
+Arının Uçuşu|1900|Flight of the Bumblebee - Strolling Strings - United States Air Force Band.mp3
+Şehrazat, Deniz ve Sinbad’ın Gemisi|1888|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01 The Sea And Sinbads Ship.ogg
+Şehrazat, Genç Prens ve Prenses|1888|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 03 The Young Prince And Princess.ogg
+#Edward Elgar|1857–1934|Müziği kendi kendine öğrenen İngiliz|^$
+Görkem ve Tören Marşı No. 1|1901|ELGAR Pomp and Circumstance in D, Opus 39, No. 1 - United States Marine Band.mp3
+Nimrod (Enigma Çeşitlemeleri), 1947 plağı|1899|Elgar; Enigma variations, Theme IX. Nimrod.ogg
+#Giacomo Puccini|1858–1924|Turandot’u bitiremeden öldü, sonunu bir başkası tamamladı|^$
+Nessun Dorma (Turandot), 1927 plağı|1924|'Nessun Dorma', Aureliano Pertile, 1927.ogg
+#Gustav Mahler|1860–1911|Viyana Operası’nın ünlü şefi. Yazları beste yaptı|^$
+5. Senfoni, Adagietto|1902|Mahler Symphony No. 5, IV. Adagietto.ogg
 #Claude Debussy|1862–1918|Fransız. Müzikte izlenimciliğin öncüsü|Debussy
 Birinci Arabesk|1891|Claude Debussy - Première Arabesque - Patrizia Prati.ogg
 İkinci Arabesk|1891|Claude Debussy - Deuxième Arabesque - Patrizia Prati.ogg
@@ -342,6 +389,8 @@ Batık Katedral|1910|La Cathédrale engloutie - Claude Debussy - performed by Iv
 Düş (Rêverie)|1890|Reverie.ogg
 Çocuk Köşesi|1908|~Claude Debussy - Children's Corner.ogg
 Deniz, 1. bölüm|1905|La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3
+#Pietro Mascagni|1863–1945|Tek perdelik bir operayla bir gecede ünlendi|^$
+Intermezzo (Cavalleria Rusticana)|1890|Pietro Mascagni - Cavalleria Rusticana - Intermezzo Sinfonico.ogg
 #Erik Satie|1866–1925|Yalın ve sıra dışı Fransız besteci|Satie
 Gymnopédie No. 1|1888|Erik Satie - gymnopedies - la 1 ere. lent et douloureux.ogg
 Gymnopédie No. 2|1888|~Kevin MacLeod - Erik Satie Gymnopedie No 2.ogg
@@ -364,6 +413,13 @@ Vocalise|1915|Rachmaninoff - Vocalise transcribed for Violin and Piano.ogg
 Si Minör Prelüd|1910|Rachmaninoff Prelude in B Minor, Op. 32, No. 10.oga
 Müzikal An No. 3|1896|Sergei Rachmaninoff - Six Moments Musicaux - No 3, B minor.ogg
 Etüt-Tablo No. 5|1917|Sergei Rachmaninoff - Etudes-Tableaux, Op. 39, No. 5.oga
+#Gustav Holst|1874–1934|İngiliz. Londra’da bir kız okulunda müzik öğretmeniydi|^$
+Gezegenler, Jüpiter|1916|Holst The Planets Jupiter.ogg
+Gezegenler, Mars|1914|Holst- mars.ogg
+#Maurice Ravel|1875–1937|Fransız ses ustası. Boléro’da tek ezgiyi on beş dakika büyüttü|^$
+Boléro, Ravel kendisi yönetiyor|1928|Bolero-Maurice Ravel-1930.ogg
+#Sergey Prokofyev|1891–1953|Rus. Peter ve Kurt’un da bestecisi|^$
+Romeo ve Juliet, Montagular ve Capuletler, piyanoyla kısa bölüm|1935|Prokofiev-75-6-Montaigus-et-Capulets-part.ogg
 #George Gershwin|1898–1937|Cazı senfoniyle buluşturan Amerikalı|Gershwin
 Mavi Rapsodi, Gershwin piyanoda|1924|Rhapsody in Blue - Original 1924 Recording.opus
 Mavi Rapsodi, orkestra|1924|US Marine Band Rhapsody in Blue.oga

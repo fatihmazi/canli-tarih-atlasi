@@ -117,6 +117,6 @@ YERLİ EZGİLER: GİTAR VE KLARNETLE (site/yerli/*.mp3, 28 parça)
 Nota: SymbTr (CC BY-NC-SA 4.0). Çalan: GarageBand'in yazılım çalgıları (Apple, kendi projesinde telifsiz kullanım; tek tek ses örnekleri dağıtılmaz). Darbuka: FreePats (CC0). Diğer vurmalılar: VCSL (CC0). Ticari kullanılmaz.
 
 
-GARAGEBAND KAYITLARI (site/gb/*.m4a, 272 parça)
+GARAGEBAND KAYITLARI (site/gb/*.m4a, 334 parça)
 Notadan çalınan bütün ezgiler ve film fon müzikleri. Çalan: GarageBand'in yazılım çalgıları (Apple; kendi projesinde telifsiz kullanım, tek tek ses örnekleri dağıtılmaz). Türk müziği perdeleri 53 komalık düzene göre ayarlandı. Ud, ney, kanun, kemençe yerine gitar, flüt, arp ve yaylılar kullanıldı. Vurmalılar: FreePats ve VCSL (CC0). Nota kaynağı her parçanın kendi kaynağıdır; SymbTr'den gelenler CC BY-NC-SA 4.0, ticari kullanılmaz. Kayıt açılamazsa tarayıcı aynı notayı kendi sesiyle çalar.
 Üretim: arac/garageband (toplu_yap.py, ayir_toplu.py, gb_yama.py).

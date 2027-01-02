@@ -44,6 +44,57 @@ Buselik Beste, Her Gördüğü|17. yüzyıl|@buselik--beste--hafif--her_gordugu-
 Mahur Ağır Semai, Cihânı Lâl-i|17. yüzyıl|@mahur--agirsemai--aksaksemai--cihani_lal-i--
 Neva Murabba, Piyâleler ki|17. yüzyıl|@neva--murabba--zencir--piyaleler_ki--
 Acemaşiran Yürük Semai|17. yüzyıl|@acemasiran--yuruksemai--yuruksemai--bileydi_dil--
+#17. yüzyılın ustaları|1620 – 1715|Evliya Çelebi’nin çağından eserler. Çoğu Ali Ufkî ve Kantemir’in defterleri ya da kulaktan kulağa aktarımla bugüne ulaştı|^$
+Uşşak İlahi, Hak Teâlâ, Ali Ufkî derlemesinden|1650 dolayı|@ussak--ilahi--sofyan--hak_taala--ali_ufki
+Tahir Tesbih, Allahümme, Ali Ufkî derlemesinden|1650 dolayı|@tahir--tesbih--sofyan--allahumme--ali_ufki
+Çargâh İlahi, Kudûmün Rahmeti, Aziz Mahmud Hüdâyî|1600 dolayı (gelenek)|@cargah--ilahi--devrikebir--kudumun_rahmeti--aziz_mahmud_hudai
+Rast Peşrev, Benli Hasan Ağa|17. yüzyıl|@rast--pesrev--sakil----benli_hasan_aga
+Rast Saz Semaisi, Benli Hasan Ağa|17. yüzyıl|@rast--sazsemaisi--aksaksemai----benli_hasan_aga
+Buselik Saz Semaisi, Nefirî Behram Ağa|17. yüzyıl|@buselik--sazsemaisi--aksaksemai----nefiri_behram_aga
+Rast Yürük Semai, Gelse O Şûh Meclise, Hafız Post|17. yüzyıl|@rast--yuruksemai--yuruksemai_ii--gelse_o--hafiz_post
+Rehavi Nakış, Biz Âlûde-i, Hafız Post|17. yüzyıl|@rehavi--nakis--yuruksemai--biz_alude-i--hafiz_post
+Uşşak Beste, Bahar Geldi, Hafız Post|17. yüzyıl|@ussak--beste--zencir--bahar_geldi--hafiz_post
+Muhayyer Murabba, Vakt-i Subh, Hafız Post|17. yüzyıl|@muhayyer--murabba--agircenber--vakt-i_subh--hafiz_post
+Hüseyni Gülizar İlahi, Çün Sana, Hafız Post|17. yüzyıl|@huseyni_gulizar--ilahi--sofyan--cun_sana--hafiz_post
+Rast Ağır Semai, Çekmiş Yüzüne, Taşçızade Recep Çelebi|17. yüzyıl sonu|@rast--agirsemai--aksaksemai--cekmis_yuzune--tascizade_recep_celebi
+Buselik Ağır Semai, Niyâz-i Nağme-i, Çömlekçizade Recep Çelebi|17. yüzyıl sonu|@buselik--agirsemai--aksaksemai--niyaz-i_nagme-i--comlekcizade_recep_celebi
+Uşşak Saz Semaisi, Dimitri Kantemir|1700 dolayı|@ussak--sazsemaisi--aksaksemai----kantemiroglu
+Nühüft Beste, Seyyid Nuh|1700 dolayı|@nuhuft--beste--darbifetih--ta_kim--seyyid_nuh
+Hicaz Hümayun Nakış, Şeb Cünûn, Seyyid Nuh|1700 dolayı|@hicaz_humayun--nakis--agirsenginsemai--seb_cunun--seyyid_nuh
+#18. yüzyılın ustaları|1715 – 1790|Lale Devri’nden III. Selim’e uzanan yıllar. Mevlevi neyzenleri, saray ustaları ve İstanbul’un Rum müzisyenleri|^$
+Segâh Peşrev, Nâyî Osman Dede|1720 dolayı|@segah--pesrev--devrikebir----nayi_osman_dede
+Segâh Saz Semaisi, Nâyî Osman Dede|1720 dolayı|@segah--sazsemaisi--aksaksemai----nayi_osman_dede
+Hicaz Hümayun Peşrev, Veli Dede|18. yüzyıl|@hicaz_humayun--pesrev--cenber----veli_dede
+Hicaz Hümayun Saz Semaisi, Veli Dede|18. yüzyıl|@hicaz_humayun--sazsemaisi--aksaksemai----veli_dede
+Beste İsfahan Yürük Semai, Bir Elif, Ebubekir Ağa|18. yüzyıl|@besteisfahan--yuruksemai--yuruksemai--bir_elif--ebubekir_aga
+Mahur Yürük Semai, Beni Çün, Ebubekir Ağa|18. yüzyıl|@mahur--yuruksemai--yuruksemai--beni_cun--ebubekir_aga
+Segâh Yürük Semai, Etti O, Ebubekir Ağa|18. yüzyıl|@segah--yuruksemai--yuruksemai--etti_o--ebubekir_aga
+Segâh Saz Semaisi, Hızır Ağa|18. yüzyıl|@segah--sazsemaisi--aksaksemai----hizir_aga
+Uşşak Saz Semaisi, Corci|18. yüzyıl|@ussak--sazsemaisi--aksaksemai----corci
+Uşşak İlahi, Ey Şehinşâh-i, Tiznâm Yusuf Çelebi|18. yüzyıl|@ussak--ilahi--sofyan--ey_sehinsah-i--tiznam_yusuf_celebi
+Mahur Beste, Dilhayat Kalfa|18. yüzyıl|@mahur--beste--devrikebir--ta-be-key_sinemde--dilhayat_kalfa
+#Zaharya|18. yüzyıl|İstanbullu Rum besteci. Kürk tüccarıydı, kilise müziğini ve Osmanlı müziğini birlikte bilirdi|^$
+Saba Saz Semaisi|18. yüzyıl|@saba--sazsemaisi--aksaksemai----zaharya
+Hüseyni Ağır Semai, Tal’atın Devri|18. yüzyıl|@huseyni--agirsemai--aksaksemai--talatin_devri--zaharya
+Hicaz Uzzal Yürük Semai, Terk Eyledi|18. yüzyıl|@hicaz_uzzal--yuruksemai--yuruksemai--terk_eyledi--zaharya
+Hüseyni Beste, Şebnem Gibi|18. yüzyıl|@huseyni--beste--berefsan--sebnem_gibi--zaharya
+Uşşak Beste, Câm-i Lâ’lin|18. yüzyıl|@ussak--beste--agircenber--cam-i_lalin--zaharya
+#Tanburi Mustafa Çavuş|18. yüzyıl|Halk ezgisine yakın, neşeli şarkıların ustası|^$
+Küçüksu’da Gördüm Seni|18. yüzyıl|@sehnazbuselik--sarki--aksak--kucuksuda_gordum--
+Elmas Senin|18. yüzyıl|@nikriz--sarki--aksak--elmas_senin--
+Bir Esmere|18. yüzyıl|@saba--sarki--aksak--bir_esmere--
+Bir Rum Dilbere|18. yüzyıl|@karcigar--sarki--aksak--bir_rum_dilbere--
+Fırsat Bulsam|18. yüzyıl|@sehnaz--sarki--aksak--firsat_bulsam--
+Çıkalım Sayd u|18. yüzyıl|@beyati--sarki--ciftesofyan--cikalim_sayd_u--
+Gül Mevsimi|18. yüzyıl|@mahur--sarki--duyek--gul_mevsimi--
+Güzellerde Ne|18. yüzyıl|@huzzam--sarki--aksak--guzellerde_ne--
+#Tanburi İsak|1745 – 1814|III. Selim’in tanbur hocası. İstanbullu Yahudi besteci|^$
+Beyati Peşrev|18. yüzyıl sonu|@beyati--pesrev--darbifetih----tanburi_isak
+Hüseyni Peşrev|18. yüzyıl sonu|@huseyni--pesrev--cifteduyek----tanburi_isak
+Muhayyer Peşrev|18. yüzyıl sonu|@muhayyer--pesrev--darbifetih----tanburi_isak
+Hicaz Hümayun Saz Semaisi|18. yüzyıl sonu|@hicaz_humayun--sazsemaisi--aksaksemai----tanburi_isak
+Gülizar Saz Semaisi|18. yüzyıl sonu|@gulizar--sazsemaisi--aksaksemai----tanburi_isak
+Dilberâ Sazın|18. yüzyıl sonu|@beyati--sarki--duyek--dilbera_sazin--tanburi_isak
 #III. Selim|1761–1808|Padişah, neyzen ve besteci. Suzidilara makamını buldu|III\. Selim|Nizam-ı Cedid
 Suzidilara Peşrev|1800 dolayı|@suzidilara--pesrev--agirduyek----
 Suzidilara Yürük Semai|1800 dolayı|@suzidilara--yuruksemai--yuruksemai--ab_u_tab--
@@ -69,6 +120,23 @@ Kâr-ı Nev, Gözümde Daim|19. yüzyıl başı|@rast--kar_i_nev--agirduyek--goz
 Karşıdan Yâr|19. yüzyıl başı|@beyati--sarki--aksak--karsidan_yar--
 Ey Çeşm-i Âhû|19. yüzyıl başı|@hicaz--beste--agirduyek--ey_cesm-i--
 Reh-i Aşkında|19. yüzyıl başı|@huzzam--yuruksemai--yuruksemai--reh-i_askinda--
+Kâr-ı Nâtık, makamdan makama gezen eser|19. yüzyıl başı|@rast--kar_i_natik--yuruksemai--rast_getirub--
+Yüzündür Cihânı Münevver Eden|19. yüzyıl başı|@rast--sarki--yuruksemai_ii--yuzundur_cihani--
+Ey Büt-i Nev Edâ|19. yüzyıl başı|@hicaz--sarki--yuruksemai_ii--ey_but-i--
+Şu Karşıki Dağda|19. yüzyıl başı|@hicaz--sarki--aksak--su_karsiki--
+Baharın Zamanı Geldi, köçekçe|19. yüzyıl başı|@hicaz--kocekce--aksak--baharin_zamani--
+Benliyi Aldım, köçekçe|19. yüzyıl başı|@karcigar--kocekce--aksak--benliyi_aldim--
+İki de Durnam, köçekçe|19. yüzyıl başı|@karcigar--kocekce--oynak--iki_de_durnam--
+#III. Selim ve II. Mahmud devri|1789 – 1839|Saray fasıllarının parlak yılları|^$
+Hicaz Hümayun Yürük Semai, Nideyim Sahn-ı Çemen, Sadullah Ağa|1790 dolayı|@hicaz_humayun--yuruksemai--yuruksemai--nideyim_sahn_i--sadullah_aga
+Muhayyer Yürük Semai, Bir Elif, Sadullah Ağa|1790 dolayı|@muhayyer--yuruksemai--yuruksemai--bir_elif--sadullah_aga
+Şedaraban Ağır Semai, Nedir Murâd-i, Sadullah Ağa|1790 dolayı|@sedaraban--agirsemai--aksaksemai--nedir_murad-i--sadullah_aga
+Şevkefza Peşrev, Numan Ağa|1800 dolayı|@sevkefza--pesrev--muhammes----numan_aga
+Rehavi Beste, Zannetme Ben, Numan Ağa|1800 dolayı|@rehavi--beste--remel--zannetme_ben--numan_aga
+Uşşak Kalenderi, Ey Nûr-i, Numan Ağa|1800 dolayı|@ussak--kalenderi--yuruksemai--ey_nur-i--numan_aga
+Ferahnak Yürük Semai, Bir Dilbere, Şakir Ağa|1820 dolayı|@ferahnak--yuruksemai--yuruksemai--bir_dilbere--sakir_aga
+Saba Tavşanca, Gelmiş Değil, Şakir Ağa|1820 dolayı|@saba--tavsanca--semai--gelmis_degil--sakir_aga
+Rast Şarkı, Her Telden, Şakir Ağa|1820 dolayı|@rast--sarki--duyek--her_telden--sakir_aga
 #Hacı Arif Bey|1831–1885|Şarkı biçiminin büyük ustası|Hacı Arif
 Olmaz İlaç|19. yüzyıl|@segah--sarki--curcuna--olmaz_ilac--
 Vücud İkliminin Sultanısın|19. yüzyıl|@nihavent--sarki--curcuna--vucud_ikliminin--

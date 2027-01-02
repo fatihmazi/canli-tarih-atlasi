@@ -8,6 +8,11 @@ TR=dict(zip(IZ,['piyano','klasik gitar','akustik gitar','arp','flüt','obua','kl
 ALT={'F':6000,'O':5800,'T':5400,'K':5000,'Y':5500,'Z':4300,'C':4800,'H':4100,'G':4000,'S':4000,'A':3600,'P':3000,'N':3600,'X':2800,'B':3500,'e':6200,'g':5000,'k':5000,'p':5700}
 TEL=set('GSAPgkp')
 TAV=212
+import sys,glob,os
+YENI='yeni' in sys.argv # yalnız henüz kaydı olmayanlar; dosya numarası kaldığı yerden sürer
+VAR=set();SON=0
+if YENI:
+    for f in glob.glob(O+'yer*.json'):VAR|=set(json.load(open(f))['parca']);SON=max(SON,int(re.search(r'yer(\d+)',f)[1]))
 def yer(t,c):
     while c<ALT[t]:c+=1200
     return c
@@ -105,7 +110,7 @@ for k,v in bn.items():
     if j in es:AY['n_'+k]=es[j];continue
     st='tasavvuf' if re.search('ilahi|tekbir|salati',k) else 'zeybek' if 'zeybek' in k else 'rumeli' if re.search('longa|oyunhavasi|sirto|kocekce|tavsanca',k) else 'halk' if 'ninni' in k else 'selcuklu' if re.search('farabi|veled|meragi',k) else None
     if not st:st=['saray','arap','erken'][sum(map(ord,k))%3]
-    es[j]='n_'+k;P,u,s=tekses(cift(v),st);IS.append(('n_'+k,P,u,s,'N'))
+    es[j]='n_'+k;P,u,s=tekses(cift(v),st,kes='kar_i_natik' not in k);IS.append(('n_'+k,P,u,s,'N'))
 for k,v in yuk('nota.json').items():
     P,u,s,c=cok(v);IS.append(('c_'+k,P,u,s,'D' if k in('dunhuang_ay','sukosi') else 'B' if k in('davet_saray','aziziye_marsi','sultan_polka','sultan_arp','rossini_sultan','cantiga_166','hildegard_virtus') else 'T'))
 D=[l for l in open(W+'nota_yemek.js').read().split('D=[')[1].split(']')[0].replace('"','').split(', ')]
@@ -147,15 +152,17 @@ for sti,S in sts.items():
                     c=cn(kk+j)-(1200 if t in'PZNHBGSA' else 0);P.setdefault(t if t not in SC[sti][:2] else 'Z' if t=='P' and 'Z' not in SC[sti] else t,[]).append([y+(j*.03 if t in TEL else 0),u*tmp*.95,max(c,ALT.get(t,3600)) if 0 else c,.3])
                 y+=u*tmp;i+=1
         IS.append(('s_'+sti+('_h' if m else ''),P,v,s,'D' if sti in('japon','cin') else 'S'))
+if YENI:IS=[x for x in IS if x[0] not in VAR]
 # gruplara böl: her dosya en çok 62 dakika
 G={};[G.setdefault(x[4],[]).append(x) for x in IS]
-DS=[];sira=G['T']+G['N']+G['B']+G['S']+G['W'];cur=[];t=0
+DS=[];sira=sum([G.get(g,[]) for g in'TNBSW'],[]);cur=[];t=0
 for x in sira:
     if t+x[3]+5>3720:DS.append(cur);cur=[];t=0
     cur.append(x);t+=x[3]+5
-DS.append(cur);DS.append(G['D'])
+DS.append(cur)
+if G.get('D'):DS.append(G['D'])
 T=lambda s:round(s*960);top=0
-for no,L in enumerate(DS,1):
+for no,L in enumerate(DS,SON+1):
     off=2.0;EV={};Y={}
     for ad,P,v,s,g in L:
         for t,N in P.items():

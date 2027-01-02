@@ -30,6 +30,7 @@ Site kök klasördedir, derleme gerektirmez. `kaynak/` klasöründe metinler ve 
 
 - Müzik listesi: “Müzikler” düğmesinden açılır. Büyük besteciler (`kaynak/besteciler.txt`), dünyanın eski ezgileri (`kaynak/dunya.txt`), gerçek kayıtlar, filmlerdeki eski ezgiler ve atlas için üretilenler ayrı ayrı durur. Türk eserlerinin notası [SymbTr](https://github.com/MTG/SymbTr) derlemesindendir, bilgisayar çalar.
 - Ses kayıtları: Wikimedia Commons'tan çalınır. Her kaydın adı, yorumcusu, lisansı ve bağlantısı olay panelindeki “Çalan müzik” bölümünde yazar; liste `kaynak/kayit.txt`. Kayıt açılamazsa ezginin bilgisayarla çalınan hâli çalar.
+- Notadan çalınan ezgiler ve film fon müzikleri: GarageBand'in çalgılarıyla bu atlas için kaydedildi (`gb/`, `yerli/`). Ayrıntı ve nota kaynakları `kaynak/nota_kaynak.txt`. Kayıt açılamazsa tarayıcı aynı notayı kendi çalar.
 - Antik ezgiler: Avusturya Bilimler Akademisi (Stefan Hagel) antik Yunan ve Mezopotamya müziği sayfalarındaki yorumlardan; icra bilgisayarladır.
 - Türk ezgileri: [SymbTr](https://github.com/MTG/SymbTr), CC BY-NC-SA 4.0. Bu ezgilerden türetilen `ezgi.json` aynı lisansa bağlıdır: kaynak belirtilmeli, **ticari kullanılmamalı**.
 - Harita: Natural Earth (kamu malı)

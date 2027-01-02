@@ -4,7 +4,7 @@ A={k.split('/')[-1].rsplit('.',1)[0]:v for k,v in json.load(open('/tmp/gb/adlar.
 C='/tmp/paket/Canlı Tarih Atlası Müzikleri/';S=collections.defaultdict(list)
 ST={v[2:]:A[v]['ad'] for v in A if v.startswith('s_')}
 def tem(x):
-    x=unicodedata.normalize('NFC',x).replace('’','').replace("'",'').replace('“','').replace('”','').replace('–','-');x=re.sub(r'[^\w .\-]',' ',x);return re.sub(r'\s+',' ',x).strip(' .')[:90]
+    x=unicodedata.normalize('NFC',x).replace(', ',' - ').replace('’','').replace("'",'').replace('“','').replace('”','').replace('–','-');x=re.sub(r'[^\w .\-]',' ',x);return re.sub(r'\s+',' ',x).strip(' .')[:90]
 for f in sorted(os.listdir('/tmp/hq')):
     k=f[:-4]
     if k.startswith('yerli_'):
@@ -16,9 +16,9 @@ for f in sorted(os.listdir('/tmp/hq')):
     else:
         b=A[k];ad=b['ad'];kim=b['kim'] or b['alt'].split(',')[0].split('.')[0];g='4 Dünya ve eski ezgiler'
         i=int(k[1:]) if re.match(r'e\d+$',k) else None
-        if i is not None and i<53:g='1 Osmanlı ve Türk müziği'
+        if i is not None and i<55:g='1 Osmanlı ve Türk müziği'
         if k in('c_davet_saray','c_aziziye_marsi','c_sultan_polka','c_sultan_arp','c_rossini_sultan') or 'Osmanlı' in b['kim'] or 'padişah' in b['kim']:g='1 Osmanlı ve Türk müziği'
-    if re.match('Besteci padi|Kadın best|Eski Osm|Sarayın',kim):kim=''
+    if re.match('Besteci padi|Kadın best|Eski Osm|Sarayın|.*ustaları|.*devri$|Doğu.nun|Besteci kral',kim):kim=''
     S[g].append((ad,kim,f))
 T=0
 for g,L in S.items():

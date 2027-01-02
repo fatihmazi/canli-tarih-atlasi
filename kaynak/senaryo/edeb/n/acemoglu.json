@@ -1,0 +1,202 @@
+{
+ "ad": "Daron Acemoğlu’nun hayatı",
+ "karakter": "Orta boylu, kısa kır saçlı, kısa kır sakallı, gözlüksüz; ceketli",
+ "perdeler": [
+  {
+   "mekan": "Kadıköy, bir aile evi",
+   "bolum": [
+    {
+     "b": "Hukukçu baba, şair anne",
+     "m": "Daron Acemoğlu 3 Eylül 1967’de İstanbul’da, Ermeni bir ailenin tek çocuğu olarak doğar. Babası Kevork üniversitede ticaret hukuku okutur. Annesi İrma şiir yazan bir öğretmendir.",
+     "k": "Nobel Vakfı; Arkas News",
+     "z": "1967, İstanbul"
+    },
+    {
+     "b": "Annesinin okulunda",
+     "m": "Kadıköy’deki Aramyan Uncuyan İlkokulu’na gider. Okulun müdürü annesidir. Evde kitap, dergi ve tartışma eksik olmaz. Çocuk, büyüklerin ülke üstüne konuşmalarını dinleyerek büyür.",
+     "k": "Arkas News; Agos",
+     "z": "1970’ler, Kadıköy"
+    }
+   ]
+  },
+  {
+   "mekan": "Galatasaray Lisesi",
+   "bolum": [
+    {
+     "b": "Okulda askerler",
+     "m": "12 Eylül 1980’de darbe olduğunda ortaokul öğrencisidir. Her yerde, okulunda bile askerler görür. Yıllar sonra, siyasetle ekonomi arasındaki bağı merak etmesinin o günlerde başladığını anlatır.",
+     "k": "NPR; MIT News",
+     "z": "1980, İstanbul"
+    },
+    {
+     "b": "Neden bazı ülkeler yoksul?",
+     "m": "Gazetelerde pahalılık, kuyruklar ve işsizlik vardır. Genç Daron’un aklına bir soru takılır: Bir ülkenin zengin ya da yoksul olmasına ne karar verir? 1986’da Galatasaray Lisesi’ni bitirir.",
+     "k": "Söyleşileri; Nobel Vakfı",
+     "z": "1980’ler, İstanbul"
+    }
+   ]
+  },
+  {
+   "mekan": "York, İngiltere",
+   "bolum": [
+    {
+     "b": "Yağmurlu bir kampüs",
+     "m": "İktisat okumak için İngiltere’ye, York Üniversitesi’ne gider. Sorusuna sayılarla cevap aramayı öğrenir. Uzun yağmurlu günler kitaplıkta, denklemlerin arasında geçer.",
+     "k": "York Üniversitesi; Nobel Vakfı",
+     "z": "1986-1989, York"
+    },
+    {
+     "b": "Babasının haberi",
+     "m": "1988’de babasını yitirir, daha öğrencidir. Üç yıl sonra annesini de kaybedecektir. Zor yıllardır ama okulu bırakmaz. 1989’da üniversiteyi bitirir ve Londra’ya geçer.",
+     "k": "Bloomberg HT; Agos",
+     "z": "1988-1991, York ve Londra"
+    }
+   ]
+  },
+  {
+   "mekan": "Londra Ekonomi Okulu",
+   "bolum": [
+    {
+     "b": "Yirmi beşinde doktor",
+     "m": "Londra Ekonomi Okulu’nda yedi bölümlük bir tez yazar. Jürideki hocaya göre en zayıf üç bölüm bile doktora için yeter de artar. 1992’de, yirmi beş yaşında doktordur.",
+     "k": "LSE; Shimer, 2007",
+     "z": "1990-1992, Londra"
+    },
+    {
+     "b": "Otuz, kırk, elli kat",
+     "m": "Tezini bitirirken ülkelerin gelirlerini gösteren sayılara bakar ve şaşırır. Kimi ülkede insanlar ötekilerden elli kat zengindir. Ona göre bu farkta doğal olan hiçbir şey yoktur.",
+     "k": "Nobel Vakfı, söyleşi",
+     "z": "1992, Londra"
+    }
+   ]
+  },
+  {
+   "mekan": "Boston, MIT’de bir derslik",
+   "bolum": [
+    {
+     "b": "MIT’nin genç hocası",
+     "m": "1993’te Amerika’ya, Massachusetts Teknoloji Enstitüsü’ne geçer. Öğrencilerinin kimi ondan yaşlıdır. Tahtayı baştan başa denklemle doldurur, sonra hepsini günlük bir örnekle açıklar.",
+     "k": "MIT",
+     "z": "1993, Boston"
+    },
+    {
+     "b": "Üç arkadaş, tek soru",
+     "m": "Simon Johnson ve James Robinson’la birlikte çalışmaya başlar. Üçü de aynı soruyu sorar: Zenginlik iklimden mi, kültürden mi, yoksa insanların koyduğu kurallardan mı doğar?",
+     "k": "Nobel Vakfı, 2024",
+     "z": "1990’ların sonu, Boston"
+    },
+    {
+     "b": "Genç iktisatçıların madalyası",
+     "m": "2005’te kırk yaşın altındaki en başarılı iktisatçılara verilen John Bates Clark Madalyası’nı alır. Eşi Asu Özdağlar da MIT’de bilgisayar ve elektrik mühendisliği profesörüdür.",
+     "k": "Amerikan İktisat Derneği; MIT",
+     "z": "2005, Boston"
+    }
+   ]
+  },
+  {
+   "mekan": "Okyanus kıyısında bir sömürge",
+   "bolum": [
+    {
+     "b": "Beş yüz yıllık ipucu",
+     "m": "Cevabı tarihte ararlar. Avrupalılar dünyaya yayılırken her yere aynı düzeni götürmez. Hastalığın az olduğu yere yerleşip kendileri için hak ve yasa kurarlar, öteki yerlerden yalnız servet taşırlar.",
+     "k": "Acemoğlu, Johnson, Robinson, 2001",
+     "z": "1500-1900"
+    },
+    {
+     "b": "Zengin olan yoksullaşır",
+     "m": "1500’de Aztek ve İnka ülkeleri kalabalık ve zengindir, bugün oralar daha yoksuldur. İklim değişmemiştir. Değişen, halkın emeğini birkaç kişiye aktaran kurallardır ve izleri yüzyıllarca silinmez.",
+     "k": "Acemoğlu, Johnson, Robinson, 2002",
+     "z": "1500 ve bugün"
+    }
+   ]
+  },
+  {
+   "mekan": "Nogales, bir çitin iki yanı",
+   "bolum": [
+    {
+     "b": "Tek kent, iki ülke",
+     "m": "Nogales kentinin ortasından bir çit geçer. Kuzeyi ABD’de, güneyi Meksika’dadır. Hava aynıdır, yemekler aynıdır, aileler akrabadır. Yine de kuzeyde gelir ve eğitim daha yüksektir.",
+     "k": "Ulusların Düşüşü, 2012",
+     "z": "Nogales, ABD ve Meksika"
+    },
+    {
+     "b": "Kapsayan ve sömüren kurumlar",
+     "m": "Farkı kurallarla açıklarlar. Mülkiyeti koruyan, herkese okul ve iş yolu açan düzene “kapsayıcı” derler. Gücü ve kazancı birkaç kişide toplayan düzene ise “sömürücü”.",
+     "k": "Ulusların Düşüşü, 2012",
+     "z": "Nogales"
+    },
+    {
+     "b": "Herkes aynı fikirde değil",
+     "m": "Ulusların Düşüşü 2012’de çıkar, dünyada çok okunur. Coğrafyanın, kültürün ya da iyi yöneticilerin payını az bulanlar, kullanılan verileri eleştirenler de olur. Tartışma bilimi ilerletir.",
+     "k": "Ulusların Düşüşü, 2012; eleştiriler",
+     "z": "2012 ve sonrası"
+    }
+   ]
+  },
+  {
+   "mekan": "Dokuma tezgâhından robota",
+   "bolum": [
+    {
+     "b": "Makine kime çalışır?",
+     "m": "Simon Johnson’la yazdığı İktidar ve Teknoloji’de bin yıllık buluşlara bakar. Buharlı tezgâh üretimi artırır ama ilk işçiler uzun süre daha iyi yaşamaz. Kazancı paylaştıran makine değil, toplumdur.",
+     "k": "İktidar ve Teknoloji, 2023",
+     "z": "Sanayi Devrimi"
+    },
+    {
+     "b": "Yapay zekâya aynı soru",
+     "m": "Bugün aynı soruyu yapay zekâ için sorar. Makine insanın yerine mi geçsin, işini mi kolaylaştırsın? Acemoğlu’na göre buna teknoloji kendiliğinden değil, insanlar karar verir.",
+     "k": "İktidar ve Teknoloji, 2023",
+     "z": "Bugün"
+    }
+   ]
+  },
+  {
+   "mekan": "Atina, bir otel balkonu",
+   "bolum": [
+    {
+     "b": "Balkonda gelen haber",
+     "m": "14 Ekim 2024’te bir konuşma için Atina’dadır. Otelin balkonunda otururken telefon numarasını soran bir ileti alır, ardından İsveç arar. Boston’da eşi uyumaktadır, ona hemen haber veremez.",
+     "k": "Nobel Vakfı, söyleşi",
+     "z": "14 Ekim 2024, Atina"
+    }
+   ]
+  },
+  {
+   "mekan": "Stockholm, ödül salonu",
+   "bolum": [
+    {
+     "b": "Nobel’i üç arkadaş paylaşır",
+     "m": "10 Aralık 2024’te Johnson ve Robinson’la birlikte sahnededir. Ödül, kurumların nasıl oluştuğunu ve refahı nasıl etkilediğini gösteren çalışmalara verilmiştir. Türkiye’den Nobel alan üçüncü kişidir.",
+     "k": "Nobel Vakfı, 2024",
+     "z": "10 Aralık 2024, Stockholm"
+    },
+    {
+     "b": "Ekonomi ödülü nedir?",
+     "m": "Alfred Nobel’in vasiyetinde ekonomi yoktur. Bu ödülü 1968’de İsveç Merkez Bankası onun anısına kurar. Fizik ve kimya ödülleriyle aynı törende, yine İsveç Kralı’nın eliyle verilir.",
+     "k": "Nobel Vakfı",
+     "z": "Stockholm"
+    },
+    {
+     "b": "Okul sırasındaki soru",
+     "m": "Okul bahçesinde askerleri gören çocuğun sorusu bugün dünyanın dört yanında derslerde okutulur. Acemoğlu’nun cevabı umutludur: Kuralları insanlar koyar, öyleyse insanlar değiştirebilir.",
+     "k": "Ulusların Düşüşü; söyleşileri",
+     "z": "Bugün"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Ulusların Düşüşü: ülkelerin neden zengin ya da yoksul olduğunu kurumlarla açıklayan kitap",
+   "2012"
+  ],
+  [
+   "Dar Koridor: özgürlüğün, devlet ile toplum arasındaki dengede yaşadığını anlatır",
+   "2019"
+  ],
+  [
+   "İktidar ve Teknoloji: buluşların kime yaradığını bin yıllık tarihle sorgular",
+   "2023"
+  ]
+ ]
+}

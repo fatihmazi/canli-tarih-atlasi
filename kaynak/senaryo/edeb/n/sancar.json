@@ -1,0 +1,214 @@
+{
+ "ad": "Aziz Sancar’ın hayatı",
+ "karakter": "Kırlaşmış geriye taranmış saçlı, gözlüksüz, sakalsız; laboratuvar önlüklü",
+ "perdeler": [
+  {
+   "mekan": "Mardin, Savur",
+   "bolum": [
+    {
+     "b": "Sekiz çocuğun yedincisi",
+     "m": "Aziz Sancar 8 Eylül 1946’da Mardin’in Savur ilçesinde doğar. Babası Abdülgani çiftçidir. Annesi Meryem okuma yazma bilmez ama bir kararı vardır: Çocuklarının hepsi okuyacaktır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1946, Savur"
+    },
+    {
+     "b": "Beş yaşında okuma yazma",
+     "m": "En büyük ağabeyi Kenan onu karşısına oturtur, daha okula gitmeden okuma yazma öğretir. Aziz beş yaşındadır. Kenan ileride general olacak, kardeşi ise hücrelerin dilini okuyacaktır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1951, Savur"
+    },
+    {
+     "b": "Keçiler ve badem çiçekleri",
+     "m": "Okuldan sonra bahçede ailesine yardım eder. Meyve ağaçlarına bakar, hiç sevmese de keçileri otlatır. Baharda açan badem çiçeklerini ise Amerika’da bile unutmaz.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1950’ler, Savur"
+    }
+   ]
+  },
+  {
+   "mekan": "Mardin, futbol sahası",
+   "bolum": [
+    {
+     "b": "Kaleci Aziz",
+     "m": "Mardin Lisesi’nin birincisidir, aynı zamanda kalecisidir. Savurspor’da da oynar. Genç millî takım seçmelerine çağrılınca boyunun kaleciliğe yetmeyeceğini düşünür, futbolu bırakıp derslerine döner.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1960’lar, Mardin"
+    },
+    {
+     "b": "Kimya mı, tıp mı?",
+     "m": "Kimya öğretmeni ona bu bilimi sevdirir, Aziz kimyacı olmak ister. 1963’te hem kimyayı hem tıbbı kazanır. Arkadaşlarıyla birlikte tıbbı seçer. Kimyadan ise hiç kopmayacaktır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1963, Mardin"
+    }
+   ]
+  },
+  {
+   "mekan": "İstanbul Tıp Fakültesi",
+   "bolum": [
+    {
+     "b": "Kendini kanıtlamak ister",
+     "m": "Büyük kentin ünlü liselerinden gelenlerle aynı sıradadır. Güneydoğulu bir öğrencinin de onlar kadar iyi olduğunu göstermek için durmadan çalışır. Gezmeye, eğlenceye pek vakit ayırmaz.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1963-1969, İstanbul"
+    },
+    {
+     "b": "Çift sarmalla tanışma",
+     "m": "İkinci sınıfta DNA’nın çift sarmalını öğrenir. Canlının bütün bilgisi, burulmuş bir merdivene benzeyen bu molekülde yazılıdır. O gün kararını verir: Biyokimyacı olacaktır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1965, İstanbul"
+    },
+    {
+     "b": "Okulun birincisi",
+     "m": "Haziran 1969’da fakülteyi birincilikle bitirir. Hemen yurt dışına gidebilir ama önce borcunu ödemek ister. Çantasını alır, memleketine hekim olarak döner.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1969, İstanbul"
+    }
+   ]
+  },
+  {
+   "mekan": "Sürgücü, bir köy meydanı",
+   "bolum": [
+    {
+     "b": "Cipli köy doktoru",
+     "m": "Önce Savur’daki evlerinde parasız hasta bakar. Sonra Sürgücü’ye hekim atanır. Emrindeki ciple köy köy dolaşır. Maaşıyla ilaç, çocuklara da oyuncak alır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1969-1971, Sürgücü"
+    },
+    {
+     "b": "Hayatının en mutlu ayları",
+     "m": "Köylüler onu öyle sever ki kimi kadınlar reçetesini başlığına muska gibi iliştirir. Sancar yıllar sonra bu on sekiz aya hayatının en mutlu dönemi der. Ama aklında hep DNA vardır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü; TÜBİTAK Bilim ve Teknik",
+     "z": "1970, Sürgücü"
+    }
+   ]
+  },
+  {
+   "mekan": "Dallas, Teksas Üniversitesi",
+   "bolum": [
+    {
+     "b": "İngilizce bilmeyen öğrenci",
+     "m": "1971’de bursla Amerika’ya, Johns Hopkins’e gider. Fransızca bilir, İngilizcesi yetmez. Yalnız kalır, bir yıl sonra Savur’a döner. Yenilgiyi kabul etmez; dilini geliştirip yeniden yola çıkar.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1971-1973, Baltimore ve Savur"
+    },
+    {
+     "b": "Mavi ışıkla dirilen bakteriler",
+     "m": "Morötesi ışık bakteriyi öldürür, mavi ışık ise diriltir. Bunu yapan enzimi bulan Claud Rupert’in Dallas’taki laboratuvarına girer. 1975’te o enzimin genini çoğaltmayı başarır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1974-1975, Dallas"
+    },
+    {
+     "b": "Bu iş sana göre değil",
+     "m": "Bir çalışma arkadaşı ona laboratuvar için yeteneği olmadığını söyler. Söz ağırdır, Sancar sarsılır ama bırakmaz. Aynı laboratuvarda Gwen Boles’la tanışır; 1978’de evlenirler.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1975-1978, Dallas"
+    }
+   ]
+  },
+  {
+   "mekan": "Yale Üniversitesi, gece laboratuvarı",
+   "bolum": [
+    {
+     "b": "Gece süren deneyler",
+     "m": "1977’de doktorasını bitirir ama iş bulması kolay değildir. Yale’de Dean Rupp’ın laboratuvarında yardımcı olarak çalışmaya başlar. Işığı en geç sönen pencere çoğu gece onunkidir.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1977, New Haven"
+    },
+    {
+     "b": "Bozuk parça nasıl çıkar?",
+     "m": "Güneş ışığı DNA’da leke gibi hasarlar bırakır. Sancar 1982’de bakterinin bunu nasıl onardığını gösterir: Enzim hasarın iki yanından keser, bozuk parçayı söküp atar.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1982, New Haven"
+    },
+    {
+     "b": "Elli ret mektubu",
+     "m": "Üniversitelere başvurur, elliye yakın ret alır. Sonunda Kuzey Karolina Üniversitesi hem ona hem Gwen’e kapı açar. İkisi Chapel Hill’e taşınır, birkaç gün içinde deneylere başlarlar.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1981-1983, Chapel Hill"
+    }
+   ]
+  },
+  {
+   "mekan": "Hücrenin içi",
+   "bolum": [
+    {
+     "b": "Hücrenin tamir ustaları",
+     "m": "Aynı işi insan hücresinde arar. Burada onarım çok daha karmaşıktır: Pek çok protein sırayla gelir, sarmalı açar, iki yandan keser. Boşluk yeni harflerle doldurulup dikilir.",
+     "k": "Nobel Vakfı, kimya ödülü 2015",
+     "z": "İnsan hücresi"
+    },
+    {
+     "b": "Yalnız Tanrı ve ben",
+     "m": "8 Kasım 1991’de insan hücresinden kesilip çıkan o küçücük DNA parçasını yakalar. Gwen’e, insan hakkındaki bu bilgiyi o an yalnız Tanrı’nın ve kendisinin bildiğini söyler.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1991, Chapel Hill"
+    },
+    {
+     "b": "İçimizdeki saat",
+     "m": "Kriptokrom adlı proteinin vücudun gece gündüz saatini kurduğunu gösterenlerden biri olur. Onarımın günün saatine göre değiştiğini bulur. Bu bilgi kanser ilaçlarını daha iyi kullanmak için araştırılır.",
+     "k": "Nobel Vakfı, özyaşam öyküsü",
+     "z": "1996-bugün"
+    }
+   ]
+  },
+  {
+   "mekan": "Chapel Hill, sabahın beşi",
+   "bolum": [
+    {
+     "b": "Sabahın beşinde bir telefon",
+     "m": "7 Ekim 2015’te telefonu Gwen açar, eşini uyandırır. Saat beştir. Arayan İsveç’tir: Nobel Kimya Ödülü. Uyku sersemi Sancar, bunun inanılmaz bir onur olduğunu söyleyip teşekkür eder.",
+     "k": "Anadolu Ajansı, 2016",
+     "z": "7 Ekim 2015, Chapel Hill"
+    }
+   ]
+  },
+  {
+   "mekan": "Stockholm, ödül salonu",
+   "bolum": [
+    {
+     "b": "Üç tamir ustası, bir ödül",
+     "m": "Ödülü Tomas Lindahl ve Paul Modrich’le paylaşır. Üçü de hücrenin DNA’sını başka bir yoldan onardığını göstermiştir. Sancar, bilim dalında Nobel alan ilk Türk olur.",
+     "k": "Nobel Vakfı, 2015",
+     "z": "10 Aralık 2015, Stockholm"
+    }
+   ]
+  },
+  {
+   "mekan": "Ankara, Anıtkabir",
+   "bolum": [
+    {
+     "b": "Madalya Atatürk’ün yanında",
+     "m": "19 Mayıs 2016’da madalyasını ve belgesini Anıtkabir’e verir. Başarısını Cumhuriyet’in okullarına borçlu olduğunu söyler. Savur’dan çıkan çocuk, ödülünü milletine emanet eder.",
+     "k": "Cumhuriyet; Daily Sabah",
+     "z": "19 Mayıs 2016, Ankara"
+    },
+    {
+     "b": "Uzaktaki Türk evi",
+     "m": "Gwen’le bir vakıf kurarlar. Chapel Hill’de açtıkları Türk Evi, Amerika’ya gelen Türk öğrencilere kapısını açar. Gençlere öğüdü hep aynıdır: çok çalışın, yılmayın.",
+     "k": "Aziz ve Gwen Sancar Vakfı",
+     "z": "2007’den bugüne"
+    },
+    {
+     "b": "Savur’daki ışık",
+     "m": "Doğduğu ev bugün müzedir. Bir zamanlar beş yaşında harfleri söktüğü odaya şimdi okul çocukları girer. Sancar ise laboratuvarında kansere karşı çalışmayı sürdürür.",
+     "k": "CNN Türk, 2026",
+     "z": "Bugün, Savur ve Chapel Hill"
+    }
+   ]
+  }
+ ],
+ "soz": [
+  [
+   "Nükleotit kesip çıkarma: hücrenin Güneş’in bozduğu DNA’yı onarma yolu",
+   "1982-1991"
+  ],
+  [
+   "Fotoliyaz: mavi ışıkla DNA onaran enzimin geni",
+   "1975"
+  ],
+  [
+   "Kriptokrom: vücudun gece gündüz saatini kuran protein",
+   "1996-1999"
+  ]
+ ]
+}

@@ -11,7 +11,7 @@ import sys,json,glob,os,re
 H=sys.argv[1];hz=set();hep=set()
 t=open('yeni_olay.txt').read().split('\n')
 AD=re.compile(r"\|([^|]*(?:hayatı))\|[BDN]\|[BO]\|")
-for x in 'abcd':
+for x in 'abcdn':
     if f' edeb_{x} ' in H:
         for f in glob.glob(f'senaryo/edeb/{x}/*.json'):hz.add(json.load(open(f))['ad'].replace('’',"'"))
     else:

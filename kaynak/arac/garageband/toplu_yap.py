@@ -3,9 +3,10 @@ import json,mido,math,random,re,subprocess
 W='/home/claude/w/site/';O='/home/claude/w/arac/garageband/toplu/'
 yuk=lambda p:json.load(open(W+p))
 IZ={'P':('Piyano',0,64),'G':('Klasik gitar',24,42),'S':('Akustik gitar',25,52),'A':('Arp',46,88),'F':('Flut',73,72),'O':('Obua',68,80),'K':('Klarnet',71,84),'B':('Fagot',70,50),'Y':('Yaylilar',48,44),'Z':('Yaylilar 2',48,82),'C':('Koro',52,64),'T':('Trompet',56,80),'H':('Korno',60,46),'N':('Org',19,64),'X':('Kontrbas',32,64),
+ 'Q':('Alto saksafon',65,74),
  'e':('Erhu',48,46),'g':('Guzheng',46,82),'k':('Koto',24,44),'p':('Pipa',25,84)}
-TR=dict(zip(IZ,['piyano','klasik gitar','akustik gitar','arp','flüt','obua','klarnet','fagot','yaylılar','yaylılar','koro','trompet','korno','org','kontrbas','erhu','guzheng','koto','pipa']))
-ALT={'F':6000,'O':5800,'T':5400,'K':5000,'Y':5500,'Z':4300,'C':4800,'H':4100,'G':4000,'S':4000,'A':3600,'P':3000,'N':3600,'X':2800,'B':3500,'e':6200,'g':5000,'k':5000,'p':5700}
+TR=dict(zip(IZ,['piyano','klasik gitar','akustik gitar','arp','flüt','obua','klarnet','fagot','yaylılar','yaylılar','koro','trompet','korno','org','kontrbas','saksafon','erhu','guzheng','koto','pipa']))
+ALT={'Q':4900,'F':6000,'O':5800,'T':5400,'K':5000,'Y':5500,'Z':4300,'C':4800,'H':4100,'G':4000,'S':4000,'A':3600,'P':3000,'N':3600,'X':2800,'B':3500,'e':6200,'g':5000,'k':5000,'p':5700}
 TEL=set('GSAPgkp')
 TAV=212
 import sys,glob,os
@@ -65,10 +66,11 @@ def tekses(N,stl,pat='',ml=0,kes=True,tekrar=45,dem=None):
             for z in H.get(k,[]):vu.append([round(x,3),z,(.62 if k in'Dbt' else .45)*(1.12 if i%len(pat)==0 else 1)])
             x+=ml/len(pat);i+=1
     return P,vu,br
-def cok(nb):
+VALS={k:{'klarnet':'Q','obua':'K'} for k in('tuna','mancurya','dalgalar','patenciler')};VALS['greensleeves_uzun']={'klarnet':'Q','fagot':'K'}
+def cok(nb,ozel={},TAV=TAV):
     """nota.json biçimi çok sesli eser"""
     E={'tanbur':'GS','ud':'GSX','lavta':'SG','kanun':'AS','santur':'ASP','ceng':'ASG','ney':'FO','nisfiye':'FO','flut':'FO','blok':'FO','xiao':'F','kemence':'YZ','rebap':'YZB','keman':'YZ','viyolonsel':'ZYB','yayli':'YZ','yaylid':'ZY','viel':'YZ','klarnet':'KO','zurna':'OK','boru':'T','trompet':'T','kornod':'H','tuba':'X','fagot':'B','obua':'O','kontrbasp':'X','piyano':'P','gitar':'GS','arp':'A','psalter':'AS','dem':'ZYN','erkek':'CH','kadin':'CF','portatif':'N','pipa':'p','konghou':'g','sho':'N','koto':'k','hichiriki':'O','ryuteki':'F'}
-    tam=True
+    E.update(ozel);tam=True
     for b in nb['b']:
         if b['c']=='vur':continue
         for c in b['o'][2::4]:
@@ -115,7 +117,7 @@ for k,v in yuk('nota.json').items():
     P,u,s,c=cok(v);IS.append(('c_'+k,P,u,s,'D' if k in('dunhuang_ay','sukosi') else 'B' if k in('davet_saray','aziziye_marsi','sultan_polka','sultan_arp','rossini_sultan','cantiga_166','hildegard_virtus') else 'T'))
 D=[l for l in open(W+'nota_yemek.js').read().split('D=[')[1].split(']')[0].replace('"','').split(', ')]
 for k in D:
-    P,u,s,c=cok(yuk(f'yemek/{k}.json'));IS.append(('y_'+k,P,u,s,'W'))
+    P,u,s,c=cok(yuk(f'yemek/{k}.json'),VALS.get(k,{}),400 if k=='greensleeves_uzun' else TAV);IS.append(('y_'+k,P,u,s,'W'))
 # atlas için üretilen dönem ezgileri
 js=open(W+'ses.js').read();ML=re.search(r'const ML=(\{.*?\]\});?\n',js,re.S);ST=re.search(r'const ST=(\{.*?\]\});\nfunction stil',js,re.S)
 ms,sts=json.loads(subprocess.check_output(['node','-e',f'const ML={ML.group(1)},ST={ST.group(1)};console.log(JSON.stringify([ML,ST]))']))

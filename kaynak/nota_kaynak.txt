@@ -96,6 +96,12 @@ GagakuXML: CC BY 4.0. Como Poden sayfası: CC BY-SA 3.0. hildegard-symphonia ve 
 - Eugenia, Scott Joplin | Scott Joplin | 1906 | Mutopia, Jefferson dos Santos Felix | https://github.com/MutopiaProject/MutopiaProject
 - Greensleeves | Anonim İngiliz ezgisi | 16. yüzyıl | Mutopia, Ralf Axel Gehlert | https://github.com/MutopiaProject/MutopiaProject
 - Si Minör Etüt, Fernando Sor | Fernando Sor | 1828 | Mutopia, Glen Larsen | https://github.com/MutopiaProject/MutopiaProject
+- Tuna Dalgaları | Iosif Ivanovici (öl. 1902) | 1880 | SPUDS ezgi arşivi | https://spuds.thursdaycontra.com/TuneSwaps/0_SPUDS_TuneSwap_All.abc
+- Mançurya Tepelerinde | İlya Şatrov (öl. 1952) | 1906 | John Chambers ezgi arşivi | http://trillian.mit.edu/~jc/music/abc/
+- Dalgaların Üzerinde | Juventino Rosas (öl. 1894) | 1888 | Traditional Tune Archive, CC BY-SA 4.0 | https://tunearch.org/wiki/Over_the_Waves_(1)
+- Patenciler | Émile Waldteufel (öl. 1915) | 1882 | Traditional Tune Archive, CC BY-SA 4.0 | https://tunearch.org/wiki/Skater%27s_Waltz
+    Bu dört valste kaynaktan yalnız ezgi ve akorlar alındı; düzenleme nota_kod/vals_yap.py içinde yeniden yapıldı.
+- Greensleeves, uzun çalım | Anonim İngiliz ezgisi | 16. yüzyıl | Atlas için yeni düzenleme (nota_kod/green_yap.py)
 
 == GERÇEK ÇALGI KAYITLARI (ornek/) ==
 - VSCO 2 Community Edition, Versilian Studios, CC0 1.0, github.com/sgossner/VSCO-2-CE: keman, klarnet, flüt, obua, fagot, trompet, korno, tuba, viyolonsel (grup), yaylılar, kontrbas.
